@@ -80,6 +80,8 @@ pip install numpy scipy matplotlib
 
 ## Lisensi
 
-Belum ada berkas lisensi di repositori ini. Tanpa lisensi, karya ini berstatus hak cipta penuh
-pada penulis dan tidak memberi izin penggunaan ulang. Tambahkan `LICENSE` bila Anda menginginkan
-ketentuan lain.
+Hak cipta © Syamsuddin B. Idris.
+
+Repositori ini dilisensikan di bawah **GNU General Public License versi 3** (GPL-3.0). Teks
+lengkap lisensi ada di [`LICENSE`](LICENSE). Karya ini disediakan tanpa jaminan apa pun,
+sebagaimana dinyatakan pada bagian 15 dan 16 lisensi tersebut.

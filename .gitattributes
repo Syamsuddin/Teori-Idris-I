@@ -4,3 +4,4 @@
 *.csv text
 *.png binary
 *.pdf binary
+LICENSE text eol=lf
