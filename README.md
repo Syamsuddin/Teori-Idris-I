@@ -19,6 +19,7 @@ hasil yang menggugurkan hipotesis sendiri disimpan setara dengan hasil yang mend
 | `makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf` | Postulat PSI dan geometri tiga dimensi emergen |
 | `docs/Teori_Idris_Makalah.md` | Makalah-master, dokumen teknis terpanjang |
 | `docs/Teori_Idris_Narasi_Populer.md` | Pengantar untuk pembaca umum |
+| [`TIME_LINE.md`](TIME_LINE.md) | Garis waktu pekerjaan dan pengujian, 10 Juli – 26 November 2026, dengan tautan ke setiap dokumen, figur, skrip, dan data |
 
 ## Neraca — bagian yang paling penting dibaca
 
