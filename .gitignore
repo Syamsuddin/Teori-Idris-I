@@ -1,0 +1,15 @@
+# graphify: cache dan berkas berisi path lokal (dibangkitkan ulang oleh graphify)
+graphify-out/cache/
+graphify-out/.graphify_python
+graphify-out/.graphify_root
+graphify-out/cost.json
+graphify-out/.needs_update
+
+# lingkungan Python dan data mentah besar
+.venv/
+__pycache__/
+*.npz
+ckpt_*.npz
+
+# macOS
+.DS_Store

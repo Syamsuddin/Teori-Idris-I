@@ -1,0 +1,1994 @@
+{
+  "kode/ab_test.py": {
+    "mtime": 1795700110.048112,
+    "seen": 1795703043.6186938,
+    "ast_hash": "854257b074584820381244885d70de05",
+    "semantic_hash": "854257b074584820381244885d70de05"
+  },
+  "kode/analisis_kmr1.py": {
+    "mtime": 1795700110.0485296,
+    "seen": 1795703043.618709,
+    "ast_hash": "763e0d497e0da890387d88f64b33e392",
+    "semantic_hash": "763e0d497e0da890387d88f64b33e392"
+  },
+  "kode/analisis_tambahan.py": {
+    "mtime": 1795700110.0489562,
+    "seen": 1795703043.618716,
+    "ast_hash": "4e925729aee2c3d71d3a86513f759e15",
+    "semantic_hash": "4e925729aee2c3d71d3a86513f759e15"
+  },
+  "kode/build_dosir_kmr1.py": {
+    "mtime": 1795700110.0493813,
+    "seen": 1795703043.61872,
+    "ast_hash": "2d8b849866e963cfc9f218e3bbe935fb",
+    "semantic_hash": "2d8b849866e963cfc9f218e3bbe935fb"
+  },
+  "kode/build_dosir_sint.py": {
+    "mtime": 1795700110.04994,
+    "seen": 1795703043.618724,
+    "ast_hash": "2e70b07db188b136202e7dfb579c0944",
+    "semantic_hash": "2e70b07db188b136202e7dfb579c0944"
+  },
+  "kode/build_fig_sint.py": {
+    "mtime": 1795700110.0503614,
+    "seen": 1795703043.618727,
+    "ast_hash": "8e9d3e22dd65990a7d9ea15ae6dfc686",
+    "semantic_hash": "8e9d3e22dd65990a7d9ea15ae6dfc686"
+  },
+  "kode/build_index.py": {
+    "mtime": 1795700816.3588767,
+    "seen": 1795703043.618731,
+    "ast_hash": "852fcdf850f97efb4cf23b5208505958",
+    "semantic_hash": "852fcdf850f97efb4cf23b5208505958"
+  },
+  "kode/build_naskah_negatif.py": {
+    "mtime": 1795700110.0508182,
+    "seen": 1795703043.618735,
+    "ast_hash": "2cf9b704fccc843e91b50527b3a9042a",
+    "semantic_hash": "2cf9b704fccc843e91b50527b3a9042a"
+  },
+  "kode/cek_urutan_eigsh.py": {
+    "mtime": 1795700110.0511608,
+    "seen": 1795703043.618738,
+    "ast_hash": "e57ea63552f25481e307517879743266",
+    "semantic_hash": "e57ea63552f25481e307517879743266"
+  },
+  "kode/cprofile_mc.py": {
+    "mtime": 1795700110.0514526,
+    "seen": 1795703043.618741,
+    "ast_hash": "8da06ca77dd31e8e7c6be68b6871728f",
+    "semantic_hash": "8da06ca77dd31e8e7c6be68b6871728f"
+  },
+  "kode/dinamika_J.py": {
+    "mtime": 1795700110.0518942,
+    "seen": 1795703043.6187441,
+    "ast_hash": "63f49a40866d5faca1d76e6871785129",
+    "semantic_hash": "63f49a40866d5faca1d76e6871785129"
+  },
+  "kode/estimator_walk_sub.py": {
+    "mtime": 1795700110.0522633,
+    "seen": 1795703043.618748,
+    "ast_hash": "3d2a9298521e641ad47fc0b22691dbe1",
+    "semantic_hash": "3d2a9298521e641ad47fc0b22691dbe1"
+  },
+  "kode/fig_kmr1.py": {
+    "mtime": 1795700110.0526185,
+    "seen": 1795703043.618751,
+    "ast_hash": "7c1c527b22c3781c2fa6897de869d01e",
+    "semantic_hash": "7c1c527b22c3781c2fa6897de869d01e"
+  },
+  "kode/gpt2_diag_v2.py": {
+    "mtime": 1795700110.0530388,
+    "seen": 1795703043.618755,
+    "ast_hash": "9b53565b5cf9a824968eb9e6946c21f1",
+    "semantic_hash": "9b53565b5cf9a824968eb9e6946c21f1"
+  },
+  "kode/idrisy_numerik.py": {
+    "mtime": 1795700110.0533257,
+    "seen": 1795703043.618758,
+    "ast_hash": "b93ff0b26817c85f10ad2b9885c55b22",
+    "semantic_hash": "b93ff0b26817c85f10ad2b9885c55b22"
+  },
+  "kode/isotropi.py": {
+    "mtime": 1795700110.0537295,
+    "seen": 1795703043.618761,
+    "ast_hash": "fc98e76bd7cec02dc0dce1d4da4ba0f4",
+    "semantic_hash": "fc98e76bd7cec02dc0dce1d4da4ba0f4"
+  },
+  "kode/jalankan_L20.py": {
+    "mtime": 1795700110.0539734,
+    "seen": 1795703043.618764,
+    "ast_hash": "334079eedd0eb8d70ccac880de4542f1",
+    "semantic_hash": "334079eedd0eb8d70ccac880de4542f1"
+  },
+  "kode/jarlskog_real.py": {
+    "mtime": 1795700110.0542572,
+    "seen": 1795703043.618767,
+    "ast_hash": "218ccff96ca62dd3004880b23c6a53af",
+    "semantic_hash": "218ccff96ca62dd3004880b23c6a53af"
+  },
+  "kode/jarlskog_toy.py": {
+    "mtime": 1795700110.0545695,
+    "seen": 1795703043.61877,
+    "ast_hash": "10b01eb3fd85b893a544116cbcff36ec",
+    "semantic_hash": "10b01eb3fd85b893a544116cbcff36ec"
+  },
+  "kode/kecepatan.py": {
+    "mtime": 1795700110.0548496,
+    "seen": 1795703043.618773,
+    "ast_hash": "94f6dd929233dfad2e263e494e65eec5",
+    "semantic_hash": "94f6dd929233dfad2e263e494e65eec5"
+  },
+  "kode/petajalan_gen.py": {
+    "mtime": 1795700110.055417,
+    "seen": 1795703043.618776,
+    "ast_hash": "c054f7fc449c9550b28fc7df55ebf4fd",
+    "semantic_hash": "c054f7fc449c9550b28fc7df55ebf4fd"
+  },
+  "kode/planck.py": {
+    "mtime": 1795700110.0558214,
+    "seen": 1795703043.618779,
+    "ast_hash": "47c33f8b2de3b75331f689d01d691e39",
+    "semantic_hash": "47c33f8b2de3b75331f689d01d691e39"
+  },
+  "kode/psi_jembatan.py": {
+    "mtime": 1795700110.056083,
+    "seen": 1795703043.618784,
+    "ast_hash": "cf4f2ff9c3dbda91299d631e991c9a1c",
+    "semantic_hash": "cf4f2ff9c3dbda91299d631e991c9a1c"
+  },
+  "kode/run_kmr1.py": {
+    "mtime": 1795700110.0568275,
+    "seen": 1795703043.618787,
+    "ast_hash": "c08de6ab94e94c271b9f176837924877",
+    "semantic_hash": "c08de6ab94e94c271b9f176837924877"
+  },
+  "kode/run_ucdt_meshint.py": {
+    "mtime": 1795700110.0572815,
+    "seen": 1795703043.61879,
+    "ast_hash": "b8a6c0b9e051c3dd4189eddfb13054b8",
+    "semantic_hash": "b8a6c0b9e051c3dd4189eddfb13054b8"
+  },
+  "kode/run_ucdt_nbesar.py": {
+    "mtime": 1795700110.057857,
+    "seen": 1795703043.618793,
+    "ast_hash": "a9ef03b57d1b60e6cc8ac9c076f7d372",
+    "semantic_hash": "a9ef03b57d1b60e6cc8ac9c076f7d372"
+  },
+  "kode/scorecard_gen.py": {
+    "mtime": 1795700110.0583026,
+    "seen": 1795703043.618797,
+    "ast_hash": "aed8a106908fbbb39c565004641b5355",
+    "semantic_hash": "aed8a106908fbbb39c565004641b5355"
+  },
+  "kode/selesai_kun_padat.py": {
+    "mtime": 1795700110.0587697,
+    "seen": 1795703043.6188002,
+    "ast_hash": "086df5bf60214355d5f5cfd1c738c59a",
+    "semantic_hash": "086df5bf60214355d5f5cfd1c738c59a"
+  },
+  "kode/static_ruler.py": {
+    "mtime": 1795700110.059062,
+    "seen": 1795703043.618803,
+    "ast_hash": "62bf34ed7f730d827c4cf1e7ac75130e",
+    "semantic_hash": "62bf34ed7f730d827c4cf1e7ac75130e"
+  },
+  "kode/t5b.py": {
+    "mtime": 1795700110.059487,
+    "seen": 1795703043.6188061,
+    "ast_hash": "9fda6e61686b6a2fcd83062d79522032",
+    "semantic_hash": "9fda6e61686b6a2fcd83062d79522032"
+  },
+  "kode/t5c.py": {
+    "mtime": 1795700110.0597744,
+    "seen": 1795703043.618809,
+    "ast_hash": "9aec157674ea4be0cee393b0496c1136",
+    "semantic_hash": "9aec157674ea4be0cee393b0496c1136"
+  },
+  "kode/t6.py": {
+    "mtime": 1795700110.0601003,
+    "seen": 1795703043.6188118,
+    "ast_hash": "4cb5c56757418f82845fd98d938d9229",
+    "semantic_hash": "4cb5c56757418f82845fd98d938d9229"
+  },
+  "kode/tifpy_L20.py": {
+    "mtime": 1795700110.0608728,
+    "seen": 1795703043.618815,
+    "ast_hash": "add85971da0bf15819d50cf3f77e3d33",
+    "semantic_hash": "add85971da0bf15819d50cf3f77e3d33"
+  },
+  "kode/tifpy_generative.py": {
+    "mtime": 1795700110.0616477,
+    "seen": 1795703043.618819,
+    "ast_hash": "2947b4be132ab07b3ecee6f084a1c0dc",
+    "semantic_hash": "2947b4be132ab07b3ecee6f084a1c0dc"
+  },
+  "kode/tifpy_kuhn.py": {
+    "mtime": 1795700110.0621376,
+    "seen": 1795703043.6188219,
+    "ast_hash": "872ef29feaa6c3af00dc60961b6ad0fb",
+    "semantic_hash": "872ef29feaa6c3af00dc60961b6ad0fb"
+  },
+  "kode/tifpy_meshint.py": {
+    "mtime": 1795700110.0625238,
+    "seen": 1795703043.618825,
+    "ast_hash": "4531d46e3b1f321e570488c3f99f14ad",
+    "semantic_hash": "4531d46e3b1f321e570488c3f99f14ad"
+  },
+  "kode/tifpy_meshint_set.py": {
+    "mtime": 1795700110.0630038,
+    "seen": 1795703043.618828,
+    "ast_hash": "6207d9102a2a19dbf9d8f52f246972c9",
+    "semantic_hash": "6207d9102a2a19dbf9d8f52f246972c9"
+  },
+  "kode/tifpy_simplicial.py": {
+    "mtime": 1795700110.0634742,
+    "seen": 1795703043.6188312,
+    "ast_hash": "801ffa2f5a9ff30a490522799650dcf2",
+    "semantic_hash": "801ffa2f5a9ff30a490522799650dcf2"
+  },
+  "kode/tifpy_spectral.py": {
+    "mtime": 1795700110.0641673,
+    "seen": 1795703043.618834,
+    "ast_hash": "5025dfb46b79e85240efc2d4c7ecb779",
+    "semantic_hash": "5025dfb46b79e85240efc2d4c7ecb779"
+  },
+  "kode/uji_hiperbolik.py": {
+    "mtime": 1795700110.064992,
+    "seen": 1795703043.6188369,
+    "ast_hash": "a05296c6ce947d16ba563c51c6884393",
+    "semantic_hash": "a05296c6ce947d16ba563c51c6884393"
+  },
+  "kode/uji_nonlokal_Nbesar.py": {
+    "mtime": 1795700110.0653892,
+    "seen": 1795703043.6188412,
+    "ast_hash": "d2dcb9a2fbf34b75347c7dcb5406b192",
+    "semantic_hash": "d2dcb9a2fbf34b75347c7dcb5406b192"
+  },
+  "kode/uji_nonlokal_chunk.py": {
+    "mtime": 1795700110.0657957,
+    "seen": 1795703043.6188438,
+    "ast_hash": "47714bb69a37dbaa7bb910373a839459",
+    "semantic_hash": "47714bb69a37dbaa7bb910373a839459"
+  },
+  "kode/uji_plateau_hier.py": {
+    "mtime": 1795700110.0661516,
+    "seen": 1795703043.618847,
+    "ast_hash": "1883aa31b9e9e6278078f0421c1c61e1",
+    "semantic_hash": "1883aa31b9e9e6278078f0421c1c61e1"
+  },
+  "kode/uji_siegel.py": {
+    "mtime": 1795700110.0663743,
+    "seen": 1795703043.618853,
+    "ast_hash": "87e1817d92aa1f1c9f161bf0a5b44d72",
+    "semantic_hash": "87e1817d92aa1f1c9f161bf0a5b44d72"
+  },
+  "kode/validate_meshint.py": {
+    "mtime": 1795700110.0667036,
+    "seen": 1795703043.618856,
+    "ast_hash": "d406532109abde775f52086bba256644",
+    "semantic_hash": "d406532109abde775f52086bba256644"
+  },
+  "kode/verif_fondasi.py": {
+    "mtime": 1795700110.0674937,
+    "seen": 1795703043.618859,
+    "ast_hash": "3380a417b2c592ddffdd6364e0fd3fa0",
+    "semantic_hash": "3380a417b2c592ddffdd6364e0fd3fa0"
+  },
+  "kode/verif_konservatif.py": {
+    "mtime": 1795700110.0679145,
+    "seen": 1795703043.618863,
+    "ast_hash": "66918ece1aa816a71a77e51a455fd19a",
+    "semantic_hash": "66918ece1aa816a71a77e51a455fd19a"
+  },
+  "kode/verif_spekulatif.py": {
+    "mtime": 1795700110.0683157,
+    "seen": 1795703043.618866,
+    "ast_hash": "af9258f71112c064b3148f24fd50afa6",
+    "semantic_hash": "af9258f71112c064b3148f24fd50afa6"
+  },
+  "kode/verif_x_propulsion.py": {
+    "mtime": 1795700110.0687342,
+    "seen": 1795703043.618869,
+    "ast_hash": "caf5dda279414a50ec8abb5944cf174a",
+    "semantic_hash": "caf5dda279414a50ec8abb5944cf174a"
+  },
+  "kode/verifikasi_idrisy.py": {
+    "mtime": 1795700110.0690823,
+    "seen": 1795703043.6188722,
+    "ast_hash": "b93ff0b26817c85f10ad2b9885c55b22",
+    "semantic_hash": "b93ff0b26817c85f10ad2b9885c55b22"
+  },
+  "kode/waktu_idrisy.py": {
+    "mtime": 1795700110.069392,
+    "seen": 1795703043.618876,
+    "ast_hash": "7ad077e5c5ae903e15afd947b0ecbe0d",
+    "semantic_hash": "7ad077e5c5ae903e15afd947b0ecbe0d"
+  },
+  "docs/Arah_Baru_Teori_Idris_Respons_Aljabar_dan_Kausalitas.md": {
+    "mtime": 1795700109.2064602,
+    "seen": 1795703043.618879,
+    "ast_hash": "27808978c4ed5d22532df4bb8ef9a2b4",
+    "semantic_hash": "27808978c4ed5d22532df4bb8ef9a2b4"
+  },
+  "docs/B1_draf_pernyataan.md": {
+    "mtime": 1795700109.206878,
+    "seen": 1795703043.618882,
+    "ast_hash": "7a793be04394b4971a7c79f3144ac77f",
+    "semantic_hash": "7a793be04394b4971a7c79f3144ac77f"
+  },
+  "docs/B1prime_bukti.md": {
+    "mtime": 1795700109.2071733,
+    "seen": 1795703043.618885,
+    "ast_hash": "4c43281fad1bb287dc24bf18904d751a",
+    "semantic_hash": "4c43281fad1bb287dc24bf18904d751a"
+  },
+  "docs/B2_bukti.md": {
+    "mtime": 1795700109.207444,
+    "seen": 1795703043.618888,
+    "ast_hash": "cf59b0da22b5f798971fade170011c1f",
+    "semantic_hash": "cf59b0da22b5f798971fade170011c1f"
+  },
+  "docs/CATATAN_README_lama.md": {
+    "mtime": 1795700109.2077048,
+    "seen": 1795703043.618891,
+    "ast_hash": "51a6ea43f756687e0d0f15b923ff87a5",
+    "semantic_hash": "51a6ea43f756687e0d0f15b923ff87a5"
+  },
+  "docs/CLIF_bukti.md": {
+    "mtime": 1795700109.208093,
+    "seen": 1795703043.618894,
+    "ast_hash": "1759c6678043b1725269ad502fdf6a98",
+    "semantic_hash": "1759c6678043b1725269ad502fdf6a98"
+  },
+  "docs/DEG1_bukti.md": {
+    "mtime": 1795700109.2083685,
+    "seen": 1795703043.618897,
+    "ast_hash": "19d73449de08284b68016d856cae9889",
+    "semantic_hash": "19d73449de08284b68016d856cae9889"
+  },
+  "docs/EMG1_bukti.md": {
+    "mtime": 1795700109.2086358,
+    "seen": 1795703043.6189,
+    "ast_hash": "b7e0b4be285ae45cecec299955ae7478",
+    "semantic_hash": "b7e0b4be285ae45cecec299955ae7478"
+  },
+  "docs/KMR1_bukti.md": {
+    "mtime": 1795700109.2090375,
+    "seen": 1795703043.618903,
+    "ast_hash": "080944f716b4a52654b6ba953e625046",
+    "semantic_hash": "080944f716b4a52654b6ba953e625046"
+  },
+  "docs/KOV_bukti.md": {
+    "mtime": 1795700109.209326,
+    "seen": 1795703043.618907,
+    "ast_hash": "acf169a4d89482bc8deb662417847196",
+    "semantic_hash": "acf169a4d89482bc8deb662417847196"
+  },
+  "docs/KP1_bukti.md": {
+    "mtime": 1795700109.2096229,
+    "seen": 1795703043.6189098,
+    "ast_hash": "b7394142ad7fa696a023363bef698ca4",
+    "semantic_hash": "b7394142ad7fa696a023363bef698ca4"
+  },
+  "docs/Kajian_Teori_Idris_Derivasi_dan_Perbaikan.md": {
+    "mtime": 1795700109.2102883,
+    "seen": 1795703043.618913,
+    "ast_hash": "9274fd67e73869c04981f3d0714d0640",
+    "semantic_hash": "9274fd67e73869c04981f3d0714d0640"
+  },
+  "docs/Lampiran \u2014 Rujukan Matematis per Postulat.md": {
+    "mtime": 1795700109.210866,
+    "seen": 1795703043.6189172,
+    "ast_hash": "c9c633a63b00790d85516bcd173f8a04",
+    "semantic_hash": "c9c633a63b00790d85516bcd173f8a04"
+  },
+  "docs/Naskah_HasilNegatif_DimensiEmergen.md": {
+    "mtime": 1795700109.2113562,
+    "seen": 1795703043.6189198,
+    "ast_hash": "53f1e944fadd9438cfc0d7a13ca688e9",
+    "semantic_hash": "53f1e944fadd9438cfc0d7a13ca688e9"
+  },
+  "docs/PSI-SIG_AK4_SignatureLorentzian.md": {
+    "mtime": 1795700109.21184,
+    "seen": 1795703043.618923,
+    "ast_hash": "a98e2e7a982e424c289ef7f2df52cd20",
+    "semantic_hash": "a98e2e7a982e424c289ef7f2df52cd20"
+  },
+  "docs/PSI-SIG_Algoritma_Uji_L20_MonteCarlo.md": {
+    "mtime": 1795700109.2126846,
+    "seen": 1795703043.618926,
+    "ast_hash": "c7c53c3e09db35d5a4baadd97062f4a5",
+    "semantic_hash": "c7c53c3e09db35d5a4baadd97062f4a5"
+  },
+  "docs/PSI-SIG_Analisis_Alpha.md": {
+    "mtime": 1795700109.2130382,
+    "seen": 1795703043.6189299,
+    "ast_hash": "13dcee38a41ea94cb3b5e37bf65788e7",
+    "semantic_hash": "13dcee38a41ea94cb3b5e37bf65788e7"
+  },
+  "docs/PSI-SIG_Analisis_AraizaLeditzky_QIT.md": {
+    "mtime": 1795700109.2133405,
+    "seen": 1795703043.618933,
+    "ast_hash": "62618ffb022aeb14ebebf5e789dc4a07",
+    "semantic_hash": "62618ffb022aeb14ebebf5e789dc4a07"
+  },
+  "docs/PSI-SIG_Analisis_BukuKripto_Z2Gauge.md": {
+    "mtime": 1795700109.2138689,
+    "seen": 1795703043.618936,
+    "ast_hash": "fed29354eac629bebf5b20ec25878c57",
+    "semantic_hash": "fed29354eac629bebf5b20ec25878c57"
+  },
+  "docs/PSI-SIG_Analisis_ErdosHararyTutte_DimGraf.md": {
+    "mtime": 1795700109.214259,
+    "seen": 1795703043.618939,
+    "ast_hash": "8e4e3255cc9aad06444f292d89e2a7b1",
+    "semantic_hash": "8e4e3255cc9aad06444f292d89e2a7b1"
+  },
+  "docs/PSI-SIG_Analisis_Farmer_DimInfo.md": {
+    "mtime": 1795700109.2148435,
+    "seen": 1795703043.618942,
+    "ast_hash": "3630c78579901f3da6a4ad9e191d0935",
+    "semantic_hash": "3630c78579901f3da6a4ad9e191d0935"
+  },
+  "docs/PSI-SIG_Analisis_HarrisCombinatorics_KotakAlat.md": {
+    "mtime": 1795700109.2151728,
+    "seen": 1795703043.6189451,
+    "ast_hash": "66692884c9a25fecd35d14a2a2bc107f",
+    "semantic_hash": "66692884c9a25fecd35d14a2a2bc107f"
+  },
+  "docs/PSI-SIG_Analisis_JangkarLanjut_CrossCheck.md": {
+    "mtime": 1795700109.2156105,
+    "seen": 1795703043.618948,
+    "ast_hash": "3e22d30d6385cc6934522702cfb235f6",
+    "semantic_hash": "3e22d30d6385cc6934522702cfb235f6"
+  },
+  "docs/PSI-SIG_Analisis_Kerangka_Lain.md": {
+    "mtime": 1795700109.2160466,
+    "seen": 1795703043.6189508,
+    "ast_hash": "a6beaf965308dde44cdbb829c4346041",
+    "semantic_hash": "a6beaf965308dde44cdbb829c4346041"
+  },
+  "docs/PSI-SIG_Analisis_Khumalo_TIDAK.md": {
+    "mtime": 1795700109.2163198,
+    "seen": 1795703043.618954,
+    "ast_hash": "f6d0166897dc1aa898460b23f54117cb",
+    "semantic_hash": "f6d0166897dc1aa898460b23f54117cb"
+  },
+  "docs/PSI-SIG_Analisis_MakalahImajiner.md": {
+    "mtime": 1795700109.2167642,
+    "seen": 1795703043.618958,
+    "ast_hash": "3b340fdbe28fb111ff64b7867297cac8",
+    "semantic_hash": "3b340fdbe28fb111ff64b7867297cac8"
+  },
+  "docs/PSI-SIG_Analisis_MattioloFlow_TIDAK.md": {
+    "mtime": 1795700109.2170818,
+    "seen": 1795703043.6189609,
+    "ast_hash": "82a261492b290791c88db4ccfb88f517",
+    "semantic_hash": "82a261492b290791c88db4ccfb88f517"
+  },
+  "docs/PSI-SIG_Analisis_Naskah6Terobosan.md": {
+    "mtime": 1795700109.2174737,
+    "seen": 1795703043.618965,
+    "ast_hash": "d7682f534223911725659c70ef959f6b",
+    "semantic_hash": "d7682f534223911725659c70ef959f6b"
+  },
+  "docs/PSI-SIG_Analisis_NaskahHamiltonian.md": {
+    "mtime": 1795700109.2178795,
+    "seen": 1795703043.618968,
+    "ast_hash": "2500e3d9016d7f71af1c7e133b18e2fa",
+    "semantic_hash": "2500e3d9016d7f71af1c7e133b18e2fa"
+  },
+  "docs/PSI-SIG_Analisis_NowotnyRequardt_DimGraf.md": {
+    "mtime": 1795700109.2181933,
+    "seen": 1795703043.6189709,
+    "ast_hash": "00ae482b02d86e420587252312b9a27a",
+    "semantic_hash": "00ae482b02d86e420587252312b9a27a"
+  },
+  "docs/PSI-SIG_Analisis_PartitionDim_TIDAK.md": {
+    "mtime": 1795700109.2184708,
+    "seen": 1795703043.618974,
+    "ast_hash": "8ff5406d0fced1287e37be5049ad416b",
+    "semantic_hash": "8ff5406d0fced1287e37be5049ad416b"
+  },
+  "docs/PSI-SIG_Analisis_Terobosan_Utang(1).md": {
+    "mtime": 1795700109.2191622,
+    "seen": 1795703043.618977,
+    "ast_hash": "a5c7731bb371057d27b0848c4faaacc7",
+    "semantic_hash": "a5c7731bb371057d27b0848c4faaacc7"
+  },
+  "docs/PSI-SIG_Analisis_Terobosan_Utang(2).md": {
+    "mtime": 1795700109.2195797,
+    "seen": 1795703043.6189802,
+    "ast_hash": "b3a8a15e7426bed2c8e27b1a1f7323a3",
+    "semantic_hash": "b3a8a15e7426bed2c8e27b1a1f7323a3"
+  },
+  "docs/PSI-SIG_Analisis_Terobosan_Utang.md": {
+    "mtime": 1795700109.220504,
+    "seen": 1795703043.618984,
+    "ast_hash": "95557cb7e46d78d0af94a0ac1e3d8d9d",
+    "semantic_hash": "95557cb7e46d78d0af94a0ac1e3d8d9d"
+  },
+  "docs/PSI-SIG_ArahBaru_PascaStagnasi.md": {
+    "mtime": 1795700109.2213504,
+    "seen": 1795703043.618987,
+    "ast_hash": "24f0887663831e892e1b1ef092d66173",
+    "semantic_hash": "24f0887663831e892e1b1ef092d66173"
+  },
+  "docs/PSI-SIG_ArsitekturDuaPanah_KJ1.md": {
+    "mtime": 1795700109.2217977,
+    "seen": 1795703043.618992,
+    "ast_hash": "27c4e3db2d5065f51f53d3ed3a3e9d9a",
+    "semantic_hash": "27c4e3db2d5065f51f53d3ed3a3e9d9a"
+  },
+  "docs/PSI-SIG_Audit_Penjangkaran_Teorema.md": {
+    "mtime": 1795700109.2222974,
+    "seen": 1795703043.618996,
+    "ast_hash": "2c0232ad9af098f155399cc06f649622",
+    "semantic_hash": "2c0232ad9af098f155399cc06f649622"
+  },
+  "docs/PSI-SIG_B1prime_NonKomutativitas.md": {
+    "mtime": 1795700109.222769,
+    "seen": 1795703043.618999,
+    "ast_hash": "768c34bec1f6908b1a817738176a88c1",
+    "semantic_hash": "768c34bec1f6908b1a817738176a88c1"
+  },
+  "docs/PSI-SIG_B2_Heisenberg.md": {
+    "mtime": 1795700109.2233934,
+    "seen": 1795703043.619002,
+    "ast_hash": "5efe1c3b65d04b17865b01d3dfb56afb",
+    "semantic_hash": "5efe1c3b65d04b17865b01d3dfb56afb"
+  },
+  "docs/PSI-SIG_Bariogenesis_dari_SIG.md": {
+    "mtime": 1795700109.2238212,
+    "seen": 1795703043.619005,
+    "ast_hash": "00c02af012b5b76f1254ed8b3d1db6c4",
+    "semantic_hash": "00c02af012b5b76f1254ed8b3d1db6c4"
+  },
+  "docs/PSI-SIG_CLIF_SignatureAljabar.md": {
+    "mtime": 1795700109.2242477,
+    "seen": 1795703043.619008,
+    "ast_hash": "194e4c6567cdf13b72e1dc48c713bb8d",
+    "semantic_hash": "194e4c6567cdf13b72e1dc48c713bb8d"
+  },
+  "docs/PSI-SIG_CelahKappa4_PflatBergigi.md": {
+    "mtime": 1795700109.2247152,
+    "seen": 1795703043.6190112,
+    "ast_hash": "1737f51e311fe4b07705883b2d977caa",
+    "semantic_hash": "1737f51e311fe4b07705883b2d977caa"
+  },
+  "docs/PSI-SIG_DEG1_DerajatTerbatas.md": {
+    "mtime": 1795700109.2252822,
+    "seen": 1795703043.6190138,
+    "ast_hash": "c72e12382fae0444a1acd33a8db57068",
+    "semantic_hash": "c72e12382fae0444a1acd33a8db57068"
+  },
+  "docs/PSI-SIG_DK1_DimensiKausal.md": {
+    "mtime": 1795700109.2257526,
+    "seen": 1795703043.619017,
+    "ast_hash": "45835060bc1131144638425f26a4e216",
+    "semantic_hash": "45835060bc1131144638425f26a4e216"
+  },
+  "docs/PSI-SIG_Daftar_Falsifikasi.md": {
+    "mtime": 1795700109.22644,
+    "seen": 1795703043.619021,
+    "ast_hash": "504324d54ee1fb6958c30edd8659583e",
+    "semantic_hash": "504324d54ee1fb6958c30edd8659583e"
+  },
+  "docs/PSI-SIG_Daftar_Tokoh_Teori.md": {
+    "mtime": 1795700109.227167,
+    "seen": 1795703043.6190238,
+    "ast_hash": "3fa1104b259d0d62360324a1a036bec5",
+    "semantic_hash": "3fa1104b259d0d62360324a1a036bec5"
+  },
+  "docs/PSI-SIG_Daftar_Utang_ToE.md": {
+    "mtime": 1795700109.2296462,
+    "seen": 1795703043.619027,
+    "ast_hash": "548bf4b21291d3ce8bf3ed4e170e7d51",
+    "semantic_hash": "548bf4b21291d3ce8bf3ed4e170e7d51"
+  },
+  "docs/PSI-SIG_DerivasiMesoskala_c.md": {
+    "mtime": 1795700109.2301958,
+    "seen": 1795703043.61903,
+    "ast_hash": "b4c05d2e7cf5ba4134f852de47491678",
+    "semantic_hash": "b4c05d2e7cf5ba4134f852de47491678"
+  },
+  "docs/PSI-SIG_Dosir_ArahBaru_ResponsAljabar.md": {
+    "mtime": 1795700109.230904,
+    "seen": 1795703043.619033,
+    "ast_hash": "5ac80cf58fb9a3bd86d85490ab4f1ac2",
+    "semantic_hash": "5ac80cf58fb9a3bd86d85490ab4f1ac2"
+  },
+  "docs/PSI-SIG_Dosir_Kelahiran4D_Analitik.md": {
+    "mtime": 1795700109.2318804,
+    "seen": 1795703043.619036,
+    "ast_hash": "0d6efc54f0c75605db38a3a16f7047d3",
+    "semantic_hash": "0d6efc54f0c75605db38a3a16f7047d3"
+  },
+  "docs/PSI-SIG_Dosir_LampiranGrinberg.md": {
+    "mtime": 1795700109.2324536,
+    "seen": 1795703043.619039,
+    "ast_hash": "b711e84980f88b1f7ccbbbf3d4f16f8c",
+    "semantic_hash": "b711e84980f88b1f7ccbbbf3d4f16f8c"
+  },
+  "docs/PSI-SIG_Dosir_MakalahPSI_v1.md": {
+    "mtime": 1795700109.2330203,
+    "seen": 1795703043.6190422,
+    "ast_hash": "f5da632ad54ecb77d508b82c43b3b8a4",
+    "semantic_hash": "f5da632ad54ecb77d508b82c43b3b8a4"
+  },
+  "docs/PSI-SIG_Dosir_Serangan_Bobot_Tinggi.md": {
+    "mtime": 1795700109.2336066,
+    "seen": 1795703043.619045,
+    "ast_hash": "511d10553a7c4b1f25ce5c584c528537",
+    "semantic_hash": "511d10553a7c4b1f25ce5c584c528537"
+  },
+  "docs/PSI-SIG_Dosir_TinjauanDimensiSignature.md": {
+    "mtime": 1795700109.2342474,
+    "seen": 1795703043.6190479,
+    "ast_hash": "7fa2ede11459be6f2e8baadbefc97944",
+    "semantic_hash": "7fa2ede11459be6f2e8baadbefc97944"
+  },
+  "docs/PSI-SIG_Driston_Interaksi.md": {
+    "mtime": 1795700109.2351563,
+    "seen": 1795703043.619051,
+    "ast_hash": "3caa942b29f0db6d718ce8de0cb2ae94",
+    "semantic_hash": "3caa942b29f0db6d718ce8de0cb2ae94"
+  },
+  "docs/PSI-SIG_Driston_JamPeluruhan.md": {
+    "mtime": 1795700109.2357051,
+    "seen": 1795703043.619054,
+    "ast_hash": "ec2e7d9d052b01809ed4e3fabe38936c",
+    "semantic_hash": "ec2e7d9d052b01809ed4e3fabe38936c"
+  },
+  "docs/PSI-SIG_Driston_Kosmologi.md": {
+    "mtime": 1795700109.2363539,
+    "seen": 1795703043.619057,
+    "ast_hash": "0d772f6735fda902f3ab3e2cc162ce6f",
+    "semantic_hash": "0d772f6735fda902f3ab3e2cc162ce6f"
+  },
+  "docs/PSI-SIG_Driston_PanahWaktu.md": {
+    "mtime": 1795700109.236883,
+    "seen": 1795703043.61906,
+    "ast_hash": "a1570efdb556627bbb431d647ff346bb",
+    "semantic_hash": "a1570efdb556627bbb431d647ff346bb"
+  },
+  "docs/PSI-SIG_Driston_SatuWaktu.md": {
+    "mtime": 1795700109.2372978,
+    "seen": 1795703043.6190631,
+    "ast_hash": "5f7d3d9a71360e463622c00b82c7b28b",
+    "semantic_hash": "5f7d3d9a71360e463622c00b82c7b28b"
+  },
+  "docs/PSI-SIG_Driston_WadahIE.md": {
+    "mtime": 1795700109.2377386,
+    "seen": 1795703043.619066,
+    "ast_hash": "ed519baabc1adc44176aee066faa96a9",
+    "semantic_hash": "ed519baabc1adc44176aee066faa96a9"
+  },
+  "docs/PSI-SIG_Driston_dan_Waktu.md": {
+    "mtime": 1795700109.2383895,
+    "seen": 1795703043.61907,
+    "ast_hash": "160c85748637b1ea7eab5ee24030d0b3",
+    "semantic_hash": "160c85748637b1ea7eab5ee24030d0b3"
+  },
+  "docs/PSI-SIG_EMG1_DimensiEmergen.md": {
+    "mtime": 1795700109.2390065,
+    "seen": 1795703043.619073,
+    "ast_hash": "3c6a9503c23c1cc6775ec7bd1239e2c6",
+    "semantic_hash": "3c6a9503c23c1cc6775ec7bd1239e2c6"
+  },
+  "docs/PSI-SIG_Faktor217_dari_Kun.md": {
+    "mtime": 1795700109.239473,
+    "seen": 1795703043.619076,
+    "ast_hash": "cd647eee463397ef228d3ab6bb81508f",
+    "semantic_hash": "cd647eee463397ef228d3ab6bb81508f"
+  },
+  "docs/PSI-SIG_Fondasi_v0.1.md": {
+    "mtime": 1795700109.240298,
+    "seen": 1795703043.6190789,
+    "ast_hash": "a645ce051c344e1c5cfcaa28df91abfe",
+    "semantic_hash": "a645ce051c344e1c5cfcaa28df91abfe"
+  },
+  "docs/PSI-SIG_Formalisme_Gravitasi.md": {
+    "mtime": 1795700109.2409725,
+    "seen": 1795703043.619082,
+    "ast_hash": "1d2d38236c7fd5c82fc3ac5cac1ff3f6",
+    "semantic_hash": "1d2d38236c7fd5c82fc3ac5cac1ff3f6"
+  },
+  "docs/PSI-SIG_GarisTunneling_dari_Kun.md": {
+    "mtime": 1795700109.241295,
+    "seen": 1795703043.619085,
+    "ast_hash": "80f6e5f7c71b34fe9370fddd4f0b4f92",
+    "semantic_hash": "80f6e5f7c71b34fe9370fddd4f0b4f92"
+  },
+  "docs/PSI-SIG_Guichard_AturanKausal.md": {
+    "mtime": 1795700109.2417612,
+    "seen": 1795703043.619088,
+    "ast_hash": "2df23ac8a85ff9aebd4009d3c516920c",
+    "semantic_hash": "2df23ac8a85ff9aebd4009d3c516920c"
+  },
+  "docs/PSI-SIG_HUB1_TigaSyarat.md": {
+    "mtime": 1795700109.2422209,
+    "seen": 1795703043.619092,
+    "ast_hash": "59a1e57deae06dd1bd89ee57e4779a84",
+    "semantic_hash": "59a1e57deae06dd1bd89ee57e4779a84"
+  },
+  "docs/PSI-SIG_Heisenberg_dari_SIG.md": {
+    "mtime": 1795700109.2426937,
+    "seen": 1795703043.619095,
+    "ast_hash": "14533a323cff0b9cde695479a6f2ddaa",
+    "semantic_hash": "14533a323cff0b9cde695479a6f2ddaa"
+  },
+  "docs/PSI-SIG_Herstein_LandasanAljabar.md": {
+    "mtime": 1795700109.2430432,
+    "seen": 1795703043.6190982,
+    "ast_hash": "f9faf1ab5cf22f60ac702dedeac817ac",
+    "semantic_hash": "f9faf1ab5cf22f60ac702dedeac817ac"
+  },
+  "docs/PSI-SIG_Histeresis_DuaCabang_L20.md": {
+    "mtime": 1795700109.2434886,
+    "seen": 1795703043.6191008,
+    "ast_hash": "1dddffc653d2addf51da6f7652cab790",
+    "semantic_hash": "1dddffc653d2addf51da6f7652cab790"
+  },
+  "docs/PSI-SIG_Hitchman_KosmikTopologi.md": {
+    "mtime": 1795700109.2442207,
+    "seen": 1795703043.619105,
+    "ast_hash": "fe48d3f38cd46bf20152b6cdf570f956",
+    "semantic_hash": "fe48d3f38cd46bf20152b6cdf570f956"
+  },
+  "docs/PSI-SIG_Ikhtisar_Master.md": {
+    "mtime": 1795700109.2447119,
+    "seen": 1795703043.6191082,
+    "ast_hash": "d7a07fd306430b6a7b4bf4ba0a0b5555",
+    "semantic_hash": "d7a07fd306430b6a7b4bf4ba0a0b5555"
+  },
+  "docs/PSI-SIG_Info_Energi.md": {
+    "mtime": 1795700109.2451968,
+    "seen": 1795703043.6191108,
+    "ast_hash": "e75f7f171c52600c1d17aac2d024f448",
+    "semantic_hash": "e75f7f171c52600c1d17aac2d024f448"
+  },
+  "docs/PSI-SIG_Insight_Teknologi_Praktis.md": {
+    "mtime": 1795700109.2456942,
+    "seen": 1795703043.619114,
+    "ast_hash": "8f7a967be7bec367a633270d2bf2d01e",
+    "semantic_hash": "8f7a967be7bec367a633270d2bf2d01e"
+  },
+  "docs/PSI-SIG_JangkarD_Lambda_Neutrino.md": {
+    "mtime": 1795700109.2460265,
+    "seen": 1795703043.619118,
+    "ast_hash": "336fd3dd86dce807cc44997a4326fdb3",
+    "semantic_hash": "336fd3dd86dce807cc44997a4326fdb3"
+  },
+  "docs/PSI-SIG_KMR1_MemoriKemiringan.md": {
+    "mtime": 1795700109.2467136,
+    "seen": 1795703043.6191208,
+    "ast_hash": "d1554de334bfd0dca5f827351acf60c3",
+    "semantic_hash": "d1554de334bfd0dca5f827351acf60c3"
+  },
+  "docs/PSI-SIG_KOV_KovarianSejati.md": {
+    "mtime": 1795700109.2480931,
+    "seen": 1795703043.619124,
+    "ast_hash": "ba03ac32c862c0ad4248ef913d237975",
+    "semantic_hash": "ba03ac32c862c0ad4248ef913d237975"
+  },
+  "docs/PSI-SIG_KP1_KelengkunganPlaket.md": {
+    "mtime": 1795700109.248716,
+    "seen": 1795703043.619127,
+    "ast_hash": "8a2eaf106880d0ab90a2f20499fe3154",
+    "semantic_hash": "8a2eaf106880d0ab90a2f20499fe3154"
+  },
+  "docs/PSI-SIG_Katalog_Temuan_Numerik.md": {
+    "mtime": 1795700109.2500162,
+    "seen": 1795703043.6191301,
+    "ast_hash": "14f7f116c652cd730e3d114404f764ae",
+    "semantic_hash": "14f7f116c652cd730e3d114404f764ae"
+  },
+  "docs/PSI-SIG_KonfirmasiLeverN20k.md": {
+    "mtime": 1795700109.250386,
+    "seen": 1795703043.619133,
+    "ast_hash": "3e5a55d8a2a3c8344d2e1f478df19dea",
+    "semantic_hash": "3e5a55d8a2a3c8344d2e1f478df19dea"
+  },
+  "docs/PSI-SIG_Konsolidasi_Gauge.md": {
+    "mtime": 1795700109.2508783,
+    "seen": 1795703043.619136,
+    "ast_hash": "9df630b86da666875b59b7e503d5fb10",
+    "semantic_hash": "9df630b86da666875b59b7e503d5fb10"
+  },
+  "docs/PSI-SIG_Konstanta_Roadmap.md": {
+    "mtime": 1795700109.25133,
+    "seen": 1795703043.6191401,
+    "ast_hash": "5760c06afabed50cc2fcf01e2814e63f",
+    "semantic_hash": "5760c06afabed50cc2fcf01e2814e63f"
+  },
+  "docs/PSI-SIG_KuantisasiMassa_IndeksN.md": {
+    "mtime": 1795700109.2516587,
+    "seen": 1795703043.619143,
+    "ast_hash": "dcc005ef2eabad9925dff39136d87af4",
+    "semantic_hash": "dcc005ef2eabad9925dff39136d87af4"
+  },
+  "docs/PSI-SIG_Level3_BiayaInformasi.md": {
+    "mtime": 1795700109.2520857,
+    "seen": 1795703043.6191459,
+    "ast_hash": "977ce16fd8211d334b1398525d5b5efc",
+    "semantic_hash": "977ce16fd8211d334b1398525d5b5efc"
+  },
+  "docs/PSI-SIG_Macaulay2_LandasanHomologis.md": {
+    "mtime": 1795700109.2525942,
+    "seen": 1795703043.619149,
+    "ast_hash": "22924d40b49fe0c846bd9d979eeae79c",
+    "semantic_hash": "22924d40b49fe0c846bd9d979eeae79c"
+  },
+  "docs/PSI-SIG_Makalah_Bariogenesis.md": {
+    "mtime": 1795700109.2531247,
+    "seen": 1795703043.6191518,
+    "ast_hash": "0046189ae0989a9d6cb70d4d9bf9bd2c",
+    "semantic_hash": "0046189ae0989a9d6cb70d4d9bf9bd2c"
+  },
+  "docs/PSI-SIG_Makalah_Heisenberg.md": {
+    "mtime": 1795700109.2539759,
+    "seen": 1795703043.619155,
+    "ast_hash": "532ab63caf7faf521643cace997b062d",
+    "semantic_hash": "532ab63caf7faf521643cace997b062d"
+  },
+  "docs/PSI-SIG_Materi_3plus1D.md": {
+    "mtime": 1795700109.2549052,
+    "seen": 1795703043.619158,
+    "ast_hash": "52ddcf57f028a8700dc0db35ddd9ff81",
+    "semantic_hash": "52ddcf57f028a8700dc0db35ddd9ff81"
+  },
+  "docs/PSI-SIG_Materi_CacatTopologis.md": {
+    "mtime": 1795700109.2553778,
+    "seen": 1795703043.6191611,
+    "ast_hash": "e3e673c9c0c7b5f216039e343a3da744",
+    "semantic_hash": "e3e673c9c0c7b5f216039e343a3da744"
+  },
+  "docs/PSI-SIG_MetrikSpektral_T8d.md": {
+    "mtime": 1795700109.25582,
+    "seen": 1795703043.619164,
+    "ast_hash": "d31e334a4d78009ad2b3798d2bc9c2f3",
+    "semantic_hash": "d31e334a4d78009ad2b3798d2bc9c2f3"
+  },
+  "docs/PSI-SIG_Naskah_Fondasi_Gelombang1.md": {
+    "mtime": 1795700109.2563934,
+    "seen": 1795703043.619167,
+    "ast_hash": "23f8fd7be937e10260845cfe73c2917f",
+    "semantic_hash": "23f8fd7be937e10260845cfe73c2917f"
+  },
+  "docs/PSI-SIG_Neraca_Jembatan_Dimensi.md": {
+    "mtime": 1795700109.2569737,
+    "seen": 1795703043.61917,
+    "ast_hash": "98af0d09e68538879479dd38a6cbbf6d",
+    "semantic_hash": "98af0d09e68538879479dd38a6cbbf6d"
+  },
+  "docs/PSI-SIG_Numba_Profiling_MC.md": {
+    "mtime": 1795700109.257374,
+    "seen": 1795703043.619174,
+    "ast_hash": "47182af8e8841c4b20cc86273aab8edd",
+    "semantic_hash": "47182af8e8841c4b20cc86273aab8edd"
+  },
+  "docs/PSI-SIG_PanjangPlanck_Spektral.md": {
+    "mtime": 1795700109.2578309,
+    "seen": 1795703043.6191769,
+    "ast_hash": "ba4cf8a5a705af0f73e5960676ccc310",
+    "semantic_hash": "ba4cf8a5a705af0f73e5960676ccc310"
+  },
+  "docs/PSI-SIG_Pemetaan_A_Bound.md": {
+    "mtime": 1795700109.2582662,
+    "seen": 1795703043.61918,
+    "ast_hash": "a13e2b32604be45184a812428aa94dc8",
+    "semantic_hash": "a13e2b32604be45184a812428aa94dc8"
+  },
+  "docs/PSI-SIG_Pemetaan_B_Stone.md": {
+    "mtime": 1795700109.2586997,
+    "seen": 1795703043.619183,
+    "ast_hash": "c18cba89625b06da1208fc7f57d8f0c2",
+    "semantic_hash": "c18cba89625b06da1208fc7f57d8f0c2"
+  },
+  "docs/PSI-SIG_Pemetaan_C_Tsirelson.md": {
+    "mtime": 1795700109.2591026,
+    "seen": 1795703043.619186,
+    "ast_hash": "8cdfce6a145579196a292b0fef7c2152",
+    "semantic_hash": "8cdfce6a145579196a292b0fef7c2152"
+  },
+  "docs/PSI-SIG_Pemetaan_D_Sylvester.md": {
+    "mtime": 1795700109.2600594,
+    "seen": 1795703043.619189,
+    "ast_hash": "645be7ec4b18167ab5236c4796f9ffb6",
+    "semantic_hash": "645be7ec4b18167ab5236c4796f9ffb6"
+  },
+  "docs/PSI-SIG_Pemetaan_E_FadellNeuwirth.md": {
+    "mtime": 1795700109.260475,
+    "seen": 1795703043.6191921,
+    "ast_hash": "5ef4e15382c1a44b1eaf4d70aa7f260c",
+    "semantic_hash": "5ef4e15382c1a44b1eaf4d70aa7f260c"
+  },
+  "docs/PSI-SIG_Pemetaan_Lepton_Koide.md": {
+    "mtime": 1795700109.260863,
+    "seen": 1795703043.619196,
+    "ast_hash": "71797d31acf75aaa067e34e5c98cc784",
+    "semantic_hash": "71797d31acf75aaa067e34e5c98cc784"
+  },
+  "docs/PSI-SIG_PemilihanJalur_SeranganT.md": {
+    "mtime": 1795700109.2612982,
+    "seen": 1795703043.619199,
+    "ast_hash": "cf605f2b6c097e561871858420c043d1",
+    "semantic_hash": "cf605f2b6c097e561871858420c043d1"
+  },
+  "docs/PSI-SIG_Penilaian_MakalahNormaInterferensi.md": {
+    "mtime": 1795700109.2617118,
+    "seen": 1795703043.6192021,
+    "ast_hash": "6d12b782c4df967d19314ae65e7610c0",
+    "semantic_hash": "6d12b782c4df967d19314ae65e7610c0"
+  },
+  "docs/PSI-SIG_Penilaian_MakalahSintesis.md": {
+    "mtime": 1795700109.2622008,
+    "seen": 1795703043.6192052,
+    "ast_hash": "3e245a783cc215639b8fbbe3a7538f61",
+    "semantic_hash": "3e245a783cc215639b8fbbe3a7538f61"
+  },
+  "docs/PSI-SIG_Penjelasan_Populer_R3j.md": {
+    "mtime": 1795700109.2626874,
+    "seen": 1795703043.6192079,
+    "ast_hash": "372e072bf37b163037cdf1b77014208b",
+    "semantic_hash": "372e072bf37b163037cdf1b77014208b"
+  },
+  "docs/PSI-SIG_PetaSerangan_SM.md": {
+    "mtime": 1795700109.2631314,
+    "seen": 1795703043.6192122,
+    "ast_hash": "da8e44cc76ab4958ae2762a89488ffb9",
+    "semantic_hash": "da8e44cc76ab4958ae2762a89488ffb9"
+  },
+  "docs/PSI-SIG_Planck.md": {
+    "mtime": 1795700109.263544,
+    "seen": 1795703043.619215,
+    "ast_hash": "a07322a28ae1c437c4723b6b8412e06a",
+    "semantic_hash": "a07322a28ae1c437c4723b6b8412e06a"
+  },
+  "docs/PSI-SIG_Posisi_Kandidat_ToE.md": {
+    "mtime": 1795700109.2639613,
+    "seen": 1795703043.6192179,
+    "ast_hash": "7e5b644777612f086b4be31a74784f3c",
+    "semantic_hash": "7e5b644777612f086b4be31a74784f3c"
+  },
+  "docs/PSI-SIG_ProblemHorizon_dari_SIG.md": {
+    "mtime": 1795700109.2644253,
+    "seen": 1795703043.619221,
+    "ast_hash": "37874bf37f4b7f6458f7b827edd5cbcc",
+    "semantic_hash": "37874bf37f4b7f6458f7b827edd5cbcc"
+  },
+  "docs/PSI-SIG_Program_Analitik_Matematika.md": {
+    "mtime": 1795700109.265005,
+    "seen": 1795703043.619224,
+    "ast_hash": "c49d4fd0a03bac5433e986f936037d58",
+    "semantic_hash": "c49d4fd0a03bac5433e986f936037d58"
+  },
+  "docs/PSI-SIG_Protokol_Status-Derivasi.md": {
+    "mtime": 1795700109.2655265,
+    "seen": 1795703043.619228,
+    "ast_hash": "2ce05fff149994532a472b730e9f94e0",
+    "semantic_hash": "2ce05fff149994532a472b730e9f94e0"
+  },
+  "docs/PSI-SIG_R3WHI_kskew.md": {
+    "mtime": 1795700109.266069,
+    "seen": 1795703043.619231,
+    "ast_hash": "9233d4018c290989eaf189074e22cf3b",
+    "semantic_hash": "9233d4018c290989eaf189074e22cf3b"
+  },
+  "docs/PSI-SIG_R3_Lorentzian.md": {
+    "mtime": 1795700109.2665665,
+    "seen": 1795703043.619234,
+    "ast_hash": "c1714bbaa21cfae138b780a445c7417c",
+    "semantic_hash": "c1714bbaa21cfae138b780a445c7417c"
+  },
+  "docs/PSI-SIG_R3b_kerucut.md": {
+    "mtime": 1795700109.266982,
+    "seen": 1795703043.6192372,
+    "ast_hash": "add2b156b58d28c5e586f7f4396293e5",
+    "semantic_hash": "add2b156b58d28c5e586f7f4396293e5"
+  },
+  "docs/PSI-SIG_R3c_dinamika.md": {
+    "mtime": 1795700109.2674017,
+    "seen": 1795703043.619241,
+    "ast_hash": "99c67f0c5deb7c95656e2c924711c93c",
+    "semantic_hash": "99c67f0c5deb7c95656e2c924711c93c"
+  },
+  "docs/PSI-SIG_R3d_manifoldness.md": {
+    "mtime": 1795700109.2678332,
+    "seen": 1795703043.619244,
+    "ast_hash": "10dbd4a292105f4052b471a7067d221e",
+    "semantic_hash": "10dbd4a292105f4052b471a7067d221e"
+  },
+  "docs/PSI-SIG_R3e_dua_utang.md": {
+    "mtime": 1795700109.268282,
+    "seen": 1795703043.6192472,
+    "ast_hash": "e0bad5445ccf4a9f0986a27cf6574e8a",
+    "semantic_hash": "e0bad5445ccf4a9f0986a27cf6574e8a"
+  },
+  "docs/PSI-SIG_R3f_flipDelaunay.md": {
+    "mtime": 1795700109.268722,
+    "seen": 1795703043.6192498,
+    "ast_hash": "b0858aa69580777b167599f68b1c0d31",
+    "semantic_hash": "b0858aa69580777b167599f68b1c0d31"
+  },
+  "docs/PSI-SIG_R3g_3plus1.md": {
+    "mtime": 1795700109.2691486,
+    "seen": 1795703043.619253,
+    "ast_hash": "ca9e0c1f20fa3abbbd1ef2cf6b56c333",
+    "semantic_hash": "ca9e0c1f20fa3abbbd1ef2cf6b56c333"
+  },
+  "docs/PSI-SIG_R3h_obstruksi.md": {
+    "mtime": 1795700109.2695584,
+    "seen": 1795703043.619257,
+    "ast_hash": "0752b422c8827ef41fb5404b8bd0e762",
+    "semantic_hash": "0752b422c8827ef41fb5404b8bd0e762"
+  },
+  "docs/PSI-SIG_R3i_blok4_gravitasi.md": {
+    "mtime": 1795700109.2699158,
+    "seen": 1795703043.619264,
+    "ast_hash": "21aa3e652bf36c960ee102b3ac7079cd",
+    "semantic_hash": "21aa3e652bf36c960ee102b3ac7079cd"
+  },
+  "docs/PSI-SIG_R3j_penyatuan.md": {
+    "mtime": 1795700109.270343,
+    "seen": 1795703043.6192682,
+    "ast_hash": "9251800211e82708aff9610d00f74d9a",
+    "semantic_hash": "9251800211e82708aff9610d00f74d9a"
+  },
+  "docs/PSI-SIG_R3k_Pachner4D.md": {
+    "mtime": 1795700109.2707634,
+    "seen": 1795703043.6192708,
+    "ast_hash": "6d4bcf0027837c7d14b9aab1289c0630",
+    "semantic_hash": "6d4bcf0027837c7d14b9aab1289c0630"
+  },
+  "docs/PSI-SIG_R4_Kesatuan.md": {
+    "mtime": 1795700109.271206,
+    "seen": 1795703043.619274,
+    "ast_hash": "de2304d49c8e2ba0ff24e08716913ab2",
+    "semantic_hash": "de2304d49c8e2ba0ff24e08716913ab2"
+  },
+  "docs/PSI-SIG_R4a_uniter.md": {
+    "mtime": 1795700109.271674,
+    "seen": 1795703043.619277,
+    "ast_hash": "c26b8de6d962cf0bb913e46e73a09334",
+    "semantic_hash": "c26b8de6d962cf0bb913e46e73a09334"
+  },
+  "docs/PSI-SIG_R4b_born.md": {
+    "mtime": 1795700109.2720578,
+    "seen": 1795703043.6192799,
+    "ast_hash": "6037ab935419d4ff50c7d436d0f0ec8b",
+    "semantic_hash": "6037ab935419d4ff50c7d436d0f0ec8b"
+  },
+  "docs/PSI-SIG_R4c_rmt.md": {
+    "mtime": 1795700109.2725153,
+    "seen": 1795703043.619283,
+    "ast_hash": "1c941eb1415ee7bcf01f260399989f62",
+    "semantic_hash": "1c941eb1415ee7bcf01f260399989f62"
+  },
+  "docs/PSI-SIG_R4c_teorema_epsc.md": {
+    "mtime": 1795700109.273024,
+    "seen": 1795703043.619286,
+    "ast_hash": "8ce0bdd3b832c42eb5ddeb4272210245",
+    "semantic_hash": "8ce0bdd3b832c42eb5ddeb4272210245"
+  },
+  "docs/PSI-SIG_R5_GravitasiKuantum.md": {
+    "mtime": 1795700109.2735114,
+    "seen": 1795703043.6192892,
+    "ast_hash": "5ee97aa626f06c25fb848dec540506e3",
+    "semantic_hash": "5ee97aa626f06c25fb848dec540506e3"
+  },
+  "docs/PSI-SIG_RE1_BuangReembed.md": {
+    "mtime": 1795700109.2738433,
+    "seen": 1795703043.619292,
+    "ast_hash": "7ffe9b8c462d7c633838d3f5576e5299",
+    "semantic_hash": "7ffe9b8c462d7c633838d3f5576e5299"
+  },
+  "docs/PSI-SIG_RPlanck_InfoEnergi.md": {
+    "mtime": 1795700109.274254,
+    "seen": 1795703043.619296,
+    "ast_hash": "633fddf65cbe290317f41e7584b01238",
+    "semantic_hash": "633fddf65cbe290317f41e7584b01238"
+  },
+  "docs/PSI-SIG_Ranah_Kuantum.md": {
+    "mtime": 1795700109.2746441,
+    "seen": 1795703043.6192992,
+    "ast_hash": "d247f889a6334ea2a00f9528d7c2fab9",
+    "semantic_hash": "d247f889a6334ea2a00f9528d7c2fab9"
+  },
+  "docs/PSI-SIG_RantaiEta_Tertutup.md": {
+    "mtime": 1795700109.2754312,
+    "seen": 1795703043.6193018,
+    "ast_hash": "66bf8961312f7ed792e700b3f429aae3",
+    "semantic_hash": "66bf8961312f7ed792e700b3f429aae3"
+  },
+  "docs/PSI-SIG_RasioTensor_dari_SIG.md": {
+    "mtime": 1795700109.2758696,
+    "seen": 1795703043.619305,
+    "ast_hash": "8d8651ececf2030160d92593dc6c4c20",
+    "semantic_hash": "8d8651ececf2030160d92593dc6c4c20"
+  },
+  "docs/PSI-SIG_Riset_MasalahML_TeoriIdris.md": {
+    "mtime": 1795700109.2763314,
+    "seen": 1795703043.619308,
+    "ast_hash": "4515c68c73f1e41746e3b09b7b4d2b67",
+    "semantic_hash": "4515c68c73f1e41746e3b09b7b4d2b67"
+  },
+  "docs/PSI-SIG_RuteD_Lam2Puncak.md": {
+    "mtime": 1795700109.2767973,
+    "seen": 1795703043.619311,
+    "ast_hash": "6a14c9fa1a6dd2d34e6fb720505538b2",
+    "semantic_hash": "6a14c9fa1a6dd2d34e6fb720505538b2"
+  },
+  "docs/PSI-SIG_Rxx_BingkaiUtuh.md": {
+    "mtime": 1795700109.277687,
+    "seen": 1795703043.619314,
+    "ast_hash": "c581213e19c62a3af120d44c148e47f3",
+    "semantic_hash": "c581213e19c62a3af120d44c148e47f3"
+  },
+  "docs/PSI-SIG_Serangan1_KriteriaFase.md": {
+    "mtime": 1795700109.2782073,
+    "seen": 1795703043.619318,
+    "ast_hash": "c9033d21570cd0a382d24991a0b0f9e4",
+    "semantic_hash": "c9033d21570cd0a382d24991a0b0f9e4"
+  },
+  "docs/PSI-SIG_Serangan2_RasioMassa.md": {
+    "mtime": 1795700109.2786314,
+    "seen": 1795703043.619321,
+    "ast_hash": "01a0af7964ace668e788a3391da69a06",
+    "semantic_hash": "01a0af7964ace668e788a3391da69a06"
+  },
+  "docs/PSI-SIG_Serangan3_H1.md": {
+    "mtime": 1795700109.2791655,
+    "seen": 1795703043.619324,
+    "ast_hash": "11fe3c5e92b01fb46a0b4f9bd6d9820f",
+    "semantic_hash": "11fe3c5e92b01fb46a0b4f9bd6d9820f"
+  },
+  "docs/PSI-SIG_SeranganAksiGabungan.md": {
+    "mtime": 1795700109.279473,
+    "seen": 1795703043.619327,
+    "ast_hash": "133e561737ccb4b4ced52fecdc696b4f",
+    "semantic_hash": "133e561737ccb4b4ced52fecdc696b4f"
+  },
+  "docs/PSI-SIG_SeranganAksiNonLokal.md": {
+    "mtime": 1795700109.2799673,
+    "seen": 1795703043.61933,
+    "ast_hash": "a1945c8ea5f169b7162ba4afdb84f856",
+    "semantic_hash": "a1945c8ea5f169b7162ba4afdb84f856"
+  },
+  "docs/PSI-SIG_SeranganBenincasaDowker.md": {
+    "mtime": 1795700109.280599,
+    "seen": 1795703043.619333,
+    "ast_hash": "ba2d97bd660b270360aadf1b3c97e996",
+    "semantic_hash": "ba2d97bd660b270360aadf1b3c97e996"
+  },
+  "docs/PSI-SIG_SeranganParentGeometris.md": {
+    "mtime": 1795700109.2810843,
+    "seen": 1795703043.619336,
+    "ast_hash": "b79f0568844661d73b032a4cf210f1bb",
+    "semantic_hash": "b79f0568844661d73b032a4cf210f1bb"
+  },
+  "docs/PSI-SIG_SeranganUtangAkar.md": {
+    "mtime": 1795700109.28166,
+    "seen": 1795703043.61934,
+    "ast_hash": "17706a9f43d0d467b8e07856f3be909a",
+    "semantic_hash": "17706a9f43d0d467b8e07856f3be909a"
+  },
+  "docs/PSI-SIG_Setup_VPS_RemoteCompute.md": {
+    "mtime": 1795700109.2821653,
+    "seen": 1795703043.619343,
+    "ast_hash": "b9952da49cf5278a8a8003da076b77af",
+    "semantic_hash": "b9952da49cf5278a8a8003da076b77af"
+  },
+  "docs/PSI-SIG_Sintesis_TekaTeki_Fisika.md": {
+    "mtime": 1795700109.28308,
+    "seen": 1795703043.619346,
+    "ast_hash": "64de61ebc220781329327a8073424a59",
+    "semantic_hash": "64de61ebc220781329327a8073424a59"
+  },
+  "docs/PSI-SIG_Sintesis_benih.md": {
+    "mtime": 1795700109.283499,
+    "seen": 1795703043.619349,
+    "ast_hash": "4844b792ee93216b2abfa9f6f741b238",
+    "semantic_hash": "4844b792ee93216b2abfa9f6f741b238"
+  },
+  "docs/PSI-SIG_Spek_VPS_U-CDT-Nbesar.md": {
+    "mtime": 1795700109.283926,
+    "seen": 1795703043.619352,
+    "ast_hash": "65772ff0567e69a6ec605eb9f2d4a7ce",
+    "semantic_hash": "65772ff0567e69a6ec605eb9f2d4a7ce"
+  },
+  "docs/PSI-SIG_Status_Penyatuan.md": {
+    "mtime": 1795700109.2843132,
+    "seen": 1795703043.619355,
+    "ast_hash": "ab55b4dd8b10f64d054f1a023644ee93",
+    "semantic_hash": "ab55b4dd8b10f64d054f1a023644ee93"
+  },
+  "docs/PSI-SIG_Status_Penyeberangan.md": {
+    "mtime": 1795700109.2847211,
+    "seen": 1795703043.619358,
+    "ast_hash": "abcf2bb48a41c2a7917e794db8c00cd6",
+    "semantic_hash": "abcf2bb48a41c2a7917e794db8c00cd6"
+  },
+  "docs/PSI-SIG_T1_LimitLokalKun.md": {
+    "mtime": 1795700109.2851639,
+    "seen": 1795703043.619362,
+    "ast_hash": "88dbfd26350a14ead8317b89beec24c4",
+    "semantic_hash": "88dbfd26350a14ead8317b89beec24c4"
+  },
+  "docs/PSI-SIG_T2_KetiadaanAtom.md": {
+    "mtime": 1795700109.2855587,
+    "seen": 1795703043.6193652,
+    "ast_hash": "8f051d80bf3c75bae2bf8a50e541afb9",
+    "semantic_hash": "8f051d80bf3c75bae2bf8a50e541afb9"
+  },
+  "docs/PSI-SIG_T2c_DikotomiAutomorfisme.md": {
+    "mtime": 1795700109.2859614,
+    "seen": 1795703043.6193678,
+    "ast_hash": "af16878c3912ce9691ebdf2116ba33d9",
+    "semantic_hash": "af16878c3912ce9691ebdf2116ba33d9"
+  },
+  "docs/PSI-SIG_T3_LemaKovariansi.md": {
+    "mtime": 1795700109.286355,
+    "seen": 1795703043.619371,
+    "ast_hash": "089e930eff0ac9ec567b35b6b062404b",
+    "semantic_hash": "089e930eff0ac9ec567b35b6b062404b"
+  },
+  "docs/PSI-SIG_T3_temuan.md": {
+    "mtime": 1795700109.2866087,
+    "seen": 1795703043.619375,
+    "ast_hash": "3179a47e82809d8749fee44894e9f75c",
+    "semantic_hash": "3179a47e82809d8749fee44894e9f75c"
+  },
+  "docs/PSI-SIG_T3b_temuan.md": {
+    "mtime": 1795700109.2868671,
+    "seen": 1795703043.6193779,
+    "ast_hash": "e3ee2d2e7863cc969bcae43ec2ba1fb9",
+    "semantic_hash": "e3ee2d2e7863cc969bcae43ec2ba1fb9"
+  },
+  "docs/PSI-SIG_T4_4manifold_formal.md": {
+    "mtime": 1795700109.2872446,
+    "seen": 1795703043.619381,
+    "ast_hash": "6f9997ddf0757126e2287a89ca98c25f",
+    "semantic_hash": "6f9997ddf0757126e2287a89ca98c25f"
+  },
+  "docs/PSI-SIG_T4_KonsentrasiDs.md": {
+    "mtime": 1795700109.2875166,
+    "seen": 1795703043.619384,
+    "ast_hash": "e61bd87ec3a2c2f2f81685092cc076b9",
+    "semantic_hash": "e61bd87ec3a2c2f2f81685092cc076b9"
+  },
+  "docs/PSI-SIG_T5_seleksi_dimensi.md": {
+    "mtime": 1795700109.287776,
+    "seen": 1795703043.619387,
+    "ast_hash": "ac9b56e7a1cd23d3232e0708399821e6",
+    "semantic_hash": "ac9b56e7a1cd23d3232e0708399821e6"
+  },
+  "docs/PSI-SIG_T5b_seleksi_lanjut.md": {
+    "mtime": 1795700109.2881405,
+    "seen": 1795703043.61939,
+    "ast_hash": "e1aa347bbe43c33b69a1ac71524de914",
+    "semantic_hash": "e1aa347bbe43c33b69a1ac71524de914"
+  },
+  "docs/PSI-SIG_T6_ParameterOrde.md": {
+    "mtime": 1795700109.288527,
+    "seen": 1795703043.619394,
+    "ast_hash": "594ec4cd71270cea92572d9ce8047949",
+    "semantic_hash": "594ec4cd71270cea92572d9ce8047949"
+  },
+  "docs/PSI-SIG_T6_seleksi_variasional.md": {
+    "mtime": 1795700109.289357,
+    "seen": 1795703043.6193972,
+    "ast_hash": "261eb715aedbc74cb59733c28ffa5137",
+    "semantic_hash": "261eb715aedbc74cb59733c28ffa5137"
+  },
+  "docs/PSI-SIG_T6_variasional.md": {
+    "mtime": 1795700109.289855,
+    "seen": 1795703043.6194,
+    "ast_hash": "4e59854ebe16168c68e3980764b81a11",
+    "semantic_hash": "4e59854ebe16168c68e3980764b81a11"
+  },
+  "docs/PSI-SIG_T6b_penyelundupan.md": {
+    "mtime": 1795700109.2902653,
+    "seen": 1795703043.6194031,
+    "ast_hash": "dc6b221a12995802260f985b0facbdc7",
+    "semantic_hash": "dc6b221a12995802260f985b0facbdc7"
+  },
+  "docs/PSI-SIG_T7_entropik.md": {
+    "mtime": 1795700109.290644,
+    "seen": 1795703043.619406,
+    "ast_hash": "24aae929205e6ea76cd27e8dda4dcf10",
+    "semantic_hash": "24aae929205e6ea76cd27e8dda4dcf10"
+  },
+  "docs/PSI-SIG_T8_TeoremaA_PandeyMehta.md": {
+    "mtime": 1795700109.2910573,
+    "seen": 1795703043.61941,
+    "ast_hash": "5bad4f6bbbe45cd7107214124918d78e",
+    "semantic_hash": "5bad4f6bbbe45cd7107214124918d78e"
+  },
+  "docs/PSI-SIG_T8_catatan_tunda.md": {
+    "mtime": 1795700109.2913527,
+    "seen": 1795703043.619413,
+    "ast_hash": "f2d7a3c0b98805cc4b2bd354411b1c25",
+    "semantic_hash": "f2d7a3c0b98805cc4b2bd354411b1c25"
+  },
+  "docs/PSI-SIG_T8_generatif.md": {
+    "mtime": 1795700109.2917125,
+    "seen": 1795703043.619416,
+    "ast_hash": "35b4aa08be77e3dda0c38230ffed046f",
+    "semantic_hash": "35b4aa08be77e3dda0c38230ffed046f"
+  },
+  "docs/PSI-SIG_T8_seleksi_dinamis.md": {
+    "mtime": 1795700109.2920501,
+    "seen": 1795703043.6194189,
+    "ast_hash": "2ef0de002d931462b1201d3233105947",
+    "semantic_hash": "2ef0de002d931462b1201d3233105947"
+  },
+  "docs/PSI-SIG_T8b_generalisasi.md": {
+    "mtime": 1795700109.29231,
+    "seen": 1795703043.619422,
+    "ast_hash": "22d5cc9c4b5fc7badb898845ad443687",
+    "semantic_hash": "22d5cc9c4b5fc7badb898845ad443687"
+  },
+  "docs/PSI-SIG_T8c_obstruksi3D.md": {
+    "mtime": 1795700109.2925758,
+    "seen": 1795703043.619425,
+    "ast_hash": "1ba04656865de2b79008e6f07b41f1bd",
+    "semantic_hash": "1ba04656865de2b79008e6f07b41f1bd"
+  },
+  "docs/PSI-SIG_T8d_intrinsik.md": {
+    "mtime": 1795700109.292772,
+    "seen": 1795703043.619429,
+    "ast_hash": "68b33dbc5ef6215e2fe792ea10cf036c",
+    "semantic_hash": "68b33dbc5ef6215e2fe792ea10cf036c"
+  },
+  "docs/PSI-SIG_Tanggapan_KajianReview.md": {
+    "mtime": 1795700109.2930691,
+    "seen": 1795703043.619432,
+    "ast_hash": "92c0166b1cf57c72ba81166ec18afa16",
+    "semantic_hash": "92c0166b1cf57c72ba81166ec18afa16"
+  },
+  "docs/PSI-SIG_Temuan_ALAFF.md": {
+    "mtime": 1795700109.2938125,
+    "seen": 1795703043.619435,
+    "ast_hash": "736ef930844b9dd74027bd993d256b0d",
+    "semantic_hash": "736ef930844b9dd74027bd993d256b0d"
+  },
+  "docs/PSI-SIG_Temuan_AbstractAlgebra.md": {
+    "mtime": 1795700109.2941725,
+    "seen": 1795703043.6194382,
+    "ast_hash": "7ba9cabfd20cb432997aa653e3b2c526",
+    "semantic_hash": "7ba9cabfd20cb432997aa653e3b2c526"
+  },
+  "docs/PSI-SIG_Teorema_R4.md": {
+    "mtime": 1795700109.294637,
+    "seen": 1795703043.619442,
+    "ast_hash": "7e18b4ef41874f52c97bfaac54cbc2fb",
+    "semantic_hash": "7e18b4ef41874f52c97bfaac54cbc2fb"
+  },
+  "docs/PSI-SIG_Triase_5PDF_Graf.md": {
+    "mtime": 1795700109.2950673,
+    "seen": 1795703043.619445,
+    "ast_hash": "79cd1808b026a8aba1a19bedf41679f6",
+    "semantic_hash": "79cd1808b026a8aba1a19bedf41679f6"
+  },
+  "docs/PSI-SIG_U-Bell-CHSH.md": {
+    "mtime": 1795700109.2955048,
+    "seen": 1795703043.619448,
+    "ast_hash": "d3e2da7ba19b299d4bea63d0976669ef",
+    "semantic_hash": "d3e2da7ba19b299d4bea63d0976669ef"
+  },
+  "docs/PSI-SIG_U-CDT-3D.md": {
+    "mtime": 1795700109.29601,
+    "seen": 1795703043.6194508,
+    "ast_hash": "42753df1b8a8273629288563cf023c2f",
+    "semantic_hash": "42753df1b8a8273629288563cf023c2f"
+  },
+  "docs/PSI-SIG_U-CDT-4D.md": {
+    "mtime": 1795700109.2965598,
+    "seen": 1795703043.619454,
+    "ast_hash": "e2fc51bce812cd219e9f2aaecef01eca",
+    "semantic_hash": "e2fc51bce812cd219e9f2aaecef01eca"
+  },
+  "docs/PSI-SIG_U-CDT-Dimensi-Lorentzian.md": {
+    "mtime": 1795700109.2975786,
+    "seen": 1795703043.619457,
+    "ast_hash": "0695b2b8ab80a984884a8fc368db59b6",
+    "semantic_hash": "0695b2b8ab80a984884a8fc368db59b6"
+  },
+  "docs/PSI-SIG_U-CDT-L20-OptimasiMurah.md": {
+    "mtime": 1795700109.298068,
+    "seen": 1795703043.61946,
+    "ast_hash": "d35b3871235fe7ae8632997955085fca",
+    "semantic_hash": "d35b3871235fe7ae8632997955085fca"
+  },
+  "docs/PSI-SIG_U-CDT-Nbesar_Panen_L16.md": {
+    "mtime": 1795700109.2984252,
+    "seen": 1795703043.619464,
+    "ast_hash": "e12c530853020934f4e7365bfde77398",
+    "semantic_hash": "e12c530853020934f4e7365bfde77398"
+  },
+  "docs/PSI-SIG_U-CDT-Nbesar_SIAP.md": {
+    "mtime": 1795700109.2988036,
+    "seen": 1795703043.619467,
+    "ast_hash": "98c41bf2c0eeeda154ef7cdb73125588",
+    "semantic_hash": "98c41bf2c0eeeda154ef7cdb73125588"
+  },
+  "docs/PSI-SIG_U-CDT-Volume.md": {
+    "mtime": 1795700109.299281,
+    "seen": 1795703043.6194701,
+    "ast_hash": "cb07e4749a62078688a914c6aefe6e41",
+    "semantic_hash": "cb07e4749a62078688a914c6aefe6e41"
+  },
+  "docs/PSI-SIG_U-CDT-isotropik-dinamik.md": {
+    "mtime": 1795700109.2997048,
+    "seen": 1795703043.619473,
+    "ast_hash": "b9a92aeae419913e44eb94b4821ad1b4",
+    "semantic_hash": "b9a92aeae419913e44eb94b4821ad1b4"
+  },
+  "docs/PSI-SIG_U-CMB-GelombangLatar.md": {
+    "mtime": 1795700109.300106,
+    "seen": 1795703043.619476,
+    "ast_hash": "8c6f62107d45a82bf651cee37c5cd130",
+    "semantic_hash": "8c6f62107d45a82bf651cee37c5cd130"
+  },
+  "docs/PSI-SIG_U-CMB-Penuh.md": {
+    "mtime": 1795700109.300989,
+    "seen": 1795703043.619479,
+    "ast_hash": "aeb5100819009ac82957cd419a8e572c",
+    "semantic_hash": "aeb5100819009ac82957cd419a8e572c"
+  },
+  "docs/PSI-SIG_U-CMB-Tier2-VolumeSpektral.md": {
+    "mtime": 1795700109.3015597,
+    "seen": 1795703043.619482,
+    "ast_hash": "073614dae81d632a1f318fdc1c1d9f5e",
+    "semantic_hash": "073614dae81d632a1f318fdc1c1d9f5e"
+  },
+  "docs/PSI-SIG_U-CMB-Tier3-PembekuanDiturunkan.md": {
+    "mtime": 1795700109.3022199,
+    "seen": 1795703043.619485,
+    "ast_hash": "a29831b91a4da4a60914ed8e0fa43285",
+    "semantic_hash": "a29831b91a4da4a60914ed8e0fa43285"
+  },
+  "docs/PSI-SIG_U-DistribusiLubang-Dinamik.md": {
+    "mtime": 1795700109.3030329,
+    "seen": 1795703043.619497,
+    "ast_hash": "1908f546d7f391020dfb1d7b2a63a5a9",
+    "semantic_hash": "1908f546d7f391020dfb1d7b2a63a5a9"
+  },
+  "docs/PSI-SIG_U-Dualisme-GelombangPartikel.md": {
+    "mtime": 1795700109.303599,
+    "seen": 1795703043.6195,
+    "ast_hash": "2e579b143bf908e81ae902e4fdef1337",
+    "semantic_hash": "2e579b143bf908e81ae902e4fdef1337"
+  },
+  "docs/PSI-SIG_U-Extended.md": {
+    "mtime": 1795700109.3040552,
+    "seen": 1795703043.6195042,
+    "ast_hash": "bebc649f0832987d4d6aadf3a31b8986",
+    "semantic_hash": "bebc649f0832987d4d6aadf3a31b8986"
+  },
+  "docs/PSI-SIG_U-FSS-DimensiSpektral.md": {
+    "mtime": 1795700109.3044844,
+    "seen": 1795703043.6195068,
+    "ast_hash": "ea2bcac86c18068379f508d7899fba14",
+    "semantic_hash": "ea2bcac86c18068379f508d7899fba14"
+  },
+  "docs/PSI-SIG_U-Fermion-Generasi.md": {
+    "mtime": 1795700109.3049312,
+    "seen": 1795703043.6195111,
+    "ast_hash": "863d0513529d81c92810d690714395cb",
+    "semantic_hash": "863d0513529d81c92810d690714395cb"
+  },
+  "docs/PSI-SIG_U-FlipTanda-TensorMetrik.md": {
+    "mtime": 1795700109.305386,
+    "seen": 1795703043.6195142,
+    "ast_hash": "3e2f6d941be22f748fb557f24120298d",
+    "semantic_hash": "3e2f6d941be22f748fb557f24120298d"
+  },
+  "docs/PSI-SIG_U-Foliasi-Emergen.md": {
+    "mtime": 1795700109.305802,
+    "seen": 1795703043.6195168,
+    "ast_hash": "0faac69d545917a0e5946773ac34bf62",
+    "semantic_hash": "0faac69d545917a0e5946773ac34bf62"
+  },
+  "docs/PSI-SIG_U-Friedmann-Form.md": {
+    "mtime": 1795700109.306267,
+    "seen": 1795703043.6195211,
+    "ast_hash": "aec1fd40a8b3e76821b6a7643bef970e",
+    "semantic_hash": "aec1fd40a8b3e76821b6a7643bef970e"
+  },
+  "docs/PSI-SIG_U-Friedmann.md": {
+    "mtime": 1795700109.306698,
+    "seen": 1795703043.619524,
+    "ast_hash": "bc14cfbaa5a4442b6591f752bfef23d9",
+    "semantic_hash": "bc14cfbaa5a4442b6591f752bfef23d9"
+  },
+  "docs/PSI-SIG_U-Gauge-Batu3_SU2.md": {
+    "mtime": 1795700109.3072057,
+    "seen": 1795703043.6195269,
+    "ast_hash": "6b319fa68f752bf46077e6c9abebfd03",
+    "semantic_hash": "6b319fa68f752bf46077e6c9abebfd03"
+  },
+  "docs/PSI-SIG_U-Gauge-Batu4_MateriGauge.md": {
+    "mtime": 1795700109.3076565,
+    "seen": 1795703043.61953,
+    "ast_hash": "c0926efeb1438a40a0e2dbb165e18275",
+    "semantic_hash": "c0926efeb1438a40a0e2dbb165e18275"
+  },
+  "docs/PSI-SIG_U-Gauge-Batu5_TurunanGrup.md": {
+    "mtime": 1795700109.3081088,
+    "seen": 1795703043.619533,
+    "ast_hash": "843ba2a8d6398fe17d17dc6a5ac44aa4",
+    "semantic_hash": "843ba2a8d6398fe17d17dc6a5ac44aa4"
+  },
+  "docs/PSI-SIG_U-Gauge-Holonomi.md": {
+    "mtime": 1795700109.3084972,
+    "seen": 1795703043.6195369,
+    "ast_hash": "6931de642a8ab9cdf029a9d153281555",
+    "semantic_hash": "6931de642a8ab9cdf029a9d153281555"
+  },
+  "docs/PSI-SIG_U-Gauge-ModelStandar.md": {
+    "mtime": 1795700109.308855,
+    "seen": 1795703043.61954,
+    "ast_hash": "b7f30bbebb66eb4e4542fc6232568468",
+    "semantic_hash": "b7f30bbebb66eb4e4542fc6232568468"
+  },
+  "docs/PSI-SIG_U-Gauge-SU3_Warna.md": {
+    "mtime": 1795700109.3091872,
+    "seen": 1795703043.619543,
+    "ast_hash": "fa351e3c859aacd7b4dacc16793d0a2b",
+    "semantic_hash": "fa351e3c859aacd7b4dacc16793d0a2b"
+  },
+  "docs/PSI-SIG_U-Gaya-Driston.md": {
+    "mtime": 1795700109.3095176,
+    "seen": 1795703043.6195462,
+    "ast_hash": "d8b7c2240b6e237c753e8caffca79757",
+    "semantic_hash": "d8b7c2240b6e237c753e8caffca79757"
+  },
+  "docs/PSI-SIG_U-GayaDriston-vs-Keterjeratan.md": {
+    "mtime": 1795700109.3099482,
+    "seen": 1795703043.619549,
+    "ast_hash": "804b85ea791acd1c839f99efc9491c55",
+    "semantic_hash": "804b85ea791acd1c839f99efc9491c55"
+  },
+  "docs/PSI-SIG_U-Generasi-DuaRute.md": {
+    "mtime": 1795700109.3102715,
+    "seen": 1795703043.619552,
+    "ast_hash": "f85e89c459a259b3aab12531edd284e3",
+    "semantic_hash": "f85e89c459a259b3aab12531edd284e3"
+  },
+  "docs/PSI-SIG_U-Generasi-Rute1-R2.md": {
+    "mtime": 1795700109.3105328,
+    "seen": 1795703043.6195562,
+    "ast_hash": "4bffdb8f2782b9bb2479ab6b5ee5cc7d",
+    "semantic_hash": "4bffdb8f2782b9bb2479ab6b5ee5cc7d"
+  },
+  "docs/PSI-SIG_U-Heisenberg-4D.md": {
+    "mtime": 1795700109.3107889,
+    "seen": 1795703043.6195588,
+    "ast_hash": "c443256e4acf64a00de676ff182ecb2e",
+    "semantic_hash": "c443256e4acf64a00de676ff182ecb2e"
+  },
+  "docs/PSI-SIG_U-Jacobson-Kuantitatif.md": {
+    "mtime": 1795700109.3110483,
+    "seen": 1795703043.619562,
+    "ast_hash": "95f2966494fd5cc92484d75a73872bf6",
+    "semantic_hash": "95f2966494fd5cc92484d75a73872bf6"
+  },
+  "docs/PSI-SIG_U-Jarlskog-Cacah3-G1.md": {
+    "mtime": 1795700109.311317,
+    "seen": 1795703043.619566,
+    "ast_hash": "212e592e73d4e41f3bebbbc9dbd06de8",
+    "semantic_hash": "212e592e73d4e41f3bebbbc9dbd06de8"
+  },
+  "docs/PSI-SIG_U-Jarlskog-Keharusan-Driston-G1b.md": {
+    "mtime": 1795700109.3119085,
+    "seen": 1795703043.6195688,
+    "ast_hash": "27dc6733253a23ea0f872c67fd5b49b1",
+    "semantic_hash": "27dc6733253a23ea0f872c67fd5b49b1"
+  },
+  "docs/PSI-SIG_U-K1_BacaG.md": {
+    "mtime": 1795700109.3122902,
+    "seen": 1795703043.619572,
+    "ast_hash": "b7eafa3aaa02b6508f3dfa51e2fddfa7",
+    "semantic_hash": "b7eafa3aaa02b6508f3dfa51e2fddfa7"
+  },
+  "docs/PSI-SIG_U-K2_OmegaLambda.md": {
+    "mtime": 1795700109.312682,
+    "seen": 1795703043.619575,
+    "ast_hash": "7f022769264619e4a2e0646b1fec1612",
+    "semantic_hash": "7f022769264619e4a2e0646b1fec1612"
+  },
+  "docs/PSI-SIG_U-KunciMuKappa_Generasi.md": {
+    "mtime": 1795700109.3129838,
+    "seen": 1795703043.6195781,
+    "ast_hash": "b78804a83f11f60e18c6cb0a43ce961b",
+    "semantic_hash": "b78804a83f11f60e18c6cb0a43ce961b"
+  },
+  "docs/PSI-SIG_U-Materi-gelap-b.md": {
+    "mtime": 1795700109.3133564,
+    "seen": 1795703043.619581,
+    "ast_hash": "f1d4c8b81cddf0ddad7b61636049d8a8",
+    "semantic_hash": "f1d4c8b81cddf0ddad7b61636049d8a8"
+  },
+  "docs/PSI-SIG_U-Multipartite-GHZ-W.md": {
+    "mtime": 1795700109.313694,
+    "seen": 1795703043.619584,
+    "ast_hash": "e382f9bc2251de7ff13feac134e7f44b",
+    "semantic_hash": "e382f9bc2251de7ff13feac134e7f44b"
+  },
+  "docs/PSI-SIG_U-Multipartite-Q4.md": {
+    "mtime": 1795700109.3140817,
+    "seen": 1795703043.6195872,
+    "ast_hash": "dff2ba421813abb759eebfd7ca1993b2",
+    "semantic_hash": "dff2ba421813abb759eebfd7ca1993b2"
+  },
+  "docs/PSI-SIG_U-R5++_Spin2.md": {
+    "mtime": 1795700109.3145523,
+    "seen": 1795703043.619591,
+    "ast_hash": "b7ce5d8c6364db5bd4be3a2d30dffa04",
+    "semantic_hash": "b7ce5d8c6364db5bd4be3a2d30dffa04"
+  },
+  "docs/PSI-SIG_U-R5++b_GravitonMerambat.md": {
+    "mtime": 1795700109.3153453,
+    "seen": 1795703043.619594,
+    "ast_hash": "ea748bdb50ecd8c539a647f40ea6e81a",
+    "semantic_hash": "ea748bdb50ecd8c539a647f40ea6e81a"
+  },
+  "docs/PSI-SIG_U-R5++c_PropagatorSpin2.md": {
+    "mtime": 1795700109.3156579,
+    "seen": 1795703043.619597,
+    "ast_hash": "103a1a32fc4e8542eac64ee4cdf21c57",
+    "semantic_hash": "103a1a32fc4e8542eac64ee4cdf21c57"
+  },
+  "docs/PSI-SIG_U-R5+_Graviton.md": {
+    "mtime": 1795700109.315933,
+    "seen": 1795703043.6195998,
+    "ast_hash": "4d318bcd7926a4be179210bcfc8775d6",
+    "semantic_hash": "4d318bcd7926a4be179210bcfc8775d6"
+  },
+  "docs/PSI-SIG_U-RepFermion-Irreducible.md": {
+    "mtime": 1795700109.3162065,
+    "seen": 1795703043.619603,
+    "ast_hash": "22b35b0f46d6ba021554a1a2a516d2de",
+    "semantic_hash": "22b35b0f46d6ba021554a1a2a516d2de"
+  },
+  "docs/PSI-SIG_U-Ruang-Emergen.md": {
+    "mtime": 1795700109.3164752,
+    "seen": 1795703043.619607,
+    "ast_hash": "fa261890d9dd909495d1538bca0bc779",
+    "semantic_hash": "fa261890d9dd909495d1538bca0bc779"
+  },
+  "docs/PSI-SIG_U-WaktuLokal-JembatanGravitasi.md": {
+    "mtime": 1795700109.3167586,
+    "seen": 1795703043.61961,
+    "ast_hash": "05efabdc0b3cc9536858785a8c8ad6ae",
+    "semantic_hash": "05efabdc0b3cc9536858785a8c8ad6ae"
+  },
+  "docs/PSI-SIG_U2-R3kb-EscapeHub.md": {
+    "mtime": 1795700109.3170457,
+    "seen": 1795703043.619613,
+    "ast_hash": "0d5f4033cc94e7437f57715d64dbcf6e",
+    "semantic_hash": "0d5f4033cc94e7437f57715d64dbcf6e"
+  },
+  "docs/PSI-SIG_U6_GravitasiEntropik.md": {
+    "mtime": 1795700109.3173137,
+    "seen": 1795703043.619616,
+    "ast_hash": "9590ac7eab6d5645dcbe41a156709940",
+    "semantic_hash": "9590ac7eab6d5645dcbe41a156709940"
+  },
+  "docs/PSI-SIG_U7_KunciG.md": {
+    "mtime": 1795700109.3176239,
+    "seen": 1795703043.6196191,
+    "ast_hash": "2792dff93a70b8b5a03be7904d897f8b",
+    "semantic_hash": "2792dff93a70b8b5a03be7904d897f8b"
+  },
+  "docs/PSI-SIG_UFaseKoide.md": {
+    "mtime": 1795700109.3178885,
+    "seen": 1795703043.619623,
+    "ast_hash": "75c7ab588dd48a193b178631c553d59f",
+    "semantic_hash": "75c7ab588dd48a193b178631c553d59f"
+  },
+  "docs/PSI-SIG_UFraksiCacatKun.md": {
+    "mtime": 1795700109.3180854,
+    "seen": 1795703043.619626,
+    "ast_hash": "1641ae648ab48536065ab1fff4796a42",
+    "semantic_hash": "1641ae648ab48536065ab1fff4796a42"
+  },
+  "docs/PSI-SIG_UInterceptKun.md": {
+    "mtime": 1795700109.3182862,
+    "seen": 1795703043.6196291,
+    "ast_hash": "2bc3476367f6505f60a29a2817a3d913",
+    "semantic_hash": "2bc3476367f6505f60a29a2817a3d913"
+  },
+  "docs/PSI-SIG_UKhiralNetto.md": {
+    "mtime": 1795700109.3184898,
+    "seen": 1795703043.6196322,
+    "ast_hash": "d3138ddd436f17ccbc2da0a39808291a",
+    "semantic_hash": "d3138ddd436f17ccbc2da0a39808291a"
+  },
+  "docs/PSI-SIG_UKhiralSigmaY.md": {
+    "mtime": 1795700109.3188164,
+    "seen": 1795703043.6196349,
+    "ast_hash": "8d1655b8b9a2df0b6b2360774f9ccd91",
+    "semantic_hash": "8d1655b8b9a2df0b6b2360774f9ccd91"
+  },
+  "docs/PSI-SIG_UKhiralitas4D.md": {
+    "mtime": 1795700109.3191135,
+    "seen": 1795703043.619638,
+    "ast_hash": "5917a1906a7260df53853484dac4e2bb",
+    "semantic_hash": "5917a1906a7260df53853484dac4e2bb"
+  },
+  "docs/PSI-SIG_UKhiralitasSIG.md": {
+    "mtime": 1795700109.3194284,
+    "seen": 1795703043.619641,
+    "ast_hash": "ba71cafe9be6225c5a09436be6834efd",
+    "semantic_hash": "ba71cafe9be6225c5a09436be6834efd"
+  },
+  "docs/PSI-SIG_UKuatCPKun.md": {
+    "mtime": 1795700109.3197763,
+    "seen": 1795703043.6196449,
+    "ast_hash": "37b493f2ef7a041ed8c79b108b70e06f",
+    "semantic_hash": "37b493f2ef7a041ed8c79b108b70e06f"
+  },
+  "docs/PSI-SIG_UMagnitudoFluksKun.md": {
+    "mtime": 1795700109.3201814,
+    "seen": 1795703043.619648,
+    "ast_hash": "7cb6341f363802b18e9d4be0991a92da",
+    "semantic_hash": "7cb6341f363802b18e9d4be0991a92da"
+  },
+  "docs/PSI-SIG_USMAnomali.md": {
+    "mtime": 1795700109.3204916,
+    "seen": 1795703043.619651,
+    "ast_hash": "783a5ec0697de6ef553a266c4fd2b44d",
+    "semantic_hash": "783a5ec0697de6ef553a266c4fd2b44d"
+  },
+  "docs/PSI-SIG_USMKuarkCKM.md": {
+    "mtime": 1795700109.320792,
+    "seen": 1795703043.619654,
+    "ast_hash": "3c7b4486648d10fddf732ed6ef3ab3ce",
+    "semantic_hash": "3c7b4486648d10fddf732ed6ef3ab3ce"
+  },
+  "docs/PSI-SIG_UTaksonomiCacat.md": {
+    "mtime": 1795700109.3210957,
+    "seen": 1795703043.619657,
+    "ast_hash": "50b06ebc9f44d0fabbf4d2e7c0c5be41",
+    "semantic_hash": "50b06ebc9f44d0fabbf4d2e7c0c5be41"
+  },
+  "docs/PSI-SIG_Uji1_HipotesisArtefak.md": {
+    "mtime": 1795700109.3213975,
+    "seen": 1795703043.6196601,
+    "ast_hash": "47b6903c624a541e514b17c4915115d6",
+    "semantic_hash": "47b6903c624a541e514b17c4915115d6"
+  },
+  "docs/PSI-SIG_UjiAksiNonLinier.md": {
+    "mtime": 1795700109.321693,
+    "seen": 1795703043.619664,
+    "ast_hash": "630ba8186dedf2428d919451751cfb0e",
+    "semantic_hash": "630ba8186dedf2428d919451751cfb0e"
+  },
+  "docs/PSI-SIG_UjiAlphaNbesar.md": {
+    "mtime": 1795700109.3219893,
+    "seen": 1795703043.619667,
+    "ast_hash": "5e8bbc335c0054c0abe4fc1434edb7ca",
+    "semantic_hash": "5e8bbc335c0054c0abe4fc1434edb7ca"
+  },
+  "docs/PSI-SIG_UjiAnisotropi_z2_Vonis.md": {
+    "mtime": 1795700109.322459,
+    "seen": 1795703043.61967,
+    "ast_hash": "eb7ae417991096014d41c28be0f39006",
+    "semantic_hash": "eb7ae417991096014d41c28be0f39006"
+  },
+  "docs/PSI-SIG_UjiDiferensial_dinf_dyn.md": {
+    "mtime": 1795700109.322833,
+    "seen": 1795703043.619673,
+    "ast_hash": "3d81b8555c1cd7950f1b3bab7fc9f459",
+    "semantic_hash": "3d81b8555c1cd7950f1b3bab7fc9f459"
+  },
+  "docs/PSI-SIG_UjiPenggarisIntensif_MMdim.md": {
+    "mtime": 1795700109.3231385,
+    "seen": 1795703043.6196768,
+    "ast_hash": "4c2575376743189faed30739ff3634e8",
+    "semantic_hash": "4c2575376743189faed30739ff3634e8"
+  },
+  "docs/PSI-SIG_UjiRabJenuhVPS.md": {
+    "mtime": 1795700109.323434,
+    "seen": 1795703043.61968,
+    "ast_hash": "4790d2391ab9308fa9aa9d4354001c6c",
+    "semantic_hash": "4790d2391ab9308fa9aa9d4354001c6c"
+  },
+  "docs/PSI-SIG_UjiStoneUniteritas.md": {
+    "mtime": 1795700109.3237526,
+    "seen": 1795703043.619683,
+    "ast_hash": "4b1798a68dcbe4ce219d007a969e1be2",
+    "semantic_hash": "4b1798a68dcbe4ce219d007a969e1be2"
+  },
+  "docs/PSI-SIG_UjiTumpukan_3plus1.md": {
+    "mtime": 1795700109.3241837,
+    "seen": 1795703043.619686,
+    "ast_hash": "295c78c5a9ccfa69ff30d8d9ea396f5d",
+    "semantic_hash": "295c78c5a9ccfa69ff30d8d9ea396f5d"
+  },
+  "docs/PSI-SIG_UjiUlangPlateau_Hierarki.md": {
+    "mtime": 1795700109.3246012,
+    "seen": 1795703043.619689,
+    "ast_hash": "50c3e8138a428215f0614a71f6a5992f",
+    "semantic_hash": "50c3e8138a428215f0614a71f6a5992f"
+  },
+  "docs/PSI-SIG_Usulan_Postulat_dari_Sintesis.md": {
+    "mtime": 1795700109.3251321,
+    "seen": 1795703043.619693,
+    "ast_hash": "6c9015ed8cd22710c07e4b22ad2113f0",
+    "semantic_hash": "6c9015ed8cd22710c07e4b22ad2113f0"
+  },
+  "docs/PSI-SIG_Usulan_Tiga_Jangkar.md": {
+    "mtime": 1795700109.3255758,
+    "seen": 1795703043.6196961,
+    "ast_hash": "312837153fca28cd7c6c44f21607e61e",
+    "semantic_hash": "312837153fca28cd7c6c44f21607e61e"
+  },
+  "docs/PSI-SIG_Utang_Falsifikasi_Terberbobot.md": {
+    "mtime": 1795700109.3258739,
+    "seen": 1795703043.619699,
+    "ast_hash": "35ade91723f0aceed44783dc0b9005f1",
+    "semantic_hash": "35ade91723f0aceed44783dc0b9005f1"
+  },
+  "docs/PSI-SIG_VonisPlateauN32k.md": {
+    "mtime": 1795700109.3260744,
+    "seen": 1795703043.619702,
+    "ast_hash": "cfd8e98527584d0bd25edb303ddcce9d",
+    "semantic_hash": "cfd8e98527584d0bd25edb303ddcce9d"
+  },
+  "docs/PSI-SIG_Watrous_TQI_LandasanKuantum.md": {
+    "mtime": 1795700109.3264194,
+    "seen": 1795703043.6197062,
+    "ast_hash": "1c1808e207babff512b6ac89eaa66aeb",
+    "semantic_hash": "1c1808e207babff512b6ac89eaa66aeb"
+  },
+  "docs/PSI-SIG_Zhao_LandasanRigor.md": {
+    "mtime": 1795700109.3267152,
+    "seen": 1795703043.619709,
+    "ast_hash": "8b9659886934c842521306147a3488ea",
+    "semantic_hash": "8b9659886934c842521306147a3488ea"
+  },
+  "docs/T2c_bukti.md": {
+    "mtime": 1795700109.3269038,
+    "seen": 1795703043.619712,
+    "ast_hash": "e8d09c3878b2b6576fb447ea7d5d4472",
+    "semantic_hash": "e8d09c3878b2b6576fb447ea7d5d4472"
+  },
+  "docs/Teori_Idris_Makalah.md": {
+    "mtime": 1795700109.3295012,
+    "seen": 1795703043.619715,
+    "ast_hash": "30a6fcdc9eb229f33e172fcad6271e04",
+    "semantic_hash": "30a6fcdc9eb229f33e172fcad6271e04"
+  },
+  "docs/Teori_Idris_Mengapa_4.md": {
+    "mtime": 1795700109.330088,
+    "seen": 1795703043.6197178,
+    "ast_hash": "8e02e6e899369aaa9ced3da4e0ee220c",
+    "semantic_hash": "8e02e6e899369aaa9ced3da4e0ee220c"
+  },
+  "docs/Teori_Idris_Narasi_Populer.md": {
+    "mtime": 1795700109.3304043,
+    "seen": 1795703043.619722,
+    "ast_hash": "39ec9d0abac4ba99d095c13f4bdaaa32",
+    "semantic_hash": "39ec9d0abac4ba99d095c13f4bdaaa32"
+  },
+  "docs/Teori_Idris_Rangkuman_Review.md": {
+    "mtime": 1795700109.3320267,
+    "seen": 1795703043.619725,
+    "ast_hash": "8a5afea800185fedf15b32db8f27611d",
+    "semantic_hash": "8a5afea800185fedf15b32db8f27611d"
+  },
+  "docs/Teori_Idris_Status_v1.md": {
+    "mtime": 1795700109.3323638,
+    "seen": 1795703043.6197278,
+    "ast_hash": "85a073d6c7abeb5b4c60630ea9afd849",
+    "semantic_hash": "85a073d6c7abeb5b4c60630ea9afd849"
+  },
+  "docs/Teori_Idris_Tinjauan_Menyeluruh.md": {
+    "mtime": 1795700109.3326974,
+    "seen": 1795703043.619731,
+    "ast_hash": "09478ac0b25b485a03da68ae0ffd2965",
+    "semantic_hash": "09478ac0b25b485a03da68ae0ffd2965"
+  },
+  "docs/anisotropi_revisi_objek.md": {
+    "mtime": 1795700109.3329165,
+    "seen": 1795703043.619734,
+    "ast_hash": "70210877470140a1acf8ba2826d809cc",
+    "semantic_hash": "70210877470140a1acf8ba2826d809cc"
+  },
+  "docs/dosir-aljabar-linear.md": {
+    "mtime": 1795700109.3331802,
+    "seen": 1795703043.6197371,
+    "ast_hash": "8e9d89a98d7f3ea2c1b51620e9c1d285",
+    "semantic_hash": "8e9d89a98d7f3ea2c1b51620e9c1d285"
+  },
+  "docs/dosir-fisika-teoritis.md": {
+    "mtime": 1795700109.3335004,
+    "seen": 1795703043.61974,
+    "ast_hash": "1eee72e63dfe669a9719c523b1e679b7",
+    "semantic_hash": "1eee72e63dfe669a9719c523b1e679b7"
+  },
+  "docs/dosir-teori-graf.md": {
+    "mtime": 1795700109.3337448,
+    "seen": 1795703043.6197429,
+    "ast_hash": "9f20de82cb61ce5e5f2afb226fd350cf",
+    "semantic_hash": "9f20de82cb61ce5e5f2afb226fd350cf"
+  },
+  "docs/dosir-teori-informasi.md": {
+    "mtime": 1795700109.3340104,
+    "seen": 1795703043.6197472,
+    "ast_hash": "2d9617529ab3215b812844a175987957",
+    "semantic_hash": "2d9617529ab3215b812844a175987957"
+  },
+  "docs/fondasi_x_propulsion.md": {
+    "mtime": 1795700109.3342507,
+    "seen": 1795703043.6197498,
+    "ast_hash": "28939075b1e8fe9577c3953ac0486f7c",
+    "semantic_hash": "28939075b1e8fe9577c3953ac0486f7c"
+  },
+  "docs/jalur_konservatif_x_propulsion.md": {
+    "mtime": 1795700109.3345785,
+    "seen": 1795703043.619753,
+    "ast_hash": "56f2530028a95f822b864e58d5985baf",
+    "semantic_hash": "56f2530028a95f822b864e58d5985baf"
+  },
+  "docs/jalur_spekulatif_x_propulsion.md": {
+    "mtime": 1795700109.3348475,
+    "seen": 1795703043.619757,
+    "ast_hash": "1a84e80f72a875607061ef55a5ff530a",
+    "semantic_hash": "1a84e80f72a875607061ef55a5ff530a"
+  },
+  "docs/naskah_x_propulsion.md": {
+    "mtime": 1795700109.3351393,
+    "seen": 1795703043.61976,
+    "ast_hash": "69e085623eb604fadbcbaf8995dd1261",
+    "semantic_hash": "69e085623eb604fadbcbaf8995dd1261"
+  },
+  "docs/onboarding-profile.md": {
+    "mtime": 1795700109.3353376,
+    "seen": 1795703043.619763,
+    "ast_hash": "221d2bcd04d58a84dbae22d2d1044db2",
+    "semantic_hash": "221d2bcd04d58a84dbae22d2d1044db2"
+  },
+  "docs/piagam_X-Propulsion.md": {
+    "mtime": 1795700109.335684,
+    "seen": 1795703043.619766,
+    "ast_hash": "6a970974980839524285d7f1446cfb95",
+    "semantic_hash": "6a970974980839524285d7f1446cfb95"
+  },
+  "makalah/Makalah_Norma_Interferensi_Idrisy.pdf": {
+    "mtime": 1795700110.0745459,
+    "seen": 1795703043.619769,
+    "ast_hash": "b37563ef45408dc877001e21833f4541",
+    "semantic_hash": "b37563ef45408dc877001e21833f4541"
+  },
+  "makalah/PSI-SIG_R4_Kesatuan.pdf": {
+    "mtime": 1795700110.0937743,
+    "seen": 1795703043.619773,
+    "ast_hash": "72a6826e7c55ad7114bdb6c56329bf3c",
+    "semantic_hash": "72a6826e7c55ad7114bdb6c56329bf3c"
+  },
+  "makalah/Teori-Idris.pdf": {
+    "mtime": 1795700110.1618676,
+    "seen": 1795703043.619776,
+    "ast_hash": "5cf0741562ffd38aa8300566a05a488d",
+    "semantic_hash": "5cf0741562ffd38aa8300566a05a488d"
+  },
+  "makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf": {
+    "mtime": 1795700110.1666107,
+    "seen": 1795703043.619779,
+    "ast_hash": "942bbe5563641b49a29f6f20f0023102",
+    "semantic_hash": "942bbe5563641b49a29f6f20f0023102"
+  },
+  "makalah/Teori_Idris_Sintesis_Terpadu.pdf": {
+    "mtime": 1795700110.174507,
+    "seen": 1795703043.619782,
+    "ast_hash": "1ae527a9f8248d6874ec0f9c559ca887",
+    "semantic_hash": "1ae527a9f8248d6874ec0f9c559ca887"
+  }
+}
