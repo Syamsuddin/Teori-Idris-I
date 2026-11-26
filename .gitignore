@@ -13,3 +13,6 @@ ckpt_*.npz
 
 # macOS
 .DS_Store
+graphify-out/.rebuild.lock
+graphify-out/20*/
+graphify-out/*.sig

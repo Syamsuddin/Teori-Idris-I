@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Neraca falsifikasi v36 dan koreksi sesudahnya">
+<rect width="1200" height="560" rx="16" fill="#ffffff" stroke="#d8dee9"/>
+<text x="40" y="54" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#111827">Neraca falsifikasi</text>
+<text x="40" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#4b5563">70 entri pada versi terakhir (v36, 9 September 2026), dicacah dari kolom status tiap baris</text>
+<rect x="40.0" y="108" width="416.0" height="54" fill="#2f6fd6"/>
+<text x="248.0" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">26</text>
+<rect x="456.0" y="108" width="368.0" height="54" fill="#d9622b"/>
+<text x="640.0" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">23</text>
+<rect x="824.0" y="108" width="144.0" height="54" fill="#e3a21a"/>
+<text x="896.0" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">9</text>
+<rect x="968.0" y="108" width="176.0" height="54" fill="#8a94a6"/>
+<text x="1056.0" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">11</text>
+<rect x="1144.0" y="108" width="16.0" height="54" fill="#b9c2d3"/>
+<rect x="40" y="182" width="14" height="14" rx="3" fill="#2f6fd6"/>
+<text x="60" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">A · lolos (26)</text>
+<rect x="191" y="182" width="14" height="14" rx="3" fill="#d9622b"/>
+<text x="211" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">B · difalsifikasi (23)</text>
+<rect x="414" y="182" width="14" height="14" rx="3" fill="#e3a21a"/>
+<text x="434" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">C · aktif-berisiko (9)</text>
+<rect x="646" y="182" width="14" height="14" rx="3" fill="#8a94a6"/>
+<text x="666" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">D · belum diuji (11)</text>
+<rect x="851" y="182" width="14" height="14" rx="3" fill="#b9c2d3"/>
+<text x="871" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">sebagian diuji (1)</text>
+<line x1="40" y1="226" x2="1160" y2="226" stroke="#e5e7eb"/>
+<text x="40" y="262" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#111827">Sesudah v36: temuan yang belum dijahit ke neraca</text>
+<rect x="40.0" y="286" width="265.0" height="170" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="40.0" y="286" width="6" height="170" rx="3" fill="#d9622b"/>
+<text x="62.0" y="318" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#d9622b" font-weight="700">27 Okt 2026</text>
+<text x="62.0" y="346" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#111827">𝔻 = 0,035 gugur</text>
+<text x="62.0" y="378" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">Limit estimator pada torus-4D</text>
+<text x="62.0" y="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">tepat 4; A8 gugur oleh</text>
+<text x="62.0" y="422" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">kriterianya sendiri (7,9σ).</text>
+<rect x="325.0" y="286" width="265.0" height="170" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="325.0" y="286" width="6" height="170" rx="3" fill="#6b7280"/>
+<text x="347.0" y="318" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#6b7280" font-weight="700">2 Nov 2026</text>
+<text x="347.0" y="346" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#111827">Audit neraca</text>
+<text x="347.0" y="378" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">Ke-26 entri lolos tercatat</text>
+<text x="347.0" y="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">sebelum pra-registrasi;</text>
+<text x="347.0" y="422" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">9 entri sesudahnya gugur.</text>
+<rect x="610.0" y="286" width="265.0" height="170" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="610.0" y="286" width="6" height="170" rx="3" fill="#2f6fd6"/>
+<text x="632.0" y="318" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#2f6fd6" font-weight="700">3 Nov 2026</text>
+<text x="632.0" y="346" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#111827">Hukum ukuran-hingga</text>
+<text x="632.0" y="378" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">(d_s − 4)L² → 2π²⟨1/c⟩ = 91,59:</text>
+<text x="632.0" y="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">kelebihan d_s adalah</text>
+<text x="632.0" y="422" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">konvensi jendela.</text>
+<rect x="895.0" y="286" width="265.0" height="170" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="895.0" y="286" width="6" height="170" rx="3" fill="#1f9d6b"/>
+<text x="917.0" y="318" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#1f9d6b" font-weight="700">19 Nov 2026</text>
+<text x="917.0" y="346" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#111827">PSI v1.0 dan KJ1</text>
+<text x="917.0" y="378" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">3 dimensi ruang diturunkan</text>
+<text x="917.0" y="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">tanpa dipasang; panah waktu</text>
+<text x="917.0" y="422" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#374151">pembawa difusif gugur.</text>
+<text x="40" y="500" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#4b5563">Rasio entri gugur terhadap entri lolos bukan ukuran kebenaran teori. Yang menentukan adalah keabsahan</text>
+<text x="40" y="522" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#4b5563">argumen, mutu pengujian, dan daya prediksi yang membedakan model.</text>
+</svg>

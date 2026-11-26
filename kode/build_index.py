@@ -235,7 +235,8 @@ def main():
     docs_tanpa_entri = sorted(p for p in semua if p.startswith("docs/") and p not in entries)
     tertaut = set(entries) | set(rujuk) | {p for _, _, p in loose}
     tak_tertaut = sorted(p for p in semua if p not in tertaut and not p.startswith("docs/")
-                         and p not in ("kode/build_index.py", "kode/build_graph3d.py"))
+                         and p not in ("kode/build_index.py", "kode/build_graph3d.py",
+                                       "kode/build_readme_assets.py"))
 
     per_topik = defaultdict(list)
     for e in entries.values():

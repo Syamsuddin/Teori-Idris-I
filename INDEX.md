@@ -2,7 +2,7 @@
 
 <!-- Dibangkitkan oleh kode/build_index.py dari TIME_LINE.md. Jangan disunting manual; ubah skripnya lalu jalankan ulang: python3 kode/build_index.py -->
 
-Peta seluruh isi repositori: 276 dokumen, 5 PDF, 268 figur, 198 berkas data (32 pra-registrasi), dan 54 berkas kode. Status dan ringkasan tiap dokumen diambil dari [TIME_LINE.md](TIME_LINE.md), yang tetap menjadi rujukan lengkap per tanggal. Status adalah status **pada tanggal dokumen itu**; beberapa klaim kemudian dikoreksi (lihat [Koreksi dan pembalikan](TIME_LINE.md#koreksi)).
+Peta seluruh isi repositori: 276 dokumen, 5 PDF, 268 figur, 198 berkas data (32 pra-registrasi), dan 55 berkas kode. Status dan ringkasan tiap dokumen diambil dari [TIME_LINE.md](TIME_LINE.md), yang tetap menjadi rujukan lengkap per tanggal. Status adalah status **pada tanggal dokumen itu**; beberapa klaim kemudian dikoreksi (lihat [Koreksi dan pembalikan](TIME_LINE.md#koreksi)).
 
 ## Cara memakai indeks ini
 
@@ -1416,6 +1416,7 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [build_graph3d.py](kode/build_graph3d.py) | *(tanpa dokumen)* |
 | [build_index.py](kode/build_index.py) | *(tanpa dokumen)* |
 | [build_naskah_negatif.py](kode/build_naskah_negatif.py) | *(tanpa dokumen, 3 Nov 2026)* |
+| [build_readme_assets.py](kode/build_readme_assets.py) | *(tanpa dokumen)* |
 | [cek_urutan_eigsh.py](kode/cek_urutan_eigsh.py) | *(tanpa dokumen, 1 Nov 2026)* |
 | [cprofile_mc.py](kode/cprofile_mc.py) | [PSI-SIG_Numba_Profiling_MC](docs/PSI-SIG_Numba_Profiling_MC.md) |
 | [dinamika_J.py](kode/dinamika_J.py) | *(tanpa dokumen, 27 Okt 2026)* |

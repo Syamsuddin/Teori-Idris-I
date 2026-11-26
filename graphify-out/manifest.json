@@ -36,10 +36,10 @@
     "semantic_hash": "8e9d3e22dd65990a7d9ea15ae6dfc686"
   },
   "kode/build_index.py": {
-    "mtime": 1795700816.3588767,
-    "seen": 1795703043.618731,
-    "ast_hash": "852fcdf850f97efb4cf23b5208505958",
-    "semantic_hash": "852fcdf850f97efb4cf23b5208505958"
+    "mtime": 1795703639.6249375,
+    "seen": 1795703716.200327,
+    "ast_hash": "381a9fe35e8568bc232556a7018eac21",
+    "semantic_hash": ""
   },
   "kode/build_naskah_negatif.py": {
     "mtime": 1795700110.0508182,
@@ -1990,5 +1990,2753 @@
     "seen": 1795703043.619782,
     "ast_hash": "1ae527a9f8248d6874ec0f9c559ca887",
     "semantic_hash": "1ae527a9f8248d6874ec0f9c559ca887"
+  },
+  "data/AK4_bentuk.json": {
+    "mtime": 1795700109.040445,
+    "seen": 1795703716.1999402,
+    "ast_hash": "aab1841bafc92a8f1a15f3668bbf120c",
+    "semantic_hash": ""
+  },
+  "data/AK4_hasse.json": {
+    "mtime": 1795700109.0406606,
+    "seen": 1795703716.199948,
+    "ast_hash": "71602d6b84dc61a660e8b5afba777ca6",
+    "semantic_hash": ""
+  },
+  "data/ARAH_verif1.json": {
+    "mtime": 1795700109.0410085,
+    "seen": 1795703716.199952,
+    "ast_hash": "b00ddf423f7fdc573d149e9c4f686e6f",
+    "semantic_hash": ""
+  },
+  "data/AUDIT_pruning.json": {
+    "mtime": 1795700109.0412762,
+    "seen": 1795703716.199954,
+    "ast_hash": "b95684fa1aa4496a7c9f634c30554df2",
+    "semantic_hash": ""
+  },
+  "data/AUDIT_struktural.json": {
+    "mtime": 1795700109.0417693,
+    "seen": 1795703716.199957,
+    "ast_hash": "618a7ac14be7c6a3b6a5bef7f2b9aff2",
+    "semantic_hash": ""
+  },
+  "data/AUDIT_verifikasi.json": {
+    "mtime": 1795700109.0420597,
+    "seen": 1795703716.199959,
+    "ast_hash": "069c5b23506df458f01bf5eff6ab04eb",
+    "semantic_hash": ""
+  },
+  "data/B1a_magnitudo.json": {
+    "mtime": 1795700109.0423064,
+    "seen": 1795703716.1999612,
+    "ast_hash": "152534246fde9c27a27be628f0384730",
+    "semantic_hash": ""
+  },
+  "data/B1a_ujijatuh.json": {
+    "mtime": 1795700109.0425985,
+    "seen": 1795703716.1999638,
+    "ast_hash": "05403df08daca4c70b1d8f2558f61fee",
+    "semantic_hash": ""
+  },
+  "data/B1b_ujijatuh.json": {
+    "mtime": 1795700109.0429904,
+    "seen": 1795703716.199966,
+    "ast_hash": "f23f599be6c085df64768ec7b03402a9",
+    "semantic_hash": ""
+  },
+  "data/B2_ujijatuh.json": {
+    "mtime": 1795700109.0432827,
+    "seen": 1795703716.199968,
+    "ast_hash": "95277dc5477c2f335e4a84b064ba5ce6",
+    "semantic_hash": ""
+  },
+  "data/CLIF_ujijatuh.json": {
+    "mtime": 1795700109.0435922,
+    "seen": 1795703716.199976,
+    "ast_hash": "d80b33bd3a96f153950ab82f9a05d819",
+    "semantic_hash": ""
+  },
+  "data/DEG1_hasil.json": {
+    "mtime": 1795700109.0438862,
+    "seen": 1795703716.1999779,
+    "ast_hash": "75c306b45fae924d76ab164b26fe8adc",
+    "semantic_hash": ""
+  },
+  "data/DK1_calib.json": {
+    "mtime": 1795700109.0442827,
+    "seen": 1795703716.19998,
+    "ast_hash": "4ba9b708f7573730472d0bcdbc741f8d",
+    "semantic_hash": ""
+  },
+  "data/DK1_tiga_estimator.json": {
+    "mtime": 1795700109.0446205,
+    "seen": 1795703716.1999822,
+    "ast_hash": "caea3bfd25920c0a0d154804bd72fda5",
+    "semantic_hash": ""
+  },
+  "data/EMG1_inti.json": {
+    "mtime": 1795700109.0449226,
+    "seen": 1795703716.199984,
+    "ast_hash": "130dc9982acd83293df0a17f2de9912f",
+    "semantic_hash": ""
+  },
+  "data/EMG1_kontrol.json": {
+    "mtime": 1795700109.0452192,
+    "seen": 1795703716.199986,
+    "ast_hash": "9c2a283a04867fec36c80b9703ff2194",
+    "semantic_hash": ""
+  },
+  "data/EXP1_probe.json": {
+    "mtime": 1795700109.0462065,
+    "seen": 1795703716.199988,
+    "ast_hash": "02a0df62947aaaa8e664b95691923830",
+    "semantic_hash": ""
+  },
+  "data/HUB1_konfirmasi.json": {
+    "mtime": 1795700109.0667388,
+    "seen": 1795703716.19999,
+    "ast_hash": "e35e38587530c62fbf6d9667eab901fc",
+    "semantic_hash": ""
+  },
+  "data/HUB1_scan.json": {
+    "mtime": 1795700109.067959,
+    "seen": 1795703716.1999922,
+    "ast_hash": "26e0c947a86b8610e4954940245c3ba2",
+    "semantic_hash": ""
+  },
+  "data/IDRISY_verif.json": {
+    "mtime": 1795700109.0682957,
+    "seen": 1795703716.199994,
+    "ast_hash": "319dfce6a328cd6fc3555412aa6ab772",
+    "semantic_hash": ""
+  },
+  "data/IMG1_probe.json": {
+    "mtime": 1795700109.090569,
+    "seen": 1795703716.1999948,
+    "ast_hash": "6ad0b416fb3ddab1a698a9102fb9cb39",
+    "semantic_hash": ""
+  },
+  "data/KJ1_hasil.json": {
+    "mtime": 1795700109.111659,
+    "seen": 1795703716.199997,
+    "ast_hash": "b7a2b69106f03bc829aeb4ba218699aa",
+    "semantic_hash": ""
+  },
+  "data/KJ1_kalibrasi.json": {
+    "mtime": 1795700109.13377,
+    "seen": 1795703716.199999,
+    "ast_hash": "169533aba79b2ee844019f1031bee758",
+    "semantic_hash": ""
+  },
+  "data/KMR0_benih_K6.json": {
+    "mtime": 1795700109.1344287,
+    "seen": 1795703716.200001,
+    "ast_hash": "2639ff337a54eea298285a738694e4ca",
+    "semantic_hash": ""
+  },
+  "data/KMR1_hasil.json": {
+    "mtime": 1795700109.1359715,
+    "seen": 1795703716.200004,
+    "ast_hash": "ba3d06c67a40709f24b0680318f5d814",
+    "semantic_hash": ""
+  },
+  "data/KMR1_mentah.json": {
+    "mtime": 1795700109.1379902,
+    "seen": 1795703716.200005,
+    "ast_hash": "d18137c6f20f815fca81c23b5dc4e1aa",
+    "semantic_hash": ""
+  },
+  "data/KMR1_tambahan.json": {
+    "mtime": 1795700109.1393201,
+    "seen": 1795703716.200007,
+    "ast_hash": "ae0b52ec30fe6f1eb8ab01039e98e79c",
+    "semantic_hash": ""
+  },
+  "data/KONF1_bias.json": {
+    "mtime": 1795700109.1397393,
+    "seen": 1795703716.2000089,
+    "ast_hash": "a6c906f9200cbeb3ed5f1814e76371c6",
+    "semantic_hash": ""
+  },
+  "data/KONF1_probe.json": {
+    "mtime": 1795700109.1400094,
+    "seen": 1795703716.200011,
+    "ast_hash": "7fe03b93c15b984eabd8bad869858caa",
+    "semantic_hash": ""
+  },
+  "data/KOV_2x2.json": {
+    "mtime": 1795700109.1402755,
+    "seen": 1795703716.2000132,
+    "ast_hash": "30372df585ee154602fbec8a833559cf",
+    "semantic_hash": ""
+  },
+  "data/KOV_radius.json": {
+    "mtime": 1795700109.1405215,
+    "seen": 1795703716.200015,
+    "ast_hash": "f199a4ac218c440b37224e10339dcd06",
+    "semantic_hash": ""
+  },
+  "data/KP1_hasil.json": {
+    "mtime": 1795700109.1409307,
+    "seen": 1795703716.200017,
+    "ast_hash": "7613846705126764fec2d805d07592c3",
+    "semantic_hash": ""
+  },
+  "data/RE1_tangga.json": {
+    "mtime": 1795700109.141455,
+    "seen": 1795703716.200019,
+    "ast_hash": "b44d631aeda0205b6de5a3f84edf8af6",
+    "semantic_hash": ""
+  },
+  "data/SINT_ujijatuh_data.json": {
+    "mtime": 1795700109.142658,
+    "seen": 1795703716.200021,
+    "ast_hash": "b1d6be64f97e66dd8171a170d210da7c",
+    "semantic_hash": ""
+  },
+  "data/T1_momen.json": {
+    "mtime": 1795700109.143106,
+    "seen": 1795703716.200023,
+    "ast_hash": "272abbb69c7fe42f517ce0b0c9f749d9",
+    "semantic_hash": ""
+  },
+  "data/T1_pemandu.json": {
+    "mtime": 1795700109.1433904,
+    "seen": 1795703716.200026,
+    "ast_hash": "5c6a6a2f1d03ab1f186d932a56ab6e07",
+    "semantic_hash": ""
+  },
+  "data/T2_atom.json": {
+    "mtime": 1795700109.1436512,
+    "seen": 1795703716.200027,
+    "ast_hash": "a383e513d6bfa90abab073d14cd05c23",
+    "semantic_hash": ""
+  },
+  "data/T2_diagnosis.json": {
+    "mtime": 1795700109.1439931,
+    "seen": 1795703716.200029,
+    "ast_hash": "f5942c8194d0b80ff34fcfe40a69880e",
+    "semantic_hash": ""
+  },
+  "data/T2c_ujijatuh.json": {
+    "mtime": 1795700109.1444144,
+    "seen": 1795703716.200031,
+    "ast_hash": "566232bdc58523e384e7e8d700dc811e",
+    "semantic_hash": ""
+  },
+  "data/T2c_ujijatuh_luas.json": {
+    "mtime": 1795700109.1447332,
+    "seen": 1795703716.200033,
+    "ast_hash": "19e4801abbc793ea746af0f8021ec194",
+    "semantic_hash": ""
+  },
+  "data/T3_UA.json": {
+    "mtime": 1795700109.1450174,
+    "seen": 1795703716.200035,
+    "ast_hash": "d8bfd6547a79e8c9b6f6d390060cbc6d",
+    "semantic_hash": ""
+  },
+  "data/T3_UB.json": {
+    "mtime": 1795700109.1458137,
+    "seen": 1795703716.200037,
+    "ast_hash": "86e44eec4539b6025f8385b6259bed28",
+    "semantic_hash": ""
+  },
+  "data/T3_UC.json": {
+    "mtime": 1795700109.1461112,
+    "seen": 1795703716.200039,
+    "ast_hash": "a977a055c6396caaaec449616d0b51c6",
+    "semantic_hash": ""
+  },
+  "data/T4_varians.json": {
+    "mtime": 1795700109.1464014,
+    "seen": 1795703716.200041,
+    "ast_hash": "f628fd8659c0596e379ea43681835997",
+    "semantic_hash": ""
+  },
+  "data/T4_varians_v2.json": {
+    "mtime": 1795700109.146711,
+    "seen": 1795703716.200043,
+    "ast_hash": "3ce0d8a62ba6875fe9d40f7408176697",
+    "semantic_hash": ""
+  },
+  "data/T6_ujijatuh.json": {
+    "mtime": 1795700109.147074,
+    "seen": 1795703716.200044,
+    "ast_hash": "6591b8b9100b467e190b84906c5d9e71",
+    "semantic_hash": ""
+  },
+  "data/T8_eksponen.json": {
+    "mtime": 1795700109.1473448,
+    "seen": 1795703716.200046,
+    "ast_hash": "1972716aece4f4f85da0aefc840a52a1",
+    "semantic_hash": ""
+  },
+  "data/T8_epsc_test.json": {
+    "mtime": 1795700109.147716,
+    "seen": 1795703716.2000482,
+    "ast_hash": "a492a34b97bed527d593b8d4c8d42027",
+    "semantic_hash": ""
+  },
+  "data/T8_pandeymehta.json": {
+    "mtime": 1795700109.148027,
+    "seen": 1795703716.2000499,
+    "ast_hash": "899d426594bb79402cf98bad31f888b9",
+    "semantic_hash": ""
+  },
+  "data/TINJ_D_eksak.json": {
+    "mtime": 1795700109.1485612,
+    "seen": 1795703716.200052,
+    "ast_hash": "12d9dcdad54bad07d7ab0fdcc3239dfe",
+    "semantic_hash": ""
+  },
+  "data/alpha_Nbesar.json": {
+    "mtime": 1795700109.1491733,
+    "seen": 1795703716.200054,
+    "ast_hash": "1db9e21697be2dbdb6bff941fd93e93f",
+    "semantic_hash": ""
+  },
+  "data/anisotropi_kun.json": {
+    "mtime": 1795700109.1495147,
+    "seen": 1795703716.200056,
+    "ast_hash": "8bfbcc2de8c32d3d263102789ad3abc6",
+    "semantic_hash": ""
+  },
+  "data/audit_4syarat.json": {
+    "mtime": 1795700109.1497846,
+    "seen": 1795703716.2000582,
+    "ast_hash": "8d6db13746a967dc62a5b0df3bdd9e6b",
+    "semantic_hash": ""
+  },
+  "data/audit_series.json": {
+    "mtime": 1795700109.1500602,
+    "seen": 1795703716.20006,
+    "ast_hash": "54f2adb0c0247967f9d8c85b9a6f4bb4",
+    "semantic_hash": ""
+  },
+  "data/batu5_derive.json": {
+    "mtime": 1795700109.1505823,
+    "seen": 1795703716.2000608,
+    "ast_hash": "309fa363d90d421be6a4ebbf05b281e7",
+    "semantic_hash": ""
+  },
+  "data/bell_scatter.json": {
+    "mtime": 1795700109.154096,
+    "seen": 1795703716.200063,
+    "ast_hash": "c2434a4ef9befc216cc65236120587bd",
+    "semantic_hash": ""
+  },
+  "data/bell_tsirelson.json": {
+    "mtime": 1795700109.1546884,
+    "seen": 1795703716.2000651,
+    "ast_hash": "1216681ccfde2e4d8d07e95160f38251",
+    "semantic_hash": ""
+  },
+  "data/cek_setara_padat.json": {
+    "mtime": 1795700109.15518,
+    "seen": 1795703716.200067,
+    "ast_hash": "508be2df777a5cd4e342ea4351c74e5f",
+    "semantic_hash": ""
+  },
+  "data/cek_urutan_eigsh.json": {
+    "mtime": 1795700109.1554708,
+    "seen": 1795703716.2000692,
+    "ast_hash": "56d545d6506faa7107a20d17170001df",
+    "semantic_hash": ""
+  },
+  "data/celah_kappa4.json": {
+    "mtime": 1795700109.155786,
+    "seen": 1795703716.2000709,
+    "ast_hash": "54f06fae7619bad6fbbac9ea60775e2a",
+    "semantic_hash": ""
+  },
+  "data/cmb_diffusion.json": {
+    "mtime": 1795700109.1573467,
+    "seen": 1795703716.200072,
+    "ast_hash": "e942bc8d57888c2cfbdc443ff11e959d",
+    "semantic_hash": ""
+  },
+  "data/cmb_full.json": {
+    "mtime": 1795700109.1580503,
+    "seen": 1795703716.200074,
+    "ast_hash": "775d892e1a3c1dfbd36600af2aeaef0e",
+    "semantic_hash": ""
+  },
+  "data/cmb_ps.json": {
+    "mtime": 1795700109.1584096,
+    "seen": 1795703716.200076,
+    "ast_hash": "131d3e71f0c96cf4318fe9fc67a7edc0",
+    "semantic_hash": ""
+  },
+  "data/cmb_tier3.json": {
+    "mtime": 1795700109.1589499,
+    "seen": 1795703716.200078,
+    "ast_hash": "c84c7bd41bb05500270d4e46ef89323e",
+    "semantic_hash": ""
+  },
+  "data/darkmatter.json": {
+    "mtime": 1795700109.1593502,
+    "seen": 1795703716.20008,
+    "ast_hash": "adf0b84db545b17568db9f4f2cb9ce34",
+    "semantic_hash": ""
+  },
+  "data/derivasi_c.json": {
+    "mtime": 1795700109.1597757,
+    "seen": 1795703716.2000818,
+    "ast_hash": "305d7799fa457138a01b4c8eb3c9aba3",
+    "semantic_hash": ""
+  },
+  "data/driston_butirwaktu_MT.json": {
+    "mtime": 1795700109.1602683,
+    "seen": 1795703716.200084,
+    "ast_hash": "2002627fd59d6c0e196311b73395c8d4",
+    "semantic_hash": ""
+  },
+  "data/driston_c_lightcone.json": {
+    "mtime": 1795700109.1605508,
+    "seen": 1795703716.200085,
+    "ast_hash": "97181f2d5cd05796884472a2b04ca197",
+    "semantic_hash": ""
+  },
+  "data/driston_dispersi_lorentz.json": {
+    "mtime": 1795700109.1608312,
+    "seen": 1795703716.200087,
+    "ast_hash": "31dbe55318d471aa7cb90a13691bad3b",
+    "semantic_hash": ""
+  },
+  "data/driston_necessity.json": {
+    "mtime": 1795700109.1612666,
+    "seen": 1795703716.200089,
+    "ast_hash": "257cea6ef406f390a3424313e0a5e4f1",
+    "semantic_hash": ""
+  },
+  "data/fase3_audit.json": {
+    "mtime": 1795700109.161525,
+    "seen": 1795703716.200091,
+    "ast_hash": "f1d57fffcd3bac8fc57a033440b525bf",
+    "semantic_hash": ""
+  },
+  "data/fase3_lam2_kausal.json": {
+    "mtime": 1795700109.1618037,
+    "seen": 1795703716.200093,
+    "ast_hash": "eba3a84181189d797ad2a61343821e4a",
+    "semantic_hash": ""
+  },
+  "data/fermion_gen.json": {
+    "mtime": 1795700109.1620607,
+    "seen": 1795703716.200095,
+    "ast_hash": "64d4bed60bc60b68742c6bcbb520c5a9",
+    "semantic_hash": ""
+  },
+  "data/fermion_index.json": {
+    "mtime": 1795700109.1623027,
+    "seen": 1795703716.200097,
+    "ast_hash": "2f5ca47711d8a241d02e9fdcb8eb3d94",
+    "semantic_hash": ""
+  },
+  "data/fermion_taste.json": {
+    "mtime": 1795700109.162553,
+    "seen": 1795703716.200099,
+    "ast_hash": "14f555b544c53ff864191109aa8d7445",
+    "semantic_hash": ""
+  },
+  "data/friedmann_form.json": {
+    "mtime": 1795700109.162775,
+    "seen": 1795703716.2001011,
+    "ast_hash": "547b76680698d7c9d2b021711599695b",
+    "semantic_hash": ""
+  },
+  "data/fss_dsN.json": {
+    "mtime": 1795700109.16303,
+    "seen": 1795703716.2001019,
+    "ast_hash": "f40abe5918c2262be2731f1e87d131a1",
+    "semantic_hash": ""
+  },
+  "data/fss_fit3.json": {
+    "mtime": 1795700109.1632779,
+    "seen": 1795703716.200104,
+    "ast_hash": "6160c66a3654a56d9fe0d4f0129686fa",
+    "semantic_hash": ""
+  },
+  "data/fss_hiperkubik.json": {
+    "mtime": 1795700109.1635666,
+    "seen": 1795703716.200106,
+    "ast_hash": "ae3d8124e278a85d647b6dded0e25f9c",
+    "semantic_hash": ""
+  },
+  "data/fss_predict_interim.json": {
+    "mtime": 1795700109.1638298,
+    "seen": 1795703716.200108,
+    "ast_hash": "3dc02ef2df8ec5f2ea26ebe226d271c4",
+    "semantic_hash": ""
+  },
+  "data/gaya_ent_sweep.json": {
+    "mtime": 1795700109.164071,
+    "seen": 1795703716.2001102,
+    "ast_hash": "aa0301281c4b71ece41a3bd57d714b79",
+    "semantic_hash": ""
+  },
+  "data/gaya_ent_verdict.json": {
+    "mtime": 1795700109.164488,
+    "seen": 1795703716.200112,
+    "ast_hash": "290d2f57cc61db4546a547bc5227e277",
+    "semantic_hash": ""
+  },
+  "data/gerbang_deltaN.json": {
+    "mtime": 1795700109.164793,
+    "seen": 1795703716.200114,
+    "ast_hash": "2c66aac15600d7e2678451afe28bbf22",
+    "semantic_hash": ""
+  },
+  "data/gerbang_dinamik_wip.json": {
+    "mtime": 1795700109.1650572,
+    "seen": 1795703716.200116,
+    "ast_hash": "26b48ffe4c95f220ce63d63b46da0b54",
+    "semantic_hash": ""
+  },
+  "data/gerbang_vonis_3titik.json": {
+    "mtime": 1795700109.1653354,
+    "seen": 1795703716.200118,
+    "ast_hash": "390245cfa044db2f7f99cb4d148c0a62",
+    "semantic_hash": ""
+  },
+  "data/gerbang_vonis_4titik.json": {
+    "mtime": 1795700109.165632,
+    "seen": 1795703716.20012,
+    "ast_hash": "65548395f88aa56e2197001625639926",
+    "semantic_hash": ""
+  },
+  "data/gpt2_diag_v2.json": {
+    "mtime": 1795700109.1659195,
+    "seen": 1795703716.2001212,
+    "ast_hash": "69c60d07dd06fce10d3381d20f791be0",
+    "semantic_hash": ""
+  },
+  "data/hiperkubus_uji.json": {
+    "mtime": 1795700109.16689,
+    "seen": 1795703716.2001228,
+    "ast_hash": "f8bfbcd5d8fa9d5f5407c9f03ba54dcb",
+    "semantic_hash": ""
+  },
+  "data/holes_ideal.json": {
+    "mtime": 1795700109.1673043,
+    "seen": 1795703716.200125,
+    "ast_hash": "e053db01a65f489e6bc8b11e1a0164ff",
+    "semantic_hash": ""
+  },
+  "data/holes_interacting.json": {
+    "mtime": 1795700109.1678827,
+    "seen": 1795703716.200127,
+    "ast_hash": "53d2db2fe2693c2c21ee9bf71c3b6a13",
+    "semantic_hash": ""
+  },
+  "data/holes_modescan.json": {
+    "mtime": 1795700109.168562,
+    "seen": 1795703716.200129,
+    "ast_hash": "06016c7715c18234c81b1fa1935e7221",
+    "semantic_hash": ""
+  },
+  "data/jacobson_result.json": {
+    "mtime": 1795700109.168926,
+    "seen": 1795703716.2001312,
+    "ast_hash": "1d99c03590d1f92c7ba7722399c8358d",
+    "semantic_hash": ""
+  },
+  "data/jarlskog_necessity.json": {
+    "mtime": 1795700109.1692922,
+    "seen": 1795703716.200133,
+    "ast_hash": "5810db37b2f17ca2cb1072ab6cfac151",
+    "semantic_hash": ""
+  },
+  "data/jarlskog_real.json": {
+    "mtime": 1795700109.169779,
+    "seen": 1795703716.2001338,
+    "ast_hash": "403ff89eb4489ae998e871e681d0d5c4",
+    "semantic_hash": ""
+  },
+  "data/konstanta_idris.json": {
+    "mtime": 1795700109.1701183,
+    "seen": 1795703716.200136,
+    "ast_hash": "8e8edf6bb42925ec83526c7afc434d98",
+    "semantic_hash": ""
+  },
+  "data/konstanta_idris_turunan.json": {
+    "mtime": 1795700109.1704378,
+    "seen": 1795703716.200138,
+    "ast_hash": "331d86b24d47e40914b4c13b8be57694",
+    "semantic_hash": ""
+  },
+  "data/kun_KR_height.json": {
+    "mtime": 1795700109.1706924,
+    "seen": 1795703716.20014,
+    "ast_hash": "377898f2619821b8ebe649ecd31f76e1",
+    "semantic_hash": ""
+  },
+  "data/kunci_postulat_revisi_makalah.json": {
+    "mtime": 1795700109.171012,
+    "seen": 1795703716.2001421,
+    "ast_hash": "c55ef27d0941c9ed1a86243e05715ce5",
+    "semantic_hash": ""
+  },
+  "data/l20_opt.json": {
+    "mtime": 1795700109.171474,
+    "seen": 1795703716.2001438,
+    "ast_hash": "73c663be44d04d0c596cfc4d6da9d23f",
+    "semantic_hash": ""
+  },
+  "data/materi_exchange.json": {
+    "mtime": 1795700109.1718564,
+    "seen": 1795703716.200145,
+    "ast_hash": "a75cc75bfd045147c8950282611630ae",
+    "semantic_hash": ""
+  },
+  "data/materi_plus.json": {
+    "mtime": 1795700109.1721454,
+    "seen": 1795703716.200147,
+    "ast_hash": "556ac9d5235ae1d45ff15528ecc63940",
+    "semantic_hash": ""
+  },
+  "data/matter_gauge.json": {
+    "mtime": 1795700109.1724615,
+    "seen": 1795703716.200149,
+    "ast_hash": "562f47e183fe2460ca06e8d8925179bc",
+    "semantic_hash": ""
+  },
+  "data/meshint_final.json": {
+    "mtime": 1795700109.1728363,
+    "seen": 1795703716.200151,
+    "ast_hash": "74fcee20840b653a4b0b37612166a066",
+    "semantic_hash": ""
+  },
+  "data/metric_robust.json": {
+    "mtime": 1795700109.1731396,
+    "seen": 1795703716.2001522,
+    "ast_hash": "3cbdd970382ae11feb5221d3a6a4e374",
+    "semantic_hash": ""
+  },
+  "data/metric_sig.json": {
+    "mtime": 1795700109.1733942,
+    "seen": 1795703716.200154,
+    "ast_hash": "468eca09dbe09f4977637be1c99cab5b",
+    "semantic_hash": ""
+  },
+  "data/ml_idris_demo.json": {
+    "mtime": 1795700109.173991,
+    "seen": 1795703716.200156,
+    "ast_hash": "44d3c64b3fadb827d284b2e06bd61c0e",
+    "semantic_hash": ""
+  },
+  "data/mmdim_Nbesar.json": {
+    "mtime": 1795700109.1743076,
+    "seen": 1795703716.2001579,
+    "ast_hash": "d555aad9a1c357c78aabf11ea4eda884",
+    "semantic_hash": ""
+  },
+  "data/multipartite.json": {
+    "mtime": 1795700109.1746228,
+    "seen": 1795703716.20016,
+    "ast_hash": "1355a26f2d137e30e9dec639871986eb",
+    "semantic_hash": ""
+  },
+  "data/neraca_sejarah.json": {
+    "mtime": 1795700109.1751828,
+    "seen": 1795703716.200161,
+    "ast_hash": "88086b2cced01232fb73570ef8460465",
+    "semantic_hash": ""
+  },
+  "data/nonlokal_Nbesar.json": {
+    "mtime": 1795700109.1755688,
+    "seen": 1795703716.2001631,
+    "ast_hash": "d058027a2e1df0261529ec270a1420c6",
+    "semantic_hash": ""
+  },
+  "data/nonlokal_chunk.json": {
+    "mtime": 1795700109.1758919,
+    "seen": 1795703716.200165,
+    "ast_hash": "424fd5ff6339e6f07bb7c273ad22427f",
+    "semantic_hash": ""
+  },
+  "data/parts_32000.json": {
+    "mtime": 1795700109.176281,
+    "seen": 1795703716.200167,
+    "ast_hash": "23db94407a6d53b9cc97c3ca046176a4",
+    "semantic_hash": ""
+  },
+  "data/peras_L20.json": {
+    "mtime": 1795700109.1766095,
+    "seen": 1795703716.2001688,
+    "ast_hash": "e34c5829e64b9f52c112961d05cf9700",
+    "semantic_hash": ""
+  },
+  "data/perpotongan_Zd.json": {
+    "mtime": 1795700109.177273,
+    "seen": 1795703716.200171,
+    "ast_hash": "92f7f035f5ff9234f12064857959f284",
+    "semantic_hash": ""
+  },
+  "data/plan_x-propulsion-evaluasi-propulsi-tanpa-pro_4c1bd9d4.json": {
+    "mtime": 1795700109.1778543,
+    "seen": 1795703716.200172,
+    "ast_hash": "d68527bfbf0da844772368cd7ce2e0ef",
+    "semantic_hash": ""
+  },
+  "data/plan_x-propulsion-konsep-propulsi-baru-dari-k_383b3fe9.json": {
+    "mtime": 1795700109.1783104,
+    "seen": 1795703716.200174,
+    "ast_hash": "b938208aaebfd2365450225da0a27565",
+    "semantic_hash": ""
+  },
+  "data/plateau_hier.json": {
+    "mtime": 1795700109.1786091,
+    "seen": 1795703716.2001762,
+    "ast_hash": "942362655fd6bf13821ad770001eefe8",
+    "semantic_hash": ""
+  },
+  "data/plateau_hier_final.json": {
+    "mtime": 1795700109.1788726,
+    "seen": 1795703716.200178,
+    "ast_hash": "53268465e3193e6f91a6408be6d7d075",
+    "semantic_hash": ""
+  },
+  "data/pra_registrasi_lever.json": {
+    "mtime": 1795700109.1791418,
+    "seen": 1795703716.20018,
+    "ast_hash": "dd690a0f8f368eac94473e955896b643",
+    "semantic_hash": ""
+  },
+  "data/prereg_AK4.json": {
+    "mtime": 1795700109.1794147,
+    "seen": 1795703716.200181,
+    "ast_hash": "f89d225ad1b6f42506a09723a24f4947",
+    "semantic_hash": ""
+  },
+  "data/prereg_B1prime.json": {
+    "mtime": 1795700109.1797056,
+    "seen": 1795703716.2001832,
+    "ast_hash": "ac6ed56b5b8b49cb597895becb7e1904",
+    "semantic_hash": ""
+  },
+  "data/prereg_B2_heisenberg.json": {
+    "mtime": 1795700109.1800084,
+    "seen": 1795703716.200185,
+    "ast_hash": "169dd50e1591704b6cc595de3c37d564",
+    "semantic_hash": ""
+  },
+  "data/prereg_CLIF.json": {
+    "mtime": 1795700109.1804383,
+    "seen": 1795703716.200187,
+    "ast_hash": "0df011affde9e34f773d77c6e10e44c7",
+    "semantic_hash": ""
+  },
+  "data/prereg_DEG1.json": {
+    "mtime": 1795700109.1807435,
+    "seen": 1795703716.200188,
+    "ast_hash": "00c7341c66c2dd1d7968c264f89a3264",
+    "semantic_hash": ""
+  },
+  "data/prereg_DK1_dimkausal.json": {
+    "mtime": 1795700109.1811328,
+    "seen": 1795703716.20019,
+    "ast_hash": "b0eb8d5d401b500514dcf3d1cee339a6",
+    "semantic_hash": ""
+  },
+  "data/prereg_EMG1.json": {
+    "mtime": 1795700109.1815891,
+    "seen": 1795703716.200192,
+    "ast_hash": "3243d7136643e32a0cbb820cfcb101f1",
+    "semantic_hash": ""
+  },
+  "data/prereg_HUB1.json": {
+    "mtime": 1795700109.1819408,
+    "seen": 1795703716.2001941,
+    "ast_hash": "a6a2257e9964f2a4fb8f5001886b4d21",
+    "semantic_hash": ""
+  },
+  "data/prereg_KAP.json": {
+    "mtime": 1795700109.1823568,
+    "seen": 1795703716.200196,
+    "ast_hash": "844e32af1a5b84bf19d5150b70db5e06",
+    "semantic_hash": ""
+  },
+  "data/prereg_KJ1.json": {
+    "mtime": 1795700109.1827068,
+    "seen": 1795703716.2001972,
+    "ast_hash": "23cdd248a3c508729a119baaec4d6890",
+    "semantic_hash": ""
+  },
+  "data/prereg_KMR1.json": {
+    "mtime": 1795700109.1831546,
+    "seen": 1795703716.200199,
+    "ast_hash": "8bb1730dfd4f98cdfeb4f9888bde0f81",
+    "semantic_hash": ""
+  },
+  "data/prereg_KOV.json": {
+    "mtime": 1795700109.1835613,
+    "seen": 1795703716.200201,
+    "ast_hash": "0ea88d9b49341d45e068618fba5e5a22",
+    "semantic_hash": ""
+  },
+  "data/prereg_KP1.json": {
+    "mtime": 1795700109.1839752,
+    "seen": 1795703716.200203,
+    "ast_hash": "a407195a5268bc4d0720405808e02da4",
+    "semantic_hash": ""
+  },
+  "data/prereg_RE1_reembed.json": {
+    "mtime": 1795700109.1842968,
+    "seen": 1795703716.200205,
+    "ast_hash": "087c708d89d2647ab31a4d0d79885c7c",
+    "semantic_hash": ""
+  },
+  "data/prereg_SINT.json": {
+    "mtime": 1795700109.1847014,
+    "seen": 1795703716.200207,
+    "ast_hash": "b7691afc13e109f1e038fe13d305bd24",
+    "semantic_hash": ""
+  },
+  "data/prereg_SINT_T5b.json": {
+    "mtime": 1795700109.1850162,
+    "seen": 1795703716.200208,
+    "ast_hash": "6cab4a79671adb93d6b329edb65bfcef",
+    "semantic_hash": ""
+  },
+  "data/prereg_SINT_T5c.json": {
+    "mtime": 1795700109.185295,
+    "seen": 1795703716.2002099,
+    "ast_hash": "afe1df0da4743adcf0057ebbf20796b7",
+    "semantic_hash": ""
+  },
+  "data/prereg_SINT_T6.json": {
+    "mtime": 1795700109.1856356,
+    "seen": 1795703716.200212,
+    "ast_hash": "8109d15fe6dce8240d6a0da49b85a024",
+    "semantic_hash": ""
+  },
+  "data/prereg_T1_BS.json": {
+    "mtime": 1795700109.1860158,
+    "seen": 1795703716.200213,
+    "ast_hash": "0e2ac79c37e6cd20628e369fe0187d65",
+    "semantic_hash": ""
+  },
+  "data/prereg_T2_atom.json": {
+    "mtime": 1795700109.186361,
+    "seen": 1795703716.200215,
+    "ast_hash": "653790e3f59bf3587b8712a5d9c4af87",
+    "semantic_hash": ""
+  },
+  "data/prereg_T2c_dikotomi.json": {
+    "mtime": 1795700109.1867785,
+    "seen": 1795703716.200217,
+    "ast_hash": "08b3e4aa6aaf730996633e621ed4345a",
+    "semantic_hash": ""
+  },
+  "data/prereg_T3_kovariansi.json": {
+    "mtime": 1795700109.1870694,
+    "seen": 1795703716.200219,
+    "ast_hash": "bc930faf9f61c289ca8b91c9ef9cde84",
+    "semantic_hash": ""
+  },
+  "data/prereg_T4_konsentrasi.json": {
+    "mtime": 1795700109.1873517,
+    "seen": 1795703716.2002199,
+    "ast_hash": "e7dce46512c2515323ac07233ec1018d",
+    "semantic_hash": ""
+  },
+  "data/prereg_T6_parameter_orde.json": {
+    "mtime": 1795700109.1876445,
+    "seen": 1795703716.200222,
+    "ast_hash": "3dc27a1356b4de22b17cdc6b69810a7d",
+    "semantic_hash": ""
+  },
+  "data/prereg_T8_pandeymehta.json": {
+    "mtime": 1795700109.187929,
+    "seen": 1795703716.200224,
+    "ast_hash": "0a9f9fa7e8428fd5f472ea75d1fa0a1a",
+    "semantic_hash": ""
+  },
+  "data/prereg_TINJ_D.json": {
+    "mtime": 1795700109.1882317,
+    "seen": 1795703716.200226,
+    "ast_hash": "22277b886ce20cbe218d74b4cb32b847",
+    "semantic_hash": ""
+  },
+  "data/prereg_anisotropi_z2.json": {
+    "mtime": 1795700109.188577,
+    "seen": 1795703716.2002282,
+    "ast_hash": "6b33ccb97135eee828c3fce1307dcd72",
+    "semantic_hash": ""
+  },
+  "data/prereg_anisotropi_z2_revisi_kun.json": {
+    "mtime": 1795700109.1889281,
+    "seen": 1795703716.20023,
+    "ast_hash": "2e10363bb2b6fc27c8f1aafafa5b198a",
+    "semantic_hash": ""
+  },
+  "data/prereg_ruteD_lam2puncak.json": {
+    "mtime": 1795700109.1893067,
+    "seen": 1795703716.2002308,
+    "ast_hash": "10db5a46df071c74239dddebd5d2fd7f",
+    "semantic_hash": ""
+  },
+  "data/prereg_serangan1_kriteria_fase.json": {
+    "mtime": 1795700109.1897385,
+    "seen": 1795703716.200233,
+    "ast_hash": "e4da846854b8e1a285577e03636a2ff6",
+    "semantic_hash": ""
+  },
+  "data/prereg_serangan2_rasio_massa.json": {
+    "mtime": 1795700109.1901033,
+    "seen": 1795703716.200235,
+    "ast_hash": "8db36ccabfaa5ed956a65e88f1e6c85a",
+    "semantic_hash": ""
+  },
+  "data/prereg_serangan3_H1.json": {
+    "mtime": 1795700109.1908758,
+    "seen": 1795703716.200237,
+    "ast_hash": "6fa27f832c3d26c3ab34f333dad14d4a",
+    "semantic_hash": ""
+  },
+  "data/q4_generic.json": {
+    "mtime": 1795700109.191149,
+    "seen": 1795703716.2002392,
+    "ast_hash": "8830443357e5e89359cec6c9baceb2c1",
+    "semantic_hash": ""
+  },
+  "data/r3kb_tradeoff.json": {
+    "mtime": 1795700109.1914234,
+    "seen": 1795703716.2002401,
+    "ast_hash": "ffcc0897254abd9a509791c315385472",
+    "semantic_hash": ""
+  },
+  "data/relax_2arm_final.json": {
+    "mtime": 1795700109.1917093,
+    "seen": 1795703716.2002418,
+    "ast_hash": "c3b63271ab5ded05a2a94100742003c7",
+    "semantic_hash": ""
+  },
+  "data/relax_regular_L12.json": {
+    "mtime": 1795700109.1920137,
+    "seen": 1795703716.200244,
+    "ast_hash": "d4a36fdcfaef4b033aab75300d15aa22",
+    "semantic_hash": ""
+  },
+  "data/relax_regular_L16.json": {
+    "mtime": 1795700109.192356,
+    "seen": 1795703716.200246,
+    "ast_hash": "912a5d9b98900fb072b3e128b563aaba",
+    "semantic_hash": ""
+  },
+  "data/ruteD_lam2.json": {
+    "mtime": 1795700109.19276,
+    "seen": 1795703716.200248,
+    "ast_hash": "e8ea81fd65c9cb1827f60d90f1e6b9fc",
+    "semantic_hash": ""
+  },
+  "data/ruteD_link.json": {
+    "mtime": 1795700109.1930404,
+    "seen": 1795703716.2002492,
+    "ast_hash": "45336c9e81cb0a11786aa4bf6bc41703",
+    "semantic_hash": ""
+  },
+  "data/ruteD_vonis.json": {
+    "mtime": 1795700109.1933055,
+    "seen": 1795703716.2002509,
+    "ast_hash": "6f192408d9d6a922f787e21d9030dae3",
+    "semantic_hash": ""
+  },
+  "data/serangan1_hasil.json": {
+    "mtime": 1795700109.1938925,
+    "seen": 1795703716.200253,
+    "ast_hash": "3918fcef373ae1b0582df8c077a59df8",
+    "semantic_hash": ""
+  },
+  "data/serangan2_hasil.json": {
+    "mtime": 1795700109.1942263,
+    "seen": 1795703716.200255,
+    "ast_hash": "055bfd9545798495a9de20f9ec348b20",
+    "semantic_hash": ""
+  },
+  "data/serangan2_null.json": {
+    "mtime": 1795700109.1945627,
+    "seen": 1795703716.200256,
+    "ast_hash": "1e34148b7e0a0150093037b34dfbe181",
+    "semantic_hash": ""
+  },
+  "data/serangan3_degen.json": {
+    "mtime": 1795700109.1949644,
+    "seen": 1795703716.200258,
+    "ast_hash": "2861d872f9af2738f474d338cb0972e1",
+    "semantic_hash": ""
+  },
+  "data/serangan3_epsc.json": {
+    "mtime": 1795700109.1952744,
+    "seen": 1795703716.2002602,
+    "ast_hash": "9a3382afd4b0ce5aeb07df47f8819dd7",
+    "semantic_hash": ""
+  },
+  "data/serangan3_epsc_noise.json": {
+    "mtime": 1795700109.19555,
+    "seen": 1795703716.2002618,
+    "ast_hash": "00857723ce855255eddfbf16e09839e2",
+    "semantic_hash": ""
+  },
+  "data/serangan3_irregular.json": {
+    "mtime": 1795700109.1958737,
+    "seen": 1795703716.200264,
+    "ast_hash": "b2540952d01bf462ba3061d62e3b56f0",
+    "semantic_hash": ""
+  },
+  "data/serangan3_kuhn.json": {
+    "mtime": 1795700109.1961334,
+    "seen": 1795703716.200265,
+    "ast_hash": "65737806cf5b6d549b453f5e6a0a5758",
+    "semantic_hash": ""
+  },
+  "data/serangan3_vonis.json": {
+    "mtime": 1795700109.1964471,
+    "seen": 1795703716.200267,
+    "ast_hash": "546efbb46c0c60e99e74329d5dfa0513",
+    "semantic_hash": ""
+  },
+  "data/sm_gauge.json": {
+    "mtime": 1795700109.1989968,
+    "seen": 1795703716.200269,
+    "ast_hash": "6270688421fccf7c7e8870593995cba3",
+    "semantic_hash": ""
+  },
+  "data/static_ruler.json": {
+    "mtime": 1795700109.1993337,
+    "seen": 1795703716.2002711,
+    "ast_hash": "329f1752c8ab81252c69fd27b104c150",
+    "semantic_hash": ""
+  },
+  "data/su2_mc.json": {
+    "mtime": 1795700109.1996224,
+    "seen": 1795703716.2002728,
+    "ast_hash": "b4ab1a1354c525acd2ff47b736503198",
+    "semantic_hash": ""
+  },
+  "data/su3_mc.json": {
+    "mtime": 1795700109.1999316,
+    "seen": 1795703716.200274,
+    "ast_hash": "cc46146772d417da0da330d998a96f4a",
+    "semantic_hash": ""
+  },
+  "data/su3_struct.json": {
+    "mtime": 1795700109.2001874,
+    "seen": 1795703716.200276,
+    "ast_hash": "9cb0e86f6ef22d48c2cb7898f9154128",
+    "semantic_hash": ""
+  },
+  "data/temuan_numerik.json": {
+    "mtime": 1795700109.2005672,
+    "seen": 1795703716.200278,
+    "ast_hash": "c9c3deca4a449e81b55d4346922a1926",
+    "semantic_hash": ""
+  },
+  "data/u1_gauge.json": {
+    "mtime": 1795700109.2012286,
+    "seen": 1795703716.20028,
+    "ast_hash": "f291085001ea4c580124dce3a31b7861",
+    "semantic_hash": ""
+  },
+  "data/ucdt_L16_harvest.json": {
+    "mtime": 1795700109.2014902,
+    "seen": 1795703716.200282,
+    "ast_hash": "30a55b0d88efeeb168e028d1f705b266",
+    "semantic_hash": ""
+  },
+  "data/uji_makalah_seleksi.json": {
+    "mtime": 1795700109.2017524,
+    "seen": 1795703716.200284,
+    "ast_hash": "d6d9ea10fd88fa350eb4c4cef20dc2b0",
+    "semantic_hash": ""
+  },
+  "data/verifikasi_terobosan2.json": {
+    "mtime": 1795700109.202013,
+    "seen": 1795703716.200286,
+    "ast_hash": "3caf70f681a233953e81bf0400ef23d4",
+    "semantic_hash": ""
+  },
+  "data/verifikasi_terobosan3.json": {
+    "mtime": 1795700109.2022684,
+    "seen": 1795703716.200288,
+    "ast_hash": "f2cdf5aa534b2febf03f91fa8c589584",
+    "semantic_hash": ""
+  },
+  "data/vps_l20_snap2.json": {
+    "mtime": 1795700109.2028065,
+    "seen": 1795703716.20029,
+    "ast_hash": "1f5c731d5d507c64d8a59bb73373cced",
+    "semantic_hash": ""
+  },
+  "data/vps_l20_snap3_final.json": {
+    "mtime": 1795700109.203078,
+    "seen": 1795703716.200292,
+    "ast_hash": "dbcc91ae41dd7329038501a0661e6a3c",
+    "semantic_hash": ""
+  },
+  "data/vps_mi_combined.json": {
+    "mtime": 1795700109.2033303,
+    "seen": 1795703716.2002938,
+    "ast_hash": "24a54a0bbeaacccaf71f6f4595309254",
+    "semantic_hash": ""
+  },
+  "data/waktu_lokal.json": {
+    "mtime": 1795700109.2035835,
+    "seen": 1795703716.200295,
+    "ast_hash": "7964b5b10396e8b1dfdd527d44c4666e",
+    "semantic_hash": ""
+  },
+  "data/wpd.json": {
+    "mtime": 1795700109.204711,
+    "seen": 1795703716.2002969,
+    "ast_hash": "d7542648ceb89ac2c1dbaf508d279b9f",
+    "semantic_hash": ""
+  },
+  "data/z2gauge.json": {
+    "mtime": 1795700109.2051997,
+    "seen": 1795703716.200299,
+    "ast_hash": "8c2e0b8edaab4b9a879ca26d0b097e0d",
+    "semantic_hash": ""
+  },
+  "kode/build_graph3d.py": {
+    "mtime": 1795703512.3331184,
+    "seen": 1795703716.200324,
+    "ast_hash": "2431c574dc34a505008bb47ce5e6ceaf",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1795702376.5071368,
+    "seen": 1795703716.200434,
+    "ast_hash": "e83b905bb88682729c0393fa2f90e224",
+    "semantic_hash": ""
+  },
+  "INDEX.md": {
+    "mtime": 1795703639.783119,
+    "seen": 1795703716.2004359,
+    "ast_hash": "c1468dc9a8697a5012957eb3b02101bb",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795700109.0385184,
+    "seen": 1795703716.200438,
+    "ast_hash": "f2cc98bfbe77ca670be71b18401bbc45",
+    "semantic_hash": ""
+  },
+  "TIME_LINE.md": {
+    "mtime": 1795700109.0400207,
+    "seen": 1795703716.200439,
+    "ast_hash": "72023d50cc67fd0ce4836c0cbf06e7a1",
+    "semantic_hash": ""
+  },
+  "figur/AK4_signature_vonis.png": {
+    "mtime": 1795700109.3391826,
+    "seen": 1795703716.201099,
+    "ast_hash": "098e97aaf25416c12432cb8fb62b78e4",
+    "semantic_hash": ""
+  },
+  "figur/ARAH_verifikasi.png": {
+    "mtime": 1795700109.3420918,
+    "seen": 1795703716.201101,
+    "ast_hash": "7c46c23d34dce803d10328bb67a39596",
+    "semantic_hash": ""
+  },
+  "figur/AUDIT_review.png": {
+    "mtime": 1795700109.344987,
+    "seen": 1795703716.2011032,
+    "ast_hash": "4a37dc975859b85746384a955280323a",
+    "semantic_hash": ""
+  },
+  "figur/B1prime_vonis.png": {
+    "mtime": 1795700109.3483922,
+    "seen": 1795703716.2011049,
+    "ast_hash": "320a8aa869c492d605019eb481c3f98e",
+    "semantic_hash": ""
+  },
+  "figur/B2_heisenberg.png": {
+    "mtime": 1795700109.3529744,
+    "seen": 1795703716.201107,
+    "ast_hash": "2f08104d52b0998bc1970a5743542aa6",
+    "semantic_hash": ""
+  },
+  "figur/CLIF_vonis.png": {
+    "mtime": 1795700109.3568363,
+    "seen": 1795703716.201109,
+    "ast_hash": "315822cc96ab4b7aef86a4c3e7cd08af",
+    "semantic_hash": ""
+  },
+  "figur/DEG1_vonis.png": {
+    "mtime": 1795700109.3596377,
+    "seen": 1795703716.201111,
+    "ast_hash": "960ab8e1e4d5e0133e74ab1f33595df9",
+    "semantic_hash": ""
+  },
+  "figur/DK1_bercabang_vonis.png": {
+    "mtime": 1795700109.361443,
+    "seen": 1795703716.201113,
+    "ast_hash": "381bfec814aef0a04a9238f2e31e8a68",
+    "semantic_hash": ""
+  },
+  "figur/EMG1_vonis.png": {
+    "mtime": 1795700109.3638923,
+    "seen": 1795703716.2011142,
+    "ast_hash": "4be0e4ca0720ee4b954744a3c0ec7a2f",
+    "semantic_hash": ""
+  },
+  "figur/EXP1_probe.png": {
+    "mtime": 1795700109.368087,
+    "seen": 1795703716.2011158,
+    "ast_hash": "972d0a169f38d8418e9926d33656b038",
+    "semantic_hash": ""
+  },
+  "figur/HUB1_vonis.png": {
+    "mtime": 1795700109.3700998,
+    "seen": 1795703716.201118,
+    "ast_hash": "b73ac60ad92c6b5f70d1512e447c70c6",
+    "semantic_hash": ""
+  },
+  "figur/IDRISY_penilaian.png": {
+    "mtime": 1795700109.3732085,
+    "seen": 1795703716.20112,
+    "ast_hash": "b6af94672877b97c6b805d7bd47523dc",
+    "semantic_hash": ""
+  },
+  "figur/KJ1_vonis.png": {
+    "mtime": 1795700109.37696,
+    "seen": 1795703716.201122,
+    "ast_hash": "6669c9357eb1aec2020f7d33e3da1dd8",
+    "semantic_hash": ""
+  },
+  "figur/KMR1_vonis.png": {
+    "mtime": 1795700109.3866587,
+    "seen": 1795703716.201123,
+    "ast_hash": "8617259c9d06075db75626f15200504d",
+    "semantic_hash": ""
+  },
+  "figur/KONF1_probe.png": {
+    "mtime": 1795700109.3899326,
+    "seen": 1795703716.2011251,
+    "ast_hash": "354ef84b6601cf91b519002e680a696d",
+    "semantic_hash": ""
+  },
+  "figur/KOV_vonis.png": {
+    "mtime": 1795700109.392113,
+    "seen": 1795703716.2011268,
+    "ast_hash": "5d63eecb211677e00e2f61514c8264e3",
+    "semantic_hash": ""
+  },
+  "figur/KP1_vonis.png": {
+    "mtime": 1795700109.3947287,
+    "seen": 1795703716.201129,
+    "ast_hash": "19e7c8081e8dbeddd76733400a2a76f2",
+    "semantic_hash": ""
+  },
+  "figur/RE1_reembed_vonis.png": {
+    "mtime": 1795700109.397795,
+    "seen": 1795703716.201131,
+    "ast_hash": "ad0a7a623bade909b03c9ffcab6caa35",
+    "semantic_hash": ""
+  },
+  "figur/SINT_ujijatuh.png": {
+    "mtime": 1795700109.410308,
+    "seen": 1795703716.201132,
+    "ast_hash": "189ef0aae85539c3cda9409adebd2ac8",
+    "semantic_hash": ""
+  },
+  "figur/Screenshot 2026-07-15 at 06.54.43.png": {
+    "mtime": 1795700109.4167953,
+    "seen": 1795703716.201134,
+    "ast_hash": "9c8a0aec492aeed86408588e50bf22b0",
+    "semantic_hash": ""
+  },
+  "figur/T1_limit_kun.png": {
+    "mtime": 1795700109.4193413,
+    "seen": 1795703716.201136,
+    "ast_hash": "0db24afef04e68eb1a18e0dbceed3e05",
+    "semantic_hash": ""
+  },
+  "figur/T2_atom.png": {
+    "mtime": 1795700109.421879,
+    "seen": 1795703716.201138,
+    "ast_hash": "113db31b722edae3c3e1a29ef18c04c8",
+    "semantic_hash": ""
+  },
+  "figur/T2c_dikotomi.png": {
+    "mtime": 1795700109.4248288,
+    "seen": 1795703716.20114,
+    "ast_hash": "324d1abaabf4758fa3101ec3f0062167",
+    "semantic_hash": ""
+  },
+  "figur/T3_kovariansi.png": {
+    "mtime": 1795700109.42775,
+    "seen": 1795703716.2011409,
+    "ast_hash": "79d05e0778eae0c4184698f66eb5df12",
+    "semantic_hash": ""
+  },
+  "figur/T4_konsentrasi.png": {
+    "mtime": 1795700109.429966,
+    "seen": 1795703716.201143,
+    "ast_hash": "6faa68db3f7a542adc24d4eb7362da56",
+    "semantic_hash": ""
+  },
+  "figur/T6_parameter_orde.png": {
+    "mtime": 1795700109.4330385,
+    "seen": 1795703716.2011452,
+    "ast_hash": "9b604556ebb953f6a0b1f421594c0a0d",
+    "semantic_hash": ""
+  },
+  "figur/T8_pandeymehta.png": {
+    "mtime": 1795700109.4357238,
+    "seen": 1795703716.2011468,
+    "ast_hash": "c634e2422956143fa218ca63e1a3aca4",
+    "semantic_hash": ""
+  },
+  "figur/TINJAUAN_ringkas.png": {
+    "mtime": 1795700109.4389799,
+    "seen": 1795703716.201149,
+    "ast_hash": "5fde5925a2eb35fd14fb2841bf7446c5",
+    "semantic_hash": ""
+  },
+  "figur/absalg_teorigrup.png": {
+    "mtime": 1795700109.4405663,
+    "seen": 1795703716.20115,
+    "ast_hash": "794025730c26723979131e93594042c6",
+    "semantic_hash": ""
+  },
+  "figur/akar_kun.png": {
+    "mtime": 1795700109.4431198,
+    "seen": 1795703716.201152,
+    "ast_hash": "ca929016008bd68fc28f95f561fde73a",
+    "semantic_hash": ""
+  },
+  "figur/aksi_gabungan.png": {
+    "mtime": 1795700109.4459872,
+    "seen": 1795703716.201154,
+    "ast_hash": "318d13249b81ebb879bd02a0c220b771",
+    "semantic_hash": ""
+  },
+  "figur/aksi_nonlinier.png": {
+    "mtime": 1795700109.4482071,
+    "seen": 1795703716.2011561,
+    "ast_hash": "7bb1a2f1f073547b6d6fd276635713fb",
+    "semantic_hash": ""
+  },
+  "figur/alfa_gershgorin_psd.png": {
+    "mtime": 1795700109.4503868,
+    "seen": 1795703716.2011578,
+    "ast_hash": "b3202456a93244d26cde665ebf4734b5",
+    "semantic_hash": ""
+  },
+  "figur/alpha_Nbesar_vonis.png": {
+    "mtime": 1795700109.4529498,
+    "seen": 1795703716.20116,
+    "ast_hash": "2465580a0a162b69909c4997b271364a",
+    "semantic_hash": ""
+  },
+  "figur/alpha_analisis.png": {
+    "mtime": 1795700109.4547067,
+    "seen": 1795703716.201161,
+    "ast_hash": "3ef6a39a599c230ff3a78ec3cde3420c",
+    "semantic_hash": ""
+  },
+  "figur/anisotropi_z2_vonis.png": {
+    "mtime": 1795700109.4570074,
+    "seen": 1795703716.201163,
+    "ast_hash": "e1c4d5cc05af42681dfcf3d8927ae7b7",
+    "semantic_hash": ""
+  },
+  "figur/anomali_sm.png": {
+    "mtime": 1795700109.4592097,
+    "seen": 1795703716.201165,
+    "ast_hash": "24cf94e14e3956548993040cc39efae8",
+    "semantic_hash": ""
+  },
+  "figur/audit_neraca.png": {
+    "mtime": 1795700109.4612522,
+    "seen": 1795703716.201167,
+    "ast_hash": "5aa978f9394a4d1eca5bc84bb39b0343",
+    "semantic_hash": ""
+  },
+  "figur/audit_penjangkaran_teorema.png": {
+    "mtime": 1795700109.4640028,
+    "seen": 1795703716.201169,
+    "ast_hash": "190af5969b5941276b763e3ba1c06c24",
+    "semantic_hash": ""
+  },
+  "figur/bariogenesis_sig.png": {
+    "mtime": 1795700109.4662511,
+    "seen": 1795703716.20117,
+    "ast_hash": "b5b28e5a45b84295758e46f1a47c5db9",
+    "semantic_hash": ""
+  },
+  "figur/bariogenesis_teorema.png": {
+    "mtime": 1795700109.4684408,
+    "seen": 1795703716.2011719,
+    "ast_hash": "d0d80c01fe296be7c330e07979e7e86e",
+    "semantic_hash": ""
+  },
+  "figur/bell_chsh.png": {
+    "mtime": 1795700109.4699798,
+    "seen": 1795703716.201174,
+    "ast_hash": "db7f658681a1833b8d671d11ec7b6cc1",
+    "semantic_hash": ""
+  },
+  "figur/benincasa_dowker.png": {
+    "mtime": 1795700109.4718554,
+    "seen": 1795703716.2011762,
+    "ast_hash": "4da3591329a8e23f89d4877037c9942f",
+    "semantic_hash": ""
+  },
+  "figur/bigbang_ti.png": {
+    "mtime": 1795700109.4747362,
+    "seen": 1795703716.201178,
+    "ast_hash": "c58a8b6c7d11f09cd459178f0d42957e",
+    "semantic_hash": ""
+  },
+  "figur/cdt3d.png": {
+    "mtime": 1795700109.4782817,
+    "seen": 1795703716.20118,
+    "ast_hash": "fb550d67b7b0bfd4e8d6d1d3af874c84",
+    "semantic_hash": ""
+  },
+  "figur/cdt4d.png": {
+    "mtime": 1795700109.4815564,
+    "seen": 1795703716.201182,
+    "ast_hash": "9bb282f2683af9aa69480d8df54a07b7",
+    "semantic_hash": ""
+  },
+  "figur/cdt_dim_lorentzian.png": {
+    "mtime": 1795700109.483303,
+    "seen": 1795703716.201184,
+    "ast_hash": "9504ed4f4a293d9dde951b0e4f6158fe",
+    "semantic_hash": ""
+  },
+  "figur/cdt_isodynamic.png": {
+    "mtime": 1795700109.4861264,
+    "seen": 1795703716.201185,
+    "ast_hash": "55cf4a1f72163d920488f789289bb787",
+    "semantic_hash": ""
+  },
+  "figur/cdt_isotropic.png": {
+    "mtime": 1795700109.4895165,
+    "seen": 1795703716.2011871,
+    "ast_hash": "40223d29fdb93803210b6f50934f8964",
+    "semantic_hash": ""
+  },
+  "figur/cdt_volume.png": {
+    "mtime": 1795700109.4922078,
+    "seen": 1795703716.201189,
+    "ast_hash": "88618fb6325044567387cfea24390fee",
+    "semantic_hash": ""
+  },
+  "figur/celah_kappa4.png": {
+    "mtime": 1795700109.4956093,
+    "seen": 1795703716.201191,
+    "ast_hash": "b1b1f63ea0606804458fb6f03dfc15dd",
+    "semantic_hash": ""
+  },
+  "figur/cmb_full.png": {
+    "mtime": 1795700109.497767,
+    "seen": 1795703716.201192,
+    "ast_hash": "20c1bd7394bacef747a6486c2ce368a6",
+    "semantic_hash": ""
+  },
+  "figur/cmb_ti.png": {
+    "mtime": 1795700109.5006998,
+    "seen": 1795703716.201194,
+    "ast_hash": "7583bbe7569eaf1707b437b48dfe242c",
+    "semantic_hash": ""
+  },
+  "figur/cmb_tier3.png": {
+    "mtime": 1795700109.503128,
+    "seen": 1795703716.201196,
+    "ast_hash": "d5e2addedc8712c81043a0267b0f70d6",
+    "semantic_hash": ""
+  },
+  "figur/cmb_tilt_resolusi.png": {
+    "mtime": 1795700109.5049293,
+    "seen": 1795703716.201198,
+    "ast_hash": "c6c044e296639759be31b2fbfe63a8f2",
+    "semantic_hash": ""
+  },
+  "figur/darkmatter_geometric.png": {
+    "mtime": 1795700109.5076938,
+    "seen": 1795703716.2012002,
+    "ast_hash": "66beb5d78563956f402ec8ef02fe4175",
+    "semantic_hash": ""
+  },
+  "figur/derivasi_c.png": {
+    "mtime": 1795700109.5102334,
+    "seen": 1795703716.201202,
+    "ast_hash": "875f2468f8f9702b185716b6ad4bc8f7",
+    "semantic_hash": ""
+  },
+  "figur/diff_ladder.png": {
+    "mtime": 1795700109.5119576,
+    "seen": 1795703716.2012029,
+    "ast_hash": "ae6d344ce7531d802d151a60988fbff4",
+    "semantic_hash": ""
+  },
+  "figur/dimensional_bridge.png": {
+    "mtime": 1795700109.515243,
+    "seen": 1795703716.201205,
+    "ast_hash": "2b393c65a9de41dc9a7a48931c9681f3",
+    "semantic_hash": ""
+  },
+  "figur/driston_1bit_planck.png": {
+    "mtime": 1795700109.5183694,
+    "seen": 1795703716.201207,
+    "ast_hash": "489513952298bdb83ba8c2ae3f2d25ff",
+    "semantic_hash": ""
+  },
+  "figur/driston_arrow_time.png": {
+    "mtime": 1795700109.5226011,
+    "seen": 1795703716.201209,
+    "ast_hash": "54ab6bf3676b3e80e3efa9d309984c98",
+    "semantic_hash": ""
+  },
+  "figur/driston_butirwaktu_MT.png": {
+    "mtime": 1795700109.524557,
+    "seen": 1795703716.20121,
+    "ast_hash": "ff0572ceaea8eeb122f5dc2d505d223b",
+    "semantic_hash": ""
+  },
+  "figur/driston_c_lightcone.png": {
+    "mtime": 1795700109.5298326,
+    "seen": 1795703716.201212,
+    "ast_hash": "e81d94f3e30a68dbd1375d036fb5822c",
+    "semantic_hash": ""
+  },
+  "figur/driston_clock.png": {
+    "mtime": 1795700109.5332797,
+    "seen": 1795703716.2012138,
+    "ast_hash": "f48bfe0782434dc3d45332394c4616e4",
+    "semantic_hash": ""
+  },
+  "figur/driston_cosmology.png": {
+    "mtime": 1795700109.536366,
+    "seen": 1795703716.201216,
+    "ast_hash": "5c97dcdba2c18174f943265466c5072e",
+    "semantic_hash": ""
+  },
+  "figur/driston_dispersi_lorentz.png": {
+    "mtime": 1795700109.5379665,
+    "seen": 1795703716.2012181,
+    "ast_hash": "c36bb1ef0a46ccd6d3ff7d136c777cb3",
+    "semantic_hash": ""
+  },
+  "figur/driston_force.png": {
+    "mtime": 1795700109.5418706,
+    "seen": 1795703716.20122,
+    "ast_hash": "47d2010a898e478ee2eecf88d9b02e7f",
+    "semantic_hash": ""
+  },
+  "figur/driston_honesty.png": {
+    "mtime": 1795700109.5437477,
+    "seen": 1795703716.201222,
+    "ast_hash": "461c2704567b7f55061bd4812f393398",
+    "semantic_hash": ""
+  },
+  "figur/driston_hypothesis.png": {
+    "mtime": 1795700109.546536,
+    "seen": 1795703716.201223,
+    "ast_hash": "1e5f6191c83e600c11738fdd06b9e73c",
+    "semantic_hash": ""
+  },
+  "figur/driston_interaction.png": {
+    "mtime": 1795700109.5492325,
+    "seen": 1795703716.201225,
+    "ast_hash": "30ca8f1a023f2ba8dfc2a66c04aa5580",
+    "semantic_hash": ""
+  },
+  "figur/driston_spectral_view.png": {
+    "mtime": 1795700109.5565634,
+    "seen": 1795703716.201227,
+    "ast_hash": "217f60d2b3efe3c8810be0b2837375fb",
+    "semantic_hash": ""
+  },
+  "figur/driston_tau_vs_s.png": {
+    "mtime": 1795700109.5615013,
+    "seen": 1795703716.201229,
+    "ast_hash": "2a91833a8d7f4f15f795ab4351d78d5e",
+    "semantic_hash": ""
+  },
+  "figur/ds_of_t_diagnostic.png": {
+    "mtime": 1795700109.564548,
+    "seen": 1795703716.201231,
+    "ast_hash": "14f127f32a323ca227cf9523cb7f4055",
+    "semantic_hash": ""
+  },
+  "figur/dua_teorema_didaktik.png": {
+    "mtime": 1795700109.5660686,
+    "seen": 1795703716.201232,
+    "ast_hash": "e29c1147e9afe4b8450262a19a8e6600",
+    "semantic_hash": ""
+  },
+  "figur/eht_dimensi_graf.png": {
+    "mtime": 1795700109.568435,
+    "seen": 1795703716.2012339,
+    "ast_hash": "7ef478f406750626010ab7fff6e02293",
+    "semantic_hash": ""
+  },
+  "figur/einstein_emc2_sig.png": {
+    "mtime": 1795700109.5718217,
+    "seen": 1795703716.201236,
+    "ast_hash": "dbd5344791b4b835965d0d46c7f284b9",
+    "semantic_hash": ""
+  },
+  "figur/entanglement_ti.png": {
+    "mtime": 1795700109.5732274,
+    "seen": 1795703716.201238,
+    "ast_hash": "47c4272bff3605929633968a4d37e619",
+    "semantic_hash": ""
+  },
+  "figur/entropic_gravity.png": {
+    "mtime": 1795700109.5748832,
+    "seen": 1795703716.20124,
+    "ast_hash": "46ece056c914f49075d56a36db1336da",
+    "semantic_hash": ""
+  },
+  "figur/eta_tertutup.png": {
+    "mtime": 1795700109.5766587,
+    "seen": 1795703716.201241,
+    "ast_hash": "7ce2df1f5d60628d7b2faa35529e3ea0",
+    "semantic_hash": ""
+  },
+  "figur/extended_geometry.png": {
+    "mtime": 1795700109.5800953,
+    "seen": 1795703716.201243,
+    "ast_hash": "ec9824710a839013e229b2d918ca2a7a",
+    "semantic_hash": ""
+  },
+  "figur/farmer_arah_serang.png": {
+    "mtime": 1795700109.5837986,
+    "seen": 1795703716.2012448,
+    "ast_hash": "5f1f1e70a86b321e94923b78c98bdd52",
+    "semantic_hash": ""
+  },
+  "figur/fase3_cabut.png": {
+    "mtime": 1795700109.5863361,
+    "seen": 1795703716.201247,
+    "ast_hash": "f521dce56ac9f6f4c727a3be16ed41dc",
+    "semantic_hash": ""
+  },
+  "figur/fase_koide.png": {
+    "mtime": 1795700109.588794,
+    "seen": 1795703716.201248,
+    "ast_hash": "31954da7772ffd043d8138d8d316a06d",
+    "semantic_hash": ""
+  },
+  "figur/fermion_generations.png": {
+    "mtime": 1795700109.590279,
+    "seen": 1795703716.20125,
+    "ast_hash": "54fba4873db98ef84268fcc2e91e99d1",
+    "semantic_hash": ""
+  },
+  "figur/foliasi_emergen.png": {
+    "mtime": 1795700109.5946574,
+    "seen": 1795703716.201252,
+    "ast_hash": "a8005417d5b405b1f24356e7b5cf2041",
+    "semantic_hash": ""
+  },
+  "figur/friedmann_dynamics.png": {
+    "mtime": 1795700109.5979645,
+    "seen": 1795703716.201254,
+    "ast_hash": "a26149d2eb9ad47ff85fc658a2e61451",
+    "semantic_hash": ""
+  },
+  "figur/friedmann_form.png": {
+    "mtime": 1795700109.5998642,
+    "seen": 1795703716.201256,
+    "ast_hash": "111f50ad275b55bbbb9980d08fd43df6",
+    "semantic_hash": ""
+  },
+  "figur/fss_dsN.png": {
+    "mtime": 1795700109.6019912,
+    "seen": 1795703716.201257,
+    "ast_hash": "6c36aeabc7c4ccdfd46d5295098aac35",
+    "semantic_hash": ""
+  },
+  "figur/fss_harvest_L16.png": {
+    "mtime": 1795700109.6039238,
+    "seen": 1795703716.201259,
+    "ast_hash": "ca1a840287971856ba566881b2c36b80",
+    "semantic_hash": ""
+  },
+  "figur/fss_predict_interim.png": {
+    "mtime": 1795700109.6056442,
+    "seen": 1795703716.201261,
+    "ast_hash": "26e7a9e8da5ddebc6fa85cb3ff49a860",
+    "semantic_hash": ""
+  },
+  "figur/fss_trap.png": {
+    "mtime": 1795700109.6079957,
+    "seen": 1795703716.2012632,
+    "ast_hash": "4d4a6981c96e739992f63e1aa6f2a2eb",
+    "semantic_hash": ""
+  },
+  "figur/fstar_kun.png": {
+    "mtime": 1795700109.610684,
+    "seen": 1795703716.2012649,
+    "ast_hash": "e1ca83046fc49be08de5d8ed105f3cab",
+    "semantic_hash": ""
+  },
+  "figur/gauge_batu5_derive.png": {
+    "mtime": 1795700109.6123385,
+    "seen": 1795703716.201267,
+    "ast_hash": "1e4733c6c3b8eaefe19033dd62d1aef6",
+    "semantic_hash": ""
+  },
+  "figur/gauge_holonomy.png": {
+    "mtime": 1795700109.613964,
+    "seen": 1795703716.201268,
+    "ast_hash": "8d6533c59dba139a372495fd2fcfa065",
+    "semantic_hash": ""
+  },
+  "figur/gauge_ladder.png": {
+    "mtime": 1795700109.6153955,
+    "seen": 1795703716.20127,
+    "ast_hash": "8c08fe2c2728283b1a784600ea4d512a",
+    "semantic_hash": ""
+  },
+  "figur/gauge_standard_model.png": {
+    "mtime": 1795700109.616585,
+    "seen": 1795703716.201272,
+    "ast_hash": "25c1594e92c1896a496cd1c7f445eab4",
+    "semantic_hash": ""
+  },
+  "figur/gauge_su3.png": {
+    "mtime": 1795700109.617918,
+    "seen": 1795703716.2012742,
+    "ast_hash": "619524b460608dd26d7457cc8d428dfe",
+    "semantic_hash": ""
+  },
+  "figur/gaya_vs_entangle.png": {
+    "mtime": 1795700109.6203148,
+    "seen": 1795703716.2012758,
+    "ast_hash": "4423dacce529855baae61f54acd60aa7",
+    "semantic_hash": ""
+  },
+  "figur/generasi_routes.png": {
+    "mtime": 1795700109.622337,
+    "seen": 1795703716.201278,
+    "ast_hash": "2e51a556df17e9ae8b27d35f4f272c45",
+    "semantic_hash": ""
+  },
+  "figur/gerbang_deltaN_interim.png": {
+    "mtime": 1795700109.6240876,
+    "seen": 1795703716.20128,
+    "ast_hash": "b9ab91c332a370406c1974a0672bd3bf",
+    "semantic_hash": ""
+  },
+  "figur/gerbang_dinamik_interim.png": {
+    "mtime": 1795700109.626181,
+    "seen": 1795703716.201281,
+    "ast_hash": "4cc0283a6fbb6e2672c3ffe6c3f04a45",
+    "semantic_hash": ""
+  },
+  "figur/gerbang_vonis_3titik.png": {
+    "mtime": 1795700109.6301203,
+    "seen": 1795703716.201283,
+    "ast_hash": "63c966d261dcf5677157f4bfb97ab949",
+    "semantic_hash": ""
+  },
+  "figur/gerbang_vonis_4titik.png": {
+    "mtime": 1795700109.632571,
+    "seen": 1795703716.2012851,
+    "ast_hash": "c9f4ebfd8ea47dea4ef943feb6a87d2b",
+    "semantic_hash": ""
+  },
+  "figur/gpt2_effdim_real.png": {
+    "mtime": 1795700109.6367579,
+    "seen": 1795703716.201287,
+    "ast_hash": "edffc8a88bf9f82638ef6361edc2cef5",
+    "semantic_hash": ""
+  },
+  "figur/graviton_massless.png": {
+    "mtime": 1795700109.639056,
+    "seen": 1795703716.201289,
+    "ast_hash": "d61cb86a162adad61f6c44ce4105c736",
+    "semantic_hash": ""
+  },
+  "figur/harris_combinatorics.png": {
+    "mtime": 1795700109.6407766,
+    "seen": 1795703716.201291,
+    "ast_hash": "0d1c77886da4099eb3d3e8637cd30352",
+    "semantic_hash": ""
+  },
+  "figur/hbar_c_consistency.png": {
+    "mtime": 1795700109.644167,
+    "seen": 1795703716.201292,
+    "ast_hash": "a05d2286a7ca0dae739d4305a51854e9",
+    "semantic_hash": ""
+  },
+  "figur/heisenberg_4d.png": {
+    "mtime": 1795700109.6467528,
+    "seen": 1795703716.2012942,
+    "ast_hash": "b522fdc13a03c14d8114a663ae0626ed",
+    "semantic_hash": ""
+  },
+  "figur/heisenberg_sig.png": {
+    "mtime": 1795700109.6487346,
+    "seen": 1795703716.2012959,
+    "ast_hash": "7563b3b8b9ffee997339c2d40edd04d0",
+    "semantic_hash": ""
+  },
+  "figur/herstein_analysis.png": {
+    "mtime": 1795700109.6507685,
+    "seen": 1795703716.201298,
+    "ast_hash": "c3480fc9cc055a188d04e57e797483a3",
+    "semantic_hash": ""
+  },
+  "figur/hierarki_massa.png": {
+    "mtime": 1795700109.6534867,
+    "seen": 1795703716.2013,
+    "ast_hash": "def85c271a053d9e7ece3286251983df",
+    "semantic_hash": ""
+  },
+  "figur/hiperkubus_uji.png": {
+    "mtime": 1795700109.6560504,
+    "seen": 1795703716.201302,
+    "ast_hash": "ccfc8f61209a92192c0722dd7003e3fb",
+    "semantic_hash": ""
+  },
+  "figur/hitchman_analysis.png": {
+    "mtime": 1795700109.65872,
+    "seen": 1795703716.201303,
+    "ast_hash": "209dfcd9b93e2824b777beab4e5f2556",
+    "semantic_hash": ""
+  },
+  "figur/holes_dynamic.png": {
+    "mtime": 1795700109.6608593,
+    "seen": 1795703716.2013052,
+    "ast_hash": "b96a4b9b6097e0248ad32430b1ca4105",
+    "semantic_hash": ""
+  },
+  "figur/horizon_sig.png": {
+    "mtime": 1795700109.6645665,
+    "seen": 1795703716.2013068,
+    "ast_hash": "414ba83b32ba44baa55a68da565ce5be",
+    "semantic_hash": ""
+  },
+  "figur/imajiner_analysis.png": {
+    "mtime": 1795700109.667258,
+    "seen": 1795703716.201309,
+    "ast_hash": "a442e2861014a4f54433e29c787eecce",
+    "semantic_hash": ""
+  },
+  "figur/intercept_kun.png": {
+    "mtime": 1795700109.6694498,
+    "seen": 1795703716.2013109,
+    "ast_hash": "7f231d5933e2e5f56e4483bf3ad63294",
+    "semantic_hash": ""
+  },
+  "figur/jacobson_quant.png": {
+    "mtime": 1795700109.6712034,
+    "seen": 1795703716.201312,
+    "ast_hash": "af1d1061ff41b5ec6dfb67ffe6e0e329",
+    "semantic_hash": ""
+  },
+  "figur/jangkarD_lambda_nu.png": {
+    "mtime": 1795700109.6732821,
+    "seen": 1795703716.201314,
+    "ast_hash": "967a0a4b1f391232049b55db58921018",
+    "semantic_hash": ""
+  },
+  "figur/jangkar_skala.png": {
+    "mtime": 1795700109.675129,
+    "seen": 1795703716.201316,
+    "ast_hash": "f83c9b863cf31696fff997e6ebc36191",
+    "semantic_hash": ""
+  },
+  "figur/jarlskog_keharusan_driston.png": {
+    "mtime": 1795700109.6769454,
+    "seen": 1795703716.2013178,
+    "ast_hash": "2b8f0532fa8a9578732ac27babea5186",
+    "semantic_hash": ""
+  },
+  "figur/jarlskog_substrat_asli.png": {
+    "mtime": 1795700109.6794264,
+    "seen": 1795703716.20132,
+    "ast_hash": "b06777c95be4ec82ca85fd606042a955",
+    "semantic_hash": ""
+  },
+  "figur/kappa_emergen.png": {
+    "mtime": 1795700109.6814346,
+    "seen": 1795703716.201322,
+    "ast_hash": "d3ecfaef8a2c439c06ebb54aa06455b5",
+    "semantic_hash": ""
+  },
+  "figur/katalog_temuan_ledger.png": {
+    "mtime": 1795700109.6867595,
+    "seen": 1795703716.201323,
+    "ast_hash": "1f3894ace0a821e49500869a3721691a",
+    "semantic_hash": ""
+  },
+  "figur/kausal_growth.png": {
+    "mtime": 1795700109.6892054,
+    "seen": 1795703716.201325,
+    "ast_hash": "baacd7726832410e7d7f76e747442770",
+    "semantic_hash": ""
+  },
+  "figur/khiral4d.png": {
+    "mtime": 1795700109.6916575,
+    "seen": 1795703716.201327,
+    "ast_hash": "f8174cf594d3ff896d2a670d61a6a029",
+    "semantic_hash": ""
+  },
+  "figur/khiral_netto.png": {
+    "mtime": 1795700109.693935,
+    "seen": 1795703716.201329,
+    "ast_hash": "88c90103449f39adfc50b91be5ad2bdd",
+    "semantic_hash": ""
+  },
+  "figur/khiral_sigmaY.png": {
+    "mtime": 1795700109.6958604,
+    "seen": 1795703716.201331,
+    "ast_hash": "8e43ba088fb0d8085b3c03ad33248538",
+    "semantic_hash": ""
+  },
+  "figur/khiralitas_sig.png": {
+    "mtime": 1795700109.6980872,
+    "seen": 1795703716.2013319,
+    "ast_hash": "c66724d5564fd99f738440b5250eed26",
+    "semantic_hash": ""
+  },
+  "figur/konstanta_idris.png": {
+    "mtime": 1795700109.7010028,
+    "seen": 1795703716.201334,
+    "ast_hash": "a71d04ccb151f766e4f796b7ca4e52d6",
+    "semantic_hash": ""
+  },
+  "figur/konstanta_idris_turunan.png": {
+    "mtime": 1795700109.70305,
+    "seen": 1795703716.2013361,
+    "ast_hash": "70fd3c88428cf846a354d1d875810d8e",
+    "semantic_hash": ""
+  },
+  "figur/kuantisasi_n.png": {
+    "mtime": 1795700109.7051332,
+    "seen": 1795703716.201338,
+    "ast_hash": "7d5addbeb9db66356380d958d4284671",
+    "semantic_hash": ""
+  },
+  "figur/kuatcp_lantai.png": {
+    "mtime": 1795700109.7078629,
+    "seen": 1795703716.20134,
+    "ast_hash": "3878af941978266b0dc87064a152acfa",
+    "semantic_hash": ""
+  },
+  "figur/kun_KR_smallworld.png": {
+    "mtime": 1795700109.7102122,
+    "seen": 1795703716.201341,
+    "ast_hash": "d58a50b48756a9d76c355c279ec7070e",
+    "semantic_hash": ""
+  },
+  "figur/kun_MM_dag_probe.png": {
+    "mtime": 1795700109.7125485,
+    "seen": 1795703716.201343,
+    "ast_hash": "ef9414ad8d9f526631d634fda9e07b46",
+    "semantic_hash": ""
+  },
+  "figur/kun_audit_4syarat.png": {
+    "mtime": 1795700109.715114,
+    "seen": 1795703716.201345,
+    "ast_hash": "ac3749a5e5bd160ef1346360d4f3ec02",
+    "semantic_hash": ""
+  },
+  "figur/kun_dilution.png": {
+    "mtime": 1795700109.7168005,
+    "seen": 1795703716.201347,
+    "ast_hash": "947774879e92be6556bc3688aab9415d",
+    "semantic_hash": ""
+  },
+  "figur/l20_optimasi.png": {
+    "mtime": 1795700109.7185295,
+    "seen": 1795703716.201349,
+    "ast_hash": "fa2d0a5065e205003de0dc2a3dca882a",
+    "semantic_hash": ""
+  },
+  "figur/lepton_koide_z3.png": {
+    "mtime": 1795700109.721093,
+    "seen": 1795703716.201351,
+    "ast_hash": "c39fdd13004b0e90cd08cca6c6c80441",
+    "semantic_hash": ""
+  },
+  "figur/lvl3_nogo.png": {
+    "mtime": 1795700109.7232976,
+    "seen": 1795703716.201353,
+    "ast_hash": "6e512b183d9d3d25fc40b4af95a239a3",
+    "semantic_hash": ""
+  },
+  "figur/macaulay_analysis.png": {
+    "mtime": 1795700109.7269702,
+    "seen": 1795703716.201354,
+    "ast_hash": "21a01794139752fd26685cb329d4a534",
+    "semantic_hash": ""
+  },
+  "figur/magnitudo_fluks.png": {
+    "mtime": 1795700109.7316477,
+    "seen": 1795703716.201356,
+    "ast_hash": "3c7217156fbf88bdfc3597c004a01458",
+    "semantic_hash": ""
+  },
+  "figur/makna_B_euclid_lorentz.png": {
+    "mtime": 1795700109.7352996,
+    "seen": 1795703716.201358,
+    "ast_hash": "d403e344a82a247a456e48f352be7069",
+    "semantic_hash": ""
+  },
+  "figur/materi_exchange.png": {
+    "mtime": 1795700109.7380874,
+    "seen": 1795703716.20136,
+    "ast_hash": "5c3ab4a80d302fe29a6f739a8fec1784",
+    "semantic_hash": ""
+  },
+  "figur/materi_plus.png": {
+    "mtime": 1795700109.739655,
+    "seen": 1795703716.201362,
+    "ast_hash": "863ea0719c0ffc4512a11bea4df8c9a4",
+    "semantic_hash": ""
+  },
+  "figur/matter_4d_threshold.png": {
+    "mtime": 1795700109.741823,
+    "seen": 1795703716.201364,
+    "ast_hash": "2783f833e21d42c5716b7836a7265072",
+    "semantic_hash": ""
+  },
+  "figur/matter_defect_states.png": {
+    "mtime": 1795700109.7461965,
+    "seen": 1795703716.201365,
+    "ast_hash": "38759bd85703f5e2eb9bb611525679c4",
+    "semantic_hash": ""
+  },
+  "figur/matter_gauge.png": {
+    "mtime": 1795700109.747956,
+    "seen": 1795703716.2013671,
+    "ast_hash": "85c3c80ff55e8239fea9a18a93da02e3",
+    "semantic_hash": ""
+  },
+  "figur/mattiolo_flow.png": {
+    "mtime": 1795700109.7497878,
+    "seen": 1795703716.201369,
+    "ast_hash": "3689a875e3b479b4f64e691b1f1bb206",
+    "semantic_hash": ""
+  },
+  "figur/meshint_validate.png": {
+    "mtime": 1795700109.7512443,
+    "seen": 1795703716.201371,
+    "ast_hash": "c877418cee992d74fff5a3724ee6d5c2",
+    "semantic_hash": ""
+  },
+  "figur/mesin_uji_gelombang2.png": {
+    "mtime": 1795700109.753626,
+    "seen": 1795703716.2013729,
+    "ast_hash": "406c6fe94d4c4807fee1e0d6b215daf9",
+    "semantic_hash": ""
+  },
+  "figur/metric_signature.png": {
+    "mtime": 1795700109.7555544,
+    "seen": 1795703716.201375,
+    "ast_hash": "a7317a5ffa116dfba514efb768b2fd2d",
+    "semantic_hash": ""
+  },
+  "figur/ml_idris_diagnostic.png": {
+    "mtime": 1795700109.757503,
+    "seen": 1795703716.201377,
+    "ast_hash": "08ba68a43ce694e2278329ebf15597fa",
+    "semantic_hash": ""
+  },
+  "figur/ml_transformer_diagnostic.png": {
+    "mtime": 1795700109.7617338,
+    "seen": 1795703716.201378,
+    "ast_hash": "9dac9e29f61fc196cea40d99d4aab941",
+    "semantic_hash": ""
+  },
+  "figur/mmdim_vonis.png": {
+    "mtime": 1795700109.7643194,
+    "seen": 1795703716.20138,
+    "ast_hash": "d5dca236ca1ec7334943e5bd8b3defaa",
+    "semantic_hash": ""
+  },
+  "figur/mukappa_lock.png": {
+    "mtime": 1795700109.7661314,
+    "seen": 1795703716.201382,
+    "ast_hash": "f31a29ecd5cbc1f6f98ff832a47e23db",
+    "semantic_hash": ""
+  },
+  "figur/multipartite_ghz_w.png": {
+    "mtime": 1795700109.7675865,
+    "seen": 1795703716.2013838,
+    "ast_hash": "ccd2d6b4454658d749c1fae103bef7a4",
+    "semantic_hash": ""
+  },
+  "figur/multipartite_q4.png": {
+    "mtime": 1795700109.7697804,
+    "seen": 1795703716.201386,
+    "ast_hash": "445665cf3ab9614bb65ca4401062bdbe",
+    "semantic_hash": ""
+  },
+  "figur/naskah_6terobosan_analysis.png": {
+    "mtime": 1795700109.7734497,
+    "seen": 1795703716.2013881,
+    "ast_hash": "e791d0b5de36c9ac424eebb4750c6bde",
+    "semantic_hash": ""
+  },
+  "figur/naskah_hamiltonian_analysis.png": {
+    "mtime": 1795700109.7757301,
+    "seen": 1795703716.201389,
+    "ast_hash": "cea5a532801e1ac2b4424c9a6858fe76",
+    "semantic_hash": ""
+  },
+  "figur/neraca_falsifikasi.png": {
+    "mtime": 1795700109.7784717,
+    "seen": 1795703716.2013912,
+    "ast_hash": "76a34d64c0043c14fe0113258f65f393",
+    "semantic_hash": ""
+  },
+  "figur/neraca_kesulitan.png": {
+    "mtime": 1795700109.7805896,
+    "seen": 1795703716.2014022,
+    "ast_hash": "934363c1db05ec6857e68251f01e9b86",
+    "semantic_hash": ""
+  },
+  "figur/nonlokal_lever_N20k.png": {
+    "mtime": 1795700109.7829797,
+    "seen": 1795703716.2014039,
+    "ast_hash": "e87ac082e69306139293efd00a1d34ff",
+    "semantic_hash": ""
+  },
+  "figur/nonlokal_plateau_N32k.png": {
+    "mtime": 1795700109.785131,
+    "seen": 1795703716.201406,
+    "ast_hash": "44fdd89369823aa119a1bf7445854f57",
+    "semantic_hash": ""
+  },
+  "figur/nonlokal_vonis.png": {
+    "mtime": 1795700109.787073,
+    "seen": 1795703716.201408,
+    "ast_hash": "ae6baeb22aed07e8c600e97b2b9bd633",
+    "semantic_hash": ""
+  },
+  "figur/nowotny_requardt.png": {
+    "mtime": 1795700109.7895362,
+    "seen": 1795703716.20141,
+    "ast_hash": "3ee2c41af96d1aebbcb8a3f417dae9d4",
+    "semantic_hash": ""
+  },
+  "figur/omega_lambda_falsifikasi.png": {
+    "mtime": 1795700109.7921603,
+    "seen": 1795703716.2014122,
+    "ast_hash": "e11e7bec9825d68f304d40dee5c70cfd",
+    "semantic_hash": ""
+  },
+  "figur/parent_geometris.png": {
+    "mtime": 1795700109.7949688,
+    "seen": 1795703716.2014139,
+    "ast_hash": "c4bf6ecc77fd94f7f1e69476d73ee4a7",
+    "semantic_hash": ""
+  },
+  "figur/partition_dim.png": {
+    "mtime": 1795700109.7966769,
+    "seen": 1795703716.201417,
+    "ast_hash": "7bd2d3016c3eea785c2764efc3273a3e",
+    "semantic_hash": ""
+  },
+  "figur/pemetaan_A_bound.png": {
+    "mtime": 1795700109.798778,
+    "seen": 1795703716.201419,
+    "ast_hash": "45cf3e43aaeafe02c0c603569b830160",
+    "semantic_hash": ""
+  },
+  "figur/pemetaan_B_stone.png": {
+    "mtime": 1795700109.8011494,
+    "seen": 1795703716.20142,
+    "ast_hash": "21f73917c8dca87ececeb8e7a486890a",
+    "semantic_hash": ""
+  },
+  "figur/pemetaan_C_tsirelson.png": {
+    "mtime": 1795700109.804997,
+    "seen": 1795703716.201422,
+    "ast_hash": "47dd5c4e73f7168fd11a3b410dbdaa0b",
+    "semantic_hash": ""
+  },
+  "figur/pemetaan_D_sylvester.png": {
+    "mtime": 1795700109.807602,
+    "seen": 1795703716.201424,
+    "ast_hash": "cc063a9b0fdaeef824fcd7a1bb83a058",
+    "semantic_hash": ""
+  },
+  "figur/pemetaan_E_fadellneuwirth.png": {
+    "mtime": 1795700109.8096278,
+    "seen": 1795703716.201426,
+    "ast_hash": "7eb258da5d01bb7aa3fda635eec50b44",
+    "semantic_hash": ""
+  },
+  "figur/penciptaan_planck.png": {
+    "mtime": 1795700109.811842,
+    "seen": 1795703716.201428,
+    "ast_hash": "b19ea80f557a52cc059135099b622e40",
+    "semantic_hash": ""
+  },
+  "figur/peras_L20.png": {
+    "mtime": 1795700109.813351,
+    "seen": 1795703716.20143,
+    "ast_hash": "a9218b94f4fb0cba9f3e312b0a6b99da",
+    "semantic_hash": ""
+  },
+  "figur/perpotongan_marginal.png": {
+    "mtime": 1795700109.8160655,
+    "seen": 1795703716.201432,
+    "ast_hash": "b995864105287e0d5ebea44a578043cf",
+    "semantic_hash": ""
+  },
+  "figur/peta_R_crosscheck.png": {
+    "mtime": 1795700109.818009,
+    "seen": 1795703716.2014341,
+    "ast_hash": "de440a8668212ef92b3c1fea41b7c406",
+    "semantic_hash": ""
+  },
+  "figur/peta_jalan.png": {
+    "mtime": 1795700109.8252308,
+    "seen": 1795703716.2014349,
+    "ast_hash": "72369146be203b3c5deedbb73f0587e5",
+    "semantic_hash": ""
+  },
+  "figur/planck_length_spectral.png": {
+    "mtime": 1795700109.8295705,
+    "seen": 1795703716.201437,
+    "ast_hash": "c7b87bc2a0e39ff9a2923d16d2e09ea1",
+    "semantic_hash": ""
+  },
+  "figur/plateau_hier.png": {
+    "mtime": 1795700109.8323653,
+    "seen": 1795703716.201439,
+    "ast_hash": "31aa8d8bb0ba5be6ca8b37dead78bcd3",
+    "semantic_hash": ""
+  },
+  "figur/r2_action.png": {
+    "mtime": 1795700109.835729,
+    "seen": 1795703716.201441,
+    "ast_hash": "20671d26accca6ad8ac894d0cdb55d10",
+    "semantic_hash": ""
+  },
+  "figur/r3k_pachner4d.png": {
+    "mtime": 1795700109.839994,
+    "seen": 1795703716.201442,
+    "ast_hash": "a8334b4cb634ab8d28db285cf30747a3",
+    "semantic_hash": ""
+  },
+  "figur/r3kb_hubflow.png": {
+    "mtime": 1795700109.8417466,
+    "seen": 1795703716.2014441,
+    "ast_hash": "a1bb12702e722a70228a02ba12f75239",
+    "semantic_hash": ""
+  },
+  "figur/r5_gravitasi_kuantum.png": {
+    "mtime": 1795700109.8445082,
+    "seen": 1795703716.2014458,
+    "ast_hash": "bf1961fd49e9a5682da789461f5129cd",
+    "semantic_hash": ""
+  },
+  "figur/r5ppb_spin2.png": {
+    "mtime": 1795700109.8455358,
+    "seen": 1795703716.201448,
+    "ast_hash": "10d6e51335e6c97cb654dbb223c02d82",
+    "semantic_hash": ""
+  },
+  "figur/r5ppc_propagator.png": {
+    "mtime": 1795700109.846814,
+    "seen": 1795703716.201449,
+    "ast_hash": "c436aba4c87ceccc9796cf50f43d1680",
+    "semantic_hash": ""
+  },
+  "figur/rab_large_N.png": {
+    "mtime": 1795700109.849518,
+    "seen": 1795703716.201451,
+    "ast_hash": "33fcc3427b477a26ee6ace6b36c6ed43",
+    "semantic_hash": ""
+  },
+  "figur/rediagnosis_L20.png": {
+    "mtime": 1795700109.8515382,
+    "seen": 1795703716.201453,
+    "ast_hash": "61db5ae9219b21680739b538b30fb009",
+    "semantic_hash": ""
+  },
+  "figur/relax_2arm_hysteresis.png": {
+    "mtime": 1795700109.853943,
+    "seen": 1795703716.201455,
+    "ast_hash": "1224ab52dd724a1a7cde17b0307bb116",
+    "semantic_hash": ""
+  },
+  "figur/rep_fermion.png": {
+    "mtime": 1795700109.8555658,
+    "seen": 1795703716.201456,
+    "ast_hash": "aec9e2bf8013aa5e0952118ab57883ea",
+    "semantic_hash": ""
+  },
+  "figur/rplanck_infoenergi.png": {
+    "mtime": 1795700109.8590386,
+    "seen": 1795703716.201458,
+    "ast_hash": "96136327a2f18d013ef4de904110bf5e",
+    "semantic_hash": ""
+  },
+  "figur/rtensor_sig.png": {
+    "mtime": 1795700109.8631656,
+    "seen": 1795703716.20146,
+    "ast_hash": "3d47f435b385f618aeda5fee5ddd4400",
+    "semantic_hash": ""
+  },
+  "figur/ruang_emergen.png": {
+    "mtime": 1795700109.866555,
+    "seen": 1795703716.201462,
+    "ast_hash": "a897a793865de5eb0df2b59a2661cec8",
+    "semantic_hash": ""
+  },
+  "figur/ruteD_lam2_puncak.png": {
+    "mtime": 1795700109.8704164,
+    "seen": 1795703716.201463,
+    "ast_hash": "743095a12795bbe5adc40b4ac190ec0c",
+    "semantic_hash": ""
+  },
+  "figur/serangan1_kriteria_fase.png": {
+    "mtime": 1795700109.8734052,
+    "seen": 1795703716.2014651,
+    "ast_hash": "c6597925ddbeaa100dce51efc98c0bcd",
+    "semantic_hash": ""
+  },
+  "figur/serangan2_rasio_massa.png": {
+    "mtime": 1795700109.8762515,
+    "seen": 1795703716.2014668,
+    "ast_hash": "7dbdda9ba41ca0b01c0117f35c050d9d",
+    "semantic_hash": ""
+  },
+  "figur/serangan3_H1.png": {
+    "mtime": 1795700109.8785512,
+    "seen": 1795703716.201469,
+    "ast_hash": "3e453392d96a8d70f089fd08f924670e",
+    "semantic_hash": ""
+  },
+  "figur/sig_Euclidean_vs_Lorentzian.png": {
+    "mtime": 1795700109.8824325,
+    "seen": 1795703716.20147,
+    "ast_hash": "2de9aa4e14f9b0fa794d98407d866244",
+    "semantic_hash": ""
+  },
+  "figur/sig_Info_Energi.png": {
+    "mtime": 1795700109.8839035,
+    "seen": 1795703716.201472,
+    "ast_hash": "9b830ca3643dd37589be1d2cb1f01761",
+    "semantic_hash": ""
+  },
+  "figur/sig_MetrikSpektral_T8d.png": {
+    "mtime": 1795700109.8856924,
+    "seen": 1795703716.201474,
+    "ast_hash": "af6d0a34335b7f81e22aa754875c2dd5",
+    "semantic_hash": ""
+  },
+  "figur/sig_Planck_prediksi_terukur.png": {
+    "mtime": 1795700109.8872054,
+    "seen": 1795703716.201476,
+    "ast_hash": "a3a9dda3583b7753e9d74a11d1dcfe8f",
+    "semantic_hash": ""
+  },
+  "figur/sig_Planck_rezim.png": {
+    "mtime": 1795700109.8889575,
+    "seen": 1795703716.201478,
+    "ast_hash": "8531e6dcc565644cbff051c5ec406814",
+    "semantic_hash": ""
+  },
+  "figur/sig_R3WHI_kskew.png": {
+    "mtime": 1795700109.8908045,
+    "seen": 1795703716.201479,
+    "ast_hash": "604ef6e9611ad92bba49cf5049075327",
+    "semantic_hash": ""
+  },
+  "figur/sig_R3_causalset.png": {
+    "mtime": 1795700109.8930461,
+    "seen": 1795703716.2014809,
+    "ast_hash": "b6e2849223d1c5bd53ddbf6170f4f410",
+    "semantic_hash": ""
+  },
+  "figur/sig_R3b_kerucut.png": {
+    "mtime": 1795700109.8948734,
+    "seen": 1795703716.201483,
+    "ast_hash": "00c9d6bef93c48d604a6c0020d9ea8b3",
+    "semantic_hash": ""
+  },
+  "figur/sig_R3c_gelombang.png": {
+    "mtime": 1795700109.8973262,
+    "seen": 1795703716.2014852,
+    "ast_hash": "5fcdd8ce92986a0063e3ca93fb9a73d3",
+    "semantic_hash": ""
+  },
+  "figur/sig_R3d_manifoldness.png": {
+    "mtime": 1795700109.8989987,
+    "seen": 1795703716.201487,
+    "ast_hash": "a6038e70c44c1a8853a93d173887f84d",
+    "semantic_hash": ""
+  },
+  "figur/sig_R3e_dua_utang.png": {
+    "mtime": 1795700109.9010773,
+    "seen": 1795703716.201489,
+    "ast_hash": "a7b4646475365c5488a06fb7d62186c9",
+    "semantic_hash": ""
+  },
+  "figur/sig_R3f_flipDelaunay.png": {
+    "mtime": 1795700109.9029083,
+    "seen": 1795703716.20149,
+    "ast_hash": "de238e332e00744a6cd82ddccacd5837",
+    "semantic_hash": ""
+  },
+  "figur/sig_R3g_3plus1.png": {
+    "mtime": 1795700109.904992,
+    "seen": 1795703716.201492,
+    "ast_hash": "81ad4c3b6538ee0ad10a65e7df3c90c0",
+    "semantic_hash": ""
+  },
+  "figur/sig_R3h_obstruksi.png": {
+    "mtime": 1795700109.9069464,
+    "seen": 1795703716.201494,
+    "ast_hash": "ac5a36f4b31a5c06d8b8e8442d5668ed",
+    "semantic_hash": ""
+  },
+  "figur/sig_R3i_blok4_gravitasi.png": {
+    "mtime": 1795700109.9093695,
+    "seen": 1795703716.2014961,
+    "ast_hash": "30e9729673cfc76748bf2fd3e8deca71",
+    "semantic_hash": ""
+  },
+  "figur/sig_R3j_penyatuan.png": {
+    "mtime": 1795700109.9109778,
+    "seen": 1795703716.201497,
+    "ast_hash": "8778440a19da72d6f3a3b143408bd605",
+    "semantic_hash": ""
+  },
+  "figur/sig_R4a_uniter.png": {
+    "mtime": 1795700109.9146247,
+    "seen": 1795703716.201499,
+    "ast_hash": "eee094e6c9a4e497f5fcd80863fe68e6",
+    "semantic_hash": ""
+  },
+  "figur/sig_R4b_born.png": {
+    "mtime": 1795700109.9179761,
+    "seen": 1795703716.201501,
+    "ast_hash": "414ba0121513fd8ef6e5a28d75b96024",
+    "semantic_hash": ""
+  },
+  "figur/sig_R4c_rmt.png": {
+    "mtime": 1795700109.9227395,
+    "seen": 1795703716.201503,
+    "ast_hash": "71ff8f7061a1a216dfe7a1ef5423a2b2",
+    "semantic_hash": ""
+  },
+  "figur/sig_R4c_teorema_bukti.png": {
+    "mtime": 1795700109.924496,
+    "seen": 1795703716.201505,
+    "ast_hash": "212f10ba6318e88f00f450b37dc2e590",
+    "semantic_hash": ""
+  },
+  "figur/sig_R4c_teorema_epsc.png": {
+    "mtime": 1795700109.92589,
+    "seen": 1795703716.2015061,
+    "ast_hash": "c0c2f5f59aa2e0fef09005e0c5fbc86d",
+    "semantic_hash": ""
+  },
+  "figur/sig_Rxx_kurvatur.png": {
+    "mtime": 1795700109.9272249,
+    "seen": 1795703716.201508,
+    "ast_hash": "cbb7dfdfaf95b23ee48595ce098622f9",
+    "semantic_hash": ""
+  },
+  "figur/sig_Sintesis_benih.png": {
+    "mtime": 1795700109.9290628,
+    "seen": 1795703716.20151,
+    "ast_hash": "54128705d90b1779f563da844ed96fd9",
+    "semantic_hash": ""
+  },
+  "figur/sig_T3_kegagalan_aturan_lokal.png": {
+    "mtime": 1795700109.930591,
+    "seen": 1795703716.2015119,
+    "ast_hash": "8a5e64720c02c344df67392bddf7c375",
+    "semantic_hash": ""
+  },
+  "figur/sig_T3b_simpleks_sukses.png": {
+    "mtime": 1795700109.9322894,
+    "seen": 1795703716.201514,
+    "ast_hash": "5acf6a83915265fff37745907c8a0fe5",
+    "semantic_hash": ""
+  },
+  "figur/sig_T4_4manifold.png": {
+    "mtime": 1795700109.9345376,
+    "seen": 1795703716.201515,
+    "ast_hash": "37b991acc5682a2af81cae6d8eb44b91",
+    "semantic_hash": ""
+  },
+  "figur/sig_T5_seleksi_dimensi.png": {
+    "mtime": 1795700109.9377472,
+    "seen": 1795703716.201517,
+    "ast_hash": "7e38606a9516572587794aeda0a436b6",
+    "semantic_hash": ""
+  },
+  "figur/sig_T5b_dua_aliran.png": {
+    "mtime": 1795700109.9391112,
+    "seen": 1795703716.201519,
+    "ast_hash": "2fca1596f46f879f28a721a89e2f1af2",
+    "semantic_hash": ""
+  },
+  "figur/sig_T6_variasional.png": {
+    "mtime": 1795700109.9407077,
+    "seen": 1795703716.2015202,
+    "ast_hash": "36b5d1ef4838dc5900921fb413e34715",
+    "semantic_hash": ""
+  },
+  "figur/sig_T6_variational.png": {
+    "mtime": 1795700109.9421766,
+    "seen": 1795703716.2015219,
+    "ast_hash": "bda61fb5c876181f711ca67c15efa1e7",
+    "semantic_hash": ""
+  },
+  "figur/sig_T6b_penyelundupan.png": {
+    "mtime": 1795700109.943439,
+    "seen": 1795703716.201524,
+    "ast_hash": "881c4288a1381b7f40aa13db6e007033",
+    "semantic_hash": ""
+  },
+  "figur/sig_T7_entropik.png": {
+    "mtime": 1795700109.944838,
+    "seen": 1795703716.201526,
+    "ast_hash": "124c6e01a5099601f603292e5bb6bcb4",
+    "semantic_hash": ""
+  },
+  "figur/sig_T7_intersection_criticality.png": {
+    "mtime": 1795700109.946287,
+    "seen": 1795703716.201528,
+    "ast_hash": "5f17c5d823d56a311f69eb824d7114aa",
+    "semantic_hash": ""
+  },
+  "figur/sig_T7b_graph_families.png": {
+    "mtime": 1795700109.9481556,
+    "seen": 1795703716.2015302,
+    "ast_hash": "3d9fe81c84ddc3517f0b9d628f060b2c",
+    "semantic_hash": ""
+  },
+  "figur/sig_T8_kelahiran_2D.png": {
+    "mtime": 1795700109.949031,
+    "seen": 1795703716.201531,
+    "ast_hash": "fe325787fd1cedfde74b329abaf90e0e",
+    "semantic_hash": ""
+  },
+  "figur/sig_T8_selection_flow.png": {
+    "mtime": 1795700109.9504852,
+    "seen": 1795703716.2015328,
+    "ast_hash": "c9d50e3a41253359bc75ce23e8384f81",
+    "semantic_hash": ""
+  },
+  "figur/sig_T8b_kurvatur_obstruksi.png": {
+    "mtime": 1795700109.952412,
+    "seen": 1795703716.201535,
+    "ast_hash": "5059c05920ea9e9d7bd0f8730a2e44b4",
+    "semantic_hash": ""
+  },
+  "figur/sig_T8c_obstruksi_tertembus.png": {
+    "mtime": 1795700109.9538612,
+    "seen": 1795703716.2015371,
+    "ast_hash": "ac4ba80229232ab99edbf4d666654bc7",
+    "semantic_hash": ""
+  },
+  "figur/sig_T8d_intrinsik.png": {
+    "mtime": 1795700109.9558322,
+    "seen": 1795703716.201538,
+    "ast_hash": "e4af9b6b13130a553ee8081538a60547",
+    "semantic_hash": ""
+  },
+  "figur/sig_UjiTumpukan_3plus1.png": {
+    "mtime": 1795700109.9588308,
+    "seen": 1795703716.20154,
+    "ast_hash": "8b95d7a10b31e33bea4fd501f078575f",
+    "semantic_hash": ""
+  },
+  "figur/sig_WhiteHole_frontier.png": {
+    "mtime": 1795700109.9620574,
+    "seen": 1795703716.201542,
+    "ast_hash": "5d07be300d4acac5dea57fadb43d919a",
+    "semantic_hash": ""
+  },
+  "figur/sig_validasi_estimator.png": {
+    "mtime": 1795700109.9639475,
+    "seen": 1795703716.201544,
+    "ast_hash": "fd6a9556a11b2f07fd1d20c9d88c03fe",
+    "semantic_hash": ""
+  },
+  "figur/sm_kuark_ckm.png": {
+    "mtime": 1795700109.9667568,
+    "seen": 1795703716.201546,
+    "ast_hash": "11c312dff1debe4b3f4ceaa5f74b9044",
+    "semantic_hash": ""
+  },
+  "figur/spin2_decomposition.png": {
+    "mtime": 1795700109.9697514,
+    "seen": 1795703716.201547,
+    "ast_hash": "8022deb27e8b81c9f08dd133565a184a",
+    "semantic_hash": ""
+  },
+  "figur/static_ruler_L20.png": {
+    "mtime": 1795700109.9715126,
+    "seen": 1795703716.201549,
+    "ast_hash": "ce3da35d266585bb1c3fe43bf2ab0a7a",
+    "semantic_hash": ""
+  },
+  "figur/stone_uniteritas.png": {
+    "mtime": 1795700109.9732833,
+    "seen": 1795703716.2015512,
+    "ast_hash": "11893fd3705615ec23574775d639b6c3",
+    "semantic_hash": ""
+  },
+  "figur/taksonomi_cacat.png": {
+    "mtime": 1795700109.976084,
+    "seen": 1795703716.2015529,
+    "ast_hash": "64e9cbb48506a73dea42baf4cb640fed",
+    "semantic_hash": ""
+  },
+  "figur/tangga_fss_reguler.png": {
+    "mtime": 1795700109.9777029,
+    "seen": 1795703716.2015538,
+    "ast_hash": "2987db2231ffcc4100db6b72d28538c2",
+    "semantic_hash": ""
+  },
+  "figur/tekateki_map.png": {
+    "mtime": 1795700109.9801435,
+    "seen": 1795703716.201556,
+    "ast_hash": "5f6ec23eb47d16e1ad55070280417e30",
+    "semantic_hash": ""
+  },
+  "figur/tiga_pdf_banding.png": {
+    "mtime": 1795700109.981153,
+    "seen": 1795703716.201558,
+    "ast_hash": "c147b1f1e73593f6a7d6ff5d0eafff44",
+    "semantic_hash": ""
+  },
+  "figur/toe_frameworks_analysis.png": {
+    "mtime": 1795700109.9849885,
+    "seen": 1795703716.20156,
+    "ast_hash": "10d58c2e98ed45438f673b21c32a46b2",
+    "semantic_hash": ""
+  },
+  "figur/toe_scorecard.png": {
+    "mtime": 1795700109.9993834,
+    "seen": 1795703716.2015622,
+    "ast_hash": "f3dbfa3d0f7a01d3d30efc4fc18d7686",
+    "semantic_hash": ""
+  },
+  "figur/tqi_analysis.png": {
+    "mtime": 1795700110.0022628,
+    "seen": 1795703716.2015638,
+    "ast_hash": "39a5bd6e970f0ed891bf6a93f496539a",
+    "semantic_hash": ""
+  },
+  "figur/triase_5pdf_graf.png": {
+    "mtime": 1795700110.0048876,
+    "seen": 1795703716.201565,
+    "ast_hash": "c8adb49b40889e36ba58121a19751bec",
+    "semantic_hash": ""
+  },
+  "figur/u7_lockG.png": {
+    "mtime": 1795700110.0065937,
+    "seen": 1795703716.201567,
+    "ast_hash": "96aa660699232de07c40416aa81acad1",
+    "semantic_hash": ""
+  },
+  "figur/ucdt_L16_harvest.png": {
+    "mtime": 1795700110.0080137,
+    "seen": 1795703716.201569,
+    "ast_hash": "5f2f878c48599a1ca39a729c930fc42b",
+    "semantic_hash": ""
+  },
+  "figur/ucdt_L20_verdict.png": {
+    "mtime": 1795700110.010594,
+    "seen": 1795703716.201571,
+    "ast_hash": "b083f0f00125a8d9677701ba181c1a3e",
+    "semantic_hash": ""
+  },
+  "figur/ucdt_meshint_interim.png": {
+    "mtime": 1795700110.012284,
+    "seen": 1795703716.2015731,
+    "ast_hash": "d35d8bde4418585f04b99ebe62a8a9c0",
+    "semantic_hash": ""
+  },
+  "figur/ucdt_nbesar_prep.png": {
+    "mtime": 1795700110.0149708,
+    "seen": 1795703716.2015738,
+    "ast_hash": "694397e9bccabf0b1a1b0427536db20c",
+    "semantic_hash": ""
+  },
+  "figur/uji_fidelity.png": {
+    "mtime": 1795700110.019987,
+    "seen": 1795703716.201576,
+    "ast_hash": "f40fcc689e3279db71f9fdae2d80fa32",
+    "semantic_hash": ""
+  },
+  "figur/uji_materi_gelap.png": {
+    "mtime": 1795700110.024512,
+    "seen": 1795703716.201578,
+    "ast_hash": "39f7325ecc5e7cc2c5b4fb80dcf9ce3e",
+    "semantic_hash": ""
+  },
+  "figur/uk1_baca_G.png": {
+    "mtime": 1795700110.0300314,
+    "seen": 1795703716.20158,
+    "ast_hash": "f6c4a8bd16fade5b77a85634d3537062",
+    "semantic_hash": ""
+  },
+  "figur/verifikasi_jarlskog.png": {
+    "mtime": 1795700110.0325477,
+    "seen": 1795703716.2015822,
+    "ast_hash": "e076ffe6cd77cc7c23b5fc8c35339ea8",
+    "semantic_hash": ""
+  },
+  "figur/verifikasi_makalah_psi.png": {
+    "mtime": 1795700110.034962,
+    "seen": 1795703716.2015831,
+    "ast_hash": "35918370cdf917fe92f1e86b52f95fbd",
+    "semantic_hash": ""
+  },
+  "figur/verifikasi_rediagnosis_L20.png": {
+    "mtime": 1795700110.036752,
+    "seen": 1795703716.2015848,
+    "ast_hash": "c179c64bba3bae4b042b3ece4ca15468",
+    "semantic_hash": ""
+  },
+  "figur/verifikasi_terobosan3.png": {
+    "mtime": 1795700110.0384805,
+    "seen": 1795703716.201587,
+    "ast_hash": "6f107771885588fe90a9834177184000",
+    "semantic_hash": ""
+  },
+  "figur/waktu_lokal.png": {
+    "mtime": 1795700110.040107,
+    "seen": 1795703716.201589,
+    "ast_hash": "009bfc7a183c08784e32071e234ba1de",
+    "semantic_hash": ""
+  },
+  "figur/wave_particle_ti.png": {
+    "mtime": 1795700110.0427213,
+    "seen": 1795703716.201591,
+    "ast_hash": "db353adb03f67501f52552da4ad06786",
+    "semantic_hash": ""
+  },
+  "figur/z2_gauge.png": {
+    "mtime": 1795700110.0439367,
+    "seen": 1795703716.201592,
+    "ast_hash": "ca81b0d2d5abe7665aef023a6797df95",
+    "semantic_hash": ""
+  },
+  "figur/zhao_analysis.png": {
+    "mtime": 1795700110.0461843,
+    "seen": 1795703716.201594,
+    "ast_hash": "b7ce244867c55606d991da7fecf30c78",
+    "semantic_hash": ""
   }
 }

@@ -1,88 +1,248 @@
-# Teori Idris I — Postulat Supremasi Informasi (PSI) dan Graf Informasi Spektral (SIG)
+<p align="center">
+  <img src="assets/header.svg" alt="Teori Idris I: graf informasi acak yang menata diri menjadi struktur kisi" width="100%">
+</p>
 
-Arsip kerja program riset fondasi fisika oleh **Syamsuddin B. Idris** (peneliti independen,
-fisika teoretis). Postulatnya: informasi adalah substrat fundamental realitas, dengan ruang-waktu,
-materi, dan dinamika muncul dari strukturnya. Hipotesis yang diturunkan darinya divalidasi secara
-komputasional — simulasi numerik, uji konvergensi spektral, dan analisis dimensi emergen.
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Syamsuddin/Teori-Idris-I" alt="Lisensi GPL-3.0"></a>
+  <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white" alt="Python 3.9+">
+  <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white" alt="SciPy">
+  <img src="https://img.shields.io/badge/status-arsip%20kerja%20berjalan-orange" alt="Status: arsip kerja berjalan">
+  <br>
+  <img src="https://img.shields.io/badge/prinsip-falsifiabilitas%20%3E%20keindahan-8A2BE2" alt="Prinsip: falsifiabilitas di atas keindahan">
+  <a href="docs/PSI-SIG_Daftar_Falsifikasi.md"><img src="https://img.shields.io/badge/neraca%20v36-26%20lolos%20%C2%B7%2023%20gugur-informational" alt="Neraca v36: 26 lolos, 23 gugur"></a>
+  <a href="INDEX.md#3-daftar-uji-ber-pra-registrasi"><img src="https://img.shields.io/badge/pra--registrasi-32%20beku-2ea44f" alt="32 pra-registrasi beku"></a>
+  <img src="https://img.shields.io/github/last-commit/Syamsuddin/Teori-Idris-I" alt="Commit terakhir">
+</p>
 
-Prioritas metodologis program ini adalah **falsifiabilitas di atas keindahan matematis**. Itu
-tercermin pada isi repositori: setiap uji dibekukan lebih dulu dalam berkas pra-registrasi
-(`data/prereg_*.json`) yang memuat kriteria lulus dan gugur sebelum data pertama dihitung, dan
-hasil yang menggugurkan hipotesis sendiri disimpan setara dengan hasil yang mendukungnya.
+<p align="center">
+  <a href="#ringkasan">Ringkasan</a> ·
+  <a href="#status-program">Status</a> ·
+  <a href="#mulai-dari-mana">Mulai dari mana</a> ·
+  <a href="#metodologi">Metodologi</a> ·
+  <a href="#temuan-yang-paling-bisa-dipakai">Temuan</a> ·
+  <a href="#navigasi-arsip">Navigasi</a> ·
+  <a href="#reproduksi">Reproduksi</a> ·
+  <a href="#cara-mengutip">Kutipan</a>
+</p>
+
+---
+
+## Ringkasan
+
+**Teori Idris I** adalah arsip kerja program riset fondasi fisika oleh **Syamsuddin B. Idris**,
+peneliti independen fisika teoretis. Program ini menguji satu postulat: informasi adalah
+substrat fundamental realitas, sedangkan ruang-waktu, materi, dan dinamika muncul dari
+strukturnya.
+
+Postulat itu disebut **Postulat Supremasi Informasi (PSI)** dan diformalkan sebagai
+**Graf Informasi Spektral (SIG)**: sebuah graf dengan operator Laplacian ternormalisasi.
+Hipotesis yang diturunkan darinya divalidasi secara komputasi, lewat simulasi numerik, uji
+konvergensi spektral, dan analisis dimensi emergen dengan prototipe Python `tifpy`.
+
+Prioritas metodologisnya adalah **falsifiabilitas di atas keindahan matematis**. Setiap uji
+dibekukan lebih dulu dalam berkas pra-registrasi yang memuat kriteria lulus dan gugur sebelum
+data pertama dihitung. Hasil yang menggugurkan hipotesis disimpan setara dengan hasil yang
+mendukungnya, termasuk hasil yang menggugurkan klaim program ini sendiri.
+
+> **In brief (English).** A working archive of an independent research programme on the
+> foundations of physics. It tests whether spacetime can emerge from a spectral information
+> graph, using computation as the arbiter. Every test since 30 July 2026 was pre-registered
+> with frozen pass/fail criteria. The archive keeps its failures: the programme's own headline
+> constant was falsified by its own exact recomputation, and the resulting negative-results
+> manuscript, [*Pitfalls in claiming emergent four-dimensionality from finite graphs*](docs/Naskah_HasilNegatif_DimensiEmergen.md),
+> is written in English for the discrete quantum-gravity community.
+
+## Status program
+
+Ini arsip kerja yang sedang berjalan, **bukan teori yang sudah selesai**. Neraca falsifikasi
+menyatakan sendiri klaim mana yang masih berdiri dan mana yang sudah digugurkan oleh uji
+program ini, termasuk beberapa yang semula diumumkan sebagai capaian.
+
+<p align="center">
+  <img src="assets/neraca.svg" alt="Neraca falsifikasi v36: 26 lolos, 23 difalsifikasi, 9 aktif-berisiko, 11 belum diuji, 1 sebagian; empat temuan sesudah v36" width="100%">
+</p>
+
+Keadaan per 26 November 2026:
+
+- **Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 sudah gugur.** Pada torus-4D, limit estimator yang
+  tertulis tepat bernilai 4. Angka 0,035 adalah ekor ukuran-hingga dari ekstrapolasi berlengan
+  pendek, sehingga relasi turunannya (n_s = 5 − d_s, w = −1 + 𝔻/3) kehilangan dasar.
+- **Ke-26 entri lolos tercatat sebelum pra-registrasi pertama** (30 Juli 2026). Sesudah itu,
+  sembilan entri baru masuk neraca dan semuanya difalsifikasi.
+- **Vonis tinjauan menyeluruh (27 Oktober 2026):** belum ada prediksi hidup yang sekaligus
+  berhadapan dengan data eksternal, bernilai tanpa parameter bebas, dan belum gugur. Kontribusi
+  program saat ini bersifat metodologis dan negatif.
+- **Arah aktif:** makalah PSI v1.0 menurunkan tiga dimensi ruang tanpa memasangnya, dan rantai
+  derivasinya terverifikasi. Batasnya ikut dinyatakan: angka 3 ditanggung postulat PSI V, waktu
+  belum menjadi dimensi, dan panah waktu dari pembawa difusif gugur pada uji KJ1.
+
+Neraca v36 (9 September 2026) adalah versi terakhir yang dijahit. Koreksi sesudahnya tercatat di
+bagian [Koreksi dan pembalikan](TIME_LINE.md#koreksi) pada garis waktu.
 
 ## Mulai dari mana
 
-| berkas | isi |
+| tujuan | berkas |
 |---|---|
-| `makalah/Teori-Idris.pdf` | Buku: *Supremasi Informasi dan Asal-Usul Realitas* (98 halaman) |
-| `makalah/Teori_Idris_Sintesis_Terpadu.pdf` | Sintesis terpadu Makalah I–IV |
-| `makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf` | Postulat PSI dan geometri tiga dimensi emergen |
-| `docs/Teori_Idris_Makalah.md` | Makalah-master, dokumen teknis terpanjang |
-| `docs/Teori_Idris_Narasi_Populer.md` | Pengantar untuk pembaca umum |
-| [`TIME_LINE.md`](TIME_LINE.md) | Garis waktu pekerjaan dan pengujian, 10 Juli – 26 November 2026, dengan tautan ke setiap dokumen, figur, skrip, dan data |
+| Menilai program secara adil (baca ini **lebih dulu**) | [`docs/PSI-SIG_Daftar_Falsifikasi.md`](docs/PSI-SIG_Daftar_Falsifikasi.md) · [`docs/Naskah_HasilNegatif_DimensiEmergen.md`](docs/Naskah_HasilNegatif_DimensiEmergen.md) |
+| Vonis menyeluruh dan rekomendasi | [`docs/Teori_Idris_Tinjauan_Menyeluruh.md`](docs/Teori_Idris_Tinjauan_Menyeluruh.md) |
+| Arah aktif: tiga dimensi ruang dari graf | [`makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf`](makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf) · [dosir penilaiannya](docs/PSI-SIG_Dosir_MakalahPSI_v1.md) |
+| Apa yang belum diturunkan dan penghalangnya | [`docs/PSI-SIG_Daftar_Utang_ToE.md`](docs/PSI-SIG_Daftar_Utang_ToE.md) |
+| Buku: *Supremasi Informasi dan Asal-Usul Realitas* (98 halaman) | [`makalah/Teori-Idris.pdf`](makalah/Teori-Idris.pdf) |
+| Sintesis terpadu Makalah I–IV | [`makalah/Teori_Idris_Sintesis_Terpadu.pdf`](makalah/Teori_Idris_Sintesis_Terpadu.pdf) |
+| Makalah-master (dokumen teknis terpanjang) | [`docs/Teori_Idris_Makalah.md`](docs/Teori_Idris_Makalah.md) |
+| Pengantar untuk pembaca umum | [`docs/Teori_Idris_Narasi_Populer.md`](docs/Teori_Idris_Narasi_Populer.md) |
+| Urutan kerja per tanggal, dengan tautan ke setiap berkas | [`TIME_LINE.md`](TIME_LINE.md) |
 
-## Neraca — bagian yang paling penting dibaca
+## Metodologi
 
-| berkas | isi |
+Metodologi induknya disebut **CAEM** (*computer-assisted / experimental mathematics*).
+Komputasi menjawab *bahwa* sebuah angka keluar; derivasi menjawab *mengapa* ia harus begitu.
+Kata "bukti" hanya dipakai untuk derivasi analitik.
+
+```mermaid
+flowchart LR
+    P["Postulat PSI<br/>informasi sebagai substrat"] --> G["Graf SIG<br/>L = I − D⁻¹ᐟ² A D⁻¹ᐟ²"]
+    G --> L["Lema dulu<br/>bukti manual"]
+    L --> R["Pra-registrasi beku<br/>kriteria lulus/gugur + sha256"]
+    R --> K["Kontrol berdimensi<br/>diketahui, pipeline identik"]
+    K --> C["Komputasi<br/>seed eksplisit"]
+    C --> V{"Vonis"}
+    V -->|lolos| A["Neraca A"]
+    V -->|gugur| B["Neraca B"]
+    V -->|belum terputuskan| T["Neraca C"]
+    A & B & T --> D["Dokumen hasil<br/>+ TIME_LINE"]
+    D -.->|tag derivasi T1–T4,<br/>uji sirkularitas| P
+```
+
+Aturan yang mengikat setiap klaim "dimensi muncul", dari §8 naskah hasil-negatif:
+
+1. **Kontrol berdimensi diketahui** dijalankan lewat pipeline yang sama, dan kurva ukuran-hingganya
+   ditampilkan berdampingan dengan hasil.
+2. **Plot (d_s − 4)L²** dan tunjukkan plateaunya sebelum mengutip asimtot apa pun.
+3. **Konvensi jendela estimator dinyatakan**, dan konstanta ukuran-hingganya dikutip.
+4. **Minimal dua estimator independen sepakat.** Sebaran di atas 1,0 dibaca sebagai tanda objeknya
+   bukan manifold-like.
+5. **Ada pembanding di dimensi lain**, yaitu d = 2, 3, 5, dan 6.
+6. **Tidak ada target dimensi di mana pun**: tidak di aksi, penalti, koefisien, maupun embedding.
+7. **Kriteria gagal dibekukan sebelum data.**
+
+<p align="center">
+  <img src="assets/fase.svg" alt="Sepuluh fase kerja dari 10 Juli sampai 26 November 2026, dengan penanda pra-registrasi pertama pada 30 Juli" width="100%">
+</p>
+
+## Temuan yang paling bisa dipakai
+
+**Hukum ukuran-hingga eksak untuk dimensi spektral.** Kisi yang sungguh empat dimensi terbaca
+d_s = 4,677 pada L = 12. Kelebihannya mengikuti (d_s − 4)L² → C = 2π²⟨1/c⟩, dan nilai C
+bergantung pada jendela yang dipilih peneliti, bukan pada kisi. Fit tiga parameter pada kotak
+kecil meleset 0,56 dari limit sejati, pada data tanpa derau.
+
+<p align="center">
+  <img src="figur/fss_trap.png" alt="Kisi empat dimensi terbaca d_s = 4,56 bila hanya kotak kecil yang dilihat; hukum ukuran-hingga eksak dan konstantanya yang bergantung jendela" width="100%">
+</p>
+
+**Audit neraca.** Sejak pra-registrasi pertama, neraca hanya bertambah entri gugur. Dari 26 entri
+lolos, tidak ada yang merupakan ramalan baru yang dikonfirmasi pengamatan.
+
+<p align="center">
+  <img src="figur/audit_neraca.png" alt="Audit neraca falsifikasi: semua entri lolos tercatat sebelum pra-registrasi" width="100%">
+</p>
+
+**Tiga dimensi ruang dari ketahanan terhadap kegagalan (PSI v1.0).** Bibit graf minimum yang tahan
+kehilangan satu simpul memberi rank siklus β₁ = 3, dan lantai β₁ ≥ 3 terbukti sebagai teorema.
+Keluarga tanda-tangannya dapat dihitung, dan angka 4 tidak pernah muncul di dalamnya.
+
+<p align="center">
+  <img src="figur/verifikasi_makalah_psi.png" alt="Verifikasi makalah PSI: dimensi 3 adalah lantai yang diturunkan dari ketahanan-kegagalan" width="100%">
+</p>
+
+## Navigasi arsip
+
+| alat | kegunaan |
 |---|---|
-| `docs/PSI-SIG_Daftar_Falsifikasi.md` | Neraca klaim: mana yang lolos, mana yang difalsifikasi, mana yang masih berisiko |
-| `docs/PSI-SIG_Daftar_Utang_ToE.md` | Daftar utang terbuka — apa yang belum diturunkan dan apa yang menghalanginya |
-| `docs/Naskah_HasilNegatif_DimensiEmergen.md` | Naskah hasil-negatif (bahasa Inggris): jebakan dalam mengklaim empat dimensi emergen dari graf berhingga, termasuk falsifikasi atas konstanta yang program ini sendiri pernah publikasikan |
-| `docs/Teori_Idris_Tinjauan_Menyeluruh.md` | Tinjauan menyeluruh atas program |
-| `figur/toe_scorecard.png` | Papan skor status tiap klaim |
-| `figur/peta_jalan.png` | Peta jalan program |
+| [`INDEX.md`](INDEX.md) | Peta seluruh dokumen dan artefak: titik masuk, 13 topik, daftar uji ber-pra-registrasi, indeks terbalik berkas → dokumen, konvensi nama |
+| [`TIME_LINE.md`](TIME_LINE.md) | Garis waktu per tanggal, dengan status setiap dokumen dan neraca per entri |
+| [`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md) | Laporan graf pengetahuan `docs/`, `kode/`, `makalah/`: 3.376 node, 6.365 edge |
+| [`graphify-out/graph3d.html`](graphify-out/graph3d.html) | Graf pengetahuan 3D interaktif. GitHub tidak merender HTML: clone repo lalu buka berkasnya di browser |
+| [`CLAUDE.md`](CLAUDE.md) | Instruksi kerja untuk agen AI yang membantu riset ini |
 
-## Susunan repositori
+### Susunan repositori
 
+```text
+makalah/        5 berkas   buku dan makalah terbit (PDF)
+docs/         276 berkas   makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
+figur/        268 berkas   figur hasil (PNG), masing-masing dengan keterangan metode di dalamnya
+kode/          54 berkas   skrip uji dan modul tifpy (Python, LaTeX, notebook)
+data/         198 berkas   32 pra-registrasi beku dan hasil terhitung (JSON, CSV)
+assets/                    gambar README (dibangkitkan kode/build_readme_assets.py)
+graphify-out/              graf pengetahuan dan tampilan 2D/3D-nya
 ```
-makalah/   5 berkas    buku dan makalah terbit (PDF)
-docs/    276 berkas    makalah-master, neraca, dosir uji, dan kajian pustaka (Markdown)
-figur/   268 berkas    seluruh figur hasil (PNG), masing-masing dengan keterangan metode di dalamnya
-kode/     52 berkas    skrip yang menghasilkan hasil dan figur (Python, LaTeX, notebook)
-data/    198 berkas    pra-registrasi beku dan hasil terhitung (JSON, CSV)
-```
 
-Data mentah besar (`.npz`, sekitar 56 MB) sengaja tidak disertakan karena dapat dibangkitkan
-ulang dari skrip di `kode/`.
+### Konvensi yang berlaku di seluruh arsip
 
-## Konvensi yang berlaku di seluruh arsip
-
-- **Operator.** Laplacian ternormalisasi $L_{\rm sym} = I - D^{-1/2} A D^{-1/2}$, spektrum di
-  $[0,2]$, jejak $=N$, rerata nilai-eigen $=1$.
-- **Dimensi spektral.** $d_s(t) = -2\,d\ln K/d\ln t$ dari jejak panas
-  $K(t)=\mathrm{Tr}\,e^{-tL_{\rm sym}}$, dibaca pada plateau inframerah. Lihat
-  `docs/Naskah_HasilNegatif_DimensiEmergen.md` §3 untuk mengapa nilai plateau bergantung pada
-  konvensi jendela yang dipilih peneliti, dan apa akibatnya bagi ekstrapolasi.
-- **Dimensi dari satu estimator dianggap fatamorgana** sampai estimator-silang yang independen
-  setuju. Sebaran antar-estimator di atas $1{,}0$ dibaca sebagai bukti objeknya bukan
-  manifold-like.
-- **Pra-registrasi.** Tiap uji punya berkas `data/prereg_*.json` berisi kriteria lulus, kriteria
-  gugur, larangan, dan sering kali ramalan penulis sendiri — dibekukan dengan sha256 sebelum data
-  dihitung. Setiap penyimpangan dari rencana dinyatakan terbuka di dokumen hasilnya.
-- **Bahasa.** Dokumen program berbahasa Indonesia; naskah hasil-negatif berbahasa Inggris karena
+- **Operator:** L_sym = I − D^(−1/2) A D^(−1/2), spektrum di [0, 2], jejak = N, rerata nilai-eigen = 1.
+- **Dimensi spektral:** d_s(t) = −2 d ln K / d ln t dari jejak panas K(t) = Tr e^(−t L_sym), dibaca
+  pada plateau inframerah dengan jendela baku t ∈ [0,12; 0,45]/λ₁.
+- **Dimensi dari satu estimator dianggap fatamorgana** sampai estimator independen lain setuju.
+- **Pra-registrasi:** setiap uji punya `data/prereg_*.json` berisi kriteria lulus, kriteria gugur,
+  larangan, dan sering kali ramalan penulis sendiri, dibekukan dengan sha256 sebelum data dihitung.
+  Setiap penyimpangan dari rencana dinyatakan terbuka di dokumen hasilnya.
+- **Bahasa:** dokumen program berbahasa Indonesia. Naskah hasil-negatif berbahasa Inggris karena
   pembacanya komunitas gravitasi-kuantum diskret.
-
-## Status
-
-Ini **arsip kerja yang sedang berjalan**, bukan teori yang sudah selesai. Dokumen neraca di atas
-menyatakan sendiri klaim mana yang masih berdiri dan mana yang sudah digugurkan oleh uji program
-ini sendiri — termasuk beberapa yang semula diumumkan sebagai capaian. Pembaca yang ingin menilai
-program ini secara adil sebaiknya membaca `docs/PSI-SIG_Daftar_Falsifikasi.md` dan
-`docs/Naskah_HasilNegatif_DimensiEmergen.md` lebih dulu, bukan terakhir.
 
 ## Reproduksi
 
-Skrip di `kode/` hanya memerlukan `numpy`, `scipy`, dan `matplotlib`; Python 3.9 atau lebih baru.
-Beberapa uji berat menyebutkan kebutuhan memorinya di dalam dokumen yang bersangkutan.
+Skrip di `kode/` hanya memerlukan `numpy`, `scipy`, dan `matplotlib` dengan Python 3.9 atau lebih
+baru. Seed acak dinyatakan eksplisit di setiap skrip.
 
+```bash
+git clone https://github.com/Syamsuddin/Teori-Idris-I.git
+cd Teori-Idris-I
+python3 -m venv .venv
+.venv/bin/pip install numpy scipy matplotlib
+.venv/bin/python kode/tifpy_spectral.py   # validasi estimator pada kisi berdimensi diketahui
 ```
-pip install numpy scipy matplotlib
+
+Data mentah besar (`.npz`, sekitar 56 MB) sengaja tidak disertakan karena dapat dibangkitkan ulang
+dari skrip di `kode/`. Beberapa uji berat menyebutkan kebutuhan memorinya di dokumen yang
+bersangkutan; uji L = 20, misalnya, memerlukan sekitar 10–12 GB RAM dan berjam-jam komputasi.
+
+Berkas turunan dibangkitkan ulang dengan:
+
+```bash
+python3 kode/build_index.py           # INDEX.md dari TIME_LINE.md
+python3 kode/build_readme_assets.py   # gambar SVG di assets/
+python3 kode/build_graph3d.py         # graphify-out/graph3d.html dari graph.json
 ```
+
+## Cara mengutip
+
+Gunakan tombol **Cite this repository** di sidebar GitHub (dari [`CITATION.cff`](CITATION.cff)),
+atau:
+
+```bibtex
+@misc{idris2026teoriidris,
+  author       = {Idris, Syamsuddin B.},
+  title        = {Teori Idris I: Postulat Supremasi Informasi dan Graf Informasi Spektral --- arsip kerja},
+  year         = {2026},
+  howpublished = {\url{https://github.com/Syamsuddin/Teori-Idris-I}},
+  note         = {Arsip kerja riset fondasi fisika, termasuk neraca falsifikasi dan pra-registrasi}
+}
+```
+
+## Berkontribusi
+
+Kritik paling berguna bagi program ini adalah yang dapat menggugurkan sebuah klaim. Bila Anda
+menemukan kesalahan derivasi, uji yang tidak memadai, atau hasil serupa di literatur yang belum
+dirujuk, silakan buka [issue](https://github.com/Syamsuddin/Teori-Idris-I/issues) dengan merujuk
+berkas dan baris yang bersangkutan. Usulan uji baru sebaiknya menyertakan kriteria gugurnya dan
+kontrol berdimensi diketahui.
 
 ## Lisensi
 
-Hak cipta © Syamsuddin B. Idris.
+Hak cipta © 2026 Syamsuddin B. Idris.
 
-Repositori ini dilisensikan di bawah **GNU General Public License versi 3** (GPL-3.0). Teks
-lengkap lisensi ada di [`LICENSE`](LICENSE). Karya ini disediakan tanpa jaminan apa pun,
-sebagaimana dinyatakan pada bagian 15 dan 16 lisensi tersebut.
+Repositori ini dilisensikan di bawah **GNU General Public License versi 3** (GPL-3.0). Teks lengkap
+lisensi ada di [`LICENSE`](LICENSE). Karya ini disediakan tanpa jaminan apa pun, sebagaimana
+dinyatakan pada bagian 15 dan 16 lisensi tersebut.

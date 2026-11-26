@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Bila Anda memakai arsip ini, mohon kutip sebagai berikut."
+title: "Teori Idris I: Postulat Supremasi Informasi dan Graf Informasi Spektral — arsip kerja"
+type: software
+authors:
+  - family-names: Idris
+    given-names: Syamsuddin B.
+repository-code: "https://github.com/Syamsuddin/Teori-Idris-I"
+license: GPL-3.0-only
+date-released: "2026-11-26"
+abstract: >-
+  Arsip kerja program riset fondasi fisika yang menguji Postulat Supremasi Informasi (PSI):
+  informasi sebagai substrat fundamental, dengan ruang-waktu, materi, dan dinamika muncul dari
+  strukturnya. Postulat diformalkan sebagai Graf Informasi Spektral (SIG) dan diuji secara
+  komputasi lewat uji ber-pra-registrasi, termasuk neraca falsifikasi dan naskah hasil-negatif.
+keywords:
+  - foundations of physics
+  - emergent spacetime
+  - spectral dimension
+  - information graph
+  - pre-registration
+  - falsifiability
