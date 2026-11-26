@@ -1,0 +1,13 @@
+{
+ "judul": "TINJ-D — Apakah D=d_inf-4=0,035 milik estimator-SIG pada torus-4D, atau artefak prosedur numerik?",
+ "dibekukan_utc": "2026-10-27T15:08:22Z",
+ "latar": "Makalah §4.23: tangga statik torus-4 (N=1296-160000) difit d_inf+cN^-omega -> d_inf=4,035 (omega=0,52); 'Konstanta Idris' D=d_inf-4=0,035 dipertahankan => n_s=0,965 (A8 LOLOS). Tabel-status makalah sendiri: kontrol statik-7titik L=8..28 'torus-PASTI-4D' baca d_inf=4,046 => 'BIAS-PROSEDUR +0,046'. Estimator: K(t)=Tr exp(-t L_sym), d_heat=-2 dlnK/dlnt, jendela IR [0,12/lambda1, 0,45/lambda1].",
+ "argumen_analitik": "Torus periodik: teorema limit-pusat lokal (graf kristal) => K(t)~C t^-2 (1+a/t+...) untuk 1<<t<<L^2; pada kontinuum T^4 suku-dual Poisson ~exp(-pi^2/(lambda1 t)) <= exp(-21,9) di jendela. Jendela ~L^2 => koreksi kisi O(1/L^2)=O(N^-1/2). Maka d_s(N) -> 4 TEPAT, omega=1/2 sebagai suku-terdepan.",
+ "prediksi_beku": "Spektrum EKSAK (tanpa KPM) pada torus hiperkubik DAN torus-Kuhn (30 tetangga +-e_S): fit-bebas d_inf+cN^-omega pada rentang N program memberi |d_inf-4| < 0,01; bila |d_inf-4| >= 0,03 maka 0,035 adalah milik DEFINISI-estimator (jendela), bukan prosedur numerik -- harus dilaporkan demikian.",
+ "titik_gagal": "|d_inf_eksak - 4| >= 0,03 pada salah satu penggaris => prediksi saya gugur.",
+ "batas": "Program memakai KPM + mungkin varian pembacaan-plateau berbeda; uji ini mengikat definisi-jendela tertulis di makalah §3, bukan kode asli.",
+ "larangan": [
+  "ambang tak digeser",
+  "dilarang menyimpulkan apa pun tentang ansambel DINAMIK dari uji statik ini"
+ ]
+}

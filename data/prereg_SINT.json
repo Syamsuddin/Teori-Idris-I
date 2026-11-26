@@ -1,0 +1,47 @@
+{
+ "judul": "SINT — uji-jatuh atas klaim numerik yang menanggung beban di 'Teori Idris: Sintesis Terpadu Makalah I–IV' (27 Okt 2026)",
+ "dibekukan_utc": "2026-10-27T23:44:29Z",
+ "protokol": "analitik-matematis; lema-dulu, komputasi=uji-jatuh; dosir-penilaian (bukan klaim-teori baru)",
+ "kejujuran_pra_prereg": "SUDAH DILIHAT sebelum prereg: teks penuh makalah (13 hal.) dan kode sembilan skrip, serta KELUARAN skrip pada benih bawaan: uji_siegel mencetak 'False' dengan min absolut (N-bawah)=-3,06e-3, (atas-N)=-5,73e-5, (N-C^2)=2,43e-7; waktu_idrisy: deret S_spek per-10-satuan memperlihatkan penurunan (A 0,915->0,746; B 0,847->0,610); kecepatan.py (T=14): c=0,895/0,895/0,884/0,872 untuk A=0,05/0,5/2/4; isotropi.py (T=16): c 0,839/0,838 pada eps=1e-3, rasio 1,0075/0,9987/0,9520 untuk eps 1e-4/1e-3/1e-2; planck.py: kontrol acak memakai max(1,int(RATE)) dengan RATE=400/575 sehingga 1 kelahiran/langkah (bukan laju sama), dan operasinya tak menghapus sisi v-w (endogen menghapus + triangulasi); dinamika_J amp=0,6 tereproduksi. BELUM DIHITUNG: galat RELATIF Teorema 4(b,d); desain faktorial T2; garis-dasar acak T3; c tak-tersensor dan c teori-linear T4; konvergensi-dt T5; benih lain.",
+ "uji": {
+  "T1_Teorema4": {
+   "klaim_makalah": "Tabel 2: (b) galat relatif terburuk -1,1e-9 (kesetaraan n=1), (d) +2,8e-4",
+   "metode": "ulang 2000 sampel uji_siegel (benih 42, urutan identik); galat RELATIF; sampel terburuk dihitung ulang mpmath 50 digit dari nilai singular",
+   "lema_dulu": "f(u)=sinh^2(sqrt u)=sum_k 4^k u^k/(2(2k)!) berkoefisien positif => cembung, f(0)=0 => Jensen (bawah) + superaditif (atas). Teorema benar analitik.",
+   "prediksi": "pelanggaran relatif maks <=1e-9 (double), <=1e-30 (mpmath); 'False' = artefak toleransi absolut pada <N> besar (>=1e4)",
+   "titik_gagal": "pelanggaran relatif >1e-6 yang bertahan di mpmath => contoh-tandingan Teorema 4(b)"
+  },
+  "T2_regulasi_diri": {
+   "klaim_makalah": "Tabel 6 / Prediksi 8: aturan kelahiran endogen (N_v>1) meregulasi; kontrol acak 'laju dan latar sama' tidak",
+   "metode": "faktorial 2x2: seleksi {kelengkungan N_v>1, acak} x operasi {B: belah-sisi-terpanjang+hapus+triangulasi, T: tambah-tengah-tanpa-hapus}; laju acak = akumulasi pecahan RATE endogen; benih 0,1,2; V=400; plus kontrol asli makalah",
+   "prediksi_terarah": "(a) diagonal makalah tereproduksi; (b) acak+B: P(N>1)>=0,3 (seleksi esensial — memihak makalah); (c) kelengkungan+T: P(N>1)>=0,3 (penghapusan esensial)",
+   "titik_gagal": "acak+B P(N>1)<=0,05 => regulasi berasal dari OPERASI belah-hapus, bukan dari aturan kelengkungan; atribusi makalah gugur"
+  },
+  "T3_plato_entropi": {
+   "klaim_makalah": "Postulat 6 'entropi spektral kelengkungan tidak turun'; §8 'tidak pernah turun dan diwariskan'; Prediksi 6",
+   "lema_dulu": "S ternormalisasi invarian terhadap p_k->c p_k; gesekan seragam -gamma v meredam semua moda dengan laju sama (rezim linear) => S tak berubah oleh peredaman: 'tidak turun meski diredam' terpasang by-construction",
+   "metode": "ulang skenario A/B/C benih 0 (urutan RNG identik), cacah penurunan S per 5 satuan waktu; garis-dasar S_acak = medan (x, log y) iid N(0,1) pada graf akhir yang sama (500 tarikan)",
+   "prediksi": "(i) S turun pada >=3 interval per skenario; (ii) plato akhir (rerata t>=60) berada dalam +-0,05 dari S_acak",
+   "titik_gagal": "|plato - S_acak|>0,05 pada >=2 dari 3 skenario => plato membawa informasi spesifik (tafsir 'diwariskan' bertahan)"
+  },
+  "T4_universalitas_c": {
+   "klaim_makalah": "Prop 3: c tak bergantung amplitudo hingga <1%; nilai teoretis 1; §13: perlambatan 2,5% = artefak ambang",
+   "lema_dulu": "linearisasi E=sum sinh^2(d/2) di y=1: x''=-(1/2)Lx => c_Euclid=1/sqrt2 isotropik pada k->0; estimator makalah = median waktu-tiba per jarak MANHATTAN => acuan bukan 1",
+   "metode": "kisi 31x31, A in {0,05; 4}, satu run T=24 dicatat untuk eps {1e-4,1e-3,1e-2}; sensor T in {14,16,24}; teori linear eksak via eigen-dekomposisi L dengan detektor sama",
+   "prediksi": "(a) c(A=0,05)=c_linear dalam 1%; (b) |c(T=14)-c(T=24)|>0,02 untuk salah satu A pada eps=1e-3 (sensor); (c) rasio amplitudo pada T=24 dalam 1% untuk eps<=1e-3; (d) c_linear(T=24,eps=1e-3)<0,95",
+   "titik_gagal": "(c) gagal => universalitas gugur pada data tak-tersensor; (d) gagal => acuan 1 sah"
+  },
+  "T5_transisi_dt": {
+   "klaim_makalah": "Tabel 4 / Transisi Idrisy: amp 3,0 fraksi kasar 0,626 (hanyut energi 21%, 'indikatif')",
+   "metode": "dinamika_J.py amp in {2,0; 3,0} x dt in {0,005; 0,002; 0,001}",
+   "prediksi": "(a) baris amp 2,0 dan 3,0 tereproduksi pada dt bawaan; (b) fraksi kasar amp 3,0 berubah <0,1 antara dt 0,005 dan 0,001",
+   "titik_gagal": "perubahan >0,1 => baris amp-3,0 belum konvergen; 'Transisi' pada amp kuat tak dapat diklaim dari data ini"
+  }
+ },
+ "larangan": [
+  "ambang tak digeser",
+  "md_math_lint sebelum simpan",
+  "tak menyebut makalah 'difalsifikasi' — yang diuji klaim numerik tertentu; teorema Level-2 analitik dinilai terpisah",
+  "kritik tata-nama 'Kelengkungan Idrisy' TIDAK diangkat ulang (dicabut pasca-audit KP1)"
+ ]
+}

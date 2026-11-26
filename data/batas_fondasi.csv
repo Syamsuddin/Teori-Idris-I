@@ -1,0 +1,21 @@
+nama,rumus,nilai,satuan,sumber
+Landauer E_bit (T=300 K),k_B*T*ln2,2.870979e-21,J,Landauer 1961
+Landauer E_bit (T=3 K),k_B*T*ln2,2.870979e-23,J,Landauer 1961
+Landauer E_bit (T=1 K),k_B*T*ln2,9.569930e-24,J,Landauer 1961
+p_bit radiasi searah (T=300 K),k_B*T*ln2/c,9.576555e-30,kg m/s,Landauer 1961 + p=E/c foton
+p_bit radiasi searah (T=3 K),k_B*T*ln2/c,9.576555e-32,kg m/s,Landauer 1961 + p=E/c foton
+p_bit radiasi searah (T=1 K),k_B*T*ln2/c,3.192185e-32,kg m/s,Landauer 1961 + p=E/c foton
+Thrust per laju-hapus (T=300 K),R_bit*k_B*T*ln2/c per (bit/s),9.576555e-30,N/(bit/s),turunan Blok 2
+Thrust @ 1 GHz hapus-bit (T=300 K),1e9 * k_B*300*ln2/c,9.576555e-21,N,turunan Blok 2
+Roket foton F/P,1/c,3.335641e-09,N/W,p=E/c radiasi EM
+Roket foton @ 1 MW,"P/c, P=1e6 W",3.335641e-03,N,p=E/c radiasi EM
+Energi diam wahana 1000 kg,m*c^2,8.987552e+19,J,relativitas khusus
+"Bekenstein I_max (1000 kg, R=5 m)",2*pi*R*E/(hbar*c*ln2),1.288454e+47,bit,Bekenstein 1981
+N_hapus maks dgn seluruh mc^2 (300 K),m*c^2/(k_B*T*ln2),3.130483e+40,bit,Landauer 1961 + anggaran energi
+Rasio I_max/N_hapus (300 K),2*pi*R*k_B*T*ln2/(hbar*c) * ... ,4.115831e+06,-,turunan Blok 4
+Impuls maks hapus-semua (searah),N_hapus*p_bit = m*c,2.997925e+11,N s,identitas: suhu tercoret
+Margolus-Levitin per joule,2/(pi*hbar),6.036761e+33,ops/(s J),Margolus & Levitin 1998
+Bremermann per kg,c^2/h,1.356392e+50,bit/(s kg),Bremermann 1962
+ML ops/s wahana 1000 kg,2*m*c^2/(pi*hbar),5.425570e+53,ops/s,Margolus & Levitin 1998
+"Laju-hapus maks @ P=1 MW, T=300 K",P/(k_B*T*ln2),3.483133e+26,bit/s,Landauer 1961
+Identitas F_max akuntansi-bit,R*(k_B*T*ln2/c) = P/c,3.335641e-03,N (P=1 MW),"identitas aljabar, verif SymPy"

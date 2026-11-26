@@ -1,0 +1,33 @@
+{
+ "judul": "HUB1 — Konstruksi tunggal kovarian + kerucut-cahaya dengan cutoff-hub: apakah p_L-manifold BERTAHAN sambil derajat-maks DATAR (syarat-2 lunas)?",
+ "dibekukan_utc": "2026-07-31T14:05:24Z",
+ "protokol": "analitik-matematis; komputasi=uji-jatuh; menutup caveat-hub AK4 (kerucut relasi-penuh maxdeg~2400, Hasse 97-225 masih-naik)",
+ "latar": "AK4: akar-4=signature Lorentzian, kerucut-cahaya (|Δx|<c·Δt) beri chain-exponent p_L=0,20-0,29 COCOK manifold-D4 (kalibrasi sprinkling 0,21) — TAPI hub-masif: relasi-penuh maxdeg~2400-3200, reduksi-Hasse turun ke 97-225 NAMUN masih tumbuh dgn N (syarat-2 derajat-terbatas belum lunas). KOV-a: kovarian tercapai konstruktif. HUB1 menguji apakah SATU konstruksi memenuhi TIGA syarat serentak: kovarian [KOV-a] + lokalitas-chain [AK4 kerucut] + derajat-terbatas [cutoff-baru].",
+ "definisi_cutoff_kovarian": "Cutoff-hub HARUS kovarian (fungsi data-quenched, bukan agregat-berjalan). MEKANISME: node r menyambung ke k_max leluhur TERDEKAT dalam waktu-proper Minkowski τ²=(c·Δt)²−|Δx|² (τ²>0 timelike, di dalam kerucut-masa-lalu). 'Terdekat' = τ terkecil (paling dekat-kausal). Derajat-MASUK di-cap k_max EKSAK. Derajat-KELUAR (dipilih node-masa-depan): karena nearest-in-proper-time memilih leluhur PERSIS-di-belakang, tiap node hanya dipilih node tepat-di-depannya ⟹ derajat-keluar juga O(k_max) — HIPOTESIS yang diuji, bukan diasumsikan.",
+ "objek": "Konstruksi generatif tunggal: t_r=rank/N, x_r~U[0,1]^s iid quenched (s=3⟹D=4), KOVARIAN. Aturan HC: sambung r ke k_max leluhur {j<r: τ²(r,j)>0} dgn τ terkecil. c=1 (dicatat, hanya konektivitas). Bandingkan vs kerucut-Hasse-penuh AK4 (kontrol: hub-tumbuh) dan sprinkling-D4 (kalibrasi p_L).",
+ "diagnostik_wajib": "SEBELUM konstruksi: diagnosis apakah hub-tumbuh Hasse-penuh AK4 adalah (a) artefak-BATAS-kotak (node-sudut/origin, saturasi di N besar) atau (b) tumbuh-genuin. Ukur distribusi-derajat + posisi-hub. Bila (a), cutoff mungkin tak-perlu; bila (b), cutoff wajib.",
+ "prediksi_terarah_beku": {
+  "H-HUB1a_derajat_datar": "HC k-nearest-cone: derajat-maks DATAR/jenuh dgn N (mis. <2× lipat dari N=600 ke N=4800), BERBEDA dari Hasse-penuh yg naik 97→225.",
+  "H-HUB1b_pL_bertahan": "HC p_L tetap di band-manifold 0,18-0,30 (tak kolaps ke blob p<0,15 maupun melonjak ke rantai~N p>0,5).",
+  "H-HUB1c_joint": "KEDUANYA serentak ⟹ tiga-syarat (kovarian+lokalitas+derajat) dipenuhi satu-konstruksi = capaian-nyata."
+ },
+ "kriteria_vonis": {
+  "TIGA-SYARAT-SERENTAK": "derajat-maks datar (rasio N=4800/600 < 2) DAN p_L∈[0,18;0,30] ⟹ konstruksi tunggal penuhi kovarian+lokalitas+derajat serentak; utang-d4 tinggal 1 syarat (dimensi-emergen KOV-d).",
+  "TRADE-OFF": "cutoff datarkan derajat TAPI p_L kolaps <0,15 (atau sebaliknya) ⟹ syarat-1 dan syarat-2 TEGANG, tak-bisa-serentak dgn mekanisme ini — temuan-negatif berharga (utang: mekanisme cutoff lain).",
+  "CUTOFF-TAK-PERLU": "bila diagnostik tunjukkan hub Hasse-penuh SATURASI (artefak-batas), maka syarat-2 sebenarnya sudah-lunas asimtotik — cutoff tak-diperlukan, laporkan."
+ },
+ "penjaga_metodologis": [
+  "kalibrasi chain sprinkling-D4 (p_L≈0,21) sbagai acuan-relatif (bias finite-size diketahui).",
+  "chain-length estimator (BUKAN diameter — patologi relasi-padat AK4).",
+  "cek konektivitas tiap varian (komponen=1).",
+  "PELAJARAN-TEPI: bila derajat 'datar' konfirmasi lintas ≥4 titik-N, bukan dua.",
+  "scan k_max (mis. 6,12,24) — laporkan trade-off p_L vs derajat sbg fungsi k_max.",
+  "multi-seed≥3; ambang tak-digeser."
+ ],
+ "larangan": [
+  "ambang tak digeser",
+  "md_math_lint sebelum simpan",
+  "dilarang klaim emergensi-dimensi (s dipasang, KOV-d terbuka)",
+  "dilarang setel c/k_max demi-hasil setelah lihat p_L (hanya utk konektivitas/scan-terdaftar)"
+ ]
+}

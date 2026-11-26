@@ -1,0 +1,36 @@
+{
+ "judul": "Serangan 2 — U-Asal-Celah-Spektral: apakah mekanisme-tunneling MERAMALKAN rasio-massa, atau hanya mengakomodasinya?",
+ "dibekukan_utc": "2026-07-30T12:52:30Z",
+ "PENGAKUAN_STATUS_BUTA": {
+  "TIDAK_BUTA": "Rasio-massa lepton adalah konstanta-buku-teks yang saya sudah tahu sebelum uji ini (206,77 dan 16,82); kappa_4D=2,906 dan kappa_terukur=3,136 saya baca dari PSI-SIG_GarisTunneling_dari_Kun.md SEBELUM membekukan kriteria ini. Lengan ini karena itu BUKAN uji-buta. Yang menyelamatkannya dari sirkularitas: kappa diturunkan di sesi-lampau lewat arccosh(1-d*E_ikat) dan TIDAK PERNAH dicocokkan ke massa lepton — saya reproduksi derivasinya di sel-audit dan cocok (d=1 selisih 0,0004).",
+  "BUTA": "Rasio-kuark (gen1->2 dan gen2->3 untuk up-type/down-type) belum saya hitung saat kriteria ini dibekukan."
+ },
+ "PENCABUTAN_KRITERIA_DOSIR": "Dosir menetapkan LULUS = dua rasio dalam +/-10% dari satu kappa. Kriteria itu SAYA CABUT sebagai ill-posed: uji-daya (dihitung sebelum vonis) menunjukkan ketidakpastian-alat sendiri = +53% pada rasio m_mu/m_e (sigma_kappa=0,230 dikali dR=1,835 di eksponen) = 5,3x LEBIH LEBAR dari jendela. Tak-ada hasil yang bisa mendarat di +/-10%; menyatakan LULUS di sana akan mengulang §4.41f. Dosir juga mengklaim 'dua rasio dari satu kappa = OVER-DETERMINASI' — klaim itu SAYA CABUT JUGA: setiap rasio datang dengan integer-dR sendiri, jadi 2 observabel vs 2 integer bebas = TEPAT-DITENTUKAN, bukan over-determinasi.",
+ "hipotesis_dan_kriteria": {
+  "H1_spasi-sama (kappa-INDEPENDEN, daya-penuh)": {
+   "isi": "Tiga generasi = jenis-cacat sama pada R berspasi-sama (progresi-aritmetik, struktur famili-Z3 alami).",
+   "prediksi": "m_mu/m_e = m_tau/m_mu, yaitu rasio-dari-rasio = 1 — TANPA bergantung nilai kappa.",
+   "GAGAL": "rasio-dari-rasio menyimpang >2x dari 1.",
+   "catatan": "kappa-independen -> ketidakpastian-alat TIDAK melemahkan uji ini. Daya penuh."
+  },
+  "H2_celah-generasi-universal (kappa-INDEPENDEN, daya-penuh, OVER-DETERMINASI SEJATI)": {
+   "isi": "Celah-R gen1->2 universal lintas-famili (lepton, up-kuark, down-kuark) karena struktur-Z3 sama.",
+   "prediksi": "m_mu/m_e = m_c/m_u = m_s/m_d (3 observabel, 1 integer) — inilah satu-satunya versi yang benar-benar over-determined.",
+   "GAGAL": "sebaran ketiga rasio >2x.",
+   "catatan": "Uji ini BUTA saat pembekuan."
+  },
+  "H3_integer-dR dengan kappa-diturunkan (kappa-BERGANTUNG, daya-terbatas)": {
+   "isi": "dR antar-generasi = integer kisi, kappa dipatok pada nilai-turunan 2,906+/-0,230.",
+   "uji": "chi2 di RUANG-dR (tempat kappa masuk LINEAR, bukan eksponensial): dR_perlu vs integer-terdekat.",
+   "GAGAL": "chi2 menolak pada p<0,05 DENGAN sigma_kappa sekarang.",
+   "BATAS-JUJUR": "tak-bisa 'LULUS' — 2 integer bebas menyerap 2 observabel; ketiadaan-penolakan BUKAN konfirmasi."
+  }
+ },
+ "syarat_agar_front_ini_jadi_PERAMAL": "H3 baru menjadi uji-tegas bila sigma_kappa turun < 0,065 (2,2%): saat itu selisih dR_perlu=1,835 vs integer-2 (=0,165) menjadi >4 sigma_dR dan hipotesis-integer bisa DIJATUHKAN. Target-komputasi konkret: ukur kappa_4D pada L=16/18/20 dan ekstrapolasi finite-size (sekarang hanya L=14, sigma=0,230).",
+ "larangan": [
+  "Dilarang merakit konstanta dari kombinasi pi/ln2/akar agar mendekati sasaran (penyakit penyebut 4,17 §4.41f).",
+  "Dilarang menyetel kappa per-rasio lalu menyebutnya derivasi.",
+  "Dilarang menyatakan LULUS pada jendela yang lebih sempit dari ketidakpastian-alat.",
+  "Dilarang mengubah arah kriteria setelah data dibaca (§4.41f butir-2)."
+ ]
+}

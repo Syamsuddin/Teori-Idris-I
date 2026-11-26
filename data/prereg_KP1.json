@@ -1,0 +1,44 @@
+{
+ "judul": "KP1 — Apakah Kelengkungan Idrisy berperilaku seperti KELENGKUNGAN? Uji Stokes/Bianchi pada graf banyak-plaket, dengan konsekuensi langsung bagi Aksi Idrisy (Level-3)",
+ "dibekukan_utc": "2026-10-27T14:20:18Z",
+ "protokol": "analitik-matematis; lema-dulu, komputasi=uji-jatuh; menguji kandidat prediksi-BERISIKO satu-satunya dari dosir penilaian art 8bd76765",
+ "kejujuran_pra_prereg": "SUDAH diketahui/diverifikasi sebelum prereg ini: (i) Teorema 2 dan 4 makalah tegak eksak (240 percobaan n<=6; 65 titik (r,phi)); (ii) [m,m] subset u eksak; (iii) S(r)R(phi)S(r) = interferometer SU(1,1) sehingga cos^2(phi) BUKAN prediksi berisiko; (iv) medan J_v meloloskan obstruksi-ekuivarians (dim ruang-arah 0 -> 15 bertahap pada K_6). BELUM dihitung dan diikat prereg ini: SELURUH isi KP1-a..d — konstruksi kompleks dua-plaket, nilai batas-loop, penskalaan aditivitas, dan uji objek-pengganti. Saya BELUM menjalankan satu pun graf banyak-plaket.",
+ "latar": "Makalah §8 memperlakukan <N>_p (cacah partikel per plaket) sebagai KELENGKUNGAN dan mengusulkan Aksi Idrisy = jumlah atasnya. Usulan itu MENGANDAIKAN <N> berperilaku seperti kelengkungan: kelengkungan-nol di mana-mana harus memaksa holonomi-trivial pada loop lebih besar (Stokes/Bianchi), dan jumlah-plaket harus menentukan holonomi-batas. TAPI <N>_W = 0 berarti W berada di STABILISATOR Stab(J_v) = U(n) — sebuah SUBGRUP — bukan W = I. Produk konjugat elemen subgrup TIDAK harus kembali ke subgrup bila konjugatornya di luar subgrup. Maka ada kemungkinan struktural bahwa <N> bukan kelengkungan melainkan JARAK-KOSET, yang akan membuat Aksi Idrisy tak-terdefinisi sebagaimana diusulkan.",
+ "objek": "Kompleks sel 2x3 (dua plaket berbagi satu sisi): simpul v00,v01,v02,v10,v11,v12. Plaket P1 = v00->v01->v11->v10->v00 dengan transport A,B,C,D; P2 = v01->v02->v12->v11->v01 dengan E,F,G,B^-1 (sisi B DIBAGI). Batas-luar dL = v00->v01->v02->v12->v11->v10->v00 dengan A,E,F,G,C,D. Semua transport di Sp(2n,R); J_v = J_0 seragam pada uji-inti (agar temuan TAK dapat dikaitkan ke variasi-J). Holonomi dihitung LANGSUNG dari hasil-kali transport sisi, bukan dari relasi aljabar plaket — menghindari galat konvensi titik-basis.",
+ "rencana_lema": {
+  "KP1_a_positif_definit": {
+   "klaim": "Norma Idrisy positif-definit pada J yang kompatibel: g_v = -Omega J_v simetrik positif-definit, maka ||C||_I^2 = Tr(g_v^-1 C^T g_w C) >= 0 dengan sama-dengan HANYA bila C = 0. Akibatnya <N>_W = 0 <=> W dalam Stab(J) = U(n) EKSAK — bukan hampiran.",
+   "status_target": "TEOREMA (dua baris dari positif-definitnya g)",
+   "titik_gagal": "bila ada J kompatibel-Omega dengan g TIDAK positif-definit, maka ||C||_I^2 bisa nol tanpa C=0 dan seluruh tafsir 'norma' makalah runtuh. WAJIB diperiksa numerik, bukan diandaikan."
+  },
+  "KP1_b_stokes": {
+   "klaim": "UJI-INTI. Dapat dikonstruksi kompleks dua-plaket dengan <N>_P1 = <N>_P2 = 0 EKSAK sementara <N>_dL > 0.",
+   "PREDIKSI_TERARAH_BEKU": "H-KP1b-NONSTOKES: <N>_dL > 0 secara terukur (bukan galat-numerik), untuk n=1 DAN n=2.",
+   "ambang": "<N>_dL > 1e-6 dihitung TERHADAP <N>_P1,P2 yang harus < 1e-12. Ambang ini TIDAK akan digeser.",
+   "titik_gagal": "H-KP1b GUGUR bila <N>_dL juga ~0 (< 1e-9) untuk semua konstruksi yang dicoba. Itu berarti Stokes BERLAKU, <N> memang kelengkungan, dan kritik saya terhadap Aksi Idrisy SALAH — akan dilaporkan sebagai prediksi saya yang gugur, bukan disembunyikan.",
+   "mekanisme_yang_diklaim": "konjugator non-uniter: W_dL memuat g W_P2 g^-1 dengan g di luar U(n); S(r)R(theta)S(-r) keluar dari U(1)."
+  },
+  "KP1_c_aditivitas": {
+   "klaim": "Pada kisi LxL, selisih |sum_p <N>_p - <N>_dL| tidak nol, dan pada r kecil ia TERTINGGAL satu orde relatif karena [m,m] subset u mendorong koreksi-komutator ke sektor-uniter (tak-berpartikel).",
+   "PREDIKSI_TERARAH_BEKU": "H-KP1c-ORDE: galat-relatif aditivitas ~ O(r^2) relatif (yaitu O(r^4) absolut, sebab <N> sendiri O(r^2)); lereng log-log galat-relatif vs r mendekati 2 (toleransi 2 +/- 0,5).",
+   "titik_gagal": "bila lereng ~0 (galat-relatif tak menyusut dengan r) maka tak ada rezim aditif sama sekali — lebih buruk bagi Aksi Idrisy daripada prediksi saya; bila lereng ~4 maka aditivitas jauh lebih kuat dari dugaan. KEDUANYA dilaporkan apa adanya."
+  },
+  "KP1_d_objek_pengganti": {
+   "klaim": "PERBAIKAN KONSTRUKTIF (bukan hanya vonis negatif): objek yang benar-benar aditif bukan <N>_p melainkan proyeksi-m dari log holonomi, F_p = P_m(log W_p). Uji apakah sum_p F_p mendekati P_m(log W_dL) jauh lebih baik daripada sum_p <N>_p mendekati <N>_dL.",
+   "status_target": "UJI-JATUH (bukan teorema)",
+   "titik_gagal": "bila F_p juga tak-aditif dengan galat sebanding, maka tak ada perbaikan yang ditawarkan dan vonis KP1 murni negatif — harus dinyatakan demikian."
+  }
+ },
+ "kontrol_wajib": {
+  "K1_harness_hidup": "kode-kisi harus mereproduksi sinh^2(2r)cos^2(phi) pada plaket tunggal (bukan hanya kode lama).",
+  "K2_tanpa_positif_palsu": "bila SEMUA transport uniter, setiap <N> harus nol eksak (< 1e-12) — menutup kemungkinan bug memberi <N> palsu.",
+  "K3_bukan_artefak_n": "uji-inti dijalankan pada n=1 DAN n=2.",
+  "K4_bukan_artefak_J": "uji-inti memakai J_v SERAGAM, sehingga temuan tak dapat diatributkan ke variasi-J."
+ },
+ "larangan": [
+  "ambang 1e-6/1e-12 tak digeser",
+  "md_math_lint sebelum simpan",
+  "dilarang menyebut hasil ini 'memfalsifikasi makalah' — yang diuji adalah usulan Level-3 (Aksi Idrisy), bukan Teorema 2/3/4 yang sudah tegak",
+  "dilarang mengklaim prediksi-berisiko-baru bila ternyata ini konsekuensi baku teori-gauge non-abelian — harus dinyatakan sebagai 'baku di gauge, BARU sebagai kritik atas Aksi Idrisy'"
+ ]
+}

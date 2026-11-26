@@ -1,0 +1,23 @@
+{
+ "penanda": "postulat revisi makalah",
+ "dikunci_utc": "2026-10-28T01:30:59Z",
+ "dokumen": {
+  "artifact_id": "77858bb7-565f-4d6b-87de-162badb5754b",
+  "version_id_terkunci": "f8cd305a-a608-4774-81dd-a11d0fc28524",
+  "sha256": "45b135bd03235e90ccc71f3ecef7c32363276bfe69bd234e40f823a2b75a006f",
+  "bytes": 15313
+ },
+ "asal": "usulan kontribusi makalah 'Teori Idris: Sintesis Terpadu Makalah I–IV' (27 Okt 2026) ke pilar P1–P4",
+ "rumusan_terkunci": [
+  "**Rumusan usulan.** *P1′ — Primitif relasional berstruktur.* Distingsi (simpul) membawa vakum lokal $J_v$; relasi (sisi) membawa transport simplektik $U_{vw}\\in\\mathrm{Sp}(2n,\\mathbb{R})$. Materi adalah defek relasi $C_{vw}=J_wU_{vw}-U_{vw}J_v$, bukan sifat simpul.",
+  "**Rumusan usulan.** *P5 — Asimetri awal.* Keadaan awal (graf beserta medannya) tidak invarian terhadap automorfisme benih. Hukum generatif bersifat deterministik, ekuivarian, dan simetrik-waktu; arah waktu adalah arah proses generatif dari keadaan awal itu.",
+  "**Rumusan usulan (bersyarat P1′).** Observabel fisis invarian terhadap (i) urutan-tumbuh dan (ii) gauge lokal $\\mathrm{Sp}(2n,\\mathbb{R})$; hanya kelas holonomi yang fisis."
+ ],
+ "koreksi_bunyi_terkunci": "**Akibat 3: koreksi bunyi klaim master.** Makalah master menyatakan bahwa hukum-kedua untuk kun ($E(\\tau)$ monoton-naik) membuat \"panah-waktu diturunkan, bukan diasumsikan\". Yang diturunkan sesungguhnya adalah keselarasan tiga panah (termodinamik, kosmik, GOE→GUE) dengan arah proses generatif. Arah proses itu sendiri sudah terkandung dalam P3 (\"proses generatif\") dan tidak diturunkan. Usulan bunyi: \"panah-panah diturunkan *dari arah proses generatif*, yang dipostulatkan dalam P3\".",
+ "gerbang_terkunci": [
+  "| G1 (P2, P4, P5) | dapatkah sektor-$J$ tumbuh dan meregulasi tanpa waktu luar dan tanpa keacakan ontik? | keadaan awal tetap, tak simetrik, berenergi tinggi; dinamika Hamiltonian akurat (DOP853); kelahiran hanya lewat ambang kelengkungan; tanpa tendangan dan jadwal; kontrol: seleksi acak pada laju dan operasi sama; energi awal dikalibrasi agar kontrol acak tak teregulasi ($P\\geq0{,}5$) | kontras regulasi T2 bertahan ($P(\\langle N\\rangle_{\\rm sisi}>1)\\approx0$ melawan $\\geq0{,}5$), derajat terbatas | tak tumbuh berarti, atau kontras hilang tanpa penggerak acak: regulator butuh keacakan ontik, jadi Opsi B. Bila tak ada energi yang memenuhi kalibrasi: tak terputuskan |",
+  "| G2 (P3) | apakah pertumbuhan sektor-$J$ kovarian urutan? | tukar dua kelahiran hampir serentak pada jarak graf $r$; frac-topo terhadap $r$ | turun ke $\\approx0$ di luar kerucut | kaskade $O(1)$ tak bergantung $r$ |",
+  "| G3 (P5) | dapatkah $K_{\\rm skew}$ dibaca sebagai fluks $U(1)$? | Hodge $K_{\\rm skew}=K_{\\rm grad}+K_{\\rm cyc}$; $\\langle r\\rangle$ untuk $L_{\\rm sym}+i\\varepsilon K_{\\rm grad}$ dan $L_{\\rm sym}+i\\varepsilon K_{\\rm cyc}$ | GUE hanya dari $K_{\\rm cyc}$ | $K_{\\rm grad}$ saja memberi GUE: identifikasi atau tafsir R4c harus mengalah |"
+ ],
+ "status": "TERKUNCI sebagai USULAN. Belum dijahit ke dokumen master (makalah, Daftar-Utang, Daftar-Falsifikasi, peta-jalan, papan-skor). Setiap perubahan isi wajib menjadi versi baru dengan penanda baru (mis. 'postulat revisi makalah r2'); rujukan 'postulat revisi makalah' selalu berarti isi ber-sha256 di atas."
+}

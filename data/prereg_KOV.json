@@ -1,0 +1,50 @@
+{
+ "judul": "KOV — Aturan-tumbuh KOVARIAN-SEJATI: kriteria berteorema (Rideout-Sorkin) + konstruksi + uji-jatuh 2x2 (kovarian x ekspansi)",
+ "dibekukan_utc": "2026-07-31T13:03:04Z",
+ "protokol": "analitik-matematis; KOV-a teorema, KOV-b/c uji-jatuh; menyerang akar syarat-4 (frontier-degc) yang DK1 naikkan jadi prasyarat-wajib",
+ "latar": "RE1 mengidentifikasi front=argsort(degc[:i]) (pemilihan-anchor via derajat-kumulatif-berjalan) sebagai akar non-kovarian syarat-4: tukar-urutan-lahir mengubah topologi frac~0,45 (kaskade). DK1 membuktikan tanpa kovarian, d_s-spasial DAN d-kausal mengukur objek-rusak (prasyarat-wajib). KOV merumuskan aturan-tumbuh yang kovarian-sejati dalam arti Rideout-Sorkin (discrete general covariance): hasil tak-bergantung urutan-proses, hanya pada data-quenched intrinsik.",
+ "definisi_kovarian": "Aturan KOVARIAN bila attachment(i) fungsi HANYA dari data-quenched per-simpul (waktu-lahir t_i, posisi/randomness x_i, ditetapkan-di-muka) dan sub-struktur pada MASA-LALU-INTRINSIK {j: t_j<t_i} — BUKAN agregat-berjalan (degc) yang diperbarui saat-proses. UJI-OPERASIONAL (metrik RE1): tukar waktu-lahir dua simpul ber-rank-berdekatan; kovarian ⟹ perubahan LOKAL O(1) edge ⟹ frac-topo ~ O(1/N) → 0. Non-kovarian (kun) ⟹ kaskade ⟹ frac-topo ~ 0,45 konstan.",
+ "rencana_lema": {
+  "KOV_a_kriteria": {
+   "klaim": "Aturan-tumbuh kovarian (frac-topo-swap → 0 dgn N) ⟺ attachment(i) tak-bergantung state-berjalan apa pun, hanya pada {data-quenched j : t_j<t_i}. Bukti-arah-⟸: bila attachment(i)=f(masa-lalu-intrinsik-i), tukar-rank-berdekatan (i-1,i) hanya mengubah edge simpul rank-{i-1,i} sendiri (rank<i-1 masa-lalu-sama; rank>i melihat SET-titik-masa-lalu identik hingga relabel ⟹ k-NN sama) ⟹ O(1) edge berubah. Bukti-arah-⟹: bila attachment bergantung agregat-berjalan (degc), tukar mengubah agregat untuk SEMUA rank>i ⟹ kaskade.",
+   "status_target": "TEOREMA (elementer, konstruktif) — [TERBUKTI-di-sini]",
+   "titik_gagal": "bila konstruksi-kovarian ternyata TETAP kaskade (frac-topo tak→0), definisi/bukti salah."
+  },
+  "KOV_b_konstruksi": {
+   "klaim": "Konstruksi eksplisit KOVARIAN ADA: quench t_i~U iid + x_i (posisi) iid; i attach k-NN pada x di antara {j: t_j<t_i}. Manifest-kovarian: graf-akhir = fungsi-murni {(t_i,x_i)}, urutan-proses = gauge.",
+   "status_target": "KONSTRUKSI + uji-jatuh frac-topo→0",
+   "titik_gagal": "frac-topo konstruksi ini tak→0 ⟹ konstruksi gagal (bukan hanya teori)."
+  },
+  "KOV_c_kovarian_TAK_cukup": {
+   "klaim": "KOVARIAN NECESSARY tapi TAK-SUFFICIENT untuk manifold. Uji 2x2 {kovarian?}x{ekspansi-support?}: diameter-eksponen p bersih (→1/m) HANYA bila support-tumbuh (kotak vol∝N, density-konstan); kovarian+span-TETAP (Gaussian-fixed, density-tumbuh) TETAP blob (p kecil). Kovarian ⊥ ekspansi = dua-sumbu-independen, KEDUANYA wajib (menyatukan RE1-akar-2 span-benih-tetap).",
+   "status_target": "uji-jatuh 2x2 (falsifiabel dua-arah)",
+   "titik_gagal": "bila kovarian-saja (span-tetap) SUDAH beri p→1/m, klaim 'ekspansi wajib' gugur; bila kotak-tumbuh TETAP blob, klaim 'ekspansi cukup' gugur."
+  },
+  "KOV_d_batas_emergen": {
+   "klaim": "KOV-grow beri dimensi = m BY-HAND (dimensi-kotak), BUKAN emergen. Kovarian+emergen (posisi dari spektrum-masa-lalu-intrinsik, bukan kotak-tetap) = konstruksi mahal, ADA-in-principle (spektral pada {t_j<t_i} intrinsik ⟹ kovarian), TAPI TAK-diuji di sini. Tensi kovarian+emergen dinyatakan TERBUKA.",
+   "status_target": "PERNYATAAN-BATAS + utang-terbuka",
+   "titik_gagal": "-"
+  }
+ },
+ "prediksi_terarah_beku": {
+  "H-KOVa": "konstruksi-kovarian: frac-topo-swap → 0 dgn N (mis. <0,05 di N=2000); kun tetap ~0,45.",
+  "H-KOVb": "2x2: KOV-grow (kovarian+kotak-tumbuh) p_diam→1/m (m=4 ⟹ p≈0,25); KOV-fixed (kovarian+span-tetap) p_diam<0,15 (blob); kun p<0,15.",
+  "H-KOVc": "dimensi KOV-grow = m dipasang (ganti m=3 ⟹ p≈0,33) ⟹ BY-HAND terbukti, bukan emergen."
+ },
+ "kriteria_vonis": {
+  "KOVARIAN-TERCAPAI": "frac-topo konstruksi → 0 (KOV-a/b tegak): aturan-kovarian ADA, syarat-4 dapat dipenuhi.",
+  "KOVARIAN-TAK-CUKUP (diprediksi)": "2x2 tunjukkan ekspansi-support sumbu-kedua-wajib ⟹ kovarian perlu tapi tak-cukup, menyatukan RE1.",
+  "EMERGEN-TERBUKA": "dimensi KOV-grow by-hand ⟹ kovarian+emergen tetap utang (jujur)."
+ },
+ "penjaga_metodologis": [
+  "frac-topo pakai metrik RE1 (tukar-rank-berdekatan, BFS/edge-diff).",
+  "diameter BFS-eksak (bukan spektral, hindar sirkular).",
+  "PELAJARAN-TEPI: bila p→1/m, konfirmasi stabil-interior bukan transit.",
+  "multi-seed>=4; ambang tak-digeser."
+ ],
+ "larangan": [
+  "ambang tak digeser",
+  "md_math_lint sebelum simpan",
+  "dilarang klaim 'dimensi emergen' bila m dipasang di kotak (KOV-d jujur)"
+ ]
+}

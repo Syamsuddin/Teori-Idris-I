@@ -1,0 +1,35 @@
+{
+ "judul": "RE1 — Uji buang/perlambat re-embed: apakah re-embed periodik adalah sumber fase-blob (syarat-1 lokalitas + syarat-4 kovarian) pada spectral_grow",
+ "dibekukan_utc": "2026-07-31T08:08:46Z",
+ "protokol": "analitik-matematis; komputasi=uji-jatuh; menyerang diagnosis kartu-skor 4-syarat (kun lulus 1/4)",
+ "latar": "Kartu-skor 4-syarat (figur a3e9becb) memvonis spectral_grow standar GAGAL syarat-1 (diameter datar 9-11=small-world), syarat-2 (max_deg tumbuh 25->108=hub), syarat-4 (tukar-lahir ubah topologi=urutan-bermakna). HIPOTESIS-DIAGNOSIS: re-embed periodik (hitung-ulang embedding tiap 150 langkah) menciptakan jalan-pintas global (simpul-jauh jadi tetangga di ruang-embedding baru) = sumber small-world (syarat-1) DAN sumber ketergantungan-urutan (syarat-4, karena embedding dihitung dari graf-sejauh-ini). RE1 menguji: apakah MEMPERLAMBAT/MEMBUANG re-embed memindahkan diameter dari datar ke tumbuh-pangkat.",
+ "objek_dan_intervensi": "Mesin spectral_grow standar (k_att=4, d_embed=4, seed banyak), SATU parameter diubah: reembed_every in {150 (standar/kontrol), 500, 2000, INF (tak-pernah setelah benih)}. Semua lain IDENTIK. INF = embedding dihitung SEKALI pada benih n0=6, posisi simpul-baru = pos[anchor]+jitter di frame-tetap itu, tak pernah dihitung-ulang.",
+ "observabel": {
+  "diameter": "diameter tak-berarah (BFS multi-sumber, 40 sumber), fit log-diam vs log-N -> eksponen p; d_implied=1/p",
+  "max_deg": "derajat-maksimum vs N (syarat-2: harus datar bila hub tak-terbentuk)",
+  "b1_over_N": "kerapatan-siklus (syarat-3: harus tetap ~3, kontrol-invarian T1b)",
+  "konektivitas": "jumlah-komponen (WAJIB=1; bila pecah, varian gugur sebagai konstruksi-rusak)"
+ },
+ "prediksi_terarah_SEBELUM_data": {
+  "H-RE1a (lokalitas)": "bila re-embed=sumber small-world, maka reembed_every naik (150->INF) => eksponen-diameter p NAIK menuju 0,25 (d_implied turun dari ~besar menuju ~4). MONOTON dengan reembed_every.",
+  "H-RE1b (kovarian)": "reembed_every=INF => tukar-urutan-lahir TAK LAGI mengubah topologi (embedding tak bergantung urutan-hitung-ulang) => fraksi-perubahan-topologi B1a TURUN drastis menuju ~0.",
+  "H-RE1c (derajat)": "TAK ADA prediksi kuat: penyusutan-skala-embedding (sumber hub syarat-2) TETAP ada di frame-tetap; mungkin max_deg tetap tumbuh. Dicatat, bukan diprediksi."
+ },
+ "kriteria_vonis": {
+  "TEGAK (re-embed = sumber blob)": "p-diameter pada reembed=INF >= 0,20 (d_implied <= 5) DAN naik-monoton dengan reembed_every DAN fraksi-B1a turun <0,2 pada INF. Bila ketiga: re-embed TERBUKTI sumber pelanggaran syarat-1+4, dan membuangnya = kandidat-kendala-dari-dalam-PSI.",
+  "GAGAL (re-embed BUKAN sumber tunggal)": "p-diameter INF tetap <0,15 (diameter tetap datar/logaritmik) => small-world punya sumber LAIN (bukan re-embed) => hipotesis-diagnosis gugur, dilaporkan apa-adanya.",
+  "PARSIAL": "syarat-1 membaik tapi syarat-4 tidak (atau sebaliknya) => re-embed sumber-salah-satu tapi bukan keduanya; dilaporkan terpisah.",
+  "RUSAK": "reembed=INF memecah graf (komponen>1) atau merusak b1/N => varian tak-sah, bukan vonis fisis."
+ },
+ "penjaga_metodologis": [
+  "PELAJARAN-TEPI (mem_feca4937348e): bila scan reembed_every memberi 'nilai-optimal', WAJIB konfirmasi INTERIOR bukan artefak-tepi-grid — puncak di reembed=INF (batas) = 'lebih-lambat-lebih-baik', bukan nilai-terpilih.",
+  "multi-seed WAJIB (>=4) untuk tiap (reembed, N) — eksponen dari mean, pita antar-seed dilaporkan.",
+  "diameter BFS eksak (bukan estimasi-spektral) agar tak sirkular dengan d_embed.",
+  "ambang p>=0,20 tak digeser setelah data."
+ ],
+ "larangan": [
+  "konstruksi spectral_grow tak diubah selain reembed_every",
+  "ambang tak digeser",
+  "md_math_lint sebelum simpan naskah"
+ ]
+}

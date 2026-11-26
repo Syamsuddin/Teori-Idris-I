@@ -1,0 +1,25 @@
+{
+ "double_2pi": {
+  "W_phase": [
+   0.0,
+   0.0
+  ],
+  "note": "tukar-ganda=identitas, tak-bedakan boson/fermion"
+ },
+ "single_exchange": {
+  "eigen_phase_over_pi": [
+   0.0,
+   1.0
+  ],
+  "exchange_op_eigs": [
+   1.0,
+   -1.0
+  ],
+  "boson": "simetrik/bonding\u2192+1\u2192\u03c6=0",
+  "fermion": "antisimetrik/antibonding\u2192\u22121\u2192\u03c6=\u03c0"
+ },
+ "robust_maxdev_from_pm1": 3.4416913763379853e-15,
+ "control_trivial_loop_phase": 0.0,
+ "machine_precision": true,
+ "verdict": "fase-tukar terkuantisasi EKSAK {0,\u03c0}; anyon fraksional MUSTAHIL di Z^4 (\u03c01=S_n, 4D); konsisten-4D-emergen; Laplacian-riil\u2192vektor-eigen-riil\u2192fase terpaku struktural"
+}

@@ -1,0 +1,42 @@
+{
+ "substrat_1D": "cincin N=400, lambda(k)=1-cos k",
+ "substrat_2D": "grid torus 120x120, lambda(k)=1-0.5(cos kx+cos ky)",
+ "eksponen_IR": {
+  "schrodinger_omega=lambda": 1.9993,
+  "dirac_gelombang_omega=sqrt_lambda": 0.9997
+ },
+ "kecepatan_k0": {
+  "schrodinger": {
+   "v_ph": 0.0157,
+   "v_g": 0.0314,
+   "vg/vph": 2.0
+  },
+  "dirac_gelombang": {
+   "v_ph": 0.7071,
+   "v_g": 0.707,
+   "vg/vph": 1.0
+  }
+ },
+ "isotropi_2D_IR": {
+  "c_eff_mean": 0.49996,
+  "c_eff_std": 8.68e-06,
+  "spread_persen": 0.006,
+  "teoretis": 0.5,
+  "arah_diuji": [
+   "(1,0)",
+   "(1,1)",
+   "(2,1)",
+   "(3,1)",
+   "(1,3)",
+   "(5,2)"
+  ]
+ },
+ "anisotropi_UV": {
+  "k": "0.8pi",
+  "c_sumbu": 0.3784,
+  "c_diagonal": 0.4368,
+  "anisotropi_persen": 15.4
+ },
+ "vonis": "mode-Dirac/gelombang: LINEAR (p=1) + non-dispersif (v_ph=v_g) + ISOTROPIK-IR (spread 0.006%) = syarat-perlu Lorentz LOLOS di IR; mode-Schrodinger difusif (p=2) BUKAN relativistik (probe-geometri); anisotropi-UV 15% = pelanggaran-Lorentz skala-Planck diharapkan",
+ "terbuka": "pulih-boost penuh (invariansi-Lorentz aktif, bukan hanya isotropi pasif) butuh limit-kontinum; ini syarat-PERLU bukan bukti-cukup"
+}

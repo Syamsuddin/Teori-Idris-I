@@ -1,0 +1,34 @@
+[
+ {
+  "N": 500,
+  "mean_deg": 7.964,
+  "max_deg": 25,
+  "b1_over_N": 2.984,
+  "diameter": 11,
+  "tail_alpha": 0.2510212806471812
+ },
+ {
+  "N": 1000,
+  "mean_deg": 7.982,
+  "max_deg": 39,
+  "b1_over_N": 2.992,
+  "diameter": 9,
+  "tail_alpha": 0.34346543169874405
+ },
+ {
+  "N": 2000,
+  "mean_deg": 7.991,
+  "max_deg": 60,
+  "b1_over_N": 2.996,
+  "diameter": 10,
+  "tail_alpha": 0.4752385411808976
+ },
+ {
+  "N": 4000,
+  "mean_deg": 7.9955,
+  "max_deg": 108,
+  "b1_over_N": 2.998,
+  "diameter": 9,
+  "tail_alpha": 0.6805373000274265
+ }
+]

@@ -1,0 +1,51 @@
+{
+ "judul": "KAP — Batas-kapasitas informasi: apakah ia MEMAKSA (a) derajat O(1) [celah 'dipasang' DEG1] dan (b) aljabar M_2(C) [premis P1 CLIF]? Plus (c) uji-konsistensi antar-keduanya",
+ "dibekukan_utc": "2026-08-01T13:02:14Z",
+ "protokol": "analitik-matematis; lema-dulu, komputasi=uji-jatuh; menyerang P1 (CLIF) dari sisi PSI dan celah 'dipasang-vs-diturunkan' (DEG1)",
+ "kejujuran_pra_prereg": "SUDAH diketahui sebelum prereg: (i) C(x)H = M_2(C) sbg fakta-aljabar (CLIF, terverifikasi: Cl^0(3,1) dim_R 8 simple pusat-C); (ii) DEG1 memberi deg<=k_in+k_out=24 by-construction dgn NILAI dipilih. BELUM dihitung dan diikat prereg ini: cacah-dimensi Jordan real/kompleks/kuaternionik untuk uji tomografi-lokal, konstruksi-isomorfisme eksplisit C(x)H->M_2(C), dan SEMUA argumen KAP-a/b/c.",
+ "latar": "CLIF mengubah dua utang-geometris jadi SATU utang-aljabar: 'mengapa M_2(C)' (premis P1, berstatus TERBUKA karena ia inferensi dari keharusan grup-gauge SM = masukan EMPIRIS). DEG1 menutup syarat-2 dgn mutual-cap yang DIPASANG. KAP bertanya apakah postulat-informasi PSI sendiri MEMAKSA keduanya.",
+ "rencana_lema": {
+  "KAP_a_derajat": {
+   "klaim": "Kapasitas per-simpul BERHINGGA (ruang-Hilbert lokal dim D < inf) ⟹ deg(v) = O(1), yaitu BENTUK mutual-cap TERPAKSA. Argumen: keadaan simpul-v harus mengkodekan relasinya; bila tiap relasi membawa >= b bit konten-terbedakan, maka deg(v)·b <= log2(D) ⟹ deg <= log2(D)/b = O(1) untuk D tetap.",
+   "status_target": "LEMA (bersyarat pada 'kapasitas-lokal berhingga')",
+   "yang_TIDAK_diklaim": "NILAI 24 tidak diturunkan — hanya BENTUK O(1). Derivasi-bentuk != derivasi-parameter.",
+   "titik_gagal": "(i) bila substrat-PSI menuntut kapasitas-lokal TAK-berhingga (dim inf) ⟹ KAP-a gugur total; (ii) bila 'konten-terbedakan per relasi' ternyata boleh -> 0 dgn N ⟹ batas kolaps, deg bebas."
+  },
+  "KAP_b_aljabar": {
+   "klaim": "P1 dapat DIREDUKSI (bukan dihapus) ke himpunan-aksioma lebih primitif via teorema-rekonstruksi kuantum [DIWARISI: Hardy 2001; Chiribella-D'Ariano-Perinotti 2011; Masanes-Muller 2011]: (A1) sistem-elementer membawa TEPAT 1 bit (dua keadaan terbedakan-sempurna), (A2) TOMOGRAFI-LOKAL (keadaan gabungan ditentukan statistik lokal), (A3) reversibilitas-kontinu ⟹ aljabar-observabel sistem-elementer = M_2(C). Konsekuensi: 'mengapa M_2(C)' menjadi 'mengapa A1+A2+A3' — dan A1 adalah aksioma paling PSI-native yang mungkin (bit = unit informasi).",
+   "status_target": "REDUKSI-AKSIOMA (bukan derivasi dari nol) — WAJIB dinamai demikian",
+   "uji_pembeda_terhitung": "Tomografi-lokal MEMISAHKAN R/C/H secara cacah-dimensi: aljabar-Jordan Hermitian n x n punya dim_R = n(n+1)/2 [real], n^2 [kompleks], n(2n-1) [kuaternionik]. Syarat tomografi-lokal: K_AB = K_A · K_B. PREDIKSI-BEKU: hanya KOMPLEKS yang memenuhi (4·4=16=dim Herm-4x4-kompleks); REAL gagal (3·3=9 vs 10) dan KUATERNIONIK gagal (6·6=36 vs 28).",
+   "titik_gagal": "(i) bila cacah-dimensi ternyata TIDAK memisahkan R/C/H ⟹ klaim 'tomografi-lokal memilih C' gugur; (ii) bila A1-A3 terbukti menyelundupkan struktur-kuantum sejak awal (sirkularitas) ⟹ reduksi kosong; (iii) bila PSI memberi sistem-elementer berkapasitas != 1 bit ⟹ A1 tak-PSI-native."
+  },
+  "KAP_c_konsistensi": {
+   "klaim": "KAP-a dan KAP-b HARUS konsisten. TEGANGAN yang dibekukan SEBELUM data: bila simpul-graf ADALAH sistem-elementer (D=2, satu qubit), maka KAP-a memberi deg <= log2(2)/b = 1/b — yaitu derajat SANGAT KECIL, BERTABRAKAN dengan k_in+k_out=24 pada HC-M. Dua resolusi-kandidat yang akan diuji: (R1) simpul != sistem-elementer (simpul = komposit m qubit ⟹ D=2^m ⟹ deg <= m/b, dan m ~ 24b adalah PREDIKSI-TERUKUR yang mengikat kapasitas-simpul ke derajat); (R2) yang dibatasi adalah relasi-TERBEDAKAN, bukan cacah-relasi (relasi identik tak menambah biaya) ⟹ batas melemah, dan KAP-a hanya membatasi keberagaman-tetangga bukan derajat.",
+   "status_target": "UJI-KONSISTENSI (bisa memicu GUGUR-SILANG)",
+   "titik_gagal": "bila TAK ADA resolusi yang bertahan tanpa asumsi-baru ad-hoc ⟹ KAP-a dan KAP-b tak-dapat-berdiri bersama; laporkan sbg tegangan-terbuka, JANGAN pilih salah satu demi kenyamanan."
+  }
+ },
+ "prediksi_terarah_beku": {
+  "H-KAP1": "cacah-dimensi Jordan memisahkan R/C/H persis seperti di KAP_b (16=16 lolos; 9 vs 10 dan 36 vs 28 gagal).",
+  "H-KAP2": "C (x)_R H = M_2(C) dapat dikonstruksi EKSPLISIT (isomorfisme-aljabar terverifikasi pada tabel-perkalian penuh, bukan hanya cocok-dimensi).",
+  "H-KAP3": "tegangan KAP-c NYATA (bukan artefak): D=2 memberi batas-derajat yang tak-kompatibel dgn 24, sehingga R1 atau R2 WAJIB dipakai — dan pemakaiannya melemahkan klaim."
+ },
+ "kriteria_vonis": {
+  "REDUKSI-BERHASIL": "KAP-b lolos uji-pembeda DAN KAP-c punya resolusi non-ad-hoc ⟹ P1 tereduksi ke A1-A3; utang berubah dari 'mengapa M_2(C)' ke 'mengapa 1-bit-elementer' (lebih PSI-native, TAPI tetap aksioma).",
+  "REDUKSI-KOSONG": "terbukti sirkular (A1-A3 menyelundupkan kuantum) ⟹ laporkan; P1 tetap terbuka tanpa kemajuan; nyatakan apa-adanya.",
+  "GUGUR-SILANG": "KAP-c tak punya resolusi ⟹ KAP-a dan KAP-b tak-konsisten; ini vonis-negatif berharga (membatasi ruang-teori).",
+  "TAK-TERPUTUSKAN": "bila status-sirkularitas tak dapat diputuskan dgn alat analitik yang ada ⟹ nyatakan batas-metode, jangan paksakan."
+ },
+ "penjaga_metodologis": [
+  "teorema-rekonstruksi berlabel [DIWARISI]; konsekuensi-KONKRETNYA (cacah-dimensi) diverifikasi mesin, tidak dikutip.",
+  "isomorfisme aljabar diverifikasi pada TABEL-PERKALIAN penuh (bukan hanya dimensi cocok) — pelajaran kontrol-negatif CLIF: dim-8 saja lolos-semua.",
+  "kontrol-negatif WAJIB: struktur yang HARUS gagal uji-pembeda (real dan kuaternionik) diperiksa eksplisit.",
+  "tegangan KAP-c dibekukan SEBELUM data; dilarang menemukannya belakangan lalu menyebutnya 'detail'.",
+  "md_math_lint sebelum simpan."
+ ],
+ "larangan": [
+  "ambang/pernyataan tak digeser pasca-data",
+  "DILARANG menyebut KAP-b 'derivasi M_2(C) dari postulat-informasi' — yang benar: REDUKSI-AKSIOMA",
+  "DILARANG mengklaim NILAI k=24 diturunkan bila hanya BENTUK O(1) yang diturunkan",
+  "DILARANG memilih resolusi KAP-c demi kenyamanan tanpa argumen independen",
+  "DILARANG menyembunyikan sirkularitas bila ditemukan"
+ ]
+}

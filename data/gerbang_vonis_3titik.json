@@ -1,0 +1,46 @@
+{
+  "metode": "uji-diferensial d_s^dyn vs d_s^stat, estimator lazy-walk IDENTIK, 3-titik",
+  "titik_sah": {
+    "L8": {
+      "N": 4096,
+      "stat": 6.697,
+      "dyn": 7.488,
+      "delta": 0.791
+    },
+    "L12": {
+      "N": 20736,
+      "stat": 4.561,
+      "dyn": 5.002,
+      "delta": 0.441
+    },
+    "L20": {
+      "N": 160000,
+      "stat": 4.142,
+      "dyn": 4.352,
+      "delta": 0.21
+    }
+  },
+  "fit_powerlaw": {
+    "bentuk": "Δ=a·N^(-p)",
+    "a": 16.06,
+    "p": 0.362,
+    "RMS_resid_log": 0.0012
+  },
+  "fit_plateau": {
+    "Dinf": -0.0049,
+    "a": 15.54,
+    "p": 0.357,
+    "catatan": "Δ∞≈0 → tak-ada-plateau → dua-cabang menyatu"
+  },
+  "VONIS": "LULUS-secara-tren: Δ(N→∞)=0 → 𝔻 SATU-angka (bukan bercabang) → 𝔻=0,035 (statik) sah konstanta-tunggal → n_s=0,965 cocok-Planck",
+  "caveat": [
+    "konvergensi-lambat p=0,36 (di N=160k Δ masih 0,21) → penyatuan lewat-ekstrapolasi",
+    "3-titik→power-law-kuat (RMS-log 0,001) tapi L=16 akan uji-silang",
+    "d_∞-absolut lazy-walk-n_src=24 (~4,1) > kalibrasi-heat 4,046, tak-ubah diferensial"
+  ],
+  "vps_status": {
+    "L8": "final✓",
+    "L12": "final✓ (d_s KPM 4,329)",
+    "L16": "jalan (uji-silang)"
+  }
+}

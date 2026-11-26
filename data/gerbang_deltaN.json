@@ -1,0 +1,40 @@
+{
+  "metode": "uji-diferensial d_s^dyn vs d_s^stat, estimator lazy-walk return-prob IDENTIK kedua-cabang",
+  "validasi_estimator": "statik-L16 lazy-walk=4,222 vs tangga-bersih=4,188 (Δ_kalib=+0,034, dalam-galat 24-benih)",
+  "titik_sah": {
+    "L8": {
+      "N": 4096,
+      "stat": 6.697,
+      "dyn": 7.488,
+      "delta": 0.791
+    },
+    "L20": {
+      "N": 160000,
+      "stat": 4.142,
+      "dyn": 4.352,
+      "delta": 0.21
+    }
+  },
+  "fit_2titik": {
+    "bentuk": "Δ=a·N^(-p)",
+    "a": 16.04,
+    "p": 0.362,
+    "ekstrapolasi": {
+      "N=614656": 0.129,
+      "N=1e6": 0.108,
+      "N=1e7": 0.047
+    },
+    "catatan": "Δ→0 saat N→∞ (arah-harapan) TAPI lambat; N=160k masih Δ=0,21 zona-GAGAL"
+  },
+  "gerbang": {
+    "LULUS": "|Δ_∞|≤0,03→n_s=0,965",
+    "ZONA_ABU": "0,03<Δ≤0,15",
+    "GAGAL": "Δ>0,15→CMB-terfalsifikasi"
+  },
+  "status": "BELUM-VONIS & RAPUH (2-titik); butuh L=12/16 (matang di VPS) untuk fit-kredibel",
+  "vps": {
+    "L8_final": "dynB_final_L8_fol.npz tersimpan",
+    "L12": "jalan",
+    "L16": "ditunda (relaunch nanti)"
+  }
+}

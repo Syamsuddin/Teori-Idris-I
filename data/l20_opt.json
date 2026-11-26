@@ -1,0 +1,59 @@
+{
+ "breakdown": {
+  "tri2p": 12.1,
+  "e2p": 10.6,
+  "t2p": 7.5,
+  "v2p": 5.0,
+  "vadj": 1.3
+ },
+ "tot": 36.5,
+ "jalur": {
+  "Baseline (asli)": {
+   "ram": 19.8,
+   "faktor": 1.0,
+   "risiko": "\u2014",
+   "biaya": "VPS 24GB",
+   "ds_ok": true
+  },
+  "Lean (buang v2p+vadj)": {
+   "ram": 17.678571428571427,
+   "faktor": 1.12,
+   "risiko": "nol (d_s identik terverifikasi)",
+   "biaya": "VPS 20GB",
+   "ds_ok": true
+  },
+  "Lean + int-key packing": {
+   "ram": 13.200000000000001,
+   "faktor": 1.5,
+   "risiko": "rendah",
+   "biaya": "VPS 16GB",
+   "ds_ok": true
+  },
+  "Array-based (struct-of-arrays)": {
+   "ram": 4.95,
+   "faktor": 4.0,
+   "risiko": "tinggi (rewrite moves + validasi)",
+   "biaya": "LOKAL gratis",
+   "ds_ok": null
+  }
+ },
+ "spektral": {
+  "adjacency_MB_N160k": 58,
+  "kpm_wall_s_N160k": 81,
+  "catatan": "KPM matrix-free (sparse SUDAH dipakai)"
+ },
+ "waktu": {
+  "us_per_iter": 90,
+  "jam_per_lengan_L20": 5.7,
+  "linear": true
+ },
+ "alt_fss": {
+  "ide": "FSS-dinamik L=8..16 (semua MUAT lokal) fit 4+cN^-\u03c9 \u2192 ekstrapolasi N\u2192\u221e tanpa titik-tunggal L=20",
+  "biaya": "LOKAL gratis",
+  "risiko": "perlu tren-bersih; L8/10 over-read perlu re-baca konsisten"
+ },
+ "base": 19.8,
+ "array_index_measured_t2p": 2.83,
+ "array_faktor_proyeksi": 3.05,
+ "ram_lokal_GB": 6.5
+}

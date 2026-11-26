@@ -1,0 +1,22 @@
+{
+ "judul": "KJ1 — apakah urutan-lahir graf jejak PSI memberi struktur kausal yang dapat menanggung teorema HKM–Malament?",
+ "dibekukan_utc": "2026-11-19T12:37:25Z",
+ "latar": "Arsitektur dua-panah (disetujui user): informasi -> beta_1=3 -> tiga arah ruang (panah BERTEOREMA: penutup abelian maksimal graf ber-beta_1=b adalah kristal Z^b, d_s=b — diverifikasi 4e-4 atas makalah PSI v1.0); informasi -> urutan parsial -> tanda-metrik Lorentz (panah TANPA teorema pada konstruksi kita). PSI VI menghasilkan pencacah, bukan kerucut. KJ1 menyerang panah kedua.",
+ "kejujuran_pra_prereg": "SUDAH DILIHAT: seluruh naskah makalah PSI v1.0 termasuk Uji 7 (graf jejak, pengisian 85-97%, galat silang 0,99-1,86%). BELUM ADA pada saya: paket data [D5-D8]. Maka graf jejak di sini DIREKONSTRUKSI dari aturan yang makalah nyatakan (Uji 7: 'setiap pelintasan mempertahankan sisi yang dilewatinya'), BUKAN data penulis. Ini deviasi yang dinyatakan di muka; vonis mengikat rekonstruksi, bukan angka Uji 7.",
+ "lema_dulu": "Pembawa pertumbuhan adalah pejalan acak sederhana, sehingga penyebarannya DIFUSIF (r ~ sqrt(t)). Kerucut cahaya Lorentzian menuntut penyebaran BALISTIK (r ~ t). Maka saya RAMALKAN urutan terinduksi TIDAK manifold-like, dan ketiga estimator dimensi causal-set akan menyimpang. Ramalan ini dicatat SEBELUM data dihitung.",
+ "metode": "Penutup abelian K_4 arus mod M, M=6,8,10,12 (N=4M^3). Pejalan acak sederhana; sisi yang dilalui jadi terwujud. Cuplikan pada pengisian-sisi phi=50,80,95%. Urutan terinduksi: x<y bila ada lintasan di graf jejak dengan waktu-kunjungan-pertama MENAIK (DAG berarah oleh waktu-lahir); penutupan transitif EKSAK via bitset. Benih 0.",
+ "bacaan_1_distinguishing": "f_twin = fraksi elemen yang punya KEMBARAN-urutan (himpunan leluhur IDENTIK DAN himpunan keturunan IDENTIK) — bila ada kembaran, urutan tak dapat memisahkan dua titik, sehingga bijeksi-kausal HKM mustahil. Dilaporkan juga kembar-masa-lalu dan kembar-masa-depan terpisah (yang kedua punya artefak-batas trivial: semua elemen maksimal berkeluarga-depan kosong).",
+ "bacaan_2_manifold": "Tiga estimator causal-set pada urutan yang SAMA: (a) fraksi-urutan Myrheim-Meyer, (b) penskalaan-titik-tengah d=log2(|[x,y]|/|[x,m]|), (c) rantai-terpanjang L~n^(1/d). KETIGANYA DIKALIBRASI LEBIH DULU pada sprinkling interval-Minkowski d=2,3,4 pada n yang sepadan, di run yang sama, dan hasil kalibrasi dilaporkan apa pun isinya.",
+ "kriteria_beku": {
+  "LULUS": "f_twin < 1% pada phi=95% DAN sebaran tiga estimator < 0,5 DAN ketiganya di dalam [3,5; 4,5]",
+  "SEBAGIAN": "distinguishing lulus tetapi estimator menyimpang (sebaran >= 0,5) atau sepakat pada nilai != 4",
+  "GUGUR": "f_twin >= 10% pada phi=95% ATAU sebaran estimator > 1,0"
+ },
+ "larangan": [
+  "ambang tak digeser setelah melihat data",
+  "semua M dan semua phi dilaporkan",
+  "hasil kalibrasi dilaporkan apa pun isinya",
+  "ramalan-lema di atas tidak diubah"
+ ],
+ "konvensi_impor": "spread<0,5 = estimator sepakat; spread>1,0 = objek BUKAN manifold-like (konvensi program, dipakai di B20)"
+}

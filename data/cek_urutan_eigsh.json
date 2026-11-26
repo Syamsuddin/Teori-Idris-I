@@ -1,0 +1,67 @@
+{
+ "keterangan": "Pengurutan-ulang argsort(w) di embed() kun: identitas pada semua pemanggilan eigsh",
+ "hasil": [
+  {
+   "seed": 1,
+   "n_panggil": 27,
+   "semua_menaik": true,
+   "n_tak_menaik": 0
+  },
+  {
+   "seed": 10,
+   "n_panggil": 27,
+   "semua_menaik": true,
+   "n_tak_menaik": 0
+  },
+  {
+   "seed": 2,
+   "n_panggil": 27,
+   "semua_menaik": true,
+   "n_tak_menaik": 0
+  },
+  {
+   "seed": 3,
+   "n_panggil": 27,
+   "semua_menaik": true,
+   "n_tak_menaik": 0
+  },
+  {
+   "seed": 4,
+   "n_panggil": 27,
+   "semua_menaik": true,
+   "n_tak_menaik": 0
+  },
+  {
+   "seed": 5,
+   "n_panggil": 27,
+   "semua_menaik": true,
+   "n_tak_menaik": 0
+  },
+  {
+   "seed": 6,
+   "n_panggil": 27,
+   "semua_menaik": true,
+   "n_tak_menaik": 0
+  },
+  {
+   "seed": 7,
+   "n_panggil": 27,
+   "semua_menaik": true,
+   "n_tak_menaik": 0
+  },
+  {
+   "seed": 8,
+   "n_panggil": 27,
+   "semua_menaik": true,
+   "n_tak_menaik": 0
+  },
+  {
+   "seed": 9,
+   "n_panggil": 27,
+   "semua_menaik": true,
+   "n_tak_menaik": 0
+  }
+ ],
+ "total_panggil": 270,
+ "tak_menaik": 0
+}

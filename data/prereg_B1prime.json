@@ -1,0 +1,35 @@
+{
+ "judul": "B1' — reformulasi jujur jembatan aturan-tumbuh-kun ke struktur non-komutatif (menggantikan B1-literal yang salah-bentuk)",
+ "dibekukan_utc": "2026-07-31T03:33:04Z",
+ "protokol": "analitik-matematis; dosir Kelahiran-4D art 339a426d v5 (K7); menggantikan B1 (RUTE-B, dosir)",
+ "latar": "B1-literal ('aturan-tumbuh-kun kuasi-isometrik ke H3(Z)') GUGUR-BENTUK sebelum diuji (handoff/B1_draf_pernyataan.md): kun punya 4 dimensi-embedding (bukan 2 generator seperti H3(Z)), dan non-komutativitasnya PROSES-DEPENDEN (bergantung riwayat-frontier saat-lahir), bukan aljabar-tetap (komutator H3(Z) konstan di semua tempat: [x,y]=z selalu, tak bergantung posisi). Uji-anisotropi-z2 (pemandu) TAK-BERDAYA pada kun (diameter datar di 8, jendela r=2-7). B1' menulis-ulang klaim ke bentuk yang BISA dibuktikan dan BISA gagal, alih-alih memaksakan target-grup spesifik.",
+ "objek": "Aturan-tumbuh-kun: G_ruang = pergeseran-embedding (posisi Laplacian saat-lahir, R^4); G_proses = increment urutan-lahir (Z, basis K_skew T3/Lemma-KV kategori-B). Alih-alih menuntut kuasi-isometri ke grup-Lie spesifik, B1' menguji apakah G_proses dan G_ruang TAK-KOMUT secara STRUKTURAL (bukan sekadar notasi): menukar urutan dua langkah-tumbuh berdekatan menghasilkan GRAF BERBEDA (bukan cuma re-label).",
+ "rencana_lema": {
+  "B1a_non_komutativitas_elementer": {
+   "klaim": "Untuk pasangan-langkah berdekatan (kelahiran node i lalu i+1), menukar URUTAN kelahirannya (i+1 lahir sebelum i, dengan frontier-saat-itu) menghasilkan graf-akhir G' yang BERBEDA dari G (non-isomorfik, bukan cuma re-label) untuk PECAHAN-POSITIF pasangan (bukan semua -- titik-gagal eksplisit di bawah).",
+   "status_target": "TEOREMA-BERSYARAT + verifikasi-terukur (fraksi pasangan yang non-trivial)",
+   "titik_gagal": "bila fraksi pasangan-non-trivial -> 0 dengan N (menukar-urutan asimtotik-tak-berpengaruh), non-komutativitas adalah efek-batas-kecil, bukan struktural -- B1a GUGUR sebagai klaim-berskala."
+  },
+  "B1b_koneksi_ke_K_skew": {
+   "klaim": "Non-komutativitas B1a BUKAN fenomena baru -- ia PERSIS mekanisme yang membuat K_skew (T3/Lemma-KV(c)) equivariant-kategori-B, bukan invarian-kategori-A: dua urutan-lahir berbeda menghasilkan K_skew berbeda (bukan cuma permutasi-indeks) TEPAT KETIKA graf-akhirnya juga berbeda.",
+   "status_target": "KOROLARI dari T3 + B1a (menghubungkan hasil-lama dan baru, bukan klaim-baru independen)",
+   "titik_gagal": "bila ada kasus non-komutativitas-graf TANPA perubahan K_skew (atau sebaliknya), koneksi gugur."
+  },
+  "B1c_yang_TIDAK_diklaim": {
+   "klaim": "B1' TIDAK mengklaim: (i) bentuk-kuantitatif skala-anomali (z=2 atau eksponen manapun) -- uji-anisotropi terbukti tak-berdaya untuk memutuskan ini; (ii) grup-Lie spesifik (H3(Z) atau generalisasinya) sebagai model kun -- hanya ANALOGI/inspirasi, bukan identifikasi; (iii) mekanisme kelahiran-dimensi-4 -- B1' TIDAK memulihkan klaim itu, ia hanya menegakkan bahwa arah-proses STRUKTURAL-BERBEDA dari arah-ruang, bukan BERAPA-BEDA.",
+   "status_target": "PERNYATAAN-BATAS (bukan lema, deklarasi cakupan)",
+   "titik_gagal": "-"
+  }
+ },
+ "peran_komputasi": "uji-jatuh B1a: hitung fraksi-pasangan-non-trivial pada kun N=500-4000, verifikasi korelasi dengan perubahan K_skew (B1b) pada subset-sampel.",
+ "kriteria_vonis": {
+  "TEGAK": "fraksi-non-trivial B1a tidak-menyusut-ke-0 dengan N (atau menyusut lambat, dilaporkan-eksplisit) DAN korelasi B1b >=90% kasus-sampel -> B1' berdiri sebagai penegasan-terukur bahwa arah-proses struktural-berbeda; RUTE-B literal (H3(Z)-spesifik) dinyatakan TIDAK-TERBUKTI dan TIDAK-DIPERLUKAN lagi untuk klaim minimal ini.",
+  "GAGAL": "fraksi-non-trivial -> 0 dengan N -> non-komutativitas cuma efek-batas-kecil; B1' juga gugur, dan basis 'arah-proses struktural' bagi RUTE-B runtuh total."
+ },
+ "larangan": [
+  "ambang tak digeser",
+  "konstruksi kun tak diubah dari spectral_grow asli",
+  "md_math_lint sebelum simpan naskah",
+  "dilarang klaim z=2 kembali tanpa data-berdaya"
+ ]
+}

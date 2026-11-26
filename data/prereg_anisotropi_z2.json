@@ -1,0 +1,29 @@
+{
+ "judul": "Uji-Anisotropi-z2 — arah-waktu vs arah-ruang pada graf-kausal Minkowski RUTE-D (pemandu untuk lema-B1)",
+ "dibekukan_utc": "2026-07-31T02:36:59Z",
+ "protokol": "analitik-matematis; dosir Kelahiran-4D art 339a426d v4 (K7); pemandu-murah sebelum B1",
+ "latar": "B2 membuktikan H3(Z) (objek-model) punya anisotropi z=2 TEOREMA: arah-komutator menskala kuadratik relatif dua arah-generator. Lema-B1 (terbuka) mengklaim aturan-tumbuh-PSI kuasi-isometrik ke H3(Z) — klaim berat, butuh bukti penuh. Sebelum menulis bukti-B1, uji MURAH: apakah graf-kausal Minkowski (konstruksi RUTE-D, sudah tervalidasi 'petunjuk-teruji') menunjukkan anisotropi ARAH-WAKTU vs ARAH-RUANG pada besaran-kata yang analog dengan c_max/a_max di H3(Z)? Bila TIDAK — B1 kemungkinan gugur (tak ada sinyal-empiris untuk dikejar) dan RUTE-B berstatus 'teorema-tentang-model' saja. Bila YA — B1 layak-investasi.",
+ "definisi_operasional": "Graf-kausal dari sprinkle_diamond+causal_graph (bit-identik lineage b8de2ce8, parameter-free, d=4). Untuk setiap simpul v, definisikan DUA jarak-kata terpisah dari akar r (simpul-t-terkecil): (i) L_t(v) = panjang lintasan-kausal-terpendek (BFS pada graf tak-berarah r->v) — analog 'arah-generator'; (ii) proxy-arah-waktu Delta_t(v) = |t(v)-t(r)| dinormalisasi ke satuan-kata via kalibrasi lokal (median Delta_t per unit-L_t pada r kecil). ANISOTROPI diuji via c_max(L)-analog: sebar simpul berdasar radius-kata L dari suatu titik-pusat, ukur RENTANG koordinat-waktu vs RENTANG koordinat-ruang pada bola-kata radius-L, keduanya dinormalisasi skala-sama di L kecil (radius=1).",
+ "estimator_konkret": "Untuk radius-kata r=1..R (BFS tak-berarah dari titik acak, banyak sumber): W_t(r) = std(t) atas simpul dalam bola-BFS radius-r (sebaran koordinat-waktu); W_x(r) = std(||x||) atas simpul yang sama (sebaran koordinat-ruang, norma posisi-ruang). Fit log W_t(r) ~ eta_t log(r), log W_x(r) ~ eta_x log(r) pada jendela-menengah. H3(Z) acuan: c_max~r^2 (arah-istimewa) vs a_max~r^1 (arah-biasa) -> rasio eksponen 2. ANISOTROPI-KAUSAL: eta_t/eta_x. Isotropik sejati -> rasio ~1.",
+ "hipotesis": {
+  "H-Z1 (anisotropi terdeteksi)": {
+   "klaim": "eta_t/eta_x > 1.15 pada SEMUA d=3,4,5 dan konsisten-tanda lintas N=1000/2000/4000 (5 seed).",
+   "gagal": "rasio dalam [0.85,1.15] (isotropik) pada mayoritas kasus, atau tanda-inkonsisten antar-N/seed."
+  },
+  "H-Z2 (spesifik-d=4, kandidat z=2)": {
+   "klaim": "pada d=4 saja, rasio eta_t/eta_x berada di [1.5,2.5] (mendekati z=2 H3(Z), toleransi longgar krn konstruksi berbeda).",
+   "gagal": "rasio d=4 di luar interval — tak ada dukungan kuantitatif untuk z=2 spesifik, hanya anisotropi kualitatif (jika ada)."
+  }
+ },
+ "peran_komputasi": "HANYA pemandu-arah: menentukan apakah investasi bukti-B1 (derivasi kuasi-isometri) beralasan. TIDAK membuktikan B1.",
+ "kriteria_vonis": {
+  "SINYAL-KUAT (H-Z1 lolos)": "anisotropi terdeteksi konsisten -> B1 layak-investasi penuh, tulis lema-B1 dengan target arah-komutator eksplisit.",
+  "SINYAL-LEMAH (H-Z1 gagal, tapi Delta jelas d=4 vs lainnya)": "catat sebagai temuan-terbuka, B1 tetap dicoba tapi tanpa dukungan-empirik tambahan.",
+  "NIHIL (isotropik di semua d)": "B1 TIDAK didukung sinyal ini; nyatakan eksplisit di dosir bahwa pemandu-empirik kosong, B1 murni derivasi-teoretik atau ditunda."
+ },
+ "larangan": [
+  "ambang tak digeser",
+  "konstruksi graf tak diubah dari bit-identik RUTE-D",
+  "md_math_lint sebelum simpan naskah"
+ ]
+}

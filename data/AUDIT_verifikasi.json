@@ -1,0 +1,69 @@
+{
+ "quenched": {
+  "edges1": [
+   [
+    "a",
+    "b"
+   ],
+   [
+    "a",
+    "c"
+   ],
+   [
+    "a",
+    "s"
+   ]
+  ],
+  "edges2": [
+   [
+    "a",
+    "b"
+   ],
+   [
+    "a",
+    "c"
+   ],
+   [
+    "b",
+    "s"
+   ]
+  ],
+  "deg1": [
+   1,
+   1,
+   1,
+   3
+  ],
+  "deg2": [
+   1,
+   1,
+   2,
+   2
+  ],
+  "n_edge_diff": 2,
+  "isomorphic": false
+ },
+ "commutant": {
+  "dim_End_commutant": 8,
+  "dim_orthogonal_commutant": 4,
+  "dim_M2C_real": 8,
+  "dim_u2": 4,
+  "dim_u1": 1
+ },
+ "K4_bell": {
+  "eig_res_u": 0.0,
+  "eig_res_v": 0.0,
+  "chsh_u": 1.9999999999999996,
+  "chsh_v": 2.8284271247461894
+ },
+ "tsirelson_identity": {
+  "max_dev": 2.6645352591003757e-15,
+  "norm_le_2sqrt2": true
+ },
+ "robertson": {
+  "commutator_residual": 1.3597399555105182e-16,
+  "L_expectation": 1.1102230246251565e-16,
+  "uncertainty_product": 0.7666138138433587,
+  "bound": 0.5
+ }
+}

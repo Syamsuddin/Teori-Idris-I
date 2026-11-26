@@ -1,0 +1,51 @@
+{
+ "judul": "DEG1 — Menuntaskan syarat-2: teorema lantai-log untuk aturan tanpa-cap-keluar + konstruksi mutual-cap kovarian (derajat O(1) keras) + uji p_L bertahan",
+ "dibekukan_utc": "2026-07-31T14:19:45Z",
+ "protokol": "analitik-matematis; lema-dulu, komputasi=uji-jatuh; menutup sisa syarat-2 dari HUB1 (q_deg=0,15, log-like)",
+ "latar": "HUB1: HC k-nearest-in-cone cap derajat-MASUK=k_max eksak, tapi maxdeg-total masih tumbuh ~8,6·lnN (q=0,15). Sumber pasti = derajat-KELUAR (berapa node-masa-depan memilih j). DEG1 menyerang dgn dua lema + satu konstruksi + satu uji-jatuh.",
+ "rencana_lema": {
+  "DEG1a_rerata_terbatas": {
+   "klaim": "Identitas-cacah: tiap node memilih tepat ≤k_max leluhur ⟹ |E|≤N·k_max ⟹ derajat-RERATA ≤2k_max terbatas, unconditional.",
+   "status_target": "TEOREMA (trivial, cacah)",
+   "titik_gagal": "—"
+  },
+  "DEG1b_lantai_log": {
+   "klaim": "Untuk aturan-acak kovarian TANPA cap-keluar dgn derajat-keluar ber-ekor-eksponensial (Poisson-like, mean ~k_max di bulk): maxdeg = Θ(lnN/lnlnN)–Θ(lnN). Maksimum N variabel sub-eksponensial TUMBUH log — jadi q→0 tapi maxdeg TAK-terbatas adalah LANTAI-TEORETIS aturan-acak-tanpa-cap, BUKAN cacat-desain HC. Sprinkling-Minkowski radius-attachment pun kena (derajat Poisson).",
+   "status_target": "TEOREMA-impor (extreme-value theory baku) + verifikasi: ekor derajat-keluar HC eksponensial? fit a·lnN mengalahkan N^q pada N-besar?",
+   "titik_gagal": "bila ekor derajat-keluar HC BUKAN eksponensial (power-law) ⟹ mekanisme lain, lema tak-berlaku, hub-genuin."
+  },
+  "DEG1c_mutual_cap": {
+   "klaim": "Konstruksi HC-M (mutual-cap) KOVARIAN dgn derajat O(1) KERAS: edge (j,r) dipertahankan bila r me-rank j dalam k_in-terdekat-τ leluhurnya DAN j me-rank r dalam k_out-terdekat-τ pemilihnya. Kedua rank = fungsi data-quenched murni ⟹ kovarian (KOV-a). By-construction: deg(v) ≤ k_in+k_out untuk SEMUA v — teorema satu-baris.",
+   "status_target": "TEOREMA (konstruksi) + verifikasi maxdeg ≤ k_in+k_out eksak",
+   "titik_gagal": "bila pruning memutus konektivitas (komponen>1) tanpa-perbaikan ⟹ konstruksi cacat utk keperluan-fisis; dilaporkan + diagnosis."
+  },
+  "DEG1d_pL_bertahan": {
+   "klaim": "HC-M mempertahankan lokalitas: p_L tetap di band-manifold [0,18;0,30].",
+   "status_target": "uji-jatuh (falsifiabel dua-arah)",
+   "titik_gagal": "p_L<0,15 (pruning bunuh lokalitas: trade-off keras syarat-1 vs syarat-2) ATAU p_L>0,5 (rantai-terentang). Keduanya = temuan-negatif dilaporkan."
+  }
+ },
+ "prediksi_terarah_beku": {
+  "H-DEG1a": "fit maxdeg-HC: a·lnN menang vs N^q pada N sd 19200 (SSE/AIC log-fit lebih kecil) DAN ekor derajat-keluar eksponensial ⟹ lantai-log terkonfirmasi.",
+  "H-DEG1b": "HC-M: maxdeg ≤ k_in+k_out EKSAK semua N (datar-keras, rasio=1,0).",
+  "H-DEG1c": "HC-M p_L∈[0,18;0,30] dan tersambung (atau fraksi-terputus →0)."
+ },
+ "kriteria_vonis": {
+  "SYARAT-2-LUNAS": "DEG1b(lantai-log)+DEG1c(cap-keras)+DEG1d(p_L bertahan) ⟹ syarat-2 LUNAS via HC-M; HC-tanpa-cap dinyatakan di-lantai-teoretis (log = optimal utk aturan-acak-tanpa-cap).",
+  "TRADE-OFF-KERAS": "HC-M datarkan derajat TAPI p_L kolaps ⟹ syarat-1 vs syarat-2 tegang-fundamental pada kelas-kerucut; temuan-negatif berharga.",
+  "KONEKTIVITAS-GAGAL": "HC-M terputus parah ⟹ cap-keras terlalu-mahal; laporkan fraksi + ukuran-komponen; jangan tambah fallback diam-diam (fallback apa pun dicatat & diukur sumbangannya)."
+ },
+ "penjaga_metodologis": [
+  "kalibrasi p_L sprinkling-D4 = 0,21 (acuan-relatif, sudah-ada).",
+  "fit log-vs-power WAJIB pakai N≥5 titik sampai 19200 (2 seed cukup utk N-terbesar, dicatat).",
+  "ekor derajat-keluar: plot CCDF semi-log (eksponensial=garis-lurus) vs log-log (power=garis-lurus).",
+  "konektivitas dicek TANPA fallback dulu; fallback (bila perlu) eksplisit + sumbangan-edge diukur.",
+  "multi-seed≥3 kecuali N-terbesar; ambang tak-digeser."
+ ],
+ "larangan": [
+  "ambang tak digeser",
+  "md_math_lint sebelum simpan",
+  "dilarang fallback-diam-diam",
+  "dilarang klaim emergensi-dimensi (s dipasang, KOV-d tetap terbuka)"
+ ]
+}

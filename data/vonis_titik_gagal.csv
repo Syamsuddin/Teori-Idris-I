@@ -1,0 +1,7 @@
+kandidat,F1_momentum,F2_P_per_c,F3_fisika_baru,F4_hukum2,F5_no_signaling,F6_Lorentz,vonis
+A. Landauer exhaust drive,LOLOS,LOLOS (jenuh F=P/c saat eta=1),tak dipicu,LOLOS,LOLOS,LOLOS,MAPAN — identik-trivial roket foton (Lema L1); keuntungan hanya akuntansi desain
+A'. Thrust-gratis waste heat komputasi,LOLOS,LOLOS (66.7% P/c),tak dipicu,LOLOS,LOLOS,LOLOS,MAPAN — KANDIDAT UTAMA X-PROPULSION
+B. Demon Maxwell fotonik CMB,LOLOS (foton CMB),"tak berlaku (sumber eksternal, kelas layar)",tak dipicu,"LOLOS (reset dibayar, Bennett)",LOLOS,LOLOS (CMB medium nyata),MAPAN — satu-satunya pemanen bak isotropik; plafon u/3 nihil-praktis
+C. Mesin gradien-entropi (MGE),bersyarat (layar=medium?),kalah 14 orde,GAGAL (tiada kopling),LOLOS,LOLOS,bersyarat,SPEKULATIF — gugur FA/F3; tertekan Kobakhidze/qBounce
+C'. MGE self-push,GUGUR,-,-,-,-,-,kelas EmDrive
+D. Modulasi inersia-emergen SIG,LOLOS (ledger dipaksa),LOLOS,tak dipicu (tanpa klaim >P/c),LOLOS,LOLOS,LOLOS,SPEKULATIF-PSI — untung propulsif NOL terbukti (Prop B.2)

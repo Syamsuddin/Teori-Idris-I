@@ -1,0 +1,31 @@
+{
+ "judul": "AK4 — Akar-keempat fase-blob: apakah struktur-kausal LORENTZIAN (kerucut-cahaya) vs Euclidean (bola-spasial) yang menentukan lokalitas?",
+ "dibekukan_utc": "2026-07-31T13:37:32Z",
+ "protokol": "analitik-matematis; komputasi=uji-jatuh; menutup tangga-KOV (akar dua-lapis) dgn kandidat akar-ke-3/4",
+ "latar": "Tangga-KOV: aturan-DIRECTED (yang teori butuh utk waktu-emergen) macet p_diam=0,12 (k-NN) sd 0,17 (radius); UNDIRECTED capai 0,28~1/4. TEGANGAN belum-terjawab: sprinkling-Minkowski JUGA directed-kausal tapi capai d=4. Hipotesis: bedanya = BENTUK wilayah-kausal. Euclidean (bola-spasial jari-jari-tetap di masa-lalu) tak-membuka dgn waktu ⟹ blob. LORENTZIAN (kerucut-cahaya: Δt²>Δx², wilayah MEMBUKA dgn Δt) ⟹ manifold. Bila benar, akar-4 = SIGNATURE (Lorentzian vs Euclidean) — menyambung langsung ke K7 (3+1 Lorentzian) dan fondasi causal-set.",
+ "objek": "Konstruksi generatif-KOVARIAN: quench (t_r~U[0,1], x_r~box[0,L]^s) iid, s=dimensi-ruang. DUA aturan-relasi pada masa-lalu {j: t_j<t_r}: (A) EUCLIDEAN: sambung k-terdekat-spasial (|x_r-x_j| kecil) — arah dari t saja. (B) LORENTZIAN-LINK: sambung LINK (tetangga-kausal-minimal) dgn Δt²>Δx²/c² (timelike), reduksi-transitif (Hasse) — derajat-variabel, kerucut-membuka. s dipilih agar Minkowski-D=s+1: s=3 ⟹ D=4 (target). c dikalibrasi agar terhubung.",
+ "kalibrasi_WAJIB": "sprinkling-Minkowski D=2,3,4 (t,x) ground-truth: LINK-graph (Hasse) diameter harus ~N^(1/D) ⟹ p_diam≈1/D (0,50/0,33/0,25). Bila estimator tak-recover pada sprinkling, uji batal.",
+ "prediksi_terarah_beku": {
+  "H-AK4-LORENTZIAN": "aturan-B (Lorentzian-link, D=4 yakni s=3) p_diam→1/4 (0,25±0,04) — kerucut-cahaya MEMBUKA lokalitas walau directed.",
+  "H-AK4-EUCLIDEAN-blob": "aturan-A (Euclidean directed) TETAP p<0,17 (konfirmasi tangga-KOV, kontrol).",
+  "H-AK4-signature": "bila B≫A ⟹ akar-4 = SIGNATURE Lorentzian (bukan directedness per-se). Bila B≈A≈blob ⟹ akar-4 BUKAN signature, cari lain (kandidat: reduksi-transitif vs relasi-penuh; densitas-kritis perkolasi)."
+ },
+ "kriteria_vonis": {
+  "AKAR-4=SIGNATURE": "B (Lorentzian s=3) p→1/4 DAN A (Euclidean) tetap blob ⟹ akar-4 teridentifikasi = struktur Lorentzian; utang-lokalitas d=4 punya kandidat-konstruktif (kovarian+Lorentzian-link).",
+  "AKAR-4=LAIN": "B juga blob (p<0,20) ⟹ signature bukan akar; laporkan negatif + kandidat-berikut (perkolasi-densitas/reduksi).",
+  "DIMENSI-DIPASANG (jujur)": "walau B capai 1/4, s dipasang di box ⟹ dimensi BY-HAND (KOV-d tetap terbuka); yang diuji = LOKALITAS, bukan emergensi-dimensi."
+ },
+ "penjaga_metodologis": [
+  "kalibrasi sprinkling WAJIB recover D=2,3,4 sebelum percaya pada konstruksi.",
+  "diameter BFS-eksak pada LINK-graph tak-berarah (bukan relasi-penuh yang terlalu-padat, diam~const spt RUTE-D diamond).",
+  "cek konektivitas (c disetel bila perlu, dicatat).",
+  "PELAJARAN-TEPI: bila p→1/4 konfirmasi stabil-interior lintas N, bukan transit.",
+  "multi-seed>=4; ambang tak-digeser."
+ ],
+ "larangan": [
+  "ambang tak digeser",
+  "md_math_lint sebelum simpan",
+  "dilarang klaim emergensi-dimensi (s dipasang) — hanya klaim LOKALITAS",
+  "dilarang setel c demi-hasil setelah lihat diameter (c hanya utk konektivitas, dicatat di muka)"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "judul": "Serangan 3 — U4: apakah H1 (Delta_bulk ~ N^-1) berlaku, sehingga Teorema A naik dari bersyarat ke berdiri?",
+ "dibekukan_utc": "2026-07-30T13:16:28Z",
+ "latar": "Teorema A (Sec 4.11 R4c): crossover GOE->GUE pada H(eps)=L_sym + i*eps*K_skew terjadi pada eps_c ~ N^-1/2. Argumen-RMT standar: crossover saat elemen-matriks pemecah-T sebanding spasi-level, memberi eps_c ~ sqrt(Delta_bulk) (bila K_skew punya norma O(1) dan tak-terstruktur). Maka eps_c ~ N^-1/2 BERSYARAT pada H1: Delta_bulk ~ N^-1.",
+ "PENGAKUAN_STATUS_BUTA": {
+  "BUTA": "Saya BELUM menghitung Delta_bulk pada graf apa pun saat kriteria ini dibekukan. Eksponen beta belum diketahui. Ini uji-buta sejati, berbeda dari Serangan-1 (re-analisis data-ada) dan Serangan-2 (rasio-massa sudah diketahui).",
+  "TIDAK_BUTA": "Saya tahu ekspektasi-teoretik beta=1 dari hukum-Weyl (kerapatan-keadaan konstan di bulk => spasi ~ 1/N). Itu prediksi, bukan data."
+ },
+ "observabel": "Delta_bulk(N) = spasi-rata-rata nilai-eigen L_sym pada jendela-BULK (kuartil tengah spektrum, indeks N/4..3N/4), setelah membuang mode-nol. Dihitung pada graf yang dipakai teori.",
+ "hipotesis": {
+  "H1_beta1": {
+   "prediksi": "Delta_bulk ~ N^-beta dengan beta = 1 EKSAK (hukum-Weyl: kerapatan-bulk konstan).",
+   "LULUS": "beta = 1,00 +/- 0,05 lintas >=5 nilai N berdekade, R^2 >= 0,995, PADA SETIAP keluarga-graf yang diuji.",
+   "GAGAL": "beta menyimpang tegas dari 1 (mis. |beta-1| > 0,10) ATAU beta BERGANTUNG keluarga-graf/derajat -> H1 salah, Teorema A kehilangan satu kaki."
+  },
+  "H1b_universalitas": {
+   "prediksi": "beta=1 tak-bergantung derajat maupun dimensi (universal untuk graf berderajat-terbatas).",
+   "uji": "bandingkan beta lintas keluarga: torus-Kuhn n=2 (deg 6), n=3 (deg 14), n=4 (deg 30), plus graf tak-teratur (random_sphere-kelas).",
+   "GAGAL": "sebaran beta antar-keluarga > 0,10 -> universalitas gagal, dan H1 hanya berlaku kasus-per-kasus."
+  }
+ },
+ "uji_daya_TERHITUNG": {
+  "lever_N": "500->16000 = 32x = 1,51 dekade",
+  "gerak_observabel_bila_beta1": "32x (3100%)",
+  "gerak_bila_beta_setengah": "5,7x",
+  "derau_statistik": "6,32% (N=500) .. 1,12% (N=16000), dari rata-rata atas ~N/2 spasi",
+  "rasio_lever_per_derau": "~490 (bandingkan 0,79 pada 4.41f yang tak-berdaya)",
+  "vonis_daya": "MEMADAI - uji ini BISA menjatuhkan H1"
+ },
+ "sisi_analitik_yang_WAJIB_dinyatakan": "Numerik saja TIDAK menutup U4. Bukti butuh: (i) konvergensi Benjamini-Schramm (local weak limit) pada graf berderajat-terbatas -> measure spektral-empirik konvergen; (ii) kerapatan-bulk limit TAK-NOL dan kontinu di jendela bulk (ini yang memberi beta=1). ASUMSI YANG HARUS DIPERIKSA UNTUK KUN: unimodularitas, keterbatasan-derajat seragam, dan ketiadaan-atom pada measure-limit. Bila salah satu tak-terbukti untuk kun, vonis harus menyatakan H1 'terbukti untuk keluarga-yang-diuji, BELUM untuk kun'.",
+ "larangan": [
+  "Dilarang menyatakan U4 TERTUTUP bila hanya numerik yang lulus tanpa asumsi-analitik diperiksa.",
+  "Dilarang merakit konstanta dari kombinasi pi/ln2/akar (penyakit 4.41f).",
+  "Dilarang mengubah arah kriteria setelah data dibaca.",
+  "Dilarang menulis ulang mesin-graf di dalam sel - pakai tifpy_kuhn/tifpy_generative asli (pelajaran 4.41f butir-3)."
+ ]
+}

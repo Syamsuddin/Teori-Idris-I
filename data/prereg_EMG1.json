@@ -1,0 +1,38 @@
+{
+ "judul": "EMG1 — Dimensi-EMERGEN (KOV-d): posisi dari spektrum masa-lalu intrinsik menggantikan kotak-R^s; apakah dimensi-efektif MEMILIH-DIRI (bukan mengikuti anggaran)?",
+ "dibekukan_utc": "2026-07-31T14:38:20Z",
+ "protokol": "analitik-matematis; komputasi=uji-jatuh; SERANGAN-1 pada satu-satunya utang-d4 tersisa (KOV-d) — SEMUA hasil informatif, TIDAK memprediksi d*=4",
+ "latar": "DEG1 menutup kartu-skor 4/4 pada HC-M — tapi s=3 DIPASANG di kotak. KOV-d menuntut posisi lahir dari struktur-intrinsik. RISIKO-DIKETAHUI dua-lapis: (a) 'geometri-dari-spektrum' = penyakit-kun lama (gap-d_embed sirkular; RE1 span-benih); (b) JEBAKAN-ESTIMATOR: vektor-eigen unit-norm membuat SEMUA koordinat bervarian-sama ⟹ participation-ratio = m_budget OTOMATIS (sirkular-by-construction). Penangkal (b): skala-difusi x_k = v_k/sqrt(lambda_k) — varians per-mode 1/(n·lambda_k) berbeda-beda, d_PR jadi besaran-spektral bermakna; VALIDITAS diuji pada kontrol berdimensi-diketahui SEBELUM dipercaya.",
+ "konstruksi_EMG": "Semua bahan-4/4 dipertahankan KECUALI kotak: t_r=rank/N; posisi SEMUA node di-refresh tiap 5 langkah dari embedding-spektral L_sym sub-graf-masa-lalu (m_budget koordinat, skala-difusi 1/sqrt(lambda)); node-baru ditempatkan via kuantil-per-koordinat dgn u_r~U[0,1]^m quenched; kerucut self-scaling: c_eff = kuantil-0,3 dari rasio rho_j=|dx_j|/dt_j atas masa-lalu (fungsi-himpunan-masa-lalu ⟹ kovarian); attach k_in=12 leluhur tau-terkecil dlm kerucut; mutual-prune k_out=12 pada graf-final (HC-M-style). KOVARIAN by-induction (EMG-a): tiap komponen = fungsi data-quenched masa-lalu (KOV-a). TIDAK ADA angka-dimensi dipasang di mana pun — hanya ANGGARAN m_budget yang justru di-scan sbg uji-sirkularitas.",
+ "estimator": {
+  "d_PR": "participation-ratio varians-koordinat embedding-final: (sum sigma^2)^2/sum sigma^4 — dimensi-efektif spektral (memuat arah-waktu, dicatat).",
+  "D_chain": "dari p_L (rantai-kausal terpanjang ~ N^p) via anchor kalibrasi-sprinkling p_L(D=2/3/4)=0,34/0,26/0,21 — INDEPENDEN dari embedding (penjaga-silang gaya-DK1)."
+ },
+ "kalibrasi_kontrol_WAJIB": "d_PR (m_budget=8, skala-difusi) diukur dulu pada HC-M-kotak s=2 vs s=3 (dimensi DIKETAHUI-dipasang, N=1600): estimator SAH bila d_PR(s=3) - d_PR(s=2) >= 0,5 (memisahkan dimensi-diketahui). Bila gagal ⟹ TAK-BERDAYA, berhenti, laporkan — jangan lanjut ke vonis-EMG.",
+ "prediksi_terarah_beku": {
+  "H-EMG-agnostik": "TIDAK memprediksi d*=4. Yang diuji: apakah dimensi-efektif MEMILIH-DIRI (stabil, bebas-anggaran) atau tidak.",
+  "skenario_SIRKULAR": "d_PR mengikuti anggaran: d_PR(m=8)-d_PR(m=4) >= 1,5 ⟹ geometri-spektral menggemakan anggaran = penyakit-lama kambuh; EMG1 GAGAL-sirkular.",
+  "skenario_KOLAPS": "d_PR < 1,5 ATAU p_L di luar [0,10;0,50] ⟹ geometri-emergen runtuh (rantai/blob); EMG1 GAGAL-kolaps.",
+  "skenario_EMERGEN": "d_PR(m=8)-d_PR(m=4) < 0,75 pada N-terbesar DAN d_PR stabil dgn N (|d(1600)-d(800)|<0,5) DAN |D_chain - d_PR| <= 1,5 ⟹ dimensi MEMILIH-DIRI = d* (berapa pun nilainya; d*≈4 = bonus, BUKAN kriteria).",
+  "sisanya": "TAK-TERPUTUSKAN (dilaporkan apa-adanya)."
+ },
+ "kriteria_vonis": {
+  "EMERGEN-d*": "skenario-EMERGEN terpenuhi ⟹ KOV-d punya konstruksi-kandidat pertama; nilai d* dilaporkan netral.",
+  "GAGAL-INFORMATIF": "SIRKULAR atau KOLAPS ⟹ 'spektrum-masa-lalu + kerucut + mutual-cap' TAK cukup utk emergensi; akar dicatat; utang tetap terbuka dgn peta lebih tajam.",
+  "TAK-BERDAYA": "kontrol gagal memisahkan s=2/s=3 ⟹ estimator d_PR tak-sah; vonis ditunda, bukan dipaksakan."
+ },
+ "penjaga_metodologis": [
+  "kalibrasi-kontrol SEBELUM data-EMG (disiplin gap-d_embed/DK1/AK4).",
+  "scan-anggaran m_budget={4,8} = uji-sirkularitas inti; ambang beku.",
+  "D_chain independen-embedding sbg penjaga-silang (pelajaran DK1: satu-estimator = fatamorgana).",
+  "refresh-5-langkah dicatat (jadwal fungsi-rank ⟹ tetap kovarian O(1/N) di bawah tukar-berdekatan).",
+  "fallback-konektivitas (terdekat-spasial bila kerucut-kosong) dicatat + diukur fraksinya.",
+  "multi-seed >= 2; N = 400/800/1600 (eigen-per-langkah mahal, dicatat sbg batas)."
+ ],
+ "larangan": [
+  "ambang tak digeser",
+  "md_math_lint sebelum simpan",
+  "dilarang menyetel q-kerucut/c0/k demi d* setelah lihat data (frozen: q=0,3, k_in=k_out=12, refresh=5)",
+  "dilarang mengklaim 'd=4 lahir' bila hanya satu-estimator menunjuk 4"
+ ]
+}

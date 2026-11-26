@@ -1,0 +1,97 @@
+{
+ "T2": {
+  "n_max": 6,
+  "percobaan": 240,
+  "galat_rel_maks": 5.412853490092292e-15,
+  "rasio_euclid_min": 1.0270170367612572,
+  "rasio_euclid_maks": 21.967618239660666,
+  "rasio_euclid_median": 2.6641567342557337
+ },
+ "T4": {
+  "titik": 65,
+  "dev_maks": 4.263256414560601e-14
+ },
+ "dekomposisi": {
+  "mm_bocor_ke_m": 0.0,
+  "um_bocor_ke_u": 3.510833468576701e-16
+ },
+ "medan_J": [
+  {
+   "partisi": [
+    6
+   ],
+   "desc": "seragam (tanpa medan)",
+   "nstab": 720,
+   "dim": 0,
+   "tot": 15
+  },
+  {
+   "partisi": [
+    5,
+    1
+   ],
+   "desc": "1 simpul berbeda",
+   "nstab": 120,
+   "dim": 1,
+   "tot": 15
+  },
+  {
+   "partisi": [
+    4,
+    2
+   ],
+   "desc": "2 kelas (4+2)",
+   "nstab": 48,
+   "dim": 1,
+   "tot": 15
+  },
+  {
+   "partisi": [
+    3,
+    3
+   ],
+   "desc": "2 kelas (3+3)",
+   "nstab": 36,
+   "dim": 1,
+   "tot": 15
+  },
+  {
+   "partisi": [
+    2,
+    2,
+    2
+   ],
+   "desc": "3 kelas (2+2+2)",
+   "nstab": 8,
+   "dim": 3,
+   "tot": 15
+  },
+  {
+   "partisi": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "desc": "5 kelas",
+   "nstab": 2,
+   "dim": 10,
+   "tot": 15
+  },
+  {
+   "partisi": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "desc": "semua berbeda (generik)",
+   "nstab": 1,
+   "dim": 15,
+   "tot": 15
+  }
+ ]
+}

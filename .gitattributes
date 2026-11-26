@@ -1,0 +1,6 @@
+*.md text
+*.py text
+*.json text
+*.csv text
+*.png binary
+*.pdf binary

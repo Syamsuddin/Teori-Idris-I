@@ -1,0 +1,16 @@
+mekanisme,kelas,Isp_s,F_per_W_N,sumber_daya,butuh_propelan_masif,status_vonis,catatan
+Cold gas (N2),mapan,65,3.137588e-03,onboard (tekanan),ya,operasional,F/P jet-power ideal 2/(Isp g0); efisiensi riil lebih rendah
+Kimia padat,mapan,250,8.157730e-04,onboard (kimia),ya,operasional,booster
+Kimia LOX/LH2,mapan,450,4.532072e-04,onboard (kimia),ya,operasional,RS-25 kelas
+Nuklir-termal (NTP),mapan,900,2.266036e-04,onboard (fisi),ya,pengembangan,DRACO kelas
+Hall thruster,mapan,1600,1.274645e-04,onboard (listrik),ya,operasional,riil ~0.05-0.07 N/kW; angka ideal jet-power
+Ion gridded (NSTAR/NEXT),mapan,3100,6.578814e-05,onboard (listrik),ya,operasional,
+Roket foton / kolimator termal ideal,mapan,3.05703e+07,3.335641e-09,onboard (radiasi),tidak (foton),batas F2,F/P = 1/c KARENA E=pc; rumus 2/v_e propelan-masif tidak berlaku
+"X-Prop A: Landauer exhaust, kolimator ideal (eta=1)",mapan (X-Prop),3.05703e+07,3.335641e-09,onboard (panas Landauer),tidak (foton termal),identik roket foton (Lema L1),suhu & laju-bit tercoret; F=eta P/c
+"X-Prop A': thrust-gratis waste heat komputasi, radiator Lambertian (eta=2/3)",mapan (X-Prop),2.03802e+07,2.223761e-09,onboard (panas komputasi yg wajib dibuang),tidak (foton termal),LOLOS F1-F6; satu-satunya keuntungan akuntansi-informasi riil,"2.223761e-03 N per MW panas buangan, ongkos = orientasi radiator saja"
+X-Prop B: demon Maxwell fotonik di CMB (T_d=5 K),mapan (X-Prop),,9.445868e-09,eksternal (CMB) + biaya ukur onboard,tidak,LOLOS F1-F6; nihil-praktis,G=K_G T_cmb/T_d; F/A plafon u/3 = 1.390579e-14 N/m^2; 1 km^2 -> 1.39e-08 N
+Layar cermin surya 1 AU (pembanding),mapan,,,"eksternal (surya, gratis)",tidak,"operasional (IKAROS, LightSail-2)",F/A = 2S/c = 9.079615e-06 N/m^2; demon kalah ketat utk berkas searah (T4)
+"X-Prop C: mesin gradien-entropi (MGE), parameter fisis",spekulatif,,1.325537e-22,onboard (tulis bit ke layar holografik),tidak (diklaim),GAGAL F3 & FA; kalah 3.97e-14 x dari roket foton,butuh tau/l = 2.5e13 s/m (~8e5 tahun/m) utk menyamai P/c = tuning bebas
+X-Prop C': MGE self-push,spekulatif,,0.000000e+00,onboard,tidak,GUGUR F1 (kelas EmDrive),tanpa mitra momentum eksternal
+"X-Prop D: modulasi inersia-emergen SIG, ledger jujur",spekulatif,,0.000000e+00,onboard (bank energi-momentum),setara propelan,"LOLOS F1-F6 tapi untung propulsif = 0 (Prop B.2, SymPy eksak)",identik operasional dgn membawa propelan; biaya holografik R=5m = 1.26e29 x mc^2
+Quantised inertia (pembanding eksternal),spekulatif,,,-,-,cacat derivasi (Renda 2019); thrust tak tereplikasi,contoh-peringatan

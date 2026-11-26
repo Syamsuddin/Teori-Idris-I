@@ -1,0 +1,377 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+
+% --- lingkungan teorema ---
+\newtheorem{theorem}{Teorema}
+\newtheorem{lemma}{Lema}
+
+% --- penanda status (pengganti emoji) ---
+\newcommand{\shijau}{\textcolor{green!55!black}{$\bullet$}}
+\newcommand{\skuning}{\textcolor{orange!90!black}{$\bullet$}}
+\newcommand{\smerah}{\textcolor{red!75!black}{$\bullet$}}
+\newcommand{\ya}{\textcolor{green!55!black}{\checkmark}}
+\newcommand{\tidak}{\textcolor{red!75!black}{$\times$}}
+\renewcommand{\abstractname}{Abstrak}
+
+\captionsetup{font=small,labelfont=bf}
+\emergencystretch=3em
+\sloppy
+
+\title{\textbf{Program R4 --- Ranah Kuantum Teori Idris}\\[4pt]
+\large Dokumen ilmiah utuh: dari struktur kuantum laten hingga dua teorema}
+\author{Kerangka PSI/SIG --- Postulat Supremasi Informasi}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Teori Idris menurunkan ruang (T8--T8d), arah waktu (P3-KV, White Hole, R3-WHI), dan gravitasi Einstein (R3i--R3j) dari satu operator spektral $L_{\mathrm{sym}}=I-D^{-1/2}AD^{-1/2}$ pada graf informasi yang tumbuh buta-latar. Program R4 menanyakan apakah \textbf{struktur kuantum} lahir dari operator yang \textbf{sama}. Kami menemukan: (i)~SIG yang lahir tak-teratur sudah \textbf{kuantum-kacau} --- statistik jarak-nilai-eigen Wigner--Dyson GOE ($\langle r\rangle=0{,}537$ vs acuan $0{,}5307$), sementara SIG bersimetri memberi Poisson-integrable ($0{,}351$); (ii)~\textbf{dinamika}-nya kuantum sejati --- transport balistik ($\sigma\propto t^{0{,}998}$ pada validasi kisi) dan \textbf{revival Loschmidt} yang mustahil ditiru difusi; (iii)~\textbf{kaidah Born} $|c_k|^2$ muncul eksak sebagai kondisi epistemik pengamat intrinsik lewat empat lapis bebas-asumsi-berurutan (envariance, fine-graining, tipikalitas, dekoherensi); (iv)~\textbf{panah-waktu} ($K_{\mathrm{skew}}$, R3-WHI) memicu transisi kelas universalitas \textbf{GOE$\to$GUE}. Keempat hasil dibaca dari operator identik --- ``satu spektrum, empat wajah''. Kami kemudian menaikkan status dua temuan: \textbf{Teorema B} (lema $\gamma_{\mathrm{dekoherensi}}=$ amplitudo-Loschmidt) berdiri sebagai \textbf{teorema tanpa-syarat} --- identitas aljabar eksak yang berlaku untuk setiap operator self-adjoint; \textbf{Teorema A} ($\varepsilon_c\sim N^{-1/2}$) berdiri sebagai \textbf{teorema bersyarat} --- eksponen $\tfrac12$ mengikuti aritmetika dua scaling terukur ($\Delta_{\mathrm{bulk}}\sim N^{-1}$, $v_{\mathrm{lokal}}\sim N^{-1}$), tergantung satu hipotesis universalitas yang dinamai dan diakui-terbuka. Kami tegaskan tanpa memoles: program R4 menunjukkan struktur kuantum \textbf{muncul bersama} GR dari satu substrat --- \textbf{bukan} penyatuan GR--QM.
+\end{abstract}
+
+\noindent\textit{Prinsip pemandu:} falsifiabilitas di atas keindahan \quad$\cdot$\quad tanpa asumsi ad-hoc \quad$\cdot$\quad tanpa rotasi Wick tak-terbukti. \\
+\textit{Metodologi:} CAEM (\emph{computer-assisted / experimental mathematics}, \S2.5 Fondasi v0.4) --- loop hipotesis-presisi $\to$ uji komputasi $\to$ vonis tiga-cabang, dengan hierarki kepercayaan demonstrasi $<$ pola empiris $<$ konjektur $<$ teorema.
+
+\tableofcontents
+\bigskip
+
+\section{Pendahuluan: posisi mekanika kuantum}
+
+\subsection{GR dan QM menempati sudut berlawanan}
+Dalam kerangka kami, gravitasi dan kuantum memiliki kesulitan yang \textbf{terbalik}. Aksi Einstein--Hilbert \emph{tersembunyi} di koefisien Seeley--DeWitt jejak panas --- harus digali dengan usaha (R3i--R3j). Sebaliknya, struktur matematis mekanika kuantum \textbf{nyaris sudah ada dengan sendirinya}: operator self-adjoint $L_{\mathrm{sym}}$ memberi ruang Hilbert dan Hamiltonian hampir gratis. Yang sulit di ranah kuantum bukan matematikanya melainkan \textbf{tafsirnya} --- terutama rekonsiliasi determinisme (pilar P4) dengan kaidah probabilistik Born.
+
+\subsection{Dua ketegangan yang dinyatakan tanpa dibungkus}
+\textbf{[O3.1] Determinisme (P4) vs kaidah Born.} Teori kami deterministik; QM ortodoks probabilistik. Sikap kami sejak fondasi: keacakan bersifat \textbf{epistemik} (ketidaktahuan pengamat intrinsik yang tumbuh di dalam graf dan tak dapat membaca seluruh Lauh Mahfuz), bukan ontik. Ini sejalan Interpretasi Automaton Seluler 't~Hooft dan superdeterminisme --- dan ia \textbf{paling kontroversial} dalam program.
+
+\textbf{[O3.2] Rute ke dinamika kuantum justru yang dilarang.} Cara baku mengubah difusi $e^{-tL}$ menjadi kuantum $e^{-itL}$ adalah rotasi Wick ($t\to it$) --- persis yang kami \textbf{tolak} sebagai ad-hoc di penyeberangan Euclidean$\to$Lorentzian. Ketegangan internal sejati. Tetapi juga petunjuk: mungkin langkah yang melahirkan tanda Lorentzian dan langkah yang melahirkan dinamika kuantum adalah \textbf{langkah yang sama} --- kerucut kausal R3c memilih dinamika hiperbolik orde-2 (Klein--Gordon), $K_{\mathrm{skew}}$ R3-WHI memberi evolusi orde-1 mirip-Schr\"odinger.
+
+Program R4 tidak mengklaim menyelesaikan ketegangan ini. Ia menguji, komputasional dan jujur, \textbf{seberapa jauh} struktur kuantum sungguh lahir dari substrat --- dan menandai eksplisit di mana ia berhenti.
+
+\section{Fondasi: struktur kuantum yang laten [U2.5]}
+Sebelum uji dinamis, satu \emph{anchor} terukur pada SIG yang \textbf{benar-benar lahir} (bukan objek buatan):
+
+\begin{center}
+\begin{tabular}{@{}p{4.6cm} p{3.4cm} p{6.6cm}@{}}
+\toprule
+\textbf{klaim} & \textbf{uji} & \textbf{hasil}\\
+\midrule
+Hermitian $\to$ spektrum real & $\lvert L-L^\top\rvert_{\max}$ & $0{,}0$ eksak; $\mathrm{Im}(\lambda)_{\max}=0$ $\to$ self-adjoint \ya\\
+$e^{-itL}$ uniter & $\lvert U^\dagger U-I\rvert_{\max}$ & $10^{-15}$; $\lVert\psi(t)\rVert=1{,}0000$ lestari $\forall t$ \ya\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent\textbf{Temuan tak-terduga --- spektrum sudah kuantum-kacau.} Rasio jarak-tetangga nilai-eigen $\langle r\rangle$ (penanda Bohigas--Giannoni--Schmit):
+
+\begin{center}
+\begin{tabular}{@{}l c c l@{}}
+\toprule
+\textbf{objek SIG} & \textbf{$N$} & \textbf{$\langle r\rangle$} & \textbf{tafsir}\\
+\midrule
+\texttt{random\_sphere} (tak-teratur) & 600 & \textbf{0,537} & Wigner--Dyson (kuantum-kacau)\\
+\texttt{degree\_bounded} / R3f (tak-teratur) & 600 & \textbf{0,552} & Wigner--Dyson\\
+\texttt{poisson\_ball3} (3D tak-teratur) & 800 & \textbf{0,514} & Wigner--Dyson\\
+\texttt{icosphere} (simetri eksak) & 642 & \textbf{0,351} & Poisson (integrable)\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}\small\textit{(acuan: Poisson $=0{,}386$ $\cdot$ GOE Wigner--Dyson $=0{,}5307$; Atas--Bogomolny 2013)}\end{center}
+
+Ini mengikat balik ke R3e secara mendalam: \textbf{graf tak-teratur yang sama yang memenangkan penyeberangan Lorentzian juga yang berperilaku kuantum-kacau (GOE)}, sedangkan \textbf{simetri (ikosfer) memberi statistik Poisson-integrable} --- frame istimewa yang melukai Lorentz (R3e) juga menghapus kekacauan kuantum. Statistik \textbf{GOE} (bukan GUE) muncul karena $L_{\mathrm{sym}}$ real-simetrik (invarian pembalikan-waktu), mengisyaratkan bahwa arah-waktu butuh bagian non-Hermitian --- dikonfirmasi di R4c.
+
+\begin{quote}
+Menulis ``ada ruang Hilbert dan Hamiltonian'' di teori ini hampir gratis --- itu titik awal, bukan pencapaian. Yang berharga: substrat sudah kuantum-siap \textbf{dan} kuantum-nontrivial (kacau), terukur.
+\end{quote}
+
+\section{R4a --- Dinamika uniter: apakah SIG bergerak kuantum?}
+Pertanyaan: dinamika di atas graf informasi --- kuantum (gelombang, $e^{-itL}$) atau klasik (difusi, $e^{-tL}$)? Tiga tanda pembeda kanonik diuji.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{fig_r4a.png}
+\caption{R4a --- evolusi uniter: transport balistik + revival Loschmidt pada SIG yang lahir.}
+\end{figure}
+
+\subsection{Transport balistik (tegas)}
+Lebar paket $\sigma(t)=\sqrt{\sum_v P_v(t)\,d(v_0,v)^2}$, slope pada jendela pra-saturasi:
+
+\begin{center}
+\begin{tabular}{@{}l c c l@{}}
+\toprule
+\textbf{objek} & \textbf{slope $Q$ ($e^{-itL}$)} & \textbf{slope $C$ ($e^{-tL}$)} & \textbf{vonis}\\
+\midrule
+\textbf{kisi-segitiga datar (validasi)} & \textbf{0,998} & \textbf{0,507} & teori $1{,}0$ / $0{,}5$ --- sempurna\\
+disk 2D (diameter besar) & 0,977 & 0,504 & balistik bersih\\
+\texttt{random\_sphere} (lahir) & 0,75 & 0,49 & transisi (diameter kecil)\\
+\texttt{intrinsic\_ball\_3d} (lahir) & 0,73 & 0,38 & transisi\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Validasi kisi datar \textbf{sempurna} ($t^1$ vs $t^{1/2}$). Pada bola yang lahir, slope-$Q$ turun ke $0{,}73$--$0{,}75$; \textbf{kejujuran:} ini efek ukuran-hingga + kurvatur (bola kompak menjenuhkan jendela balistik lebih awal), \textbf{bukan} kehilangan sifat kuantum --- dibuktikan disk 2D berdiameter besar yang tetap $0{,}977$.
+
+\subsection{Revival Loschmidt (definitif)}
+Tanda yang \textbf{mustahil} ditiru difusi:
+
+\begin{center}
+\begin{tabular}{@{}l c c c@{}}
+\toprule
+\textbf{objek (lahir)} & \textbf{$L_Q$ min $\to$ revival} & \textbf{osilasi} & \textbf{$L_{\mathrm{klasik}}$}\\
+\midrule
+\texttt{random\_sphere} & $0{,}025\to$ \textbf{0,062} & 5 puncak & monoton $\to 0{,}007$\\
+\texttt{degree\_bounded} (R3f) & $0{,}015\to$ \textbf{0,048} & 7 puncak & monoton $\to 0{,}009$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Kesetiaan kuantum \textbf{jatuh lalu bangkit kembali berulang} --- jejak spektrum diskret berinterferensi konstruktif periodik. Difusi secara matematis \textbf{tak dapat} revival (semua mode $e^{-t\lambda}$ turun monoton); hanya fase kompleks $e^{-it\lambda}$ bisa. Tanda kuantum sejati, dikonfirmasi pada SIG yang lahir.
+
+\subsection{Interferensi spasial statis --- INKONKLUSIF (dilaporkan jujur)}
+Uji frinji dua-paket memberi visibilitas rendah pada \textbf{semua} objek (kisi $0{,}14$; takatur $0{,}05$). \textbf{Kami tidak mengklaim ini tanda kuantum.} Diagnosis: dispersi nonlinear pada graf melengkung mengacak fase $\to$ frinji spasial-statik tercuci. Interferensi \emph{ada} (terbukti lewat revival temporal \S3.2), tetapi manifestasi spasialnya butuh paket-Gaussian bermomentum --- agenda lanjut.
+
+\medskip\noindent\textbf{Vonis R4a:} evolusi di atas SIG yang lahir adalah \textbf{kuantum, bukan klasik}. Dua tanda utama (balistik, revival) tegas; satu (frinji) inkonklusif-jujur. Kontinuasi $t\to it$ menghasilkan fisika kuantum sah \textbf{tanpa} diandaikan --- ia terukur benar.
+
+\section{R4b --- Kaidah Born dari determinisme: utang tersulit}
+Dapatkah $|\psi|^2$ diturunkan tanpa mengandaikannya? Diserang lewat empat lapis, dari yang paling bebas-asumsi.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{fig_r4b.png}
+\caption{R4b --- kaidah Born: envariance, fine-graining, tipikalitas, dekoherensi.}
+\end{figure}
+
+\subsection{Lapis 1 --- Envariance (indiferens dari simetri)}
+Untuk keadaan terjerat-maksimal $|\Phi\rangle=\tfrac1{\sqrt M}\sum_m|m\rangle_S|m\rangle_E$: permutasi label-\textbf{sistem} saja $(U_S\otimes I)$ memberi $\lVert\Delta\Phi\rVert=1{,}414$ (mengubah keadaan), tetapi dikompensasi lingkungan $(U_S\otimes U_E)$ memberi $\lVert\Delta\Phi\rVert=0{,}00$ \textbf{eksak} (envariant). Karena permutasi hasil-sistem dapat dibatalkan sepenuhnya oleh operasi pada lingkungan tak-teramati, semua hasil \textbf{harus ekuiprobabel} --- kesimpulan dari simetri, tanpa aksioma probabilistik.
+
+\subsection{Lapis 2 --- Fine-graining (dari ekuiprobabilitas ke $|c_k|^2$)}
+\begin{center}
+\begin{tabular}{@{}c c c c c@{}}
+\toprule
+\textbf{$|c_k|^2$ target} & \textbf{$M$} & \textbf{$n_k$} & \textbf{cacah $\to p_k$} & \textbf{naif $1/K$}\\
+\midrule
+$(2/3,\,1/3)$ & 3 & $(2,1)$ & \textbf{$(2/3,\,1/3)$} \ya & $1/2$ \tidak\\
+$(1/2,\,1/4,\,1/4)$ & 4 & $(2,1,1)$ & \textbf{$(1/2,\,1/4,\,1/4)$} \ya & $1/3$ \tidak\\
+$(3/5,\,3/10,\,1/10)$ & 10 & $(6,3,1)$ & \textbf{$(3/5,\,3/10,\,1/10)$} \ya & $1/3$ \tidak\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Mencacah \textbf{cabang setara} memberi $|c_k|^2$ eksak. Verifikasi kunci: $n_k/M$ ini \textbf{bukan} diletakkan tangan --- ia \textbf{nilai-eigen matriks-kerapatan tereduksi} $\rho_S=\mathrm{Tr}_E|\psi\rangle\langle\psi|$. Struktur Hilbert \textbf{memaksa} eksponen 2. (Asumsi yang ditandai: \emph{measure additivity} --- ditutup independen oleh teorema Gleason, dim $\geq 3$.)
+
+\subsection{Lapis 3 --- Tipikalitas (indiferens epistemik)}
+\begin{center}
+\begin{tabular}{@{}c c c@{}}
+\toprule
+\textbf{\#sampel} & \textbf{frekuensi (indiferens)} & \textbf{galat RMS}\\
+\midrule
+200 & $(0{,}45;\ 0{,}31;\ 0{,}25)$ & $0{,}039$\\
+20\,000 & $(0{,}503;\ 0{,}298;\ 0{,}199)$ & $0{,}0021$\\
+200\,000 & $(0{,}500;\ 0{,}299;\ 0{,}200)$ & $0{,}0005$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Indiferens atas microstate \textbf{setara} konvergen ke Born $|c_k|^2$ dengan galat $\propto N^{-1/2}$. Keacakan \textbf{epistemik} (ketidaktahuan atas microstate) mereproduksi statistik Born --- persis klaim ontologi intrinsik/ekstrinsik.
+
+\subsection{Lapis 4 --- Dekoherensi pada SIG yang lahir (spesifik-SIG)}
+Model Zurek qubit $\otimes$ lingkungan-SIG, kopling $H=\sigma_z\otimes L$ $\to$ dua cabang $e^{\mp itL}\phi_0$. Faktor dekoherensi $\gamma(t)=\langle\phi_0|e^{2itL}|\phi_0\rangle$ \textbf{adalah persis amplitudo-kembali Loschmidt R4a}. Terukur (\texttt{random\_sphere} $N{=}1600$, $|c_0|^2{=}0{,}7$): diagonal $\rho_{kk}=|c_k|^2$ \textbf{eksak $\forall t$} (dekoherensi tak pernah menyentuh bobot Born); off-diagonal $0{,}458\to 0{,}056$ (mati $8{,}2\times$). Koherensi-sisa meluruh $\propto N^{-1/2}$: \textbf{makin besar lingkungan, makin tajam dekoherensi}.
+
+\medskip\noindent\textbf{Vonis R4b:} rumah ontologis tepat, resep Born memberi $|c_k|^2$ \textbf{eksak}. Ditandai jujur yang belum tuntas: \emph{measure additivity} diandaikan (ditutup Gleason), basis pointer sebagian dipilih, ``mengapa satu hasil aktual'' tetap terbuka --- masalah \textbf{seluruh} fisika kuantum, bukan milik kami sendirian. Teori Idris \textbf{tidak menyelesaikan} masalah pengukuran; ia memberi tempat alami dan konsisten baginya, plus satu prediksi baru (hukum dekoherensi $N^{-1/2}$).
+
+\section{R4c --- Panah-waktu sebagai kelas universalitas kuantum}
+Penutup program: apakah panah-waktu (orde-lahir, $K_{\mathrm{skew}}$ dari R3-WHI) terbaca di statistik spektral?
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{fig_r4c.png}
+\caption{R4c --- crossover GOE$\to$GUE via $K_{\mathrm{skew}}$: panah-waktu terbaca di statistik spektral.}
+\end{figure}
+
+\subsection{Konstruksi (tanpa asumsi ad-hoc)}
+Operator berparameter $H(\varepsilon)=L_{\mathrm{sym}}+i\varepsilon K_{\mathrm{skew}}$, dengan $K_{\mathrm{skew}}$ = antisimetri orientasi urutan-lahir ($i\prec j$ bila $i$ lahir lebih dulu) --- persis operator adveksi/panah-waktu R3-WHI. Suku $i\varepsilon K_{\mathrm{skew}}$ berperan sebagai ``fluks magnetik graf'': ia membuat amplitudo lompatan maju $\ne$ mundur, memecah simetri-T, \textbf{sambil menjaga $H$ tetap Hermitian}. Verifikasi $\forall\varepsilon$: $\lvert H-H^\dagger\rvert_{\max}=0$, $\mathrm{Im}(\lambda)_{\max}=10^{-15}$; sedangkan $\lvert H-H^*\rvert=1{,}0\ne 0$ (T pecah). Tak ada parameter bebas selain $\varepsilon$ yang memang disapu.
+
+\subsection{Transisi terukur (\texttt{random\_sphere} $N=2200$)}
+\begin{center}
+\begin{tabular}{@{}c c l@{}}
+\toprule
+\textbf{$\varepsilon$} & \textbf{$\langle r\rangle$} & \textbf{kelas}\\
+\midrule
+0 & \textbf{0,539} & GOE (T-utuh)\\
+0,003 & 0,579 & crossover\\
+0,01 & 0,588 & GUE\\
+0,1 & 0,606 & GUE\\
+1,0 & 0,602 & GUE\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Pada $\varepsilon{=}0$, SIG lahir adalah \textbf{GOE}; menyalakan $K_{\mathrm{skew}}$ mendorong ke \textbf{GUE}. $P(s)$ penuh mengonfirmasi: repulsi tingkat naik dari $P\propto s^1$ (GOE) ke $P\propto s^2$ (GUE), kedua ujung cocok surmise Wigner tanpa fit.
+
+\subsection{Crossover tajam --- dan mengapa justru benar}
+Transisi sudah GUE di $\varepsilon\approx 0{,}01$ --- tajam. Ini prediksi teori matriks-acak: $\varepsilon_c\sim N^{-1/2}$ (untuk $N{=}2200$, $\varepsilon_c\approx 0{,}02$). \textbf{Implikasi fisis mendalam:} di limit termodinamik $N\to\infty$, $\varepsilon_c\to 0$ --- \textbf{panah-waktu sekecil apa pun mendorong sistem sepenuhnya ke GUE}. Simetri-T pada SIG makroskopik adalah \textbf{titik tak-stabil}: begitu ada orientasi orde-lahir (teori kami \textbf{selalu} punya, via P3-KV Panah Tunggal), kelas universalitasnya GUE. Panah-waktu biner di limit besar.
+
+\medskip\noindent\textbf{Prediksi [U-R4c.5]:} SIG merealisasikan dua dari tiga ensemble Dyson --- GOE (T-simetrik) dan GUE (T-pecah). Kelas ketiga \textbf{GSE} (simplektik, butuh simetri Kramers spin-$\tfrac12$) \textbf{absen} --- struktur informasi murni tak punya spin intrinsik, konsisten dengan materi belum lahir.
+
+\medskip\noindent\textbf{Vonis R4c:} panah-waktu SIG terbaca sebagai transisi kelas universalitas GOE$\to$GUE --- tautan tak-terduga antara arah-waktu kausal (R3-WHI) dan teori matriks-acak.
+
+\section{Trilogi spektral: satu operator, empat wajah}
+Program R4 menutup gambaran yang koheren --- keempat hasil dibaca dari operator \textbf{identik} $L_{\mathrm{sym}}$ (dan perturbasi panah-waktunya):
+
+\begin{center}
+\begin{tabular}{@{}p{3.2cm} p{5.6cm} p{5.2cm}@{}}
+\toprule
+\textbf{wajah} & \textbf{fenomena} & \textbf{dibaca dari}\\
+\midrule
+\textbf{[U2.5]} statistik Wigner--Dyson & SIG = matriks-acak kuantum & jarak-nilai-eigen $L_{\mathrm{sym}}$\\
+\textbf{R4a} revival dinamis & dinamika kuantum sejati (balistik + Loschmidt) & $e^{-itL_{\mathrm{sym}}}$\\
+\textbf{R4b} faktor dekoherensi & kaidah Born epistemik ($\gamma=$ Loschmidt) & $\langle\phi_0\rvert e^{2itL_{\mathrm{sym}}}\lvert\phi_0\rangle$\\
+\textbf{R4c} kelas universalitas + tuas $K_{\mathrm{skew}}$ & panah-waktu memilih GOE vs GUE & $\mathrm{spec}(L_{\mathrm{sym}}+i\varepsilon K_{\mathrm{skew}})$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Konsistensi internal ini --- bukan empat trik terpisah melainkan satu objek dibaca empat cara --- adalah bukti terkuat bahwa struktur kuantum teori \textbf{koheren}, bukan tempelan.
+
+\section{Dua langkah formal menuju teorema}
+R4a--R4c berhenti di status ``pola empiris'' dan ``konjektur''. Bagian ini menaikkan \textbf{dua} temuan ke status formal --- satu penuh, satu bersyarat --- dengan verifikasi keenam syarat teorema (\S2.5 Fondasi: presisi, deduktif, generalitas, kebaruan, non-sirkularitas, verifiabilitas).
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{fig_teorema.png}
+\caption{Dua langkah menuju teorema: eksponen bersyarat (A) + lema tanpa-syarat $\gamma=$Loschmidt (B).}
+\end{figure}
+
+\subsection{Teorema B --- Lema $\gamma=$Loschmidt (TANPA-SYARAT)}
+Ini teorema penuh pertama program, dicapai justru karena ia \textbf{tidak} membutuhkan universalitas apa pun.
+
+\begin{lemma}[identitas dekoherensi--revival]
+Misal $L$ operator self-adjoint dengan dekomposisi spektral $L=\sum_k\lambda_k|\phi_k\rangle\langle\phi_k|$, dan $|\psi_0\rangle$ keadaan awal dengan bobot spektral $p_k=|\langle\phi_k|\psi_0\rangle|^2$. Definisikan amplitudo-kembali kuantum $A(t)=\langle\psi_0|e^{-itL}|\psi_0\rangle=\sum_k p_k e^{-it\lambda_k}$ (R4a) dan faktor dekoherensi model dua-cabang $H_\pm=\pm L$: $\gamma(t)=\langle\psi_0|e^{-it\beta L}|\psi_0\rangle$ dengan $\beta=2$ (R4b). Maka
+\begin{equation*}
+\boxed{\;\gamma(t)=A(\beta t)\qquad\text{dan}\qquad |\gamma(t)|^2=L_Q(\beta t)\;}
+\end{equation*}
+\emph{eksak}, di mana $L_Q(t)=|A(t)|^2$ kesetiaan Loschmidt.
+\end{lemma}
+
+\begin{proof}
+Substitusi dekomposisi spektral: $\gamma(t)=\sum_k p_k e^{-it\beta\lambda_k}=\sum_k p_k e^{-i(\beta t)\lambda_k}=A(\beta t)$. Modulus-kuadrat memberi $|\gamma(t)|^2=|A(\beta t)|^2=L_Q(\beta t)$.
+\end{proof}
+
+\noindent\textbf{Verifikasi enam syarat:} (1)~presisi \ya; (2)~deduktif \ya\ --- substitusi aljabar tiga baris, verifikasi numerik (galat $=0{,}0$ eksak, termasuk cek matriks-langsung $e^{-i\beta tL}$ tanpa lewat spektrum, mengecualikan sirkularitas) hanya mengilustrasikan; (3)~generalitas \ya\ --- \textbf{setiap} operator self-adjoint, \textbf{setiap} keadaan awal, bukan spesifik SIG; (4)~kebaruan \skuning\ --- identitas elementer tetapi interpretasinya baru: dua besaran fisis yang diukur independen (revival R4a, dekoherensi R4b) adalah \textbf{objek matematis yang sama}; (5)~non-sirkularitas \ya; (6)~verifiabilitas \ya.
+
+\medskip\noindent\textbf{Status: \shijau\ TEOREMA (tanpa-syarat)} --- status teorema penuh pertama program. Konsekuensi fisis: revival Loschmidt (bukti dinamika kuantum) dan peluruhan koherensi (mekanisme menuju Born) dikendalikan oleh \textbf{satu} fungsi spektral; satu pengukuran menentukan keduanya.
+
+\subsection{Teorema A --- $\varepsilon_c\sim N^{-1/2}$ (BERSYARAT)}
+Skala crossover R4c terurai menjadi tiga lapis epistemik:
+
+\begin{center}
+\begin{tabular}{@{}p{2.6cm} p{7.4cm} p{4.0cm}@{}}
+\toprule
+\textbf{lapis} & \textbf{pernyataan} & \textbf{status}\\
+\midrule
+\textbf{L1 (eksak)} & $\sum_{a\neq b}\lvert K_{ab}\rvert^2=\bar d\,N$ (identitas trace) & \ya\ teorema (verif.\ $10^{-15}$)\\
+\textbf{L2 (terbukti-able)} & $\Delta_{\mathrm{bulk}}\sim N^{-1}$ dan $v_{\mathrm{lokal}}\sim N^{-1}$ & \skuning\ didukung kuat + jalur bukti\\
+\textbf{L3 (terbuka)} & crossover $\langle r\rangle$ teramati $\Leftrightarrow \Lambda_{\mathrm{PM}}\sim 1$ & \smerah\ universalitas ensemble-tunggal\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent\textbf{Wawasan kunci:} eksponen $\tfrac12$ \textbf{hanya} bergantung L1+L2 --- ia \textbf{aritmetika} dua scaling. Prefaktor $C$ (yang gagal $21{,}5\times$ di uji terpisah) hidup di L3, \textbf{tidak menyentuh eksponen}.
+
+\medskip\noindent\textbf{Definisi yang memindahkan beban.} Alih-alih via ``$\langle r\rangle=r_{\mathrm{mid}}$'' (butuh L3), definisikan lewat parameter perturbatif spektral murni $\varepsilon_c^{\mathrm{spek}}(N):=\Delta_{\mathrm{bulk}}(N)/\sqrt{v_{\mathrm{lokal}}(N)}$, dengan $v_{\mathrm{lokal}}=\langle|K_{ab}|^2\rangle_{|a-b|\in[3,30),\,\mathrm{bulk}}$.
+
+\begin{theorem}[bersyarat]
+Untuk keluarga \texttt{random\_sphere} ($\bar d\to 6$), asalkan \textbf{H1}: $\Delta_{\mathrm{bulk}}\sim c_1 N^{-1}$ dan \textbf{H2}: $v_{\mathrm{lokal}}\sim c_2 N^{-1}$, maka
+\begin{equation*}
+\varepsilon_c^{\mathrm{spek}}(N)=\frac{\Delta_{\mathrm{bulk}}}{\sqrt{v_{\mathrm{lokal}}}}\sim\frac{c_1 N^{-1}}{\sqrt{c_2 N^{-1}}}=\frac{c_1}{\sqrt{c_2}}\,N^{-1/2},
+\end{equation*}
+dengan eksponen $\tfrac12$ \emph{eksak} (tak bergantung $c_1,c_2$).
+\end{theorem}
+\begin{proof}
+Aritmetika langsung dari H1, H2: eksponen $-1-(-\tfrac12)=-\tfrac12$.
+\end{proof}
+
+\noindent\textbf{Dukungan terukur} (6 ukuran $N\in[400,2500]$ $\times$ 6 benih, bootstrap $n=5000$):
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+\item \textbf{H1} $\Delta\sim N^{-1{,}002}$, CI-95\% $[-1{,}004,-1{,}000]$ --- konvergensi Benjamini--Schramm graf derajat-terbatas.
+\item \textbf{H2} $v_{\mathrm{lokal}}\sim N^{-1{,}035}$, CI-95\% $[-1{,}085,-0{,}991]$ --- identitas trace L1 (global eksak) + delokalisasi vektor-eigen.
+\item \textbf{Konsekuensi} $\varepsilon_c^{\mathrm{spek}}\sim N^{-0{,}485}$, CI-95\% $[-0{,}506,-0{,}459]$ --- mencakup $-\tfrac12$, \textbf{jauh lebih ketat} dari uji berbasis-$\langle r\rangle$ ($[-0{,}78,-0{,}27]$) karena definisi spektral menghapus noise statistik-tingkat.
+\end{itemize}
+
+\noindent\textbf{Mengapa tetap bersyarat.} Teorema~2 menyatakan skala $\varepsilon_c^{\mathrm{spek}}$ (definisi perturbatif). Mengklaim ini = skala crossover GOE$\to$GUE \textbf{teramati} menuntut \textbf{L3}: parameter Pandey--Mehta $\Lambda\sim 1$ menandai transisi. Untuk matriks Wigner (entri iid), ini teorema universalitas Erd\H{o}s--Yau --- \textbf{tetapi} operator kami adalah Laplacian \textbf{geometris} + perturbasi antisimetrik, yang kelas universalitasnya \textbf{belum dibuktikan} di RMT. Menutup L3 setara memecahkan masalah universalitas terbuka.
+
+\medskip\noindent\textbf{Status: \skuning\ TEOREMA BERSYARAT} --- naik dari ``konjektur presisi'' ke ``teorema dengan satu hipotesis universalitas yang \textbf{bernama, terlokalisasi, dan diakui-terbuka}''. Kemajuan sejati: mengubah ``asumsi ETH kabur'' menjadi ``hipotesis universalitas Erd\H{o}s--Yau untuk operator geometris'' --- dapat dirujuk ke literatur matematika arus utama dan diserang terpisah.
+
+\subsection{Ringkasan perubahan status}
+\begin{center}
+\begin{tabular}{@{}p{3.6cm} p{2.8cm} p{3.6cm} p{4.2cm}@{}}
+\toprule
+\textbf{temuan} & \textbf{status lama} & \textbf{status baru} & \textbf{penghalang tersisa}\\
+\midrule
+$\gamma=$Loschmidt (R4a$\leftrightarrow$R4b) & identitas numerik & \shijau\ \textbf{TEOREMA} tanpa-syarat & --- (tuntas)\\
+$\varepsilon_c\sim N^{-1/2}$ (R4c) & konjektur presisi & \skuning\ \textbf{teorema bersyarat} & universalitas L3 (Erd\H{o}s--Yau geometris, terbuka)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Mengenali beda tajam antara keduanya --- satu bisa penuh, satu secara struktural tidak (penghalangnya masalah terbuka, bukan kurang usaha) --- adalah inti kematangan metodologi CAEM.
+
+\section{Neraca dan posisi jujur}
+\noindent\textbf{Yang ditunjukkan program R4:}
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+\item Substrat informasi \textbf{kuantum-siap} secara struktur ([U2.5]) dan \textbf{kuantum-nontrivial} (kacau-Wigner--Dyson, terukur).
+\item Dinamika \textbf{kuantum sejati} (R4a: balistik + revival Loschmidt).
+\item Kaidah \textbf{Born eksak} sebagai kondisi epistemik (R4b: empat lapis, dengan yang diandaikan ditandai jujur).
+\item Panah-waktu = \textbf{kelas universalitas kuantum} (R4c: GOE$\to$GUE).
+\item Satu \textbf{teorema tanpa-syarat} ($\gamma=$Loschmidt) dan satu \textbf{teorema bersyarat} ($\varepsilon_c\sim N^{-1/2}$).
+\end{enumerate}
+
+\noindent\textbf{Yang TIDAK ditunjukkan (ditegaskan tanpa memoles):}
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt]
+\item \textbf{Bukan penyatuan GR--QM.} R4 dan R3i--R3j menunjukkan gravitasi dan kuantum \textbf{muncul bersama} dari operator $L_{\mathrm{sym}}$ identik --- \emph{common emergence}, bukan \emph{unification}. Penyatuan sejati (gravitasi kuantum, menguantumkan graf, uji fluktuasi $a_1$) adalah agenda R5, belum ditempuh.
+\item \textbf{Masalah pengukuran tidak terpecahkan.} \emph{Measure additivity} diandaikan (ditutup Gleason), basis pointer sebagian dipilih, ``mengapa satu hasil aktual'' terbuka --- beban seluruh fisika kuantum.
+\item \textbf{$\varepsilon_c$ bukan teorema tanpa-syarat}, dan secara struktural tak bisa dengan alat kami --- penghalangnya masalah universalitas terbuka.
+\end{itemize}
+
+\noindent\textbf{Utang terbuka (R4k):} (1)~turunkan basis pointer dari aturan-tumbuh sendiri (bukan dipilih $\sigma_z\otimes L$); (2)~buktikan H1 eksplisit via Benjamini--Schramm agar Teorema~2 hanya bergantung L3; (3)~lema delokalisasi untuk H2; (4)~asal-usul $\hbar$ dari kuantum aksi-informasi rejim Planck ([K5.1]).
+
+\section{Kesimpulan}
+Program R4 menuntaskan pilar ketiga Teori Idris --- struktur kuantum --- dari operator spektral yang sama yang melahirkan ruang dan gravitasi. Empat wajah kuantum (statistik Wigner--Dyson, dinamika uniter, kaidah Born, kelas universalitas) terbaca dari satu $L_{\mathrm{sym}}$, sebuah konsistensi internal yang menjadikan kebetulan tak mungkin. Dari sini kami menaikkan status dua temuan secara formal: identitas $\gamma=$Loschmidt berdiri sebagai \textbf{teorema tanpa-syarat} --- capaian teorema penuh pertama program --- dan skala $\varepsilon_c\sim N^{-1/2}$ sebagai \textbf{teorema bersyarat} dengan satu hipotesis universalitas yang dinamai eksplisit. Dalam semangat \emph{falsifiabilitas di atas keindahan}, nilai terbesar dokumen ini bukan klaim bahwa kuantum ``terpecahkan'', melainkan \textbf{peta yang jujur}: apa yang lahir dari informasi (struktur, dinamika, Born epistemik, kelas simetri), apa yang berstatus teorema (satu penuh, satu bersyarat), dan di mana tepatnya --- kemunculan-bersama berhenti, penyatuan sejati belum dimulai, dan masalah pengukuran tetap milik seluruh fisika.
+
+\section*{Reproduksibilitas dan sumber}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+\item \textbf{[U2.5]}: $L_{\mathrm{sym}}$ padat, \texttt{numpy.linalg.eigh}; $\langle r\rangle$ jendela tengah $[0{,}1N,0{,}9N]$; objek \texttt{random\_sphere} /\allowbreak\ \texttt{degree\_bounded\_sphere} /\allowbreak\ \texttt{icosphere} /\allowbreak\ \texttt{poisson\_ball3} (\texttt{tifpy\_generative} v10).
+\item \textbf{R4a}: $\psi(t)=Ve^{-it\Lambda}V^\dagger\psi_0$, $\psi_0=\delta_{v_0}$; balistik slope pada $0{,}05\,\mathrm{diam}<\sigma<0{,}4\,\mathrm{diam}$; Loschmidt $L_Q(t)=|\sum_k p_k e^{-it\lambda_k}|^2$.
+\item \textbf{R4b}: envariance via permutasi $U_S\otimes I$ vs $U_S\otimes U_E$; fine-graining rasional (\texttt{fractions.Fraction}); tipikalitas Monte Carlo; dekoherensi $\gamma(t)=\langle\phi_0|e^{2itL}|\phi_0\rangle$.
+\item \textbf{R4c}: $H(\varepsilon)=L_{\mathrm{sym}}+i\varepsilon K_{\mathrm{skew}}$, \texttt{eigvalsh}; $P(s)$ unfolding polinomial derajat-12; validasi GOE/GUE sintetik $N{=}2500$.
+\item \textbf{Teorema A/B}: sapuan $N\in\{400,600,900,1300,1800,2500\}\times 6$ benih, bootstrap $n=5000$; cek matriks-langsung \texttt{scipy.linalg.expm}. Handoff: \texttt{handoff/gamma\_loschmidt.json}, \texttt{handoff/r4c\_H1H2.json}.
+\end{itemize}
+
+\paragraph{Dokumen fase sumber.}
+\texttt{PSI-SIG\_Ranah\_Kuantum.md},\allowbreak\ %
+\texttt{PSI-SIG\_R4a\_uniter.md},\allowbreak\ %
+\texttt{PSI-SIG\_R4b\_born.md},\allowbreak\ %
+\texttt{PSI-SIG\_R4c\_rmt.md},\allowbreak\ %
+\texttt{PSI-SIG\_R4c\_teorema\_epsc.md},\allowbreak\ %
+\texttt{PSI-SIG\_Teorema\_R4.md},\allowbreak\ %
+\texttt{PSI-SIG\_Fondasi\_v0.1.md} \S2.5 (CAEM).
+
+\paragraph{Referensi.}
+W.~H.~Zurek, \emph{Phys. Rev. A} \textbf{71}, 052105 (2005);
+A.~M.~Gleason, \emph{J. Math. Mech.} \textbf{6}, 885 (1957);
+O.~Bohigas, M.-J.~Giannoni, C.~Schmit, \emph{Phys. Rev. Lett.} \textbf{52}, 1 (1984);
+Y.~Y.~Atas et al., \emph{Phys. Rev. Lett.} \textbf{110}, 084101 (2013);
+F.~J.~Dyson, \emph{J. Math. Phys.} \textbf{3}, 1199 (1962);
+A.~Pandey, M.~L.~Mehta, \emph{Commun. Math. Phys.} \textbf{87}, 449 (1982);
+L.~Erd\H{o}s, H.-T.~Yau, \emph{A Dynamical Approach to Random Matrix Theory} (2017);
+I.~Benjamini, O.~Schramm, \emph{Electron. J. Probab.} \textbf{6} (2001);
+G.~'t~Hooft, \emph{The Cellular Automaton Interpretation of Quantum Mechanics} (2016).
+
+\end{document}

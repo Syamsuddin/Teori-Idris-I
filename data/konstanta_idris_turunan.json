@@ -1,0 +1,52 @@
+{
+  "induk": {
+    "simbol": "𝔻 (blackboard-bold D, U+1D53B)",
+    "definisi": "𝔻 ≡ d_s−4 = 1−n_s",
+    "nilai": 0.035,
+    "err": 0.0042,
+    "tafsir": "titik-tetap-IR aliran-dimensi; mencirikan BENTUK-spektrum (rasio), bukan SKALA"
+  },
+  "aturan_saring": "analisis-dimensi lebih dulu: 𝔻 tak-berdimensi ⇒ hanya menurunkan besaran tak-berdimensi lewat mekanisme-eksplisit; kecocokan-angka tanpa-mekanisme ditolak",
+  "anak": [
+    {
+      "nama": "w (persamaan-keadaan)",
+      "status": "KOKOH",
+      "rumus": "w = −1 + 𝔻/3",
+      "nilai": -0.9883,
+      "err": 0.0014,
+      "mekanisme": "identitas n_s−1=−3(1+w) (§4.31 tahap-2) + n_s=1−𝔻; simpangan dari de Sitter persis 𝔻/3"
+    },
+    {
+      "nama": "d_w (dimensi-jalan difusi)",
+      "status": "KOKOH",
+      "rumus": "d_w = 2 d_H/d_s = 8/(4+𝔻)",
+      "nilai": 1.9827,
+      "err": 0.0021,
+      "mekanisme": "relasi-Einstein d_s=2d_H/d_w (d_H=4); d_w<2 → SUPER-difusif; tervalidasi Sierpinski selisih 0,0002"
+    },
+    {
+      "nama": "α_s (running spektral)",
+      "status": "LEMAH",
+      "rumus": "α_s = dn_s/dlnk = −d(d_s)/dlnk ≈ 0",
+      "mekanisme": "𝔻=titik-tetap-IR aliran-dimensi 2→4; di skala-CMB (deep-IR) hampir-datar; cocok Planck α_s=−0,0045±0,0067"
+    }
+  ],
+  "terbuka": {
+    "nama": "r (rasio tensor/skalar)",
+    "status": "BELUM-DITURUNKAN",
+    "peringatan": "rumus-naif slow-roll r=8𝔻=0,28 DITOLAK Planck (r<0,06) TAPI tak-sah: tilt di sini w-driven bukan ε-driven (konsistensi r=16ε tak berlaku)",
+    "uji_masadepan": "graviton spin-2 (U-R5++) dilewatkan pembekuan-horizon yang sama"
+  },
+  "tembok_dimensi": {
+    "prinsip": "𝔻 mencirikan bentuk-spektrum (rasio), bukan skala; skala=input-semesta terpisah",
+    "tak_diturunkan": {
+      "G": "butuh skala m³kg⁻¹s⁻²",
+      "ℏ": "butuh skala aksi",
+      "c": "butuh skala m/s",
+      "massa": "butuh skala + spektrum-ikat",
+      "α struktur-halus": "tak-berdimensi TAPI tanpa-mekanisme → numerologi, DITOLAK"
+    }
+  },
+  "konsistensi_silang": "𝔻 = 1−n_s = 3(1+w) = 8/d_w−4 = 0,035 (rantai tertutup)",
+  "status_jujur": "semua nilai memakai 𝔻-statik 0,035; vonis-final menunggu d_∞^dyn (gerbang-dinamik)"
+}

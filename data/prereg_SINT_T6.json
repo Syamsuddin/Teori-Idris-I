@@ -1,0 +1,14 @@
+{
+ "judul": "SINT-T6 — apakah ireversibilitas 'dari pertumbuhan' (Postulat 6, Prediksi 5) lebih dari asimetri protokol?",
+ "dibekukan_utc": "2026-10-28T00:19:48Z",
+ "induk": "prereg_SINT.json (747aef24)",
+ "kejujuran_pra_prereg": "SUDAH DILIHAT: kode balik() waktu_idrisy.py — maju 20 satuan dengan kelahiran tiap 3 satuan, kecepatan dibalik, mundur 20 satuan TANPA pertumbuhan dan TANPA menghapus simpul baru; galat diukur hanya pada simpul asli. Keluaran: tetap 7,9e-3/1,3e-2/9,2e-3, tumbuh 1,11/0,82/1,36 (benih 0/1/2). Integrator skrip berorde-1 & tak simetrik-waktu (T5b-a: rasio galat 1,99). BELUM DIHITUNG: semua run di bawah.",
+ "lema_dulu": "H = ½Σ|ż|²_H + Σ sinh²(d_H/2) invarian terhadap balik-waktu T:(z,ż)→(z,−ż) (kinetik kuadratik dalam ż, potensial tak bergantung ż). Untuk protokol bergantung-waktu (graf berubah di t_k), aliran mundur dengan protokol DICERMINKAN (simpul dihapus di waktu-cermin, urutan terbalik) memenuhi Φ_mundur = T∘Φ_maju^{-1}∘T ⟹ kembali EKSAK. Saat waktu-cermin, simpul ke-k berada tepat di keadaan-lahirnya (z_k, ż=0), sehingga penghapusan tak membuang informasi. Tanpa penghapusan, Hamiltonian mundur ≠ cermin maju ⟹ tak kembali secara umum. Maka Prediksi 5 benar untuk SETIAP sistem Hamiltonian T-invarian: ia sifat protokol, bukan sifat dinamika Idris.",
+ "metode": "5 instans (benih 11..15), konstruksi balik(): 10 simpul hyper_rand(i,0,8), sisi p=0,4; kelahiran t=3,6,..,18 (2 tetangga acak). DOP853 rtol 1e-12 atol 1e-13 per-potongan antar-kejadian. Tiga protokol: (a) tetap; (b) tumbuh, mundur tanpa hapus (protokol makalah); (c) tumbuh, mundur dengan hapus-cermin. Pembanding: integrator skrip dt=0,002 pada (a),(b),(c). Galat = RMS (Δx², Δlog y) simpul asli (definisi skrip).",
+ "prediksi": "(a) DOP853 ≤1e-6 (nilai 1e-2 makalah = artefak integrator); (b) ≥0,1 (reproduksi makalah); (c) DOP853 ≤1e-6",
+ "titik_gagal": "(c) ≥1e-3 sementara (a) ≤1e-6 ⟹ pertumbuhan membawa ireversibilitas melampaui asimetri protokol (tafsir makalah berisi). Bila (a) >1e-3 (chaos) ⟹ tak terputuskan.",
+ "larangan": [
+  "ambang tak digeser",
+  "semua 5 instans dilaporkan"
+ ]
+}

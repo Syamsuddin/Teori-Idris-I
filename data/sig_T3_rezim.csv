@@ -1,0 +1,5 @@
+rezim,N,klastering,derajat_maks,d_heat,d_weyl,d_haus,sebaran
+Kisi-2D (referensi),400,0.0,4,2.142,1.639,NA,NA
+Hub (tanpa cap),400,0.03,199,0.206,0.0,1.605,1.605
+Filamen (cap+lokal),400,0.6,6,0.796,1.055,0.966,0.259
+Ekspander (anti-klaster),400,0.014,10,0.922,3.137,1.828,2.215

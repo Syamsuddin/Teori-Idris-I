@@ -1,0 +1,20 @@
+{
+ "routeA": "\u00e4/a=\u2212(4\u03c0/3)L_P\u00b2(\u03c1+3p) EKSAK",
+ "routeB": "H\u00b2=(8\u03c0/3)L_P\u00b2\u03c1+C EKSAK",
+ "closure": "F1+konservasi\u27f9F2 selisih=0",
+ "derived_vs_assumed": {
+  "derived": [
+   "hukum-luas S=A/4 (U7)",
+   "ekuipartisi E=\u00bdNkT (U6)",
+   "suhu-horizon T=H/2\u03c0 (Driston)",
+   "bentuk H\u00b2\u221d\u03c1 (BARU, 2 rute)",
+   "konstanta-\u039b dari C-integrasi"
+  ],
+  "identified": [
+   "hukum-emergence dV/dt=L_P\u00b2(N_sur\u2212N_bulk) = pernyataan-PSI"
+  ],
+  "remaining": [
+   "hukum-emergence sbg prinsip-generatif, bukan diturunkan dari L_sym eksplisit"
+  ]
+ }
+}

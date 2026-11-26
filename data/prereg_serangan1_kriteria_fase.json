@@ -1,0 +1,31 @@
+{
+ "judul": "Serangan 1 — U-Kriteria-Fase-Crumpled: apakah ada kriteria BERPRINSIP untuk membuang cabang-crumpled?",
+ "dibekukan_utc": "2026-07-30T12:10:13Z",
+ "pertanyaan": "Vonis d_s^dyn≈4,20 (§4.31b) memilih cabang-reguler dan membuang cabang-crumpled. Apakah pembuangan itu berprinsip, atau bergantung-pemilihan-cabang (sirkular)?",
+ "PENGAKUAN_STATUS_BUTA": {
+  "TIDAK_BUTA": "relax_regular_L12.json (art ff3d4bea), relax_regular_L16.json (art b4130d73) dan relax_2arm_final.json (art d4c0e7df) SUDAH ADA di penyimpanan dari sesi sebelumnya, dan saya MEMBACANYA sebelum membekukan kriteria ini. Lengan-ini karena itu adalah RE-ANALISIS data-ada, BUKAN uji-pra-registrasi-buta. Dinyatakan eksplisit agar hasilnya tidak di-kredit-berlebih.",
+  "BUTA": "Perpanjangan-baru lengan-reguler L=20 ke waktu-MC tercocok (jika dijalankan). Prediksi didaftarkan DI BAWAH sebelum run."
+ },
+ "normalisasi_waktu_MC": "tau = flips_done / N4_awal (flip per simpleks). Membandingkan arm pada flip-mentah adalah KELIRU karena N4 berbeda 8x antara L=12 dan L=20.",
+ "diskriminator_dibekukan": {
+  "D1_deg_max": "Fase-C fisis (CDT baku): deg_max JENUH dalam waktu-MC pada N tetap. Fase-crumpled: deg_max tumbuh tanpa jenuh.",
+  "D2_volume": "Fisis: N4 stabil. Crumpled: N4 hanyut/kolaps.",
+  "D3_plateau_ds": "Plateau-ds hanya sah bila bertahan pada waktu-MC yang DIPERPANJANG, bukan pada satu jendela pendek."
+ },
+ "kriteria": {
+  "LULUS": "Pada waktu-MC TERCOCOK, lengan-reguler menunjukkan deg_max JENUH dan N4 stabil, SEDANGKAN lengan-crumpled menunjukkan deg_max tumbuh. Maka pembuangan-cabang berprinsip; C1 naik dari 'arah-LULUS bergantung-tafsir' ke 'LULUS-berprinsip'.",
+  "GAGAL_A": "KEDUA lengan menunjukkan perilaku deg_max yang SAMA secara kualitatif (dua-duanya tumbuh, atau dua-duanya jenuh) pada waktu-MC tercocok → tak ada diskriminator berprinsip → klaim d_s^dyn≈4,20 bersandar pada pemilihan-cabang dan HARUS DICABUT/dikualifikasi-berat.",
+  "GAGAL_B": "Plateau-ds lengan-reguler L=20 terbukti artefak waktu-MC-pendek — yaitu pada waktu-MC tercocok, lengan-L-lebih-kecil sudah MENINGGALKAN plateau dan naik lagi → klaim-plateau tak-tegak.",
+  "statistik": "Tren deg_max per-lengan diuji dengan Spearman p-EKSAK (enumerasi permutasi). n=6 → lantai p=2/720=0,00278 (berdaya). n=4 → lantai 0,0833. DILARANG memakai p-asimtotik scipy."
+ },
+ "prediksi_BUTA_terdaftar_untuk_run_baru": {
+  "jika_pembacaan_crumpling_benar": "L=20 reguler pada tau≈30 akan menunjukkan deg_max > 64 DAN ds > 4,21 (masih naik, tidak plateau).",
+  "jika_plateau_nyata": "deg_max jenuh di bawah ~60 DAN ds tetap 4,205±0,010 → perilaku L=12/16 adalah artefak-L-kecil, plateau selamat."
+ },
+ "uji_daya": "WAJIB dilaporkan sebelum vonis: rentang-lever deg_max vs derau. BATAS-JUJUR yang sudah diketahui: hanya 1 seed per lengan tersedia, jadi derau-antar-seed pada deg_max TAK-TERUKUR. Karena itu statistik-utama adalah uji-MONOTONISITAS (tak butuh estimasi derau), bukan perbandingan lever/derau.",
+ "larangan": [
+  "Dilarang mengubah arah kriteria setelah data dibaca (kesalahan §4.41f butir-2).",
+  "Dilarang merakit konstanta agar cocok sasaran (kesalahan §4.41f butir-4).",
+  "Dilarang menulis ulang mesin di dalam sel — pakai data mesin asli relax_2arm/tifpy_L20 (kesalahan §4.41f butir-3)."
+ ]
+}

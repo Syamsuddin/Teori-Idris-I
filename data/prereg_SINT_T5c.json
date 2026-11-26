@@ -1,0 +1,13 @@
+{
+ "judul": "SINT-T5c — apakah awal kaskade universal dalam ⟨N⟩_sisi (Proposisi 2, Ambang Idrisy) lintas graf?",
+ "dibekukan_utc": "2026-10-28T00:10:43Z",
+ "induk": "prereg_SINT.json (747aef24), prereg_SINT_T5b.json (4a66c514)",
+ "kejujuran_pra_prereg": "SUDAH DILIHAT (T5b): graf 5 kasar rapat 0,034/0,092/0,182/0,295/0,460/0,499 untuk amp 0,6..3,0; kenaikan tercuram di amp 2,0–2,5 tempat ⟨N⟩_sisi awal rerata melewati 1 (a=2,346); graf 6/7/8 pada amp 0,6/2,0/3,0: 0,006/0,342/0,570; 0,013/0,098/0,264; 0,026/0,091/0,195. BELUM DIHITUNG: ⟨N⟩_sisi awal graf 6–8 dan semua run di bawah.",
+ "metode": "4 graf (benih 5,6,7,8; konstruksi skrip), model makalah H2+sinh^2, DOP853 rtol 1e-11; amplitudo dipilih per graf agar ⟨N⟩_sisi awal RERATA (E0/|E|) ∈ {0,05;0,1;0,2;0,4;0,7;1,0;1,5;2,5}; 4 anggota ansambel; statistik kasar-rapat t∈[35,60]. N_0,2(g) = ⟨N⟩_sisi awal saat kasar melewati 0,2 (interpolasi linear dalam log N). Sekunder: sama dengan ⟨N⟩_sisi MAKS.",
+ "prediksi": "sebaran N_0,2 antar-graf (maks/min) > 3 ⟹ awal kaskade TIDAK universal dalam ⟨N⟩_sisi rerata",
+ "titik_gagal": "sebaran ≤ 2 DAN semua N_0,2 ∈ [0,2; 2] ⟹ awal kaskade universal di sekitar satu kuanta per sisi (memihak Proposisi 2); 2–3 ⟹ tak terputuskan",
+ "larangan": [
+  "ambang 0,2 dan faktor 2/3 tak digeser",
+  "graf yang tak pernah melewati 0,2 dilaporkan, tak dibuang"
+ ]
+}

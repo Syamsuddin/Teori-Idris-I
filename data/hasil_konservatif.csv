@@ -1,0 +1,9 @@
+mekanisme,thrust_per_W_N,F_per_A_N_m2,kondisi,sumber_daya,status_F1_F6,catatan
+"Mesin buang-Landauer, kolimator ideal (eta=1)",3.335641e-09,-,suhu bebas (L1: F tak bergantung T),onboard,LOLOS semua; F2 jenuh (F=P/c),identik-trivial roket foton; Isp=3.057032e+07 s
+"Mesin buang-Landauer, radiator Lambertian (eta=2/3)",2.223761e-09,1.021374e-06 @300K,radiator datar satu-sisi,onboard,LOLOS semua,thrust 'gratis' dari waste heat komputasi: 2.223761e-03 N per MW
+"Mesin buang-Landauer, radiator isotropik",0,0,praktik baku wahana,onboard,LOLOS (trivial),tanpa rektifikasi arah tak ada thrust
+Reversible computing (P->0.1P),2.223761e-09 (per W terbuang),-,"beban logika sama, buangan turun",onboard,LOLOS,thrust-gratis turun proporsional: 2.223761e-04 N
+Demon Maxwell fotonik di CMB (T_d=5K),G=2.83 x roket foton per W-ukur,1.390579e-14,T_d < 14.159 K (jendela pasif 2.725-14.16 K),eksternal (CMB) + biaya ukur onboard,"LOLOS semua; F2 tak berlaku (sumber eksternal, kelas layar)","plafon absolut u/3; 1 km^2 -> 1.39e-08 N, biaya 1.47 W"
+"Demon Maxwell fotonik, supremum (T_d->T_cmb+)",G->5.195968 (tak tercapai),1.390579e-14,radiator buangan -> tak hingga,eksternal + onboard,LOLOS; supremum tak tercapai,K_G = 4 pi^4/(90 zeta(3) ln2)
+"Layar cermin pasif, surya 1 AU",-,9.079615e-06,berkas searah S=1361 W/m^2,eksternal (gratis),LOLOS (pembanding),optimum T4: demon KALAH ketat utk berkas searah
+Layar pasif di CMB,-,0,bak isotropik,-,LOLOS (trivial),simetri: gaya neto nol; hanya demon bisa >0

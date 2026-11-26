@@ -1,0 +1,31 @@
+{
+ "judul": "RUTE-D — uji ketahanan puncak lambda_2 di d=4 pada graf-kausal Minkowski (pemandu dosir Kelahiran-4D)",
+ "dibekukan_utc": "2026-07-31T01:30:17Z",
+ "protokol": "analitik-matematis; dosir art 339a426d v2 (K7)",
+ "latar": "Petunjuk M4 (satu-satunya yang selamat dari pencabutan §4.41f): lambda_2 graf-kausal memuncak d=4 (0,7254/0,8141/0,8599/0,8355/0,8089 utk d=2..6, N=2000, 3 seed, ~7sigma). Status: satu-N, BELUM teruji. KONFOUND TERIDENTIFIKASI SEBELUM UJI: kerapatan-relasi r(d) MONOTON turun (0,68/0,565/0,5016/0,4654) — bila lambda_2 fungsi-monoton kerapatan, puncak-interior tak-mungkin dari kerapatan saja, TAPI wajib dikontrol langsung dengan null berkerapatan-tercocok.",
+ "konstruksi": "sprinkle_diamond + causal_graph BIT-IDENTIK mesin fase-3 (dipulihkan dari lineage artifact b8de2ce8 fase3_lam2_kausal.json). Parameter-free (tak ada kappa pada konstruksi ini; 'satu-kappa' pada catatan lama merujuk mesin lain). lambda_2 = 1 - mu_2 dari D^-1/2 A D^-1/2.",
+ "hipotesis": {
+  "H-D1 (ketahanan puncak)": {
+   "klaim": "argmax_d lambda_2 = 4 untuk SEMUA N di {1000,2000,4000}, 5 seed; pemisahan mean(4)-mean(3) dan mean(4)-mean(5) masing-masing >= 3 sigma_seed.",
+   "gagal": "puncak berpindah dengan N, ATAU pemisahan < 3 sigma di salah satu N."
+  },
+  "H-D2 (bukan artefak-kerapatan)": {
+   "klaim": "Delta(d) = lambda_2^kausal(d) - lambda_2^ER(d) juga memuncak di d=4, dengan ER = Erdos-Renyi G(N,p) berkerapatan-tepi tercocok per-(d,N,seed). Bila null-ER (murni kerapatan) TIDAK memuncak di 4 tapi Delta memuncak: puncak = properti STRUKTUR-KAUSAL.",
+   "gagal": "ER-tercocok ikut memuncak di d=4 dengan magnitudo sebanding (puncak Delta hilang/datar) -> petunjuk M4 GUGUR sebagai artefak-kerapatan."
+  },
+  "H-D3 (sekunder, informatif — TIDAK mengikat vonis)": {
+   "klaim": "puncak bertahan pada graf-LINK (reduksi-transitif/Hasse) N=2000, 3 seed — menguji ketahanan-konstruksi.",
+   "catatan": "hasil dicatat apa pun arahnya; tidak mengubah vonis H-D1/H-D2."
+  }
+ },
+ "pemetaan_konsekuensi_TERDAFTAR": {
+  "TEGAK (D1+D2 lolos)": "petunjuk-M4 naik ke PETUNJUK-TERUJI; menyokong pembacaan RUTE-A (lambda_2 = konduktansi = intensitas-pertukaran) DAN memberi target-uji RUTE-B (cari anisotropi z=2 pada graf yang sama); dosir diperbarui.",
+  "RUNTUH (D1 atau D2 gagal)": "petunjuk-M4 DIBUANG dari dosir; RUTE-B naik jadi satu-satunya jalur dengan sokongan; tidak ada penyelamatan post-hoc."
+ },
+ "larangan": [
+  "ambang 3-sigma dan ambang-gagal H-D2 TIDAK digeser setelah data",
+  "konstruksi tak diubah dari bit-identik fase-3",
+  "H-D3 tidak boleh dipromosikan jadi pengikat setelah hasil terlihat"
+ ],
+ "beban": "d=2..6 x N={1000,2000,4000} x seed 0..4 = 75 graf kausal + 75 null-ER; link-graph N=2000 d=2..6 x 3 seed."
+}

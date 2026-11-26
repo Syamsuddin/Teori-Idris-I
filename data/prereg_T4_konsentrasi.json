@@ -1,0 +1,31 @@
+{
+ "judul": "T4 — Konsentrasi & self-averaging estimator d_s pada keluarga-kun: pernyataan dibekukan SEBELUM pengukuran varians",
+ "dibekukan_utc": "2026-07-30T15:22:36Z",
+ "protokol": "analitik-matematis v1",
+ "objek": "d_s(G) = -2 dln K(t)/dln t pada jendela-plateau, K(t)=Tr e^{-tL_sym}/N; G dari spectral_grow(N,seed) — dua sumber keacakan TERPISAH: (i) seed-graf (kelahiran), (ii) seed-estimator (probe KPM). T4 menyoal (i): apakah d_s self-averaging terhadap keacakan-KELAHIRAN?",
+ "rencana_lema": {
+  "T4a_ES_dekomposisi": {
+   "klaim": "Efron-Stein: Var[d_s] <= (1/2) sum_i E[(d_s - d_s^{(i)})^2], d_s^{(i)} = re-sample keacakan kelahiran-i.",
+   "status_target": "TEOREMA-WARISAN (ES baku; berlaku tanpa syarat untuk fungsi keacakan-independen)",
+   "titik_gagal": "tidak ada — ES selalu sah; yang berisiko adalah KEGUNAANNYA (jumlah bisa tak-menyusut)."
+  },
+  "T4b_pengaruh_satu_kelahiran": {
+   "klaim": "Pengaruh spektral satu-kelahiran: mengubah keputusan kelahiran-i mengubah <=2k tepi -> perturbasi rank-<=4k pada A. Untuk heat-trace TERNORMALISASI K(t)=Tr e^{-tL}/N: |K - K^{(i)}| <= C(t) * rank / N (Lipschitz jejak-ternormalisasi terhadap perturbasi rank-rendah). MAKA sumbangan per-kelahiran ~ (C rank/N)^2, dijumlah N suku -> Var[d_s] = O(1/N).",
+   "status_target": "LEMA-BERSYARAT",
+   "syarat_kritis": "Langkah 'mengubah kelahiran-i hanya mengubah <=2k tepi' SALAH bila ada KASKADE: keputusan-i mengubah embedding yang mengubah SEMUA sambungan sesudahnya. Re-embed periodik (tiap 150 kelahiran) = mekanisme-kaskade nyata. Maka bentuk jujurnya: perturbasi-i mengubah O(1) tepi LANGSUNG + kaskade tak-terbatas SECARA-PRINSIP.",
+   "titik_gagal": "bila varians terukur TIDAK menyusut ~1/N (lereng log-log jauh dari -1), suku-kaskade dominan dan lema versi-naif GUGUR."
+  },
+  "T4c_uji_self_averaging": {
+   "klaim": "Numerik pemandu-vonis: Var_seed[d_s](N) ~ N^{-gamma}; gamma>=0,7 -> self-averaging kuat (konsisten O(1/N) dengan koreksi); 0,3<gamma<0,7 -> lemah; gamma<=0,3 -> NO-SELF-AVERAGING.",
+   "ambang_dibekukan": "gamma diukur dari fit log-log Var vs N pada >=4 nilai N, >=12 seed per N; galat-fit dilaporkan.",
+   "titik_gagal": "gamma<=0,3 ATAU Var naik dengan N -> vonis NO-SELF-AVERAGING: SEMUA angka d_s satu-seed di makalah wajib caveat-keras; ini cabang-blokir yang HARUS dilaporkan apa-adanya."
+  }
+ },
+ "konsekuensi_bila_blokir": "Bila T4c memvonis no-self-averaging: (1) d_s ensemble-mean wajib menggantikan d_s satu-seed di semua klaim; (2) pita-galat semua angka d_s lama tak-terdefinisi sampai diukur multi-seed; (3) d_infty=4,035 dari satu-seed kehilangan status.",
+ "batas_uji": "N<=6400 lokal (grow O(N^2 embed)); 12 seed x 4 N ~ 30 menit. TIDAK pakai VPS — cukup untuk lereng kasar.",
+ "larangan": [
+  "mesin asli spectral_grow dari lineage",
+  "ambang gamma TIDAK boleh digeser setelah data terlihat",
+  "bila hasil ambigu (galat-fit menelan ambang), vonis = TAK-TERPUTUSKAN, bukan dipilih yang menyenangkan"
+ ]
+}

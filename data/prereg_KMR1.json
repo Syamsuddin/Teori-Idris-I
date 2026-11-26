@@ -1,0 +1,103 @@
+{
+ "judul": "KMR1 — Apakah kemiringan diingat? Statistik spektrum vs invarian Jarlskog J sebagai fungsi eps dan N pada substrat yang tumbuh",
+ "dibekukan_utc": "2026-10-31T14:35:56Z",
+ "protokol": "analitik-matematis; lema dulu (handoff/KMR1_bukti.md, sha256 d93b8666ab2c1df7), komputasi = uji-jatuh",
+ "induk": "KMR0 (data art 423cae5c v=1d882931); 'postulat revisi makalah' (P5) terkunci sha256 45b135bd03235e90",
+ "hipotesis_user": {
+  "P-a": "statistik spektrum melupakan eps",
+  "P-b": "J mengingat eps",
+  "gugur": "J juga melupakan eps"
+ },
+ "kejujuran_pra_prereg": "SUDAH dihitung sebelum prereg: (i) KMR0 pada benih K6 (cacah loop b1=10, Stab, isomorfisme cermin, dan kesamaan spektrum a/-a pada enam pola — sudah memperlihatkan isi lema (a2) pada K6); (ii) waktu eigvalsh kompleks sintetik 1 utas: N=2000 2,6 s, N=4000 30 s; (iii) ukuran/waktu generator: intrinsic_ball_3d(R=11) N=5082 (0,1 s), degree_bounded_sphere(1000) 0,4 s. BELUM dihitung: spektrum, <r>, J, derajat, jarak, atau statistik apa pun pada realisasi substrat mana pun.",
+ "substrat": {
+  "N_tangga": [
+   250,
+   500,
+   1000,
+   2000,
+   4000
+  ],
+  "benih": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "F1_kun": "akresi kecil-dunia (mesin produksi): spectral_grow(N, k_att=4, d_embed=4, reembed_every=150, seed) definisi arsip sesi (idx 15183), eigsh dengan v0 tetap (rng 12345) agar reproducible; tumbuh sekali ke 4000, amati PREFIKS (aturan menambah sisi hanya dari simpul baru ke simpul lama => graf prefiks = graf pada waktu N). Benih K6 = indeks 0-5.",
+  "F2_ekspansi": "intrinsic_ball_3d(R=11, seed) dari tifpy_generative asli (bebas-koordinat, kulit demi kulit, interior membeku setelah muka lewat), amati prefiks [:N]. Kulit-1 = indeks 0-11.",
+  "F3_penghalusan": "degree_bounded_sphere(N, seed) tifpy asli (bisect + flip Delaunay, derajat terbatas); TIDAK prefiks-konsisten (flip menghapus sisi lama), maka dijalankan terpisah per N dengan benih sama = lintasan pertumbuhan yang sama ditambah poles flip-akhir. Ikosahedron = indeks 0-11.",
+  "pemilihan_sumur": "Pada graf N=250 tiap realisasi: kandidat indeks [n_benih, 250) dengan derajat >= 3; a = indeks terkecil; b = indeks terkecil > a dengan d(a,b)=2; c = indeks terkecil > b dengan d(a,c)=2 dan d(b,c)=2; bila gagal, a dinaikkan. Sumur sama (indeks sama) dipakai di semua N. Urutan generasi = urutan indeks (a,b,c)."
+ },
+ "operator": "H(eps) = L_sym + i eps K_n, K_n = D^-1/2 K D^-1/2, K_ij = +1 bila i~j dan i lahir lebih dulu. Fase seragam arctan(eps) per sisi berorientasi-lahir = satu angka kemiringan (KMR0). KEPUTUSAN-LINGKUP: bentuk mentah R4c (K tanpa normalisasi) TIDAK diuji di sini; di sana fase sisi = arctan(eps sqrt(d_i d_j)) mencampur eps dengan derajat sehingga eps bukan satu angka kemiringan; eksponen eps_c R4c (N^-1/2, N^-0,22) tidak diuji ulang.",
+ "grid_eps": [
+  0.0,
+  0.01,
+  0.02,
+  0.04,
+  0.08,
+  0.16,
+  0.32,
+  0.64,
+  1.28
+ ],
+ "grid_eps_negatif_untuk_K3": [
+  -0.04,
+  -0.32
+ ],
+ "observabel": {
+  "O_r": "<r> = rerata min(s_i,s_i+1)/max(s_i,s_i+1) pada nilai-eigen terurut jendela [0,1N; 0,9N] (konvensi R4c); pasangan 0/0 dibuang; eigvalsh padat.",
+  "O_J": "resep G-1 (jarlskog_real.py) diskalakan ke lebar-pita L_sym: sumur = SET diagonal H di tiga situs; E_prim = -(eps_max+0,35) = -1.63, E_far = -(eps_max+3,0) = -4.28 (sekunder); kedalaman sektor-u = E - [0,200; 0,250; 0,2267], sektor-d = E - [0,240; 0,210; 0,2333] (offset G-1 dibagi 30); M = H_SS - H_SB (H_BB - E)^-1 H_BS via splu; V = Uu^dag Ud (eigh menaik); J = Im(V00 V11 V01* V10*). H_BB sama untuk kedua sektor (satu faktorisasi per eps)."
+ },
+ "kontrol_wajib": {
+  "K1": "J(eps=0) |J| < 1e-14 di semua (keluarga,N,benih)",
+  "K2": "n=2 (sumur a,b) pada eps=0,16: |J| < 1e-14",
+  "K3": "J(-eps) = -J(eps) relatif < 1e-8 pada eps 0,04 dan 0,32",
+  "K4": "spec H(-0,16) = spec H(0,16) hingga 1e-9 (N <= 1000)",
+  "K5": "kalibrasi <r>: GOE sintetik 0,53 dan GUE 0,60 (N=2000) +-0,01",
+  "aturan": "bila K1-K5 gagal, tak ada vonis yang dibaca; harness diperbaiki dan dicatat"
+ },
+ "metrik": {
+  "R": "per (keluarga, N, eps_k interior = 0,02..0,64): mu, sigma (antar-benih, ddof=1) dari T_r = <r> dan T_J = ln|J|; kemiringan = (mu_{k+1} - mu_{k-1})/ln 4; R = sigma/|kemiringan| (ketakpastian ln eps dari SATU realisasi, satuan e-fold).",
+  "jendela": "W_O(N) = {eps_k : R <= 1}",
+  "lantai_J": "J_lantai = max(1e-12, 100 x maks|J(eps=0)|); titik (eps,N) dengan < 8/10 benih di atas lantai dihitung R = tak-hingga",
+  "tren_gamma": "eps_k layak bila R(eps_k, N=250) <= 3; gamma(eps_k) = kemiringan OLS ln R vs ln N (5 titik; R tak-hingga di N lebih besar => gamma = +tak-hingga); gamma_O = median atas eps_k layak; CI 5-95% dari bootstrap 2000 kali atas benih (berpasangan lintas N), rng 20261028",
+  "eps_c_dan_p": "eps_c(N) = eps di mana kurva rerata <r>(eps) memotong (r_0 + 0,5996)/2, r_0 = rerata <r> pada eps=0; interpolasi linear dalam ln eps; p = -kemiringan OLS ln eps_c vs ln N; CI bootstrap sama",
+  "C_J": "koherensi-tanda = |rerata sign J| atas benih",
+  "eta": "elastisitas dalam-realisasi = beda-pusat d ln|J|/d ln eps per benih, median",
+  "A_J": "kuat jejak = median atas benih |J(0,04)|/0,04 pada E_prim",
+  "f_fase": "per pasangan sumur: tetangga-bersama s yang lahir DI ANTARA keduanya (pembawa fase) dibagi semua tetangga-bersama; rerata tiga pasangan, median benih"
+ },
+ "kriteria_vonis": {
+  "per_observabel": "LUPA bila gamma_lo >= 0,15; INGAT bila gamma_hi <= 0,15; selain itu TAK-TERPUTUSKAN",
+  "P-a_user": "terpenuhi pada suatu keluarga bila O_r = LUPA",
+  "P-b_user": "terpenuhi bila O_J = INGAT dan C_J >= 0,8 pada semua titik di W_J",
+  "gugur_user": "O_J = LUPA pada F1_kun (keluarga utama)",
+  "sub_vonis_J": {
+   "hanya_tanda": "C_J >= 0,8 tetapi |W_J(4000)| <= 3 dari 6",
+   "saturasi": "median eta < 0,5 pada eps <= 0,32 di N=4000",
+   "jejak_memudar": "O_J = INGAT tetapi A_J(4000)/A_J(250) < 0,1",
+   "keterbacaan": "|W_J(4000)| dilaporkan; R <= 1 = eps terbaca dalam faktor e dari satu realisasi"
+  },
+  "keluarga_utama": "F1_kun; F2/F3 = lengan diagnostik"
+ },
+ "prediksi_agen": {
+  "P-c_ekspansi": "F2: O_J = INGAT dan |A_J(4000)/A_J(2000) - 1| < 0,10 (konvergensi, lema c2 bersyarat-membeku)",
+  "P-d_kun_pengenceran": "F1: A_J(4000) < A_J(250) pada >= 9/10 benih (uji-tanda eksak satu-sisi p <= 0,011) dan f_fase median menurun dari N=250 ke 4000",
+  "P-e_penghalusan": "F3: A_J(4000) < A_J(250) pada >= 9/10 benih",
+  "lema_c1": "tanda(gamma_r) = tanda(2p - 1/2) pada >= 2 dari 3 keluarga yang p-nya terukur; bila tidak, (c1) GUGUR"
+ },
+ "larangan": [
+  "ambang tak digeser",
+  "semua benih dilaporkan",
+  "md_math_lint sebelum simpan dokumen",
+  "hasil ini sendiri tidak boleh disebut 'sidik jari' (butuh saksi kedua)",
+  "implementasi kun = definisi arsip sesi, bukan modul tifpy — wajib dinyatakan",
+  "dilarang memilih E atau sumur ulang setelah melihat data"
+ ]
+}

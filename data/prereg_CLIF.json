@@ -1,0 +1,50 @@
+{
+ "judul": "CLIF — Signature dari aljabar-pembagi: klasifikasi Cl^0(p,q) yang isomorfik M_2(C), dan lema-BERSYARAT bahwa substrat kuaternionik memaksa Lorentzian 3+1",
+ "dibekukan_utc": "2026-07-31T22:36:09Z",
+ "protokol": "analitik-matematis; lema-dulu, komputasi=uji-jatuh; menyerang Pola-4 (signature) DAN cacah-d lewat satu premis-aljabar",
+ "kejujuran_pra_prereg": "SEBAGIAN hasil sudah dihitung SEBELUM prereg ini, saat penyaringan-opsi (dosir art 0fcfac5f): tabel n=4 lima-signature (z^2=+I utk (4,0)/(2,2)/(0,4) => A(+)A; z^2=-I utk (3,1)/(1,3) => M_2(C) simple) dan identitas dim_R Cl^0 = 2^(n-1). ITU TIDAK DIKLAIM sebagai prediksi-beku. Prereg ini mengikat bagian yang BELUM dihitung: (i) enumerasi rute-Clifford-PENUH, (ii) sweep n<=6 lengkap, (iii) verifikasi simplicity via idempoten-pusat (bukan hanya dimensi-pusat), (iv) uji kasus-tepi n ganjil / n=2, (v) bukti manual itu sendiri.",
+ "latar": "Utang-d4 punya dua lapis yang belum tersentuh mekanisme: cacah-d (mengapa 4) dan signature (mengapa satu tanda-minus; Pola-4 = celah terlebar, tak ada program menurunkannya). CLIF menyerang KEDUANYA dari satu premis aljabar. Temuan-terverifikasi program: satu J^2=-I beri komutan U(1) saja; SU(2) MENUNTUT kuaternionik (tiga-J antikomut J1J2=J3). Premis-substrat M_2(C)=C(x)H berstatus TERBUKA (inferensi bersyarat dari keharusan grup-gauge SM = masukan-EMPIRIS, bukan konsekuensi postulat-informasi).",
+ "rencana_lema": {
+  "CLIF_a_klasifikasi": {
+   "klaim": "Enumerasi LENGKAP: (i) dim_R Cl^0(p,q)=2^(n-1) => dim 8 memaksa n=p+q=4; (ii) pada n=4, pseudoskalar omega=g0g1g2g3 sentral di Cl^0 dgn omega^2=(-1)^q; (iii) omega^2=-1 <=> pusat isomorfik C <=> Cl^0 SIMPLE (tak ada idempoten-pusat non-trivial) <=> q GANJIL <=> (p,q) in {(3,1),(1,3)} = LORENTZIAN. Euclidean (4,0), split (2,2), anti-Euclidean (0,4) semua beri omega^2=+1 => pusat R(+)R => DUA-BLOK, bukan M_2(C).",
+   "status_target": "TEOREMA (klasifikasi, tanpa syarat)",
+   "titik_gagal": "bila ADA (p,q) dgn p+q != 4 memberi Cl^0 = M_2(C), ATAU (p,q) non-Lorentzian dgn p+q=4 memberi M_2(C) simple"
+  },
+  "CLIF_b_rute_penuh": {
+   "klaim": "Rute-alternatif (substrat = Cl PENUH, bukan subaljabar-genap) memberi himpunan (p,q) BERBEDA. Prediksi: dim_R Cl(p,q)=2^n => dim 8 memaksa n=3; dan Cl(p,q)=M_2(C) tepat untuk (p,q) in {(3,0),(1,2)} (p-q = 3 dan -1 = 7 mod 8, kelas M(C) pada periodisitas Bott). KONSEKUENSI-JUJUR: rute-penuh adalah REALISASI-BERSAING yang sah => CLIF-b WAJIB dinyatakan bersyarat pada pilihan subaljabar-genap.",
+   "status_target": "TEOREMA (klasifikasi) + KOREKSI-LINGKUP untuk lema-utama",
+   "titik_gagal": "bila rute-penuh juga memberi n=4 Lorentzian (maka distinksi genap/penuh larut, klaim MENGUAT), atau bila rute-penuh memberi n=3 non-Lorentzian saja (maka caveat WAJIB, klaim MELEMAH ke bersyarat)"
+  },
+  "CLIF_c_lema_bersyarat": {
+   "klaim": "LEMA-BERSYARAT: JIKA (P1) aljabar-substrat isomorfik M_2(C) = C(x)H, DAN (P2) ia direalisasikan sebagai subaljabar-GENAP Cl^0 dari ruang-kuadratik non-degenerat, MAKA signature-nya TEPAT Lorentzian 3+1 (atau 1+3) dan cacah-dimensi TEPAT 4 — tak ada signature lain yang mungkin. Argumen-motivasi P2 (BUKAN bukti): struktur yang program ini miliki (K_skew antisimetrik, orientasi) berjenis BIVEKTOR, dan bivektor membangkitkan Cl^0 (tempat Spin(p,q) hidup).",
+   "status_target": "LEMA-BERSYARAT (P1 [TERBUKA], P2 [ASUMSI-bermotivasi]) — DILARANG disebut teorema",
+   "titik_gagal": "bila CLIF-a atau CLIF-b gugur; atau bila P2 terbukti tak-dapat-dimotivasi (mis. K_skew ternyata bukan objek-bivektor)"
+  }
+ },
+ "uji_jatuh_direncanakan": [
+  "T1 dim: hitung rank real-span basis Cl dan Cl^0 utk semua (p,q), n=2..6 => cocokkan 2^n dan 2^(n-1).",
+  "T2 pseudoskalar: verifikasi omega sentral di Cl^0 (n genap) dan omega^2 = (-1)^(q + n(n-1)/2) eksplisit.",
+  "T3 SIMPLICITY via idempoten: bila omega^2=+1, verifikasi (1±omega)/2 idempoten-pusat ortogonal yang MEMECAH aljabar; bila omega^2=-1, verifikasi TAK ADA idempoten-pusat non-trivial. (Bukan hanya dimensi-pusat.)",
+  "T4 sweep lengkap n<=6: daftar SEMUA (p,q) dgn Cl^0 = M_2(C) (dim 8 + pusat-C + simple) dan SEMUA dgn Cl = M_2(C).",
+  "T5 kasus-tepi yang mematahkan induksi naif: n GANJIL (apakah omega masih sentral di Cl^0?), n=2, dan ketertutupan-real (residu lstsq harus 0).",
+  "T6 kontrol-negatif: verifikasi H(+)H dan M_2(R)(+)M_2(R) TIDAK lolos kriteria (dim 8 tapi tak-simple) => kriteria memang membedakan."
+ ],
+ "kriteria_vonis": {
+  "TEGAK-BERSYARAT": "CLIF-a dan CLIF-b lolos semua uji-jatuh => lema-bersyarat berdiri dgn P1/P2 tercatat eksplisit; utang-d4 berubah bentuk (dua utang-geometris -> satu utang-aljabar 'mengapa M_2(C)').",
+  "GUGUR": "salah satu titik-gagal terpicu => laporkan apa adanya; jangan tambal dgn mengubah pernyataan tanpa mencatat versi-gagal.",
+  "TAK-TERPUTUSKAN": "bila verifikasi-mesin tak dapat memisahkan tipe-aljabar (mis. M(R) vs M(H)) pada kasus yang menentukan => nyatakan batas-metode, jangan paksakan vonis."
+ },
+ "penjaga_metodologis": [
+  "semua klaim aljabar diverifikasi EKSAK pada representasi-gamma eksplisit (bukan dikutip dari tabel Bott).",
+  "klasifikasi-literatur (Bott, Wedderburn, semisimplicity Clifford non-degenerat) berlabel [DIWARISI] dan konsekuensi-konkretnya diverifikasi mesin.",
+  "ketertutupan-real setiap subaljabar dicek (residu lstsq = 0) sebelum tipe-nya diklaim.",
+  "md_math_lint sebelum simpan."
+ ],
+ "larangan": [
+  "ambang/pernyataan tak digeser pasca-data",
+  "DILARANG menyebut CLIF 'teorema' tanpa kualifikasi — P1 TERBUKA, P2 ASUMSI => 'lema-bersyarat'",
+  "DILARANG mengklaim 'signature Lorentzian TERDERIVASI dari postulat-informasi' — yang diturunkan adalah 'DARI premis-aljabar'",
+  "DILARANG menyembunyikan rute-Clifford-penuh bila ia memberi realisasi-bersaing",
+  "DILARANG merakit konstanta / memilih konvensi demi hasil"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "judul": "T2c — Dikotomi-Atom via Teori-Representasi: kembar (dim-1) vs motif-orde-tinggi (dim>1), dengan prediksi falsifiabel untuk kun",
+ "dibekukan_utc": "2026-07-31T03:59:58Z",
+ "protokol": "analitik-matematis; menutup TERBUKA-KERAS T2c dari docs/PSI-SIG_T2_KetiadaanAtom.md",
+ "latar": "T2a (teorema-kembar, tegak) menjelaskan SATU sumber-atom: kelas-kembar (dim-1 setiap pasangan, transposisi). Kisi-Kuhn punya atom MASIF (3-8%) TANPA kembar sama sekali (sumber-(ii), motif-non-kembar/orbit-automorfisme) -- T2c dinyatakan TERBUKA-KERAS untuk mengkarakterisasi sumber ini. T2c menutupnya via teori-representasi standar: setiap operator yang KOMUT dengan aksi grup (di sini Aut(G) bertindak pada L_sym karena permutasi-automorfisme mempertahankan A dan D) memiliki eigenspace yang merupakan gabungan-blok isotypic dari representasi grup itu (Lemma Schur). Irrep berdimensi d>1 YANG MUNCUL memaksa setiap eigenvalue pada blok itu bermultiplisitas KELIPATAN d -- sumber-degenerasi yang BERBEDA JENIS dari kembar (yang hanya menghasilkan irrep-dim-1, transposisi).",
+ "definisi": "Kelas-kembar (T2a) SELALU membentuk subgrup Aut(G) berbentuk produk-langsung S_{m_1} x S_{m_2} x ... (m_k = ukuran kelas-kembar ke-k), murni dari S_m yang HANYA punya irrep-dim>1 bila m>=3 (representasi-standar S_m berdimensi m-1); TAPI kontribusinya ke L_sym selalu terurai jadi blok-blok dim-1 dalam basis eigen-eksplisit T2a (setiap pasangan e_vi-e_vj independen memberi eigenvalue SAMA -- irrep-standar S_m muncul tapi eigenvalue-nya konstan di seluruh blok, sehingga TIDAK memerlukan struktur representasi lebih lanjut untuk dijelaskan). 'Motif-non-kembar' = automorfisme-non-twin: bagian Aut(G) yang TIDAK dihasilkan oleh transposisi-kembar.",
+ "rencana_lema": {
+  "T2c_a_dikotomi_representasi": {
+   "klaim": "Bila G_Aut = Aut(G) bertindak pada R^V (permutasi-koordinat), dan L_sym komut dengan aksi ini (KARENA A,D invarian-permutasi-otomorfisme oleh definisi automorfisme), maka R^V terurai menjadi jumlah isotypic-component atas irrep-irrep G_Aut, dan L_sym bertindak sebagai skalar-blok pada tiap salinan-irrep (Schur). Konsekuensi: TIAP eigenvalue-blok yang berasal dari irrep berdimensi d memberi kontribusi-multiplisitas KELIPATAN-d.",
+   "status_target": "TEOREMA (representasi-grup standar, aplikasi Schur -- [DIWARISI-literatur, diverifikasi berlaku])",
+   "titik_gagal": "tak ada -- ini teorema aljabar murni; titik-gagal ada di korolari-berikut (T2c_b), bukan di sini."
+  },
+  "T2c_b_korolari_prediksi_kun": {
+   "klaim": "Aut(kun_generatif) pada N kecil-menengah TERDIRI-HANYA-DARI subgrup-kembar (produk S_{m_k}), TANPA automorfisme tambahan -- yakni |Aut(G)| = produk(m_k!) PERSIS, bukan lebih besar. Ini meramalkan bahwa kun TIDAK memiliki sumber-atom motif-non-kembar (sumber-ii) sama sekali, BERBEDA dari kisi-Kuhn yang |Aut| jauh lebih besar dari subgrup-kembarnya (grup-titik/translasi lattice).",
+   "status_target": "KOROLARI-FALSIFIABEL (uji-jatuh langsung menguji ini)",
+   "titik_gagal": "bila |Aut(kun_N)| > produk(m_k!) pada N yang diuji -- yakni ADA automorfisme non-trivial di luar kembar -- korolari GUGUR, dan kun TERNYATA punya sumber-atom motif-non-kembar juga (perlu penyelidikan lanjut, bukan ditutup di sini)."
+  },
+  "T2c_c_yang_TIDAK_diklaim": {
+   "klaim": "T2c TIDAK mengklaim ketiadaan-atom PENUH untuk kun -- T2a sudah membuktikan atom-kembar TUMBUH (§T2 vonis GAGAL). T2c hanya mengkarakterisasi APAKAH ADA sumber-atom KEDUA (motif-orde-tinggi) di luar kembar. Bila T2c_b tegak, ketiadaan-atom PENUH kun tetap gagal (karena T2a), tapi SUMBER-nya murni-tunggal (kembar) -- fakta-struktural yang berguna untuk memahami mengapa asimtot-1/9 (§4.41e, A28) dan beta=1 (T1) bisa terancam dengan cara yang SAMA (satu mekanisme), bukan dua mekanisme independen.",
+   "status_target": "PERNYATAAN-BATAS",
+   "titik_gagal": "-"
+  }
+ },
+ "estimator_konkret": "Untuk graf kecil G (N<=150, agar Aut(G) bisa dihitung EKSAK lewat pencarian- isomorfisme networkx GraphMatcher, bukan heuristik): (1) hitung kelas-kembar via hash-baris-A (true+false twins, metode T2a); (2) hitung |Aut(G)| eksak; (3) hitung produk(m_k!) dari kelas-kembar SAJA (grup-kembar minimal); (4) rasio = |Aut(G)| / produk(m_k!). Rasio=1 -> T2c_b TEGAK (tak ada automorfisme ekstra); rasio>1 -> automorfisme-ekstra ADA, T2c_b GUGUR.",
+ "keluarga_uji": [
+  "kun (spectral_grow, N=20/40/60/80, 3 seed)",
+  "kontrol-positif: torus/kisi-persegi kecil (grup-titik+translasi besar -> rasio>>1)",
+  "kontrol-negatif: graf-Erdos-Renyi acak padat (harus rasio~1, tanpa struktur)"
+ ],
+ "kriteria_vonis": {
+  "TEGAK": "rasio=1 (persis, toleransi 0) pada SEMUA instansi-kun yang diuji, DAN rasio>1 pada kontrol-positif -> T2c_b berdiri, atom-motif-non-kembar TERBUKTI-TIDAK-ADA pada kun-generatif ukuran-kecil (dengan catatan generalisasi-N-besar tetap ekstrapolasi).",
+  "GAGAL": "rasio>1 pada SATU ATAU LEBIH instansi-kun -> automorfisme-ekstra ada, T2c_b gugur, dilaporkan sebagai temuan (bukan dilunakkan).",
+  "TAK-TERAPLIKASI": "komputasi Aut(G) eksak tak-selesai pada N yang diuji (timeout) -> laporkan sebagai batas-metode, bukan vonis."
+ },
+ "larangan": [
+  "ambang tak digeser",
+  "md_math_lint sebelum simpan",
+  "dilarang mengklaim ketiadaan-atom-penuh tegak walau T2c_b tegak (lihat T2c_c)"
+ ]
+}

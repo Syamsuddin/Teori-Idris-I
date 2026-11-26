@@ -1,0 +1,29 @@
+{
+ "judul": "Uji-Anisotropi-z2-REVISI — arah-proses (urutan-lahir) vs arah-embedding pada keluarga-KUN (objek B1 yang benar)",
+ "dibekukan_utc": "2026-07-31T02:56:12Z",
+ "protokol": "analitik-matematis; menggantikan prereg 091d7f26 (SALAH-OBJEK, dicatat di handoff/anisotropi_revisi_objek.md)",
+ "latar": "Prereg-awal menguji graf-kausal-diamond RUTE-D — TERBUKTI objek-salah (padat, kompak, diameter tak-berarah 2-3, tak-ada rezim-pertumbuhan). B1 sebenarnya butuh keluarga-KUN (spectral_grow: node-demi-node, k_att=4, embedding-Laplacian, re-embed periodik) — objek yang SAMA dipakai T1/T4/T6/T2/T8. Arah-proses (urutan-lahir, basis K_skew T3/Lema-KV) adalah kandidat 'arah-istimewa' analog komutator-z di H3(Z); arah-embedding (koordinat-Laplacian, dipakai T6 sebagai d_H) adalah kandidat 'arah-biasa' analog x,y.",
+ "definisi_operasional": "Untuk graf-kun N tetap (spectral_grow, seed tetap), BFS radius-r dari sumber acak. W_proc(r) = std(indeks-urutan-lahir) atas simpul dalam bola-BFS radius-r (arah-proses). W_emb(r) = std(norma-koordinat-embedding-Laplacian) atas simpul yang sama (arah-ruang). H3(Z) acuan: c_max~r^2 (arah-istimewa/komutator) vs a_max~r^1 (arah-biasa) -> rasio-eksponen 2.",
+ "estimator_konkret": "fit log W_proc(r) ~ eta_p log(r), log W_emb(r) ~ eta_e log(r) pada jendela r=[3, r_half] (r_half dari T6, hindari saturasi); rasio = eta_p/eta_e.",
+ "hipotesis": {
+  "H-Z1r (anisotropi terdeteksi)": {
+   "klaim": "rasio eta_p/eta_e > 1.15 konsisten-tanda lintas N=1000/2000/4000, 5 seed.",
+   "gagal": "rasio dalam [0.85,1.15] pada mayoritas kasus, atau tanda-inkonsisten."
+  },
+  "H-Z2r (kandidat kuantitatif z=2)": {
+   "klaim": "rasio berada di [1.5,2.5] (mendekati z=2 H3(Z)).",
+   "gagal": "rasio di luar interval -- anisotropi (jika ada) bukan bentuk-kuadratik spesifik."
+  }
+ },
+ "peran_komputasi": "pemandu-murah SAJA -- menentukan apakah B1 layak investasi bukti penuh.",
+ "kriteria_vonis": {
+  "SINYAL-KUAT": "H-Z1r lolos -> B1 layak-investasi, arah-proses menskala anomali.",
+  "SINYAL-LEMAH": "H-Z1r gagal tapi ada tren-arah konsisten -> catat, B1 tetap dicoba tanpa dukungan-empirik kuat.",
+  "NIHIL": "rasio isotropik di semua N -> B1 TAK-didukung pemandu ini; nyatakan eksplisit."
+ },
+ "larangan": [
+  "ambang tak digeser",
+  "konstruksi kun tak diubah dari spectral_grow asli",
+  "md_math_lint sebelum simpan naskah"
+ ]
+}

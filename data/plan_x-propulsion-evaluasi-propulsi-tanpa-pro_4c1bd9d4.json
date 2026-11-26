@@ -1,0 +1,89 @@
+{
+  "version": 3,
+  "created_at": "2026-10-31T14:43:26.120Z",
+  "task_summary": "X-Propulsion: evaluasi propulsi tanpa-propelan berdaya listrik untuk kargo Bumi→Mars",
+  "agents": [],
+  "phases": [
+    {
+      "name": "Fase 1 — Parameter dan pemecah lintasan",
+      "delegations": [
+        {
+          "name": "Parameter",
+          "steps": [
+            {
+              "title": "Dosir parameter bersumber per kandidat",
+              "description": "Untuk B2, C1 E-sail, C2 magsail, C3 plasma-magnet/M2P2/MPS, C4 dipole-drive: kumpulkan hukum dorong f(r), kerucut arah, daya per dorong, massa spesifik sistem (kg/N), dengan sitasi literatur riil (DOI). Rentang optimis/nominal/pesimis bila sumber berselisih."
+            },
+            {
+              "title": "Status bukti eksperimen F2",
+              "description": "Untuk tiap mekanisme kopling, catat pengukuran lab/ruang angkasa yang ada (mis. ESTCube-1, Aalto-1, eksperimen magsail lab) atau tandai BELUM-TERUJI."
+            }
+          ]
+        },
+        {
+          "name": "Lintasan",
+          "steps": [
+            {
+              "title": "Pemecah lintasan dorong-kecil heliosentris",
+              "description": "Bangun pemecah waktu-minimum 2D (metode tidak langsung/kolokasi) dengan hukum dorong f(r) dan kendala kerucut arah sebagai modul, segmen 1 AU→1.523679 AU rendezvous."
+            },
+            {
+              "title": "Validasi terhadap literatur layar surya",
+              "description": "Reproduksi waktu transfer Bumi→Mars layar surya ideal vs percepatan karakteristik dari publikasi; toleransi dibekukan sebelum dijalankan."
+            }
+          ]
+        }
+      ],
+      "id": "phase-0"
+    },
+    {
+      "name": "Fase 2 — Evaluasi titik-gagal",
+      "delegations": [
+        {
+          "name": "Evaluasi",
+          "steps": [
+            {
+              "title": "Lintasan optimal per kandidat",
+              "description": "Jalankan pemecah untuk tiap kandidat × rentang parameter; hitung waktu minimum dan fraksi muatan dengan model massa (termasuk sumber daya)."
+            },
+            {
+              "title": "Tabel vonis F1–F6",
+              "description": "Terapkan kriteria beku dari piagam; vonis LOLOS/GUGUR/BELUM-TERUJI dengan alasan kuantitatif dan sensitivitas terhadap parameter."
+            }
+          ]
+        }
+      ],
+      "id": "phase-1"
+    },
+    {
+      "name": "Fase 3 — Hibrida dan sintesis",
+      "delegations": [
+        {
+          "name": "Sintesis",
+          "steps": [
+            {
+              "title": "Eksplorasi ruang desain hibrida",
+              "description": "Uji H2: kombinasi yang menutup kelemahan F5/F6 (arah dorong, magnetosfer, pengereman Mars), mis. E-sail+magsail atau E-sail+layar foton; bandingkan dengan kandidat tunggal terbaik."
+            },
+            {
+              "title": "Naskah sintesis dan verifikasi independen",
+              "description": "Tulis naskah X-Propulsion (vonis H1/H2, batas, utang terbuka) dan skrip verifikasi independen yang mereproduksi semua angka kunci dengan assert."
+            }
+          ]
+        }
+      ],
+      "id": "phase-2"
+    }
+  ],
+  "desired_outputs": [
+    "dosir parameter kandidat bersumber (CSV + MD)",
+    "pemecah lintasan dorong-kecil tervalidasi (skrip Python)",
+    "tabel vonis F1–F6 per kandidat",
+    "naskah sintesis X-Propulsion + skrip verifikasi independen",
+    "gambar lintasan & peta ruang desain hibrida"
+  ],
+  "feasibility": {
+    "confidence": "medium",
+    "rationale": "Fisika dan lintasan dapat dihitung tegas, tetapi parameter kelas C (koefisien dorong magsail/plasma-magnet, massa sistem E-sail skala ton) berasal dari model dan simulasi yang belum tervalidasi di ruang antarplanet, sehingga vonis F2/F3 bisa sensitif terhadap sumber yang dipilih. Segmen keberangkatan dari Bumi dan peluncuran tetap di luar cakupan."
+  }
+}

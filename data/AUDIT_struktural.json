@@ -1,0 +1,44 @@
+{
+ "cover": {
+  "n_cover": 38772,
+  "max_in": 148,
+  "max_out": 164,
+  "n_exceed_in": 841,
+  "n_exceed_out": 835,
+  "missing": 31367,
+  "frac_missing": 0.8090116578974518
+ },
+ "domain_expansion": [
+  {
+   "S": 1.0,
+   "N": 200,
+   "frac_outer": 0.0,
+   "jaccard": 1.0
+  },
+  {
+   "S": 1.5,
+   "N": 1012,
+   "frac_outer": 0.717111111111111,
+   "jaccard": 0.16348570015090577
+  },
+  {
+   "S": 2.0,
+   "N": 3200,
+   "frac_outer": 0.8783333333333334,
+   "jaccard": 0.07859449560549978
+  },
+  {
+   "S": 2.5,
+   "N": 7812,
+   "frac_outer": 0.9254166666666666,
+   "jaccard": 0.0464554196373839
+  }
+ ],
+ "cycle": {
+  "N": 200,
+  "deg_max": 2,
+  "b1": 1,
+  "diameter": 100,
+  "dimension": 1
+ }
+}

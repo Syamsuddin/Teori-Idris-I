@@ -1,0 +1,34 @@
+{
+ "judul": "DK1 — Dimensi-kausal DAG-urutan-lahir kun: uji-KONSISTENSI tiga estimator independen (Myrheim-Meyer, midpoint-scaling, chain-length) melawan sirkularitas-manifold",
+ "dibekukan_utc": "2026-07-31T12:33:56Z",
+ "protokol": "analitik-matematis; komputasi=uji-jatuh; menindaklanjuti probe-MM (d~3-naik) dgn uji-validitas-manifold WAJIB",
+ "latar": "Probe sebelumnya: DAG urutan-lahir kun (urutan-lahir=urutan-kausal, kritik-teks) beri dimensi Myrheim-Meyer d~2,6->3,1 NAIK (N=500-2000), berbeda dari versi-tak-berarah yang kolaps-blob. TAPI MM SAH HANYA bila causal-set manifold-like — asumsi TAK diverifikasi (risiko sirkular persis seperti gap-d_embed yang gugur saat diuji-bersih). DK1 menguji-VALIDITAS: apakah tiga estimator-dimensi INDEPENDEN (yang untuk manifold-Minkowski sejati WAJIB memberi angka SAMA) SEPAKAT pada kun?",
+ "estimator": {
+  "MM (Myrheim-Meyer)": "dari ordering-fraction f=R/binom(N,2), R=pasangan-terkait transitive-closure. f(d) dikalibrasi sprinkling.",
+  "midpoint-scaling": "interval [p,q], m=titik-tengah rantai-terpanjang, d=log2(|[p,q]|/|[p,m]|). Volume-scaling, INDEPENDEN dari MM.",
+  "chain-length": "rantai-terpanjang L ~ N^(1/d) => d=logN/log(L). Kalibrasi sprinkling. INDEPENDEN dari f dan midpoint."
+ },
+ "objek": "DAG urutan-lahir spectral_grow standar (k=4,d_embed=4,reembed=150). Untuk midpoint+chain: interval-Alexandrov [x,y] (x elemen-awal, y elemen-akhir di future-x), ketiga estimator pada interval-SAMA. Kalibrasi: sprinkling interval-Minkowski d=2,3,4 (ground-truth, ketiga estimator harus recover d).",
+ "prediksi_terarah_SEBELUM_data": {
+  "H-DK1-KONSISTEN": "bila kun-DAG manifold-like: MM≈midpoint≈chain (selisih <0,5) DAN semua menuju nilai-sama dgn N. Bila menuju 4 => utang-d4 TERBAYAR pada objek-kausal.",
+  "H-DK1-BERCABANG": "bila kun-DAG BUKAN manifold: estimator BERCABANG (mis. MM~3 tapi chain~besar/divergen karena L~logN). Ini MEMFALSIFIKASI kepercayaan pada angka-MM — persis pelajaran gap-d_embed. MM~3 = fatamorgana."
+ },
+ "kecurigaan_awal_dicatat": "Data-lama: tinggi-rantai kun ~logN (p=0,10), BUKAN N^(1/d). Bila bertahan => chain-dim DIVERGEN sementara MM~3 => BERCABANG diprediksi-lemah. Dicatat SEBELUM hitung agar tak post-hoc.",
+ "kriteria_vonis": {
+  "TERBAYAR": "ketiga estimator SEPAKAT (spread<0,5) dan konvergen ke 4±0,3 dgn N => kun-DAG manifold-4D, utang-d4 terbayar pada objek-kausal (estimator-silang lolos).",
+  "BERCABANG (MM-invalid)": "spread antar-estimator >1,0 pada N terbesar => kun-DAG BUKAN manifold-like, angka-MM~3 TAK-SAH (fatamorgana), dilaporkan sebagai temuan-negatif-berharga (objek-kausal tervonis: bukan ruang-waktu).",
+  "TAK-KONVERGEN": "estimator sepakat tapi TAK stabil dgn N (masih naik/turun) => butuh N lebih besar, bukan vonis."
+ },
+ "penjaga_metodologis": [
+  "kalibrasi WAJIB: ketiga estimator recover d=2,3,4 pada sprinkling SEBELUM dipercaya pada kun.",
+  "PELAJARAN gap-d_embed (sesi ini): angka-tunggal dari satu-estimator = fatamorgana sampai estimator-silang setuju.",
+  "PELAJARAN-TEPI (mem_feca4937348e): bila 'konvergen ke 4', konfirmasi INTERIOR/stabil bukan transit-lewat-4.",
+  "multi-seed >=3; ambang spread tak digeser."
+ ],
+ "larangan": [
+  "konstruksi spectral_grow tak diubah",
+  "ambang tak digeser",
+  "md_math_lint sebelum simpan naskah",
+  "dilarang klaim 'd=4 kausal' dari MM-saja tanpa dua estimator-lain setuju"
+ ]
+}

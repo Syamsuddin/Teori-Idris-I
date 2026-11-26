@@ -1,0 +1,59 @@
+{
+ "titik_4": [
+  {
+   "L": 8,
+   "N": 4096,
+   "ds_stat": 6.697,
+   "ds_dyn": 7.488,
+   "delta": 0.7910000000000004,
+   "uji_silang": false
+  },
+  {
+   "L": 12,
+   "N": 20736,
+   "ds_stat": 4.561,
+   "ds_dyn": 5.002,
+   "delta": 0.44099999999999984,
+   "uji_silang": false
+  },
+  {
+   "L": 16,
+   "N": 65536,
+   "ds_stat": 4.221,
+   "ds_dyn": 4.445,
+   "delta": 0.2240000000000002,
+   "uji_silang": true
+  },
+  {
+   "L": 20,
+   "N": 160000,
+   "ds_stat": 4.142,
+   "ds_dyn": 4.352,
+   "delta": 0.20999999999999996,
+   "uji_silang": false
+  }
+ ],
+ "power_law_3titik": {
+  "a": 16.0647218791768,
+  "p": 0.3618907415813819,
+  "basis": "L=8,12,20"
+ },
+ "L16_ujisilang": {
+  "delta_terukur": 0.224,
+  "delta_prediksi": 0.2902910975014258,
+  "selisih": 0.066,
+  "ds_dyn_terukur": 4.44524,
+  "ds_stat": 4.2215,
+  "N": 65536,
+  "snap3_kpm_ds": 4.249,
+  "deg_max": 101
+ },
+ "model_plateau": {
+  "Dinf": 0.0057844158198381256,
+  "a": 21.971318735050502,
+  "p": 0.40002066258314845,
+  "RMS": 0.0264
+ },
+ "vonis": "L=16 jatuh-dekat garis (Δ=0,22 vs prediksi 0,29, di-bawah ~0,07). Δ turun lebih-cepat dari power-tunggal. Kedua-model (power-murni & plateau) sepakat Δ∞≈0 → cabang statik&dinamik MENYATU → 𝔻=0,035 satu-angka. Monoton-turun, tak-ada-plateau di Δ>0. Uji-silang MENGUKUHKAN penyatuan (arah), sedikit melemahkan power-tunggal-eksak (kelengkungan).",
+ "estimator": "lazy-walk return-prob tersubtraksi, identik kedua-cabang"
+}

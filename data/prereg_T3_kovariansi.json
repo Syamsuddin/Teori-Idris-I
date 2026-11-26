@@ -1,0 +1,34 @@
+{
+ "judul": "T3 — Teorema Kovariansi-Spektral (U11): apakah SETIAP observabel-produksi invarian-isomorfisme, dan pada kategori-objek yang mana?",
+ "dibekukan_utc": "2026-07-30T14:51:53Z",
+ "klaim_yang_diaudit": "Klaim 'buta-latar / kovarian-KV' teori: observabel tidak bergantung pelabelan simpul. Ini belum pernah diformalkan (U11, utang tertua) dan belum pernah diuji-mesin.",
+ "kerangka_formal": {
+  "kategori_A_graf_polos": "objek = graf tak-berlabel; grup = S_N (relabeling penuh). Observabel sah = fungsi spektrum+multiplisitas L_sym, atau fungsi invarian-konjugasi lain.",
+  "kategori_B_graf-berdekorasi": "objek = graf + dekorasi intrinsik proses (urutan-lahir, koordinat-sprinkling, foliasi). Grup = automorfisme yang MENGAWETKAN dekorasi. Observabel boleh memakai dekorasi — tapi WAJIB dinyatakan hidup di kategori-B, bukan diklaim buta-latar penuh.",
+  "catatan": "K_skew (antisimetri urutan-lahir) BY DESIGN memakai dekorasi — pertanyaan-audit bukan 'apakah ia invarian-S_N' (jelas tidak) melainkan apakah makalah menyatakan kategorinya dengan benar."
+ },
+ "protokol_uji_mesin": {
+  "U-A (invariansi-eksak spektral)": "ambil graf G, permutasi acak P; hitung observabel pada G dan PGP^T dengan SEED SAMA. Observabel kelas-A wajib identik sampai galat-pembulatan (<1e-10 relatif).",
+  "U-B (ketergantungan-sampling estimator)": "estimator yang memakai simpul-sumber acak (d_haus BFS, KPM probe): ukur sebaran antar-relabel pada seed-tetap, bandingkan dengan sebaran antar-seed pada label-tetap. Bila sebaran-relabel > sebaran-seed → estimator bocor-label melalui pemilihan-sumber.",
+  "U-C (dekorasi K_skew)": "tiga kondisi pada graf sama: (i) dekorasi ikut-permutasi (harus invarian), (ii) dekorasi dibuang dan diganti urutan-indeks baru (boleh berubah — mengukur seberapa besar fisika bergantung dekorasi), (iii) dekorasi diacak (kontrol)."
+ },
+ "kriteria": {
+  "LULUS_lema": "semua observabel kelas-A lolos U-A eksak; estimator lolos U-B (sebaran-relabel <= sebaran-seed, rasio<2); K_skew invarian pada U-C(i).",
+  "GAGAL_ditemukan_cacat": "ada observabel yang makalah klaim buta-latar tapi gagal U-A/U-B → cacat NYATA di produksi, wajib dilaporkan + diperbaiki (rata-rata atas sumber) + dicatat di falsifikasi-internal.",
+  "catatan_vonis": "GAGAL di sini = temuan-berharga, bukan bencana: itulah gunanya audit."
+ },
+ "observabel_produksi_yang_diaudit": [
+  "spektrum L_sym / lambda_2 / Delta_bulk (kelas-A dugaan)",
+  "<r> Oganesyan-Huse (kelas-A dugaan)",
+  "d_heat dari eigenvalues (kelas-A dugaan)",
+  "d_haus BFS n_src=32 seed (kelas-A DIRAGUKAN — pemilihan-sumber pakai indeks)",
+  "d_heat_kpm probe acak (kelas-A DIRAGUKAN — probe pakai indeks)",
+  "K_skew / H(eps) / <r>(eps) (kelas-B by design)",
+  "aksi-BD, d_MM pada sprinkling (kelas-B: koordinat = dekorasi)"
+ ],
+ "larangan": [
+  "Dilarang mengubah ambang setelah data dibaca.",
+  "Dilarang menyembunyikan kegagalan estimator dengan mengganti seed.",
+  "Semua uji memakai mesin asli (tifpy_*), bukan tulis-ulang."
+ ]
+}

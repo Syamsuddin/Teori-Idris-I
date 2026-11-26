@@ -1,0 +1,344 @@
+[
+ {
+  "sec": "4.1",
+  "title": "4.1 Fase A — Dapatkah dimensi diawetkan? (T3–T4)",
+  "num": "d_heat=4,04",
+  "besaran": "dimensi spektral rerata terukur pada triangulasi Kuhn 4-manifold (T4)",
+  "arti": "menunjukkan bahwa refinement simplisial (Kuhn) mampu mengawetkan dimensi tinggi secara akurat, memvalidasi alat ukur dimensi namun belum menjelaskan asal-usul pemilihan dimensi.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.2",
+  "title": "4.2 Fase B — Apakah dinamika MEMILIH $d=4$? (T5–T7)",
+  "num": "~2^{N^2/4}",
+  "besaran": "Orde jumlah poset berlabel khas pada N elemen (teorema Kleitman–Rothschild), didominasi struktur tiga-lapis non-manifold",
+  "arti": "Karena mayoritas mutlak causal set acak tidak menyerupai ruang-waktu, seleksi dimensi d=4 tidak dapat muncul dari pencacahan kombinatorik murni, menegaskan bahwa dinamika/variasional/entropi/kombinatorik semuanya gagal memilih d=4 dan program harus beralih ke mekanisme generatif-deterministik-lokal.",
+  "status": "HASIL-NEGATIF",
+  "verified": true
+ },
+ {
+  "sec": "4.3",
+  "title": "4.3 Fase C — Fondasi fisis benih (Planck, White Hole, I",
+  "num": "d_s→0,06",
+  "besaran": "dimensi spektral d_s(t) pada kisi statis di limit UV (bukan menuju 2)",
+  "arti": "Kisi statis gagal mereduksi dimensi, sehingga reduksi dimensi 4→2 harus merupakan efek dinamis, bukan sifat kinematik/geometris kisi mati.",
+  "status": "HASIL-NEGATIF",
+  "verified": true
+ },
+ {
+  "sec": "4.4",
+  "title": "4.4 Fase D — Dapatkah dimensi DILAHIRKAN? (T8–T8d)",
+  "num": "d_Weyl=2,98",
+  "besaran": "Dimensi Weyl bola 3D intrinsik (T8d) dari pembelahan-muka kombinatorik murni, buta-latar",
+  "arti": "Dimensi ruang (di sini 3D) dapat muncul (dilahirkan) dari aturan generatif kombinatorik murni tanpa koordinat ambient, bukan hasil pengawetan atau seleksi latar yang sudah ada.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.5",
+  "title": "4.5 Fase E — Perakitan ruang-waktu (uji tumpukan)",
+  "num": "4,71",
+  "besaran": "dimensi spektral d_s dari perakitan 3D+waktu (kisi kubik ditumpuk L_t langkah) pada N=10^4, kokoh terhadap variasi bobot waktu w_t=0,3/1,0/3,0",
+  "arti": "4D muncul dari perakitan topologis (dim(X×Y)=dimX+dimY) yang kokoh terhadap penyetelan bobot, tetapi hasilnya hanya 4D Euclidean tanpa tanda Lorentzian/kausalitas sehingga bukan kelahiran ruang-waktu sejati.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.6",
+  "title": "4.6 Jembatan Lorentzian: R3, R3b, R3c",
+  "num": "3,72 (target 4)",
+  "besaran": "dimensi Lorentzian Myrheim–Meyer via kerucut-cahaya pada irisan Poisson 3D intrinsik, dibandingkan target ruang+1",
+  "arti": "Mesin kausalitas kerucut-cahaya pulih mendekati dimensi Lorentzian benar saat sprinkling tak-teratur (Poisson), membuktikan mekanisme valid end-to-end sementara keteraturan kisi SIG melanggar invariansi Lorentz seperti artefak diskretisasi.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.7",
+  "title": "4.7 Uji silang naskah Teori Idris: operator non-Hermiti",
+  "num": "0,599 (ε=0,3)",
+  "besaran": "kecepatan-grup bagian imajiner spektrum non-Hermitian (2ε) pada ring 1D di bawah perturbasi antisimetri K_skew",
+  "arti": "bagian imajiner spektrum memang menghasilkan arah-waktu spektral (osilasi berarah, bukan peluruhan), namun bagian real (difusi Γ≈q²) tetap tak terhapus sehingga mekanisme non-Hermitian gagal sepenuhnya menjelaskan panah-waktu, sementara tiga klaim numerik lain naskah (d_s≈4, koreksi WHI orde-1, operator L_I) masing-masing terbukti gagal-robust, cacat, atau tak-konsisten-diri.",
+  "status": "TEGANGAN",
+  "verified": true
+ },
+ {
+  "sec": "4.8",
+  "title": "4.8 Kelahiran Lorentzian buta-latar: R3d → R3f",
+  "num": "MM=3,62",
+  "besaran": "Metrik Minkowski (MM) Lorentzian dari flip-Delaunay kombinatorik buta-latar (derajat-maks 8, isotropi 0,53) versus baseline naif (hub 167, MM 5,0) dan Poisson berkoordinat (MM 3,01)",
+  "arti": "Regularisasi derajat murni-kombinatorik (tanpa koordinat latar) mampu menggerakkan sistem menuju struktur Lorentzian sekaligus mempertahankan manifoldness sejati, menyelesaikan dilema R3d meski residu diskretisasi (MM 3,62 vs target 3,01) tetap ada.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.9",
+  "title": "4.9 Puncak jembatan: (3+1)=4 dan obstruksi topologis (R",
+  "num": "4,15",
+  "besaran": "Dimensi Lorentzian efektif (estimator Myrheim–Meyer) dari irisan ruang 3D, target (3+1)=4",
+  "arti": "Sinyal Lorentzian (3+1)=4 tervalidasi di dimensi fisis penuh, tetapi manifold 3D hanya terjaga dengan hub derajat tak-terbatas karena χ≡0 tidak memaku derajat-rata, sehingga PSI/SIG ≥3D butuh jangkar-lokalitas emergen di luar kombinatorik murni.",
+  "status": "TEGANGAN",
+  "verified": true
+ },
+ {
+  "sec": "4.10",
+  "title": "4.10 Kelahiran gravitasi Einstein dari informasi (R3i–R",
+  "num": "korelasi +0,994",
+  "besaran": "korelasi antara kelebihan a1/a0 (Seeley–DeWitt) hasil simulasi icosphere dan hukum kontinum 1/(3ρ²)",
+  "arti": "Menunjukkan koefisien panas a1 (proporsional terhadap integral kurvatur Ricci, yakni aksi Einstein–Hilbert) muncul secara konsisten dari spektrum operator diskret, mengindikasikan gravitasi Einstein dapat lahir dari struktur informasi/geometri diskret.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.11",
+  "title": "4.11 Ranah kuantum: dari determinisme ke struktur kuant",
+  "num": "0,025→0,062 dengan 5 puncak",
+  "besaran": "Fidelitas revival Loschmidt (bangkit-kembali kuantum) pada random_sphere",
+  "arti": "Kebangkitan berulang fidelitas (bukan peluruhan monoton seperti difusi klasik) adalah tanda kuantum tak-terbantahkan yang membuktikan dinamika unitary sejati pada SIG.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.12",
+  "title": "4.12 Membaca konstanta gravitasi $G$ dari kelengkungan ",
+  "num": "G=ℓ_P²c³/ħ=a²",
+  "besaran": "Konstanta gravitasi Newton G, dikalibrasi via panjang Planck a dan diverifikasi lewat eksponen peluruhan kelengkungan spektral (-2/d)",
+  "arti": "Menunjukkan G dapat direkonstruksi dari struktur spektral teori dengan hanya satu kalibrasi skala absolut, bukan turunan penuh dari kehampaan.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.13",
+  "title": "4.13 Gravitasi kuantum: integral-lintasan diskret dan l",
+  "num": "σ(a1)~ν^-0,494",
+  "besaran": "eksponen skala fluktuasi kurvatur Regge terhadap ukuran sampel (volume Monte Carlo EDT)",
+  "arti": "Eksponen ini hampir persis mengikuti hukum limit-pusat klasik N^-1/2, mengindikasikan bahwa GR klasik muncul sebagai limit volume-besar dari integral-lintasan gravitasi kuantum diskret.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.14",
+  "title": "4.14 Kelahiran materi: keadaan-terikat dari cacat (2D d",
+  "num": "λ_b=1,025",
+  "besaran": "Energi ikat (rest-energy) keadaan-terikat pada cacat atraktif tunggal di kisi Z^4 (3+1D), dengan PR jenuh ~4 dan cacah aditif sempurna 1→1,2→2,3→3,4→4",
+  "arti": "Menunjukkan bahwa partikel massif dengan bilangan-kuantum aditif dapat lahir langsung dari cacat topologis graf 4D itu sendiri (bukan sumur eksternal), asalkan cacat cukup kuat/atraktif — sejalan dengan teorema QM bahwa di d≥3 sumur lemah tak mengikat.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.15",
+  "title": "4.15 Driston: informasi laten, dan kelahiran waktu",
+  "num": "8,47×10^-44 s",
+  "besaran": "butir-waktu universal Margolus–Levitin (t_perp^ML = (π/2) t_P) dari penyematan jam kuantum ke L_sym",
+  "arti": "Menetapkan skala waktu terkecil semesta sebagai batas laju-baca informasi (Bremermann–Bekenstein) yang identik untuk setiap graf, bukan properti ruang-waktu lokal.",
+  "status": "MAPAN",
+  "verified": true
+ },
+ {
+  "sec": "4.16",
+  "title": "4.16 Graviton yang merambat dan bukti-silang gravitasi ",
+  "num": "ξ=0,98→1,48→1,97",
+  "besaran": "jangkauan (panjang korelasi) medan spin-2 pada geometri foliated_4d untuk N=450,1600,3200",
+  "arti": "Pertumbuhan jangkauan spin-2 dengan N (bukan jenuh seperti pada geometri crumpled) membuktikan graviton PSI/SIG adalah tensor tak-bermassa yang benar-benar merambat, menuntaskan penyatuan #4.",
+  "status": "MAPAN",
+  "verified": true
+ },
+ {
+  "sec": "4.17",
+  "title": "4.17 Ruang-waktu 4D Lorentzian: dimensi dari estimator ",
+  "num": "d_s→4,25",
+  "besaran": "Dimensi spektral plateau ansambel CDT foliasi-kausal N_4≈1,57 juta pentachora (L=16)",
+  "arti": "Ruang-waktu Lorentzian dinamik menunjukkan dimensi efektif mendekati 4 pada N besar, dengan foliasi-kausal menekan crumpling 72× dibanding kontrol, mengindikasikan CDT mereproduksi ruang-waktu 4D klasik tanpa mengunci konvergensi eksak ke 4.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.18",
+  "title": "4.18 Gaya gauge: struktur Model Standar termuat di SIG ",
+  "num": "<10^-15 (enam anomali)",
+  "besaran": "pembatalan enam anomali gauge dalam grup SU(3)×SU(2)×U(1)",
+  "arti": "Struktur gauge Model Standar penuh muncul konsisten-kuantum (bebas anomali) di kerangka SIG, dengan hiper-muatan terkunci oleh syarat anomali, meski sebagian langkah (mis. reduksi grup-Lie dari d=3) tetap baku/dipasang bukan diturunkan murni dari informasi.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.19",
+  "title": "4.19 Rep-fermion & tiga-generasi: mekanisme genuin, tet",
+  "num": "b₁=3 hanya 22%",
+  "besaran": "peluang cacah-lubang b₁=3 dalam sebaran-Poisson gas-cacat ideal saat ⟨b₁⟩≈3",
+  "arti": "Distribusi Poisson tak istimewakan b₁=3, membuktikan dinamika-topologi standar tidak memilih cacah-generasi 3 secara spontan sehingga angka itu tetap input, bukan turunan.",
+  "status": "HASIL-NEGATIF",
+  "verified": true
+ },
+ {
+  "sec": "4.20",
+  "title": "4.20 Uji-penentu penguncian μ/κ: cacah-generasi tak-ter",
+  "num": "κ=0⇒μ/κ→∞",
+  "besaran": "rasio biaya-inti-cacat μ terhadap ketegaran-kurvatur κ dalam model gas-cacat penentu cacah-generasi",
+  "arti": "κ terukur nol pada presisi-mesin dari spektrum-SIG (linear-eksak dalam Q, bukan kuadratik), sehingga suku κn² tak pernah lahir dari spektrum dan penguncian-Planck μ/κ=6 tak dapat menyelamatkan prediksi cacah-generasi.",
+  "status": "HASIL-NEGATIF",
+  "verified": true
+ },
+ {
+  "sec": "4.21",
+  "title": "4.21 Dua jalur tersisa diuji — ketiga rute-geometrik te",
+  "num": "κ_geom=(π/3)^2",
+  "besaran": "Ketegaran kuadratik sektor aksi-R^2 dari kurvatur-Regge disklinasi (δ²_apex=(Qπ/3)²), dibandingkan dengan hasil linear S_R2=6n dan minimum nonlokal (2π)²(2-b1)² yang tak pernah 3",
+  "arti": "Meski sektor-R² memiliki ketegaran positif (κ>0) yang mengoreksi klaim κ=0 sebelumnya, ketegaran itu hidup di sektor metrik yang ortogonal terhadap invarian topologis b1 penghitung-generasi, sehingga menutup rute geometrik ketiga dan menyisakan cacah-generasi=3 sebagai sesuatu yang tak dapat diturunkan murni dari aksi-geometrik SIG.",
+  "status": "HASIL-NEGATIF",
+  "verified": true
+ },
+ {
+  "sec": "4.22",
+  "title": "4.22 Rep-fermion irreducible: SIG melahirkan 4 rasa, te",
+  "num": "16→4",
+  "besaran": "reduksi jumlah doubler fermion menjadi rasa via staggering Kogut–Susskind (dim S=dim T=4 di 4D)",
+  "arti": "SIG secara geometris menghasilkan struktur spinor⊗rasa eksak namun tetap tunduk pada no-go Nielsen–Ninomiya: satu spinor Dirac tunggal lokal-dan-chiral tak dapat diisolasi tanpa mengorbankan lokalitas (proyektor rasa nonlokal-total) atau chiralitas (suku-Wilson merusak {W,ε}).",
+  "status": "TEGANGAN",
+  "verified": true
+ },
+ {
+  "sec": "4.23",
+  "title": "4.23 Finite-size scaling $d_s(N)$: penggaris-statik kon",
+  "num": "d_∞=4,035",
+  "besaran": "Ekstrapolasi asimptot dimensi spektral d_s(N) via fit FSS d_s(N)=d_∞+cN^{-ω} pada tangga statik torus-4 Kuhn (N=1.296–160.000)",
+  "arti": "Konvergensi asimptotik d_s ke nilai 4 didukung sebagai limit N→∞, bukan sebagai kalibrasi langsung, sehingga kriteria kelulusan L=20 harus dikoreksi ke rentang 4,10–4,25 alih-alih menuntut tepat 4,0",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.24",
+  "title": "4.24 Waktu-lokal $\\propto\\sqrt{\\mathrm{Var}_{\\rm lok}}$",
+  "num": "+0,993",
+  "besaran": "Korelasi antara redshift laju-jam (R/R∞-1) vs potensial gravitasi Φ di 311 simpul torus-3D",
+  "arti": "Menunjukkan bahwa dilasi-waktu gravitasi (bentuk redshift ∝Φ/c² ala GR) muncul secara emergent dari sebaran-spektral lokal operator modular, menjembatani panah-waktu Driston dengan pelambatan-waktu gravitasi standar.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.25",
+  "title": "4.25 Bentuk-Friedmann DITURUNKAN: dua rute termodinamik",
+  "num": "8π/3",
+  "besaran": "Koefisien horizon-termodinamika pada persamaan Friedmann-1 (H²=8π/3 L_P²ρ+Λ/3)",
+  "arti": "Menunjukkan bahwa bentuk H²∝ρ bukan asumsi tempel melainkan konsekuensi termodinamika horizon (Clausius δQ=TdS), sehingga konstanta gravitasi efektif kosmologi diturunkan bukan dipostulatkan.",
+  "status": "MAPAN",
+  "verified": true
+ },
+ {
+  "sec": "4.26",
+  "title": "4.26 Kuantifikasi Jacobson: $\\delta U{=}T\\,\\delta S$ EK",
+  "num": "R^2=0,999999",
+  "besaran": "Kesesuaian hukum-pertama termodinamik δU=T_eff·δS sepanjang aliran-Ricci Ollivier pada sfer-takatur N=360 (24 langkah), diuji lewat triple heat-kernel (U, S, T dari spektrum L_sym)",
+  "arti": "Menunjukkan relasi Jacobson (geometri=termodinamika) berlaku eksak secara numerik-presisi-6-angka sepanjang evolusi kurvatur, bukan sekadar analogi kualitatif.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.27",
+  "title": "4.27 Escape-Metropolis vs lantai-hub (R3k-b): hub blok-",
+  "num": "corr(hub,d_s)=+0,68 (N=240) / +0,95 (N=120)",
+  "besaran": "korelasi antara ukuran hub blok-4 dan dimensi-spektral d_s sepanjang lintasan penekanan-hub (hub 118→28, d_s 4,09→2,92)",
+  "arti": "hub bukan artefak lokal yang bisa dibedah melainkan penyangga-dimensi: menghapusnya meruntuhkan pembacaan-4D menjadi fase branched-polymer/crumpled, sehingga hanya kendala-kausal global (foliasi CDT) — bukan bedah-Pachner lokal — yang dapat menyembuhkan crumpling.",
+  "status": "HASIL-NEGATIF",
+  "verified": true
+ },
+ {
+  "sec": "4.28",
+  "title": "4.28 Flip-tanda tensor-metrik (Makna A): tanda $(-{+}{+",
+  "num": "99,3%",
+  "besaran": "fraksi simpul dengan signature Lorentzian (1,3) (1 eigen-negatif, 3 positif) dari diagonalisasi tensor-metrik graf",
+  "arti": "tanda Lorentzian (-+++) muncul sebagai nilai-eigen operator-metrik graf, bukan hanya struktur kausal, sehingga menaikkan status Lorentzian dari kausal ke metrik",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "4.29",
+  "title": "4.29 Violasi-Bell dari eigenvektor $L_{\\rm sym}$ graf: ",
+  "num": "2,828427=2√2",
+  "besaran": "S_max (CHSH) atas eigenvektor terjerat non-degenerat dari L_sym graf 4-simpul, batas Tsirelson",
+  "arti": "Substrat deterministik-non-lokal mereproduksi tepat batas Tsirelson QM (bukan super-kuantum), menunjukkan violasi-Bell lahir tanpa superdeterminisme karena non-lokalitas spektral global.",
+  "status": "MAPAN",
+  "verified": true
+ },
+ {
+  "sec": "4.30",
+  "title": "4.30 Gaya antar-Driston vs keterjeratan: interaksi $\\ne",
+  "num": "r^{-5,6} (R²=0,92)",
+  "besaran": "Skala-peluruhan gaya-Casimir antar-Driston E_int(r) vs informasi-mutual I(A:B) pada separasi r≥5",
+  "arti": "Gaya-vakum kolektif antar-Driston meluruh sebagai hukum-pangkat nyata sementara keterjeratan-bipartit persis nol, membuktikan interaksi-Casimir tak memerlukan keterjeratan.",
+  "status": "MAPAN",
+  "verified": true
+ },
+ {
+  "sec": "4.31",
+  "title": "4.31 Sisa-gelombang-latar (CMB): dari uji-jatuh menuju ",
+  "num": "1,00011",
+  "besaran": "Amplitudo mode-beku H/2π diekstrak dari integrasi numerik aksi skalar graf-tumbuh, dibandingkan nilai input teoritis 1,000",
+  "arti": "Menunjukkan bahwa amplitudo pembekuan horizon (dasar spektrum Harrison-Zeldovich datar) muncul sebagai konsekuensi turunan dari dinamika graf-tumbuh, bukan diimpor dari QFT-ruang-lengkung baku.",
+  "status": "MAPAN",
+  "verified": true
+ },
+ {
+  "sec": "4.32",
+  "title": "4.32 Bilangan-kuantum partikel dari cacat (U-Materi+): ",
+  "num": "1–4–6 (degenerasi orbital s–p–d)",
+  "besaran": "Degenerasi menara keadaan-terikat cacat (orbital s,p,d) pada sumur-bola $\\mathbb{Z}^4$, L=8,g=9",
+  "arti": "Urutan degenerasi 1-4-6 persis cocok dengan dimensi irrep grup-titik hiperoktahedral B4, menunjukkan momentum-sudut/spin partikel muncul emergen dari struktur graf-kisi tanpa perlu label atau medan spin eksternal.",
+  "status": "MAPAN",
+  "verified": true
+ },
+ {
+  "sec": "4.33",
+  "title": "4.33 Struktur kuantum multipartit dan dualisme gelomban",
+  "num": "V^2+D^2=1,000000",
+  "besaran": "Relasi dualitas Englert–Greenberger (visibilitas fringe V vs distinguishability which-path D) dalam eksperimen celah-ganda CTQW native-graf",
+  "arti": "Kejenuhan-eksak V²+D²=1 menunjukkan komplementaritas gelombang-partikel lahir langsung dari mekanisme keterjeratan-tautan-lintas-graf (Bell), bukan dari 'gangguan pengukuran' misterius.",
+  "status": "MAPAN",
+  "verified": true
+ },
+ {
+  "sec": "4.34",
+  "title": "4.34 Cacah-generasi dari panah-waktu: rute-Jarlskog (G-",
+  "num": "R²=1,00",
+  "besaran": "Linearitas-ganjil energi-terungkap Driston E terhadap invarian-Jarlskog J (uji G-1b bagian B, atas δ∈[0,2π])",
+  "arti": "Karena E naik-monoton wajib di bawah aliran-kun namun linear-ganjil dalam J, titik J=0 bukan minimum melainkan non-kritis, sehingga panah-waktu tak bisa diam di J=0 dan memaksa sistem bergeser ke pelanggaran-CP (J≠0), menautkan panah-waktu ke keharusan ≥3 generasi dan ke asimetri materi/antimateri.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "5.1",
+  "title": "5.1 Tiga rambu falsifikasi",
+  "num": "d_s=4,02",
+  "besaran": "Dimensi spektral IR dari uji tumpukan (stack test)",
+  "arti": "Mendekati nilai 4 mendukung pemulihan ruangwaktu klasik 4D di skala IR, memvalidasi alat namun belum aturan generatif buta-latar penuh.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "5.2",
+  "title": "5.2 Dispersi GRB dan panjang minimal",
+  "num": "1,16 s",
+  "besaran": "Tunda waktu tiba foton GRB 090510 akibat dispersi linear skala-Planck, dibandingkan tunda teramati 0,83 s",
+  "arti": "Prediksi dispersi linear skala-Planck ditolak oleh data Fermi-LAT, memfalsifikasi bentuk linear namun menyisakan koreksi kuadratik/GUP sebagai cutoff UV alami yang menstabilkan teori.",
+  "status": "HASIL-NEGATIF",
+  "verified": true
+ },
+ {
+  "sec": "5.3",
+  "title": "5.3 Prediksi struktural internal (U-K1, R5, materi, Dri",
+  "num": "t_\\perp^{ML}=\\tfrac{\\pi}{2}t_P",
+  "besaran": "Butir-waktu (unit diskritisasi waktu) universal dalam satuan waktu-Planck, diturunkan dari syarat ⟨λ⟩=1 pada jejak operator-informasi",
+  "arti": "Menetapkan skala kuantisasi waktu mutlak sebagai kelipatan tetap waktu Planck, sehingga sah/tidaknya operator-informasi lain dengan ⟨λ⟩≠1 langsung menggugurkan prediksi ini.",
+  "status": "SEBAGIAN",
+  "verified": true
+ },
+ {
+  "sec": "5.4",
+  "title": "5.4 Prediksi-utama: indeks-spektral CMB $n_s = 5 - d_s$",
+  "num": "n_s=5-d_s",
+  "besaran": "indeks-spektral CMB dikaitkan dengan dimensi-spektral ruang-waktu d_s (selisih dinamik-statik +0,14 pada N=160k)",
+  "arti": "Prediksi tajam teori belum bisa diputuskan karena d_s fisis (limit d_∞^dyn) belum terukur, sehingga status n_s=5-d_s masih tergantung uji diferensial vs kontrol statik 4,046.",
+  "status": "TEGANGAN",
+  "verified": true
+ }
+]

@@ -1,0 +1,39 @@
+{
+ "judul": "T6 — Parameter-orde fase-crumpled TERBUKTI: d_H sebagai diskriminator berprinsip (pengganti deg_max yang gugur di §4.31c)",
+ "dibekukan_utc": "2026-07-30T16:03:59Z",
+ "protokol": "analitik-matematis v1 (+aturan render, +md_math_lint)",
+ "latar": "Serangan-1 (§4.31c) membuktikan deg_max BUKAN penanda-fase (hanya menandai jam-MC); kandidat pengganti d_H disebut tapi belum pernah diukur atau DIBERI TEOREMA. T6 memberi fondasi analitiknya: kapan d_H memisahkan fase secara PAKSA (teorema), dan kriteria-uji yang dibekukan SEBELUM konfigurasi diukur.",
+ "definisi_operasional": "d_H dari pertumbuhan-bola BFS: B_v(r)=|{u: dist(u,v)<=r}|; estimator d_H = lereng log B terhadap log r pada jendela r=[2, r_setengah] dengan r_setengah = r terkecil dengan B_v(r)>=N/2, dirata atas sumber v seragam. (Invarian-relabel via Lema-KV(b).)",
+ "rencana_lema": {
+  "T6a_hub_ekstensif": {
+   "klaim": "Bila ada simpul v dengan deg(v)>=cN (hub EKSTENSIF, c>0 tetap): B_u(2)>=cN untuk SEMUA u di N(v), maka estimator d_H(u) >= log(cN)/log 2 -> divergen ~log N. Fase-crumpled-DT klasik (hub ekstensif) => d_H=infinity PAKSA.",
+   "status_target": "TEOREMA (bukti elementer)",
+   "titik_gagal": "mesin memberi d_H terbatas pada graf-bintang/hub-ekstensif -> definisi estimator salah."
+  },
+  "T6b_pertumbuhan_polinomial": {
+   "klaim": "Bila B_v(r) <= C r^d untuk semua v,r (pertumbuhan-polinomial-d): (i) d_H <= d; (ii) diameter >= (N/C)^{1/d}; (iii) jarak-rerata >= konstanta*(N/C)^{1/d}. Fase-manifold => d_H terbatas DAN diameter tumbuh-pangkat.",
+   "status_target": "TEOREMA (bukti elementer)",
+   "titik_gagal": "kontra-contoh graf dengan B<=Cr^d tapi diameter < (N/C)^{1/d}."
+  },
+  "T6c_dikotomi_bersyarat": {
+   "klaim": "d_H adalah parameter-orde SAH bila dan hanya bila konfigurasi berada di salah satu rezim T6a/T6b. Di antara keduanya (hub sub-ekstensif TAPI super-logaritmik) d_H bisa gagal memisahkan — zona-abu dinyatakan eksplisit.",
+   "status_target": "PROPOSISI-KERANGKA",
+   "titik_gagal": "—"
+  }
+ },
+ "PREDIKSI_BUTA_terdaftar": {
+  "P1_dua_cabang_L20": "Dari data Serangan-1: deg_max=57 (reguler) dan 120 (crumpled) pada N4~3,8-4,1 juta -> c=deg/N ~ 1,5e-5 dan 3e-5: KEDUANYA JAUH dari ekstensif. PREDIKSI-BUTA: mekanisme-T6a TIDAK aktif pada kedua cabang L=20; bila d_H memisahkan, pemisahan itu HARUS datang dari struktur skala-menengah (T6b), bukan hub. Bila d_H TIDAK memisahkan pada tau-tercocok -> dua-cekungan-terpisah GUGUR total (memperkuat §4.31c), dan C1 kehilangan kandidat-penyelamat terakhirnya.",
+  "P2_kun_generatif": "kun (deg_max~N^0,6, sub-ekstensif super-log): zona-abu; d_H mungkin terbatas tapi bias-naik.",
+  "syarat_uji_cabang": "pengukuran dua-cabang WAJIB pada tau-tercocok (pelajaran §4.31c) dan multi-sumber; konfigurasi ada di VPS."
+ },
+ "peran_komputasi": "uji-jatuh lema pada graf-terkendali (bintang: d_H divergen; torus-4D: d_H->4; siklus: d_H->1) + kun sebagai zona-abu. TIDAK mengukur cabang-CDT di sesi ini (butuh VPS; prediksi-buta P1 sudah terdaftar).",
+ "kriteria_vonis": {
+  "SELESAI-ANALITIK": "T6a,b terbukti + uji-jatuh lulus semua graf-terkendali -> kriteria-fase BERPRINSIP tersedia (menutup bagian-analitik U-Kriteria-Fase); pengukuran-cabang jadi tugas-VPS terpisah dengan prediksi-buta terkunci.",
+  "GAGAL": "uji-jatuh menolak lema pada graf-terkendali."
+ },
+ "larangan": [
+  "ambang tak digeser",
+  "md_math_lint wajib ok sebelum naskah disimpan",
+  "mesin asli untuk kun"
+ ]
+}

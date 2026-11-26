@@ -1,0 +1,49 @@
+{
+ "sumber": "eksternal (analisis-terobosan-utang-3), diverifikasi-ulang JARVIS dari checkpoint-mentah vps_L20_fol_config.npz",
+ "graf_substrat": {
+  "sisi_unik": 2616455,
+  "deg_mean": 32.7056875,
+  "deg_max": 91,
+  "tepi_temporal": 1372165,
+  "r_std": 0.4249573728888166,
+  "curl_frac_gt001": 0.98
+ },
+ "M2_fss_statik": {
+  "d_inf_bebas": 4.045829924623555,
+  "b": 73.8615151665197,
+  "omega": 0.5662973787250791,
+  "bias_prosedur": 0.04582992462355495,
+  "dyn20": 4.284,
+  "_omega_raw_fitparam": 2.2651895149003165
+ },
+ "M4_jarlskog": {
+  "hom_n3_e0.1": {
+   "J": 1.2005466290533374e-14,
+   "V12": 0.003745596984929702
+  },
+  "inh_n3_e0.05": {
+   "J": -1.1793919764994375e-09,
+   "V12": 0.003685283232875844
+  },
+  "inh_n3_e0.1": {
+   "J": -2.5579589654985467e-09,
+   "V12": 0.0038135398143590133
+  },
+  "inh_n3_e0.2": {
+   "J": -7.061162992089221e-09,
+   "V12": 0.0043693941693090325
+  },
+  "inh_n2_e0.1": {
+   "J": 0.0,
+   "V12": 0.9999785468661866
+  }
+ },
+ "M4_ganjil": {
+  "fit_a": -2.2470565168705246e-08,
+  "fit_b": -3.2075804977913197e-07,
+  "residu_maks_pct": 1.34,
+  "ganjil_pembalikan_sum": 0.0
+ },
+ "M1_kpmdos_selisih_din_stat": 0.654,
+ "vonis": "M2+M4 reproduksi presisi-mesin; M1 selisih-eksak absolut-resep-sensitif; gate-2-penuh (DK b1=3) tetap terbuka"
+}

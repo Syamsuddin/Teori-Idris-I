@@ -1,0 +1,33 @@
+{
+ "judul": "SINT-T5b (addendum pasca-T5) — apakah Transisi Idrisy nyata pada integrasi akurat, dan apakah digerakkan kelengkungan target [m,m]⊆u?",
+ "dibekukan_utc": "2026-10-27T23:59:30Z",
+ "induk": "prereg_SINT.json sha256 747aef24 — T5 titik-gagal TERPICU (kasar amp3 0,421/0,553/0,627 pada dt 0,005/0,002/0,001; amp2 0,340/0,273/0,197); addendum ini TIDAK mengubah vonis T5",
+ "kejujuran_pra_prereg": "SUDAH DIKETAHUI: tren-dt di atas; hanyut energi 17/11/5,4% (amp2), 57/29/21% (amp3); nilai makalah Tabel 4 cocok dt=0,001 (tak terdokumentasi); integrator skrip memakai a(x_{n+1}, v_{1/2}) pada setengah-tendangan kedua padahal a bergantung v (suku geodesik). BELUM DIHITUNG: semua isi di bawah.",
+ "lema_dulu": "Skema v_{1/2}=v+h/2 a(x,v); x'=x+h v_{1/2}; v'=v_{1/2}+h/2 a(x',v_{1/2}). Ekspansi Taylor: v'=v+h a+(h^2/2) a_x v+(h^2/4) a_v a+O(h^3), sedangkan eksak (h^2/2)(a_x v+a_v a) ⟹ galat lokal (h^2/4) a_v a ⟹ galat global O(h) bila a_v≠0, dan skema tak simetrik-waktu ⟹ tak reversibel. Suku geodesik H^2 punya a_v≠0 (mis. ∂a_x/∂v_x=2v_y/y). Jadi 'Störmer–Verlet' skrip berorde-SATU di sektor ini.",
+ "uji": {
+  "a_orde": {
+   "metode": "amp 0,6, t=5: galat integrator skrip vs DOP853 (rtol 1e-12) untuk h=0,004/0,002/0,001",
+   "prediksi": "rasio galat per-separuh-h dalam [1,6; 2,5] (orde-1)",
+   "titik_gagal": "rasio ≥3,5 (orde-2) ⟹ lema salah"
+  },
+  "b_transisi": {
+   "metode": "model makalah persis (graf rng(5), V=12, mode Fiedler, v0=0), DOP853 rtol 1e-11 atol 1e-12; ansambel 8 anggota (gangguan awal 1e-6); statistik: (i) rerata 6-cuplikan t=35..60 (definisi skrip), (ii) rerata-rapat t∈[35,60] langkah 0,25; amp ∈ {0,6; 1,0; 1,5; 2,0; 2,5; 3,0}",
+   "prediksi": "hanyut energi <1e-6; rerata-ansambel kasar(amp3) − kasar(amp2) ≥ 0,20 dan kasar(0,6) ≤ 0,08 ⟹ transisi DIDUKUNG pada data terkonvergensi",
+   "titik_gagal": "selisih amp3−amp2 < 0,10 ⟹ transisi TIDAK didukung; nilai makalah 0,626 = artefak integrator"
+  },
+  "c_mekanisme": {
+   "metode": "2×2 pada (x,w=log y): target {H^2, datar R^2} × potensial {sinh^2(d/2), d^2/4}; syarat-awal & statistik identik; perbandingan pada amp sama DAN pada energi-awal disamakan dengan H^2+sinh^2 amp 3,0",
+   "prediksi_terarah": "(1) R^2+d^2/4 (linear) kasar = 0 eksak (kontrol: tak ada kopling moda); (2) R^2+sinh^2 (datar, potensial nonlinear) BERKASKADE: kasar ≥ 0,7×kasar(H^2+sinh^2) pada energi disamakan ⟹ kelengkungan target TIDAK perlu; atribusi makalah '[m,m]⊆u' tidak didukung sebagai penggerak",
+   "titik_gagal": "R^2+sinh^2 kasar ≤ 0,3×kasar(H^2+sinh^2) DAN H^2+d^2/4 ≥ 0,7×kasar(H^2+sinh^2) ⟹ kelengkungan target adalah penggerak (atribusi makalah tegak)"
+  },
+  "d_garis_dasar": {
+   "metode": "kasar acak-seragam (=6/11) dan ekuipartisi-linear (∝1/λ_k) pada graf yang sama, dihitung analitik",
+   "tujuan": "menafsir 0,626: kaskade-ke-kasar atau sekadar pengacakan (setara medan acak)?"
+  }
+ },
+ "larangan": [
+  "vonis T5 tak diubah",
+  "ambang tak digeser",
+  "bila ansambel lebar, laporkan galat-baku, jangan pilih anggota"
+ ]
+}

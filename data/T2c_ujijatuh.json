@@ -1,0 +1,239 @@
+[
+ {
+  "tag": "kun",
+  "N": 20,
+  "seed": 0,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 2,
+  "rasio": 2.0
+ },
+ {
+  "tag": "kun",
+  "N": 20,
+  "seed": 1,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 2,
+  "rasio": 2.0
+ },
+ {
+  "tag": "kun",
+  "N": 20,
+  "seed": 2,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "kun",
+  "N": 40,
+  "seed": 0,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "kun",
+  "N": 40,
+  "seed": 1,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 2,
+  "rasio": 2.0
+ },
+ {
+  "tag": "kun",
+  "N": 40,
+  "seed": 2,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "kun",
+  "N": 60,
+  "seed": 0,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "kun",
+  "N": 60,
+  "seed": 1,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 2,
+  "rasio": 2.0
+ },
+ {
+  "tag": "kun",
+  "N": 60,
+  "seed": 2,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "kun",
+  "N": 80,
+  "seed": 0,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "kun",
+  "N": 80,
+  "seed": 1,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 2,
+  "rasio": 2.0
+ },
+ {
+  "tag": "kun",
+  "N": 80,
+  "seed": 2,
+  "n_kelas_kembar": 0,
+  "ukuran_kelas": [],
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "torus2d",
+  "N": 16,
+  "L": 4,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 384,
+  "rasio": 384.0
+ },
+ {
+  "tag": "torus2d",
+  "N": 25,
+  "L": 5,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 200,
+  "rasio": 200.0
+ },
+ {
+  "tag": "torus2d",
+  "N": 36,
+  "L": 6,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 288,
+  "rasio": 288.0
+ },
+ {
+  "tag": "torus2d",
+  "N": 49,
+  "L": 7,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 392,
+  "rasio": 392.0
+ },
+ {
+  "tag": "ER",
+  "N": 20,
+  "seed": 0,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "ER",
+  "N": 20,
+  "seed": 1,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "ER",
+  "N": 20,
+  "seed": 2,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "ER",
+  "N": 40,
+  "seed": 0,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "ER",
+  "N": 40,
+  "seed": 1,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "ER",
+  "N": 40,
+  "seed": 2,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "ER",
+  "N": 60,
+  "seed": 0,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "ER",
+  "N": 60,
+  "seed": 1,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ },
+ {
+  "tag": "ER",
+  "N": 60,
+  "seed": 2,
+  "n_kelas_kembar": 0,
+  "prod_m": 1,
+  "aut": 1,
+  "rasio": 1.0
+ }
+]

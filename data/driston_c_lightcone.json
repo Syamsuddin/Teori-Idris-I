@@ -1,0 +1,21 @@
+{
+ "substrat": "cincin N=201",
+ "propagator": "psi(s)=exp(-i L_sym s), H=E_P L_sym, s=t/t_P",
+ "front_slope": {
+  "1e-02": 0.9845711480468476,
+  "1e-03": 1.02891350627326,
+  "1e-04": 1.0558540669398884
+ },
+ "analitik_vg_max_cincin": 1.0,
+ "vg_max_vs_N": {
+  "51": 0.9995257197133659,
+  "101": 0.9998790632601495,
+  "201": 0.9999694637689326,
+  "401": 0.9999923277904205
+ },
+ "lP_over_tP": 299792422.79198116,
+ "c": 299792458.0,
+ "isi_fisis": "batas-hingga dari spektrum-terbatas [0,2]+lokalitas (Lieb-Robinson); skala 1-lompatan/detak",
+ "tautologi": "lP/tP=c adalah definisi satuan-Planck",
+ "terbuka": "invariansi-Lorentz penuh butuh limit-kontinum pemulih-boost (parsial 4.28)"
+}

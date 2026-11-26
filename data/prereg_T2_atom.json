@@ -1,0 +1,53 @@
+{
+ "judul": "T2 — Ketiadaan-atom ukuran-spektral limit keluarga-kun (kelas ekor-berat, pasca-T1)",
+ "dibekukan_utc": "2026-07-30T16:12:02Z",
+ "protokol": "analitik-matematis (+md_math_lint)",
+ "latar": "Serangan-3/§4.11e: beta=1 (hukum-Weyl spasi-bulk) TIDAK otomatis dari derajat-terbatas — kisi-Kuhn bersimetri punya 92-99% spasi-NOL (atom masif). T1 memindahkan kun ke kelas ekor-berat (alpha=1,32, momen-2 divergen) sehingga rute BS-derajat-terbatas baku tutup. T8 menambah motivasi: drift R_deloc pada kun = kandidat lokalisasi-hub. T2 mengadili: apakah ukuran-spektral limit kun BEBAS-ATOM (syarat yang dibutuhkan beta=1 dan delokalisasi-bulk)?",
+ "definisi": "ATOM pada lambda: limsup_N E[mult(lambda)/N] > 0. Proxy-terukur (per-graf): f_atom = max_lambda mult(lambda)/N pada spektrum L_sym dibulatkan 1e-10; dan f_deg = fraksi pasangan-eigen berjarak <1e-12 (spasi-nol eksak). Keduanya invarian-relabel (Lema-KV(a)).",
+ "rencana_lema": {
+  "T2a_sumber_atom_lokal": {
+   "klaim": "KARAKTERISASI: atom di L_sym lahir dari struktur-lokal-berulang — (i) simpul-kembar (tetangga identik) memberi eigenvalue 1 dengan multiplisitas >= (jumlah-kembar - 1); (ii) motif-simetrik berulang lain memberi eigenvalue rasional-tetap. Pada keluarga TANPA kembar-makro (fraksi-kembar -> 0), atom-di-1 lenyap.",
+   "status_target": "TEOREMA (konstruksi eigenvector eksplisit untuk (i); (ii) dinyatakan sebagai lema-arah)",
+   "titik_gagal": "mesin menemukan atom masif TANPA kembar/motif -> karakterisasi bocor, T2a dicabut."
+  },
+  "T2b_kun_bebas_kembar": {
+   "klaim": "Aturan-kun menyambung k=4 tetangga-TERDEKAT pada embedding kontinu + jitter Gaussian kontinu: peluang dua simpul lahir dengan himpunan-tetangga identik turun -> 0 (ukuran-nol pada jitter kontinu). Maka fraksi-kembar -> 0 dan via T2a: TIDAK ada atom-kembar makroskopik.",
+   "status_target": "LEMA-BERSYARAT (pada kontinuitas jitter; bukti-ukur-nol sketsa + verifikasi mesin)",
+   "titik_gagal": "fraksi-kembar terukur TIDAK turun (plateau/naik) pada kun -> lema gugur."
+  },
+  "T2c_bebas_atom_penuh": {
+   "klaim": "Ketiadaan-atom PENUH (semua lambda, bukan hanya kelas-kembar) untuk limit-lokal kun.",
+   "status_target": "TERBUKA-KERAS — dinyatakan sebagai program (butuh alat resolvent ekor-berat, di luar jangkauan sesi ini); T2 TIDAK mengklaimnya.",
+   "titik_gagal": "—"
+  }
+ },
+ "ukur": {
+  "keluarga": [
+   "kun (mesin asli spectral_grow, seed 0-2)",
+   "kuhn-torus n=3 (kontrol-positif atom)",
+   "random_sphere (kontrol-negatif)"
+  ],
+  "N": [
+   800,
+   1600,
+   3200
+  ],
+  "besaran": [
+   "f_atom",
+   "f_deg",
+   "fraksi-kembar t_frac (pasangan baris-A identik)",
+   "lokasi atom terbesar"
+  ],
+  "toleransi_eigen": 1e-10
+ },
+ "kriteria_vonis": {
+  "SELESAI-POSITIF": "T2a terbukti + kun: f_atom & t_frac turun-monoton menuju 0 lintas N (dan kontrol-positif menunjukkan f_atom besar) -> ketiadaan-atom-kembar TERTEGAK untuk kun; T2c tetap dinyatakan terbuka.",
+  "SELESAI-DENGAN-TEMUAN": "kun menunjukkan atom masif di lambda tertentu -> identifikasi motifnya; beta=1 kun dipertanyakan; jahit ke U4/T2.",
+  "GAGAL": "T2a bocor (atom tanpa motif) -> cabut."
+ },
+ "larangan": [
+  "toleransi eigen tak digeser setelah data dilihat",
+  "mesin asli untuk kun",
+  "md_math_lint sebelum simpan"
+ ]
+}

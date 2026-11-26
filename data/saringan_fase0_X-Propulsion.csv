@@ -1,0 +1,10 @@
+kode,kandidat,sink_momentum,F_per_P,status_F0,catatan
+REF-KIM,"Roket kimia LOX/LH2 (pembanding, berpropelan)",propelan dibawa,n/a,PEMBANDING,"Hohmann dv=5.594 km/s, t=258.9 hari, fraksi propelan ideal=0.7185"
+B1,Foton onboard (laser / radiator terarah),medan radiasi sendiri,3.336e-09 N/W (radiator terarah: x2/3),GUGUR-F3 (syarat perlu),alpha perlu >= 1.791e+04 W/kg utk T=3 th; bahkan alpha=1000 W/kg (sangat murah hati) kurang 18x
+B2,Layar berkas-laser dipancarkan (daya di stasiun),berkas eksternal,<= 6.671e-09 N/W,LANJUT (Fase 1),"energi berkas min utk 10 t, dv 3 km/s = 4.497e+15 J (1.249 TWh); pengereman di Mars butuh stasiun kedua/aerocapture"
+C1,"E-sail (layar angin surya elektrik, Janhunen)",proton angin surya,~1e-3 N/W @1 AU (lit.),LANJUT (Fase 1),"F~1/r, P~1/r^2, kerucut arah ~30 deg; belum terdemonstrasi di ruang antarplanet"
+C2,Magsail superkonduktor (Zubrin-Andrews),plasma angin surya,besar (daya hanya kriogenik) - TBD,LANJUT (Fase 1),massa loop dominan; koefisien gaya turun bila r_Li/L besar (kinetik)
+C3,Plasma magnet / M2P2 / MPS,plasma angin surya,TBD,LANJUT (Fase 1),klaim F konstan thd r disanggah sebagian (laju luruh medan optimistis)
+C4,Dipole drive (Zubrin),plasma angin surya / ionosfer,TBD,LANJUT (Fase 1),klaim arah dorong lebih bebas; status bukti eksperimen perlu ditelusuri
+C5,Tether elektrodinamik,medan magnet + ionosfer planet,~1/v_orbit (~1.3e-4 N/W di LEO),DI LUAR SEGMEN ACUAN,hanya segmen keberangkatan LEO; dicatat sbg modul opsional
+X1,EmDrive / Mach-effect / vakum-kuantum (kontrol negatif),TIDAK ADA,0 (terukur),GUGUR-F1,"Tajmar dkk. 2021: tiada dorong di atas derau, klaim terbantah >=3 orde"

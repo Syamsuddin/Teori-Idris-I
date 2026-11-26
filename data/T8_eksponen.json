@@ -1,0 +1,11 @@
+{
+ "beta": {
+  "degree_bounded": 1.0002976123372422,
+  "kun": 0.934461996861727
+ },
+ "theta": {
+  "random_sphere": -0.001,
+  "degree_bounded": 0.003,
+  "kun": 0.216
+ }
+}

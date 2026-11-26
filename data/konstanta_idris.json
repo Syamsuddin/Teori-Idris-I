@@ -1,0 +1,57 @@
+{
+  "nama": "Konstanta Idris",
+  "simbol": "𝕀",
+  "definisi": "𝕀 ≡ d_s − 4 = 1 − n_s  (defek-dimensi ruang-waktu emergen, dimensionless)",
+  "pemilihan": {
+    "metode": "survei 38-temuan + baterai invarian lintas-substrat (CAEM)",
+    "gugur": {
+      "σ-based (2dσ², 1/2σ², butir-waktu)": "σ²≡1/derajat EKSAK (dibuktikan) = kinematik-lokal, bukan geometri",
+      "⟨λ⟩=1": "trivial-aksiomatik (normalisasi Driston)",
+      "E/ln2 reveal-fraction": "bergantung-keadaan (konektivitas)"
+    },
+    "lolos_4syarat": [
+      "dimensionless",
+      "lahir-dari-substrat (d_s spektral)",
+      "mengikat-banyak-temuan (§4.31/§5.4)",
+      "falsifiable dua-sisi"
+    ]
+  },
+  "dua_penentu_independen": {
+    "langit": {
+      "sumber": "CMB Planck 2018",
+      "nilai": 0.0351,
+      "error": 0.0042,
+      "via": "𝕀=1−n_s"
+    },
+    "substrat": {
+      "sumber": "static-FSS d_∞ §4.23 (torus-4-Kuhn N=1296→160k)",
+      "nilai": 0.035,
+      "via": "𝕀=d_∞−4"
+    },
+    "kontrol": {
+      "sumber": "penggaris-statik torus-4D-eksak",
+      "nilai": 0.046,
+      "catatan": "bias-prosedur +0,046"
+    },
+    "selisih_langit_substrat": 0.0001
+  },
+  "falsifikasi": {
+    "nilai_terprediksi": 0.035,
+    "jendela_lulus": "0,03 ≤ 𝕀 ≤ 0,04 → n_s∈[0,96;0,97]",
+    "tolak": {
+      "𝕀=0": "n_s=1 Harrison-Zeldovich, ditolak Planck ~8σ",
+      "𝕀<0": "n_s>1 biru, tak-teramati",
+      "𝕀>0,05": "n_s<0,95 terlalu-merah, ditolak >3σ"
+    },
+    "gerbang_sejati": "d_∞^dyn (cabang-dinamik limit-N) BELUM-terukur; selisih dinamik−statik +0,14 (N=160k) → 𝕀_dyn bisa naik ke 0,15–0,28 → teori GAGAL"
+  },
+  "bukti_sigma_kinematik": {
+    "identitas": "σ²(L_sym)=1/k eksak untuk k-regular",
+    "turunan": "σ²=⟨λ²⟩−1=(1/N)Tr(L²)−1; Tr(L²)=N+N·k/k²→⟨λ²⟩=1+1/k",
+    "verifikasi_selisih": {
+      "k=8": 5.95e-06,
+      "k=10": 6.59e-06
+    }
+  },
+  "status_jujur": "nilai-statik KONSISTEN dua-sumber; vonis-final MENUNGGU d_∞^dyn — 𝕀 adalah prediksi hidup, bukan fakta-tertutup"
+}

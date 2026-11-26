@@ -1,0 +1,57 @@
+{
+ "tau_norm": "flips/N4_awal",
+ "pool_fit": {
+  "a": 25.90297572166839,
+  "b": 0.32079116470158076,
+  "rms_resid_persen": 13.841689034654193
+ },
+ "lereng": {
+  "L12-reg": [
+   0.009240693334756576,
+   0.004939820516772008,
+   0.00732078495648045,
+   0.006316607438600472,
+   0.0013465862681147117
+  ],
+  "L16-reg": [
+   0.009614794041941687,
+   0.004182379631808028,
+   0.0003432546151470393,
+   0.003189126991246641,
+   0.0006902792507849633
+  ],
+  "L20-reg": [
+   0.011649155085191524,
+   0.003976172616040457,
+   0.0003366119923593942
+  ]
+ },
+ "inversi_laju": {
+  "CATATAN": "DICABUT dari vonis \u2014 tak-robust terhadap pilihan basis",
+  "basis_tau0": {
+   "reguler": 2.304,
+   "crumpled": 0.6759823333333334,
+   "rasio": 3.4083730985079983
+  },
+  "basis_snapshot1": {
+   "reguler": 1.024,
+   "crumpled": 1.3519646666666667,
+   "rasio": 0.7574162441128885
+  }
+ },
+ "L12_pelarian": {
+  "tau": 150.70408950617283,
+  "ds": 5.439590315351353,
+  "deg_max": 148,
+  "N4_rel": 0.8500876093106996
+ },
+ "tangga_titik_tersedia": 3,
+ "delta_batas_bawah": 0.1585649173415815,
+ "tangga_titik_sah": 2,
+ "catatan_koreksi": "dua koreksi: (a) cacah-3 keliru (L=12 interpolasi melintasi celah 3,2x tau-sasaran); (b) cacah-1 juga keliru \u2014 L=16 punya titik TERUKUR-EKSAK di tau=9,5. Nilai benar: 2 titik sah (L=16, L=20).",
+ "tangga_L_sah": [
+  16,
+  20
+ ],
+ "vonis_robust": "monotonisitas: keempat lengan deg_max tak-pernah-menurun, tak-satu pun jenuh"
+}

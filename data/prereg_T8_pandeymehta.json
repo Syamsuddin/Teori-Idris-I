@@ -1,0 +1,40 @@
+{
+ "judul": "T8 — Teorema-A via Pandey-Mehta: turunkan eksponen eps_c dari prinsip, bukan mengukurnya",
+ "dibekukan_utc": "2026-07-30T15:46:49Z",
+ "protokol": "analitik-matematis v1 (+aturan render)",
+ "latar": "Teorema-A (§4.11 R4c) MENGKLAIM crossover GOE->GUE pada H(eps)=L_sym+i*eps*K_skew terjadi di eps_c ~ N^(-1/2). Serangan-3 mencoba MENGUKUR eps_c: gagal-berdaya (derau antar-seed 43% vs lever 60%, rasio 1,4). T8 mengganti strategi: TURUNKAN eksponen dari rumus crossover baku (Pandey-Mehta 1983) sehingga ia jadi KONSEKUENSI dua observabel yang jauh lebih bersih, bukan sesuatu yang harus di-fit.",
+ "rencana_lema": {
+  "T8a_identitas_Frobenius": {
+   "klaim": "||K_raw||_F^2 = 2|E| EKSAK untuk K_raw orientasi-tepi (+-1 per tepi, dua entri). Digabung T1a (|E|=kN-c): ||K_raw||_F^2/N -> 2k.",
+   "status_target": "TEOREMA (cacah, tanpa syarat)",
+   "titik_gagal": "tidak ada (identitas); tapi WAJIB diverifikasi mesin agar konstruksi-K yang dipakai memang berbobot +-1."
+  },
+  "T8b_kurung_norma_operator": {
+   "klaim": "sqrt(deg_max) <= ||K_raw||_op <= deg_max. Bawah: submatriks-bintang pada hub berderajat d punya nilai-singular sqrt(d), dan norma submatriks <= norma matriks. Atas: uji-Schur ||M||_op <= sqrt(||M||_1 ||M||_inf) = deg_max.",
+   "status_target": "TEOREMA (dua ketaksamaan baku)",
+   "titik_gagal": "bila pengukuran ||K_raw||_op JATUH DI LUAR kurung [sqrt(deg_max), deg_max], salah satu langkah bukti keliru -> lema dicabut."
+  },
+  "T8c_rumus_eps_c": {
+   "klaim": "Dari parameter-transisi Pandey-Mehta Lambda = eps^2 <|K_mn|^2> / Delta^2 dan crossover pada Lambda~1: eps_c = Delta * sqrt(N^2/||K_raw||_F^2) * ... -> bentuk-final eps_c ~ Delta_bulk * sqrt(N) * ||K_raw||_op / sqrt(2k) (untuk K dinormalkan-spektral seperti dipakai Serangan-3).",
+   "status_target": "LEMA-BERSYARAT pada H2-DELOKALISASI",
+   "H2_delokalisasi": "Rumus Pandey-Mehta menuntut elemen-matriks K dalam BASIS-EIGEN L_sym homogen-statistik di bulk, yakni <|K_mn|^2>_bulk = ||K||_F^2/N^2 * (1+o(1)) — TIDAK ada penguatan-lokalisasi. Vektor-eigen ter-lokalisasi di hub (risiko nyata pada rezim ekor-berat T1) akan memusatkan bobot-K dan MEMBATALKAN rumus.",
+   "titik_gagal": "rasio R_deloc = <|K_mn|^2>_bulk / (||K||_F^2/N^2) menyimpang dari 1 melebihi faktor 2 -> H2 GUGUR, T8c tak berlaku."
+  },
+  "T8d_korolari_eksponen": {
+   "klaim": "eps_c ~ N^(1/2 - beta + theta) dengan Delta_bulk~N^(-beta) dan ||K_raw||_op~N^theta. Untuk keluarga derajat-terbatas (theta=0) dan beta=1: eps_c ~ N^(-1/2) = TEOREMA-A TERDERIVASI. Untuk keluarga-kun (ekor-berat, theta>0): eksponen BERGESER.",
+   "status_target": "KOROLARI (aritmetik dari T8c)",
+   "titik_gagal": "bila theta terukur >0 pada keluarga derajat-terbatas (padahal deg_max terbatas), rantai salah."
+  }
+ },
+ "peran_komputasi": "HANYA (i) verifikasi identitas T8a & kurung T8b, (ii) uji-jatuh H2 lewat R_deloc, (iii) ukur theta pada DUA keluarga (derajat-terbatas vs kun). TIDAK mengukur eps_c lagi — justru itu yang T8 hindari.",
+ "kriteria_vonis": {
+  "SELESAI-POSITIF": "T8a,b teorema terverifikasi; R_deloc dalam faktor-2 pada keluarga derajat-terbatas; theta~0 di sana -> Teorema-A TERDERIVASI (bersyarat-H2-terverifikasi) untuk kelas itu.",
+  "SELESAI-DENGAN-TEMUAN": "bila theta>0 terukur pada kun -> eksponen Teorema-A TIDAK universal: ia bergantung ekor-derajat. Ini temuan, wajib dilaporkan + jahit.",
+  "GAGAL": "R_deloc menyimpang >2x -> H2 gugur, rute Pandey-Mehta tutup; laporkan dan JANGAN lunakkan."
+ },
+ "larangan": [
+  "dilarang menyebut Teorema-A 'terbukti' bila H2 hanya terverifikasi-numerik (sebutlah bersyarat-H2)",
+  "dilarang merakit konstanta agar eksponen cocok",
+  "K_skew = rekonstruksi dari definisi §4.11 (urutan-lahir); status-rekonstruksi wajib dinyatakan ulang"
+ ]
+}

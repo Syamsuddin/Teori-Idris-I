@@ -1,0 +1,44 @@
+{
+ "judul": "B2 — pertumbuhan r^4 dan anisotropi z=2 grup Heisenberg diskret H3(Z) dari normal-form (RUTE-B dosir Kelahiran-4D)",
+ "dibekukan_utc": "2026-07-31T01:50:42Z",
+ "protokol": "analitik-matematis; dosir art 339a426d v3 (K7); RUTE-D tegak = konteks, bukan premis",
+ "objek": "H3(Z) = {(a,b,c)} dengan hukum (a,b,c)(a',b',c') = (a+a', b+b', c+c'+ab'). Generator S = {x^±1, y^±1}, x=(1,0,0), y=(0,1,0); z=[x,y]=(0,0,1). B(r) = bola-kata Cayley. INI objek-MODEL (target RUTE-B), BUKAN keluarga-kun — jembatan ke aturan-tumbuh = B1, TERBUKA.",
+ "rencana_lema": {
+  "B2a_batas_atas": {
+   "klaim": "|B(r)| <= (2r+1)^2 (2r^2+1) = O(r^4). Bukti: abelianisasi memberi |a|,|b|<=r; koordinat-c berubah <= |a_kini| <= r per-langkah, r langkah => |c| <= r^2; normal-form x^a y^b z^c unik.",
+   "status_target": "TEOREMA (elementer, tanpa syarat)"
+  },
+  "B2b_batas_bawah": {
+   "klaim": "|B(r)| >= C r^4 dengan C >= 1/512 utk r cukup besar. Bukti: |z^c|_kata <= 4 sqrt(|c|) + 4 (via [x^k,y^k] = z^(k^2), panjang 4k, + sisa); maka x^a y^b z^c dgn |a|,|b| <= r/4, |c| <= (r/8)^2 termuat di B(r+konst); normal-form berbeda = elemen berbeda.",
+   "status_target": "TEOREMA (elementer)"
+  },
+  "B2c_anisotropi": {
+   "klaim": "c_max(r) := max{|c| : (a,b,c) di B(r)} memenuhi (r/4)^2 <= c_max(r) <= r^2 — arah-komutator menskala KUADRATIK (z=2); arah-generator a_max(r)=r (linear). Ini pernyataan-teorema 3+1 di tingkat graf.",
+   "status_target": "TEOREMA (dari B2a+B2b)"
+  },
+  "B2d_korolari": {
+   "klaim": "d_H(H3(Z)) = 4 menurut definisi-T6b (B(r) ~ r^4 dua-sisi => lereng log-log -> 4 dan diameter tumbuh-pangkat). d_s = 4 via Varopoulos p_t ~ t^{-Q/2} berstatus TEOREMA-IMPOR (TIDAK diverifikasi-mesin di sesi ini).",
+   "status_target": "KOROLARI + impor-dinyatakan"
+  }
+ },
+ "uji_jatuh_mesin": {
+  "konstruksi": "BFS eksak pada graf-Cayley H3(Z), generator x^±1,y^±1, sampai r_max=36; kontrol: Z^3 (3 generator, target lereng 3) dgn estimator SAMA.",
+  "kriteria_beku": {
+   "U1": "lereng log|B(r)|-log r pada jendela r=[18,36] di [3,80; 4,20]; lereng-lokal naik-monoton menuju 4 (efek ukuran-hingga dari bawah).",
+   "U2": "eksponen fit c_max(r) ~ r^eta pada r=[12,36]: eta di [1,90; 2,10].",
+   "U3": "eksponen fit panjang-kata |z^c| ~ |c|^mu utk c=[9,c_maks-terjangkau]: mu di [0,45; 0,55].",
+   "U4": "kontrol Z^3: lereng di [2,85; 3,10] — menguji estimatornya, bukan klaimnya."
+  },
+  "definisi_sigma_dan_fit": "fit = polyfit log-log biasa pada jendela TETAP di atas; TIDAK ada sigma-seed (objek deterministik); ambang adalah interval-keras."
+ },
+ "kriteria_vonis": {
+  "SELESAI-POSITIF": "B2a-c terbukti + U1-U4 lolos semua => teorema '4 = 3+1 dari satu komutator' TEGAK pada objek-model; dosir RUTE-B maju ke B1 (jembatan aturan-tumbuh).",
+  "GAGAL": "salah satu U1-U3 meleset => bukti salah => cabut, jangan lunakkan; U4 gagal => estimator cacat, ulangi dgn estimator benar SEBELUM menilai U1-U3."
+ },
+ "larangan": [
+  "ambang tak digeser",
+  "d_s TIDAK boleh diklaim terverifikasi (hanya impor)",
+  "B2 TIDAK boleh dijual sebagai penutup utang — jembatan-B1 masih terbuka",
+  "md_math_lint sebelum simpan"
+ ]
+}

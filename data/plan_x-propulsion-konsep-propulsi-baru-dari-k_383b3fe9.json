@@ -1,0 +1,87 @@
+{
+  "version": 3,
+  "created_at": "2026-08-01T13:09:49.423Z",
+  "task_summary": "X-Propulsion: konsep propulsi baru dari kesetaraan energi-informasi",
+  "agents": [],
+  "phases": [
+    {
+      "name": "Fondasi: batas keras fisika mapan",
+      "delegations": [
+        {
+          "name": "Fondasi",
+          "steps": [
+            {
+              "title": "Bekukan pernyataan masalah dan titik-gagal",
+              "description": "Muat skill analitik-matematis. Rumuskan definisi operasional 'propulsi informasi' dan tulis titik-gagal SEBELUM derivasi: (F1) mekanisme tidak boleh melanggar kekekalan momentum; (F2) thrust propellantless berbasis radiasi tidak boleh melebihi P/c; (F3) setiap klaim melampaui P/c wajib menunjuk kopling fisik baru yang eksplisit dan terfalsifikasi."
+            },
+            {
+              "title": "Kompilasi batas kuantitatif mapan",
+              "description": "Turunkan dan verifikasi numerik: energi Landauer per bit (kT ln 2), momentum radiasi penghapusan, batas Bekenstein, batas Margolus-Levitin/Bremermann pada laju pemrosesan, dan batas roket foton F=P/c. Hasil: tabel batas yang jadi 'dinding' bagi semua kandidat mekanisme."
+            }
+          ]
+        }
+      ],
+      "id": "phase-0"
+    },
+    {
+      "name": "Dua jalur kandidat mekanisme (paralel)",
+      "delegations": [
+        {
+          "name": "Jalur konservatif",
+          "steps": [
+            {
+              "title": "Mesin buang-Landauer (Landauer exhaust drive)",
+              "description": "MATEMATIKAWAN_FISIKA: formalkan mesin yang menghapus bit dan me-rektifikasi radiasi penghapusan ke satu arah. Turunkan thrust per watt, 'Isp informasional' (bit per newton-detik), suhu optimal, dan buktikan lema batas-atas: mesin ini ≤ roket foton. Tentukan apakah ada rezim di mana akuntansi informasi memberi keuntungan riil (mis. daur ulang entropi komputasi onboard) atau hasilnya identik-trivial."
+            },
+            {
+              "title": "Demon Maxwell fotonik dan rektifikasi fluktuasi",
+              "description": "Analisis kedua: apakah pengukuran+umpan-balik (demon Maxwell) atas medan radiasi lingkungan (CMB, angin foton surya) memungkinkan dorongan tanpa propelan onboard melebihi layar pasif? Hitung biaya Landauer pengukuran vs perolehan momentum; buktikan ketaksamaan neto atau temukan celah rezim."
+            }
+          ]
+        },
+        {
+          "name": "Jalur spekulatif",
+          "steps": [
+            {
+              "title": "Propulsi gradien-informasi entropik",
+              "description": "SPECTRAL_TOE: dalam kerangka gravitasi entropik (Verlinde) dan PSI/SIG, rumuskan mekanisme di mana wahana memanipulasi kerapatan informasi lokal (kapasitas layar holografik / struktur graf) untuk menciptakan gradien yang setara gaya. Turunkan orde besaran gaya per watt manipulasi, dan tulis eksplisit asumsi mana yang belum terbukti."
+            },
+            {
+              "title": "Mekanisme inersia-emergen SIG",
+              "description": "SPECTRAL_TOE: jika inersia emergen dari struktur graf informasi (sesuai postulat PSI), rumuskan syarat matematis agar modulasi lokal struktur itu mengubah massa inersia efektif wahana (analog konsep inersia-termodinamis). Bekukan uji-jatuh: prediksi terukur apa yang membedakannya dari nol, dan pada eksperimen apa ia sudah/belum terbantah."
+            }
+          ]
+        }
+      ],
+      "id": "phase-1"
+    },
+    {
+      "name": "Sintesis dan naskah ilmiah",
+      "delegations": [
+        {
+          "name": "Sintesis",
+          "steps": [
+            {
+              "title": "Adu semua kandidat terhadap titik-gagal",
+              "description": "Jalankan verifikasi numerik/SymPy independen atas setiap angka dan ketaksamaan dari kedua jalur; tabelkan LULUS/GAGAL per titik-gagal F1-F3. Pilih mekanisme yang bertahan sebagai proposal X-Propulsion utama, dengan label status jujur (mapan / ekstrapolasi / spekulatif)."
+            },
+            {
+              "title": "Tulis naskah ilmiah X-Propulsion",
+              "description": "Susun dokumen mandiri format makalah matematis sesuai konvensi tugas-T: abstrak, notasi, lema-teorema berbukti bernomor, tabel uji-jatuh dengan angka terverifikasi, perbandingan kuantitatif dengan propulsi eksisting, batas keberlakuan, dan referensi riil yang benar-benar dipakai. Simpan sebagai artifact beserta notebook verifikasi dan tabel CSV."
+            }
+          ]
+        }
+      ],
+      "id": "phase-2"
+    }
+  ],
+  "desired_outputs": [
+    "Naskah ilmiah X-Propulsion (format makalah matematis: abstrak, notasi, lema-teorema berbukti, tabel uji-jatuh, batas keberlakuan, referensi riil)",
+    "Notebook verifikasi numerik/SymPy untuk semua angka di naskah",
+    "Tabel perbandingan thrust-per-watt vs propulsi eksisting (CSV)"
+  ],
+  "feasibility": {
+    "confidence": "medium",
+    "rationale": "Batas-batas fisika mapan (Landauer, momentum foton, Bekenstein) dapat diturunkan secara ketat; namun mekanisme yang benar-benar melampaui roket foton hanya mungkin lewat kopling spekulatif (entropik/PSI-SIG) yang akan ditandai jujur sebagai hipotesis terfalsifikasi, bukan teknologi terbukti."
+  }
+}

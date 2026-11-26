@@ -1,0 +1,47 @@
+{
+ "judul": "T1 — Konvergensi Benjamini-Schramm keluarga graf-tumbuh-kun: pernyataan dibekukan SEBELUM komputasi-pemandu",
+ "dibekukan_utc": "2026-07-30T15:09:10Z",
+ "protokol": "analitik-matematis v1: pernyataan+titik-gagal dulu; komputasi hanya pemandu pemilihan hipotesis-ekor; bukti manual; uji-jatuh mesin kecil.",
+ "objek": "Keluarga (G_N) dari aturan-kun sejati (PSI-SIG_UFraksiCacatKun): simpul-baru lahir di frontier (koordinasi-terendah), menyambung ke k=4 tetangga-terdekat embedding-Laplacian (Fiedler+, re-embed periodik). FAKTA-KOREKSI dari dokumen: deg_max DRIFT 18->162 lintas N=400-6400 -> keluarga BUKAN berderajat-terbatas-seragam; premis 'derajat-tetap' dosir-U4 hanya benar untuk RATA-RATA (2k=8).",
+ "rencana_lema": {
+  "T1a_mean_degree": {
+   "klaim": "mean-deg(G_N) = 2k(1 - k/E_N-ish) -> 2k EKSAK; identitas cacah-tepi.",
+   "status_target": "TEOREMA (bukti elementer)",
+   "titik_gagal": "bila mesin memberi mean-deg != 2k di luar koreksi-benih O(1/N), identitas cacah salah."
+  },
+  "T1b_cycle_rank": {
+   "klaim": "b1/N = (E-N+1)/N -> k-1 EKSAK; formula Euler.",
+   "status_target": "TEOREMA (bukti elementer)",
+   "titik_gagal": "pengukuran b1/N menyimpang dari k-1 melebihi O(1/N)."
+  },
+  "T1c_tightness_akar": {
+   "klaim": "distribusi derajat-akar (akar seragam) TIGHT: P(deg>=d) <= 2k/d (Markov dari mean terbatas).",
+   "status_target": "TEOREMA (bukti satu-baris)",
+   "titik_gagal": "tidak ada — Markov; tapi KETAJAMANNYA yang diuji mesin (ekor sebenarnya)."
+  },
+  "T1d_tightness_radius_r": {
+   "klaim": "tightness bola-radius-r (syarat kompaktnes local-weak) MEMBUTUHKAN kontrol ekor derajat lebih kuat dari Markov: cukup bila E[deg^{1+eps}] terbatas-seragam ATAU ekor eksponensial.",
+   "status_target": "LEMA-BERSYARAT pada H-EKOR",
+   "titik_gagal": "bila ekor terukur power-law dengan pangkat alpha<=2 (momen-kedua divergen), rute-baku tightness TUTUP dan T1d harus dinyatakan TERBUKA-KERAS."
+  },
+  "T1e_konvergensi_penuh": {
+   "klaim": "konvergensi BS penuh (bukan sekadar subsekuens) MEMBUTUHKAN kestasioneran statistik-lokal.",
+   "status_target": "HIPOTESIS-TERBUKA dengan uji-numerik pemandu (konvergensi fraksi-derajat-kecil dan kerapatan-segitiga lintas N)",
+   "titik_gagal": "bila statistik-lokal TIDAK konvergen lintas N (drift monoton tanpa jenuh), konvergensi-BS GAGAL dan seluruh program limit-sparse untuk kun runtuh — wajib dilaporkan."
+  },
+  "T1f_unimodularitas": {
+   "klaim": "BILA limit-BS ada, ia otomatis unimodular (teorema baku: limit BS graf-hingga berakar-seragam selalu unimodular; Aldous-Lyons/Benjamini-Schramm).",
+   "status_target": "TEOREMA-WARISAN dengan hipotesis terverifikasi (hipotesisnya = eksistensi limit, bukan properti tambahan)",
+   "titik_gagal": "tidak ada terpisah — ia jatuh bersama T1e."
+  }
+ },
+ "peran_komputasi": "HANYA pemandu dua keputusan: (1) bentuk ekor derajat (eksponensial vs power-law, menentukan hipotesis H-EKOR di T1d); (2) apakah statistik-lokal konvergen (menentukan apakah T1e ditulis sebagai hipotesis-didukung atau ditandai berisiko). Komputasi TIDAK membuktikan apa pun.",
+ "kriteria_vonis_akhir": {
+  "SELESAI-PENUH": "T1a,b,c,f terbukti + H-EKOR terukur eksponensial + statistik-lokal konvergen -> T1 = lema-bersyarat dengan SATU hipotesis-terbuka terformulasi tajam (kestasioneran).",
+  "SELESAI-DENGAN-BLOKIR": "ekor power-law alpha<=2 ATAU statistik-lokal drift -> laporkan rute-tutup yang mana yang mati; JANGAN lunakkan."
+ },
+ "larangan": [
+  "mesin-kun asli dari penyimpanan, bukan tulis-ulang",
+  "dilarang menyebut T1 'teorema konvergensi' bila T1e terbuka"
+ ]
+}
