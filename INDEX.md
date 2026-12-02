@@ -2,7 +2,7 @@
 
 <!-- Dibangkitkan oleh kode/build_index.py dari TIME_LINE.md. Jangan disunting manual; ubah skripnya lalu jalankan ulang: python3 kode/build_index.py -->
 
-Peta seluruh isi repositori: 276 dokumen, 5 PDF, 268 figur, 198 berkas data (32 pra-registrasi), dan 55 berkas kode. Status dan ringkasan tiap dokumen diambil dari [TIME_LINE.md](TIME_LINE.md), yang tetap menjadi rujukan lengkap per tanggal. Status adalah status **pada tanggal dokumen itu**; beberapa klaim kemudian dikoreksi (lihat [Koreksi dan pembalikan](TIME_LINE.md#koreksi)).
+Peta seluruh isi repositori: 277 dokumen, 5 PDF, 269 figur, 201 berkas data (33 pra-registrasi), dan 58 berkas kode. Status dan ringkasan tiap dokumen diambil dari [TIME_LINE.md](TIME_LINE.md), yang tetap menjadi rujukan lengkap per tanggal. Status adalah status **pada tanggal dokumen itu**; beberapa klaim kemudian dikoreksi (lihat [Koreksi dan pembalikan](TIME_LINE.md#koreksi)).
 
 ## Cara memakai indeks ini
 
@@ -15,7 +15,7 @@ Peta seluruh isi repositori: 276 dokumen, 5 PDF, 268 figur, 198 berkas data (32 
 | arti awalan nama berkas (T3, R3g, U-…, B1′) | [§5 Konvensi nama](#5-konvensi-nama-berkas-dan-kode-uji) | — |
 | apa yang terjadi pada tanggal tertentu | [TIME_LINE.md](TIME_LINE.md) | `grep -n '### 19 November' TIME_LINE.md` |
 
-Label status: **GUGUR** 23, **LOLOS** 53, **SEBAGIAN** 12, **CAMPURAN** 85, **TAK-TERPUTUSKAN** 4, **TERKONFIRMASI** 11, **KOREKSI** 2, **RANCANGAN** 16, **KAJIAN** 47, **NASKAH** 18, **DOKUMEN-MASTER** 4, **CATATAN** 1. Definisinya ada di kepala [TIME_LINE.md](TIME_LINE.md). Penanda ✍ berarti dokumen ditulis pengguna, bukan keluaran sesi kerja.
+Label status: **GUGUR** 23, **LOLOS** 53, **SEBAGIAN** 12, **CAMPURAN** 85, **TAK-TERPUTUSKAN** 4, **TERKONFIRMASI** 11, **KOREKSI** 2, **RANCANGAN** 17, **KAJIAN** 47, **NASKAH** 18, **DOKUMEN-MASTER** 4, **CATATAN** 1. Definisinya ada di kepala [TIME_LINE.md](TIME_LINE.md). Penanda ✍ berarti dokumen ditulis pengguna, bukan keluaran sesi kerja.
 
 ## 1. Titik masuk
 
@@ -58,7 +58,7 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
 |---|---|---|
 | 2.1 | [Dokumen-master, neraca, dan protokol](#21-dokumen-master-neraca-dan-protokol) | 13 |
 | 2.2 | [Tinjauan, sintesis, naskah, dan narasi](#22-tinjauan-sintesis-naskah-dan-narasi) | 14 |
-| 2.3 | [Arah baru dan penilaian makalah pengguna](#23-arah-baru-dan-penilaian-makalah-pengguna) | 20 |
+| 2.3 | [Arah baru dan penilaian makalah pengguna](#23-arah-baru-dan-penilaian-makalah-pengguna) | 21 |
 | 2.4 | [Dimensi emergen, estimator, dan seleksi dimensi](#24-dimensi-emergen-estimator-dan-seleksi-dimensi) | 25 |
 | 2.5 | [Teorema keluarga graf kun dan diagnosis fase-blob](#25-teorema-keluarga-graf-kun-dan-diagnosis-fase-blob) | 36 |
 | 2.6 | [Serangan aksi atas seleksi-4D](#26-serangan-aksi-atas-seleksi-4d) | 14 |
@@ -145,7 +145,7 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
 
 ### 2.3 Arah baru dan penilaian makalah pengguna
 
-*Usulan arah setelah stagnasi, makalah PSI v1.0, kajian review pengguna, dan penilaian naskah kiriman.*
+*Usulan arah setelah stagnasi, makalah PSI v1.0 dan ramalan pelanggaran Lorentz kristal K4-nya (D13), kajian review pengguna, dan penilaian naskah kiriman.*
 
 - **[KAJIAN]** [PSI-SIG_Analisis_Kerangka_Lain.md](docs/PSI-SIG_Analisis_Kerangka_Lain.md) · 15 Jul — Analisis lintas-kerangka — empat usulan ToE model-lain sebagai bahan
   <br>↳ K=βL_sym+lnZ terbukti eksak (residual 10^-16 di β=0,5/1/2); belah dua-waktu: suku modular Δ=0 (waktu-s), disipatif Δ=+0,034 (waktu-τ); D_H≈2,5 Qwen sejajar d_s→2 kita
@@ -206,6 +206,9 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
 - **[GUGUR]** `KJ1` [PSI-SIG_ArsitekturDuaPanah_KJ1.md](docs/PSI-SIG_ArsitekturDuaPanah_KJ1.md) · 19 Nov — Arsitektur dua-panah dan vonis KJ1: panah ruang berteorema, panah waktu gugur pada pembawa difusif
   <br>↳ Sebaran tiga estimator dimensi 1,80–2,65 dan melebar dengan n (ambang beku >1,0 = bukan manifold-like) → GUGUR; kriteria kembar-penuh lulus (0,00–0,05%), tetapi syarat HKM harfiah …
   <br>⤷ `figur/KJ1_vonis.png` · `data/KJ1_kalibrasi.json`, `data/prereg_KJ1.json`, `data/KJ1_hasil.json`
+- **[RANCANGAN]** [PSI-SIG_LIV_K4_Ramalan.md](docs/PSI-SIG_LIV_K4_Ramalan.md) · 2 Des — D13 — Ramalan pelanggaran Lorentz dari simpul spin-1 kristal $K_4$ bebas
+  <br>↳ Hukum c(n̂) = S₂(n̂)/8 eksak pada 4.000 arah (residu 3×10⁻¹⁶); tujuh kontrol lulus. Polarimetri GRB 160623A (|η| < 5,8×10⁻¹⁶, 95%) menuntut ℓ ≤ 2,5×10⁻¹⁵ ℓ_P pada arah terburuk …
+  <br>⤷ `figur/LIV_K4.png` · `data/prereg_LIV_K4.json`, `data/LIV_K4_hasil.json` · `kode/liv_k4.py`, `kode/fig_liv_k4.py`
 
 ### 2.4 Dimensi emergen, estimator, dan seleksi dimensi
 
@@ -902,6 +905,7 @@ Pra-registrasi dibekukan sebelum data pertama dihitung (yang pertama 30 Juli 202
 | `KMR1` | [prereg_KMR1.json](data/prereg_KMR1.json) | 2026-10-31 | [KMR1_bukti.md](docs/KMR1_bukti.md) | [PSI-SIG_KMR1_MemoriKemiringan.md](docs/PSI-SIG_KMR1_MemoriKemiringan.md) (CAMPURAN) | [KMR1_vonis.png](figur/KMR1_vonis.png), [KMR1_tambahan.json](data/KMR1_tambahan.json), [KMR1_mentah.json](data/KMR1_mentah.json), [KMR1_hasil.json](data/KMR1_hasil.json) |
 | `KOV` | [prereg_KOV.json](data/prereg_KOV.json) | 2026-07-31 | [KOV_bukti.md](docs/KOV_bukti.md) | [PSI-SIG_KOV_KovarianSejati.md](docs/PSI-SIG_KOV_KovarianSejati.md) (CAMPURAN) | [KOV_vonis.png](figur/KOV_vonis.png) |
 | `KP1` | [prereg_KP1.json](data/prereg_KP1.json) | 2026-10-27 | [KP1_bukti.md](docs/KP1_bukti.md) | [PSI-SIG_KP1_KelengkunganPlaket.md](docs/PSI-SIG_KP1_KelengkunganPlaket.md) (CAMPURAN) | [KP1_vonis.png](figur/KP1_vonis.png), [KP1_hasil.json](data/KP1_hasil.json) |
+| `LIV_K4` | [prereg_LIV_K4.json](data/prereg_LIV_K4.json) | 2026-12-02 | — | [PSI-SIG_LIV_K4_Ramalan.md](docs/PSI-SIG_LIV_K4_Ramalan.md) (RANCANGAN) | [LIV_K4.png](figur/LIV_K4.png), [LIV_K4_hasil.json](data/LIV_K4_hasil.json) |
 | `RE1_reembed` | [prereg_RE1_reembed.json](data/prereg_RE1_reembed.json) | 2026-07-31 | — | [PSI-SIG_RE1_BuangReembed.md](docs/PSI-SIG_RE1_BuangReembed.md) (CAMPURAN) | [RE1_reembed_vonis.png](figur/RE1_reembed_vonis.png) |
 | `SINT` | [prereg_SINT.json](data/prereg_SINT.json) | 2026-10-27 | — | [PSI-SIG_Penilaian_MakalahSintesis.md](docs/PSI-SIG_Penilaian_MakalahSintesis.md) (KAJIAN) | [SINT_ujijatuh.png](figur/SINT_ujijatuh.png), [SINT_ujijatuh_data.json](data/SINT_ujijatuh_data.json) |
 | `SINT_T5b` | [prereg_SINT_T5b.json](data/prereg_SINT_T5b.json) | 2026-10-27 | — | [PSI-SIG_Penilaian_MakalahSintesis.md](docs/PSI-SIG_Penilaian_MakalahSintesis.md) (KAJIAN) | [SINT_ujijatuh.png](figur/SINT_ujijatuh.png), [SINT_ujijatuh_data.json](data/SINT_ujijatuh_data.json) |
@@ -947,6 +951,7 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [KONF1_probe.png](figur/KONF1_probe.png) | [PSI-SIG_Dosir_TinjauanDimensiSignature](docs/PSI-SIG_Dosir_TinjauanDimensiSignature.md) |
 | [KOV_vonis.png](figur/KOV_vonis.png) | [PSI-SIG_KOV_KovarianSejati](docs/PSI-SIG_KOV_KovarianSejati.md) |
 | [KP1_vonis.png](figur/KP1_vonis.png) | [PSI-SIG_KP1_KelengkunganPlaket](docs/PSI-SIG_KP1_KelengkunganPlaket.md) |
+| [LIV_K4.png](figur/LIV_K4.png) | [PSI-SIG_LIV_K4_Ramalan](docs/PSI-SIG_LIV_K4_Ramalan.md) |
 | [RE1_reembed_vonis.png](figur/RE1_reembed_vonis.png) | [PSI-SIG_RE1_BuangReembed](docs/PSI-SIG_RE1_BuangReembed.md) |
 | [SINT_ujijatuh.png](figur/SINT_ujijatuh.png) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
 | [Screenshot 2026-07-15 at 06.54.43.png](figur/Screenshot%202026-07-15%20at%2006.54.43.png) | *(tanpa dokumen, 15 Jul 2026)* |
@@ -1235,6 +1240,7 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [KOV_2x2.json](data/KOV_2x2.json) | *(tanpa dokumen, 31 Jul 2026)* |
 | [KOV_radius.json](data/KOV_radius.json) | *(tanpa dokumen, 31 Jul 2026)* |
 | [KP1_hasil.json](data/KP1_hasil.json) | [PSI-SIG_KP1_KelengkunganPlaket](docs/PSI-SIG_KP1_KelengkunganPlaket.md) |
+| [LIV_K4_hasil.json](data/LIV_K4_hasil.json) | [PSI-SIG_LIV_K4_Ramalan](docs/PSI-SIG_LIV_K4_Ramalan.md) |
 | [RE1_tangga.json](data/RE1_tangga.json) | *(tanpa dokumen, 31 Jul 2026)* |
 | [SINT_ujijatuh_data.json](data/SINT_ujijatuh_data.json) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
 | [T1_momen.json](data/T1_momen.json) | *(tanpa dokumen, 30 Jul 2026)* |
@@ -1339,6 +1345,7 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [prereg_KMR1.json](data/prereg_KMR1.json) | [PSI-SIG_KMR1_MemoriKemiringan](docs/PSI-SIG_KMR1_MemoriKemiringan.md) |
 | [prereg_KOV.json](data/prereg_KOV.json) | [PSI-SIG_KOV_KovarianSejati](docs/PSI-SIG_KOV_KovarianSejati.md) |
 | [prereg_KP1.json](data/prereg_KP1.json) | [PSI-SIG_KP1_KelengkunganPlaket](docs/PSI-SIG_KP1_KelengkunganPlaket.md) |
+| [prereg_LIV_K4.json](data/prereg_LIV_K4.json) | [PSI-SIG_LIV_K4_Ramalan](docs/PSI-SIG_LIV_K4_Ramalan.md) |
 | [prereg_RE1_reembed.json](data/prereg_RE1_reembed.json) | [PSI-SIG_RE1_BuangReembed](docs/PSI-SIG_RE1_BuangReembed.md) |
 | [prereg_SINT.json](data/prereg_SINT.json) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
 | [prereg_SINT_T5b.json](data/prereg_SINT_T5b.json) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
@@ -1389,6 +1396,7 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [su3_struct.json](data/su3_struct.json) | [PSI-SIG_U-Gauge-SU3_Warna](docs/PSI-SIG_U-Gauge-SU3_Warna.md) |
 | [temuan_numerik.json](data/temuan_numerik.json) | *(tanpa dokumen, 18 Jul 2026)* |
 | [toe_comparison.csv](data/toe_comparison.csv) | [PSI-SIG_Analisis_Kerangka_Lain](docs/PSI-SIG_Analisis_Kerangka_Lain.md) |
+| [torus_koreksi.json](data/torus_koreksi.json) | *(tanpa dokumen, 27 Nov 2026)* |
 | [u1_gauge.json](data/u1_gauge.json) | [PSI-SIG_U-Gauge-Batu3_SU2](docs/PSI-SIG_U-Gauge-Batu3_SU2.md) |
 | [ucdt_L16_harvest.json](data/ucdt_L16_harvest.json) | [PSI-SIG_U-CDT-Nbesar_Panen_L16](docs/PSI-SIG_U-CDT-Nbesar_Panen_L16.md) |
 | [uji_makalah_seleksi.json](data/uji_makalah_seleksi.json) | [PSI-SIG_Dosir_MakalahPSI_v1](docs/PSI-SIG_Dosir_MakalahPSI_v1.md) |
@@ -1416,12 +1424,13 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [build_graph3d.py](kode/build_graph3d.py) | *(tanpa dokumen)* |
 | [build_index.py](kode/build_index.py) | *(tanpa dokumen)* |
 | [build_naskah_negatif.py](kode/build_naskah_negatif.py) | *(tanpa dokumen, 3 Nov 2026)* |
-| [build_readme_assets.py](kode/build_readme_assets.py) | *(tanpa dokumen)* |
+| [build_readme_assets.py](kode/build_readme_assets.py) | *(tanpa dokumen, 2 Des 2026)* |
 | [cek_urutan_eigsh.py](kode/cek_urutan_eigsh.py) | *(tanpa dokumen, 1 Nov 2026)* |
 | [cprofile_mc.py](kode/cprofile_mc.py) | [PSI-SIG_Numba_Profiling_MC](docs/PSI-SIG_Numba_Profiling_MC.md) |
 | [dinamika_J.py](kode/dinamika_J.py) | *(tanpa dokumen, 27 Okt 2026)* |
 | [estimator_walk_sub.py](kode/estimator_walk_sub.py) | [PSI-SIG_Analisis_Terobosan_Utang](docs/PSI-SIG_Analisis_Terobosan_Utang.md), [PSI-SIG_Analisis_Terobosan_Utang(1)](docs/PSI-SIG_Analisis_Terobosan_Utang%281%29.md), [PSI-SIG_Analisis_Terobosan_Utang(2)](docs/PSI-SIG_Analisis_Terobosan_Utang%282%29.md) |
 | [fig_kmr1.py](kode/fig_kmr1.py) | *(tanpa dokumen, 1 Nov 2026)* |
+| [fig_liv_k4.py](kode/fig_liv_k4.py) | [PSI-SIG_LIV_K4_Ramalan](docs/PSI-SIG_LIV_K4_Ramalan.md) |
 | [gpt2_diag_v2.py](kode/gpt2_diag_v2.py) | *(tanpa dokumen, 18 Jul 2026)* |
 | [idrisy_numerik.py](kode/idrisy_numerik.py) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
 | [isotropi.py](kode/isotropi.py) | *(tanpa dokumen, 27 Okt 2026)* |
@@ -1429,6 +1438,7 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [jarlskog_real.py](kode/jarlskog_real.py) | [PSI-SIG_Analisis_Terobosan_Utang(2)](docs/PSI-SIG_Analisis_Terobosan_Utang%282%29.md) |
 | [jarlskog_toy.py](kode/jarlskog_toy.py) | [PSI-SIG_Analisis_Terobosan_Utang(1)](docs/PSI-SIG_Analisis_Terobosan_Utang%281%29.md), [PSI-SIG_U-Jarlskog-Cacah3-G1](docs/PSI-SIG_U-Jarlskog-Cacah3-G1.md), [PSI-SIG_Analisis_Terobosan_Utang(2)](docs/PSI-SIG_Analisis_Terobosan_Utang%282%29.md) |
 | [kecepatan.py](kode/kecepatan.py) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
+| [liv_k4.py](kode/liv_k4.py) | [PSI-SIG_LIV_K4_Ramalan](docs/PSI-SIG_LIV_K4_Ramalan.md) |
 | [petajalan_gen.py](kode/petajalan_gen.py) | *(tanpa dokumen, 18 Jul 2026)* |
 | [planck.py](kode/planck.py) | [PSI-SIG_Usulan_Postulat_dari_Sintesis](docs/PSI-SIG_Usulan_Postulat_dari_Sintesis.md) |
 | [psi_jembatan.py](kode/psi_jembatan.py) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
@@ -1448,6 +1458,7 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [tifpy_meshint_set.py](kode/tifpy_meshint_set.py) | [PSI-SIG_Numba_Profiling_MC](docs/PSI-SIG_Numba_Profiling_MC.md) |
 | [tifpy_simplicial.py](kode/tifpy_simplicial.py) | [PSI-SIG_T3b_temuan](docs/PSI-SIG_T3b_temuan.md), [Teori_Idris_Status_v1](docs/Teori_Idris_Status_v1.md), [PSI-SIG_Ikhtisar_Master](docs/PSI-SIG_Ikhtisar_Master.md), [PSI-SIG_Spek_VPS_U-CDT-Nbesar](docs/PSI-SIG_Spek_VPS_U-CDT-Nbesar.md), [PSI-SIG_Setup_VPS_RemoteCompute](docs/PSI-SIG_Setup_VPS_RemoteCompute.md) |
 | [tifpy_spectral.py](kode/tifpy_spectral.py) | [PSI-SIG_T3_temuan](docs/PSI-SIG_T3_temuan.md), [PSI-SIG_T4_4manifold_formal](docs/PSI-SIG_T4_4manifold_formal.md), [PSI-SIG_T5_seleksi_dimensi](docs/PSI-SIG_T5_seleksi_dimensi.md), [PSI-SIG_T5b_seleksi_lanjut](docs/PSI-SIG_T5b_seleksi_lanjut.md), [PSI-SIG_T6_seleksi_variasional](docs/PSI-SIG_T6_seleksi_variasional.md), [Teori_Idris_Status_v1](docs/Teori_Idris_Status_v1.md), [PSI-SIG_T6_variasional](docs/PSI-SIG_T6_variasional.md), [PSI-SIG_T6b_penyelundupan](docs/PSI-SIG_T6b_penyelundupan.md), [PSI-SIG_T7_entropik](docs/PSI-SIG_T7_entropik.md), [PSI-SIG_Planck](docs/PSI-SIG_Planck.md), [PSI-SIG_T8_generatif](docs/PSI-SIG_T8_generatif.md), [PSI-SIG_T8b_generalisasi](docs/PSI-SIG_T8b_generalisasi.md), [PSI-SIG_T8c_obstruksi3D](docs/PSI-SIG_T8c_obstruksi3D.md), [PSI-SIG_T8d_intrinsik](docs/PSI-SIG_T8d_intrinsik.md), [PSI-SIG_Spek_VPS_U-CDT-Nbesar](docs/PSI-SIG_Spek_VPS_U-CDT-Nbesar.md), [PSI-SIG_Setup_VPS_RemoteCompute](docs/PSI-SIG_Setup_VPS_RemoteCompute.md) |
+| [torus_koreksi.py](kode/torus_koreksi.py) | *(tanpa dokumen, 27 Nov 2026)* |
 | [uji_L20.ipynb](kode/uji_L20.ipynb) | [CATATAN_README_lama](docs/CATATAN_README_lama.md) |
 | [uji_hiperbolik.py](kode/uji_hiperbolik.py) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
 | [uji_nonlokal_Nbesar.py](kode/uji_nonlokal_Nbesar.py) | *(tanpa dokumen, 29 Jul 2026)* |

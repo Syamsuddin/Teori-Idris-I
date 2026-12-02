@@ -3,17 +3,18 @@
 build_readme_assets.py — membangkitkan gambar SVG untuk README.md di assets/.
 
     assets/header.svg    banner: graf informasi acak yang menata diri menjadi kisi
-    assets/neraca.svg    infografis neraca falsifikasi v36 dan koreksi sesudahnya
-    assets/fase.svg      garis waktu sepuluh fase kerja (10 Juli – 26 November 2026)
+    assets/neraca.svg    infografis neraca falsifikasi versi terakhir dan perubahannya sejak v36
+    assets/fase.svg      garis waktu sepuluh fase kerja (10 Juli – 2 Desember 2026)
 
 Hanya pustaka standar Python; acak ber-seed sehingga keluaran deterministik.
 Jalankan dari root repositori:  python3 kode/build_readme_assets.py
-Angka neraca dan fase diketik di bawah dari docs/PSI-SIG_Daftar_Falsifikasi.md (v36) dan
-TIME_LINE.md; perbarui keduanya bila sumbernya berubah.
+Cacah neraca dihitung dari kolom status docs/PSI-SIG_Daftar_Falsifikasi.md, dan cacah dokumen per fase
+dari TIME_LINE.md. Kartu temuan dan label fase diketik tangan; perbarui bila sumbernya berubah.
 """
 import math
 import os
 import random
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "assets")
@@ -115,32 +116,66 @@ def header():
 
 
 # ------------------------------------------------------------------------------------------
-# 2. Infografis neraca
+# 2. Infografis neraca — cacah dihitung mekanis dari kolom status tiap baris tabel neraca
 # ------------------------------------------------------------------------------------------
+NERACA = os.path.join(ROOT, "docs", "PSI-SIG_Daftar_Falsifikasi.md")
+# kata status -> golongan; yang dipakai adalah kata yang muncul PALING AWAL di sel status
+KUNCI_STATUS = [("DIFALSIFIKASI", "B"), ("GUGUR", "B"), ("DICABUT", "X"), ("SEBAGIAN", "S"),
+                ("BELUM", "D"), ("AKTIF", "C"), ("LOLOS", "A")]
+
+
+def sel_tabel(baris):
+    s = re.sub(r"\$[^$]*\$", lambda m: m.group(0).replace("|", "\0"), baris)
+    return [c.strip() for c in s.strip().strip("|").split("|")]
+
+
+def golongan_status(status):
+    hit = [(status.find(k), g) for k, g in KUNCI_STATUS if status.find(k) >= 0]
+    return min(hit)[1] if hit else None
+
+
+def cacah_neraca():
+    teks = open(NERACA, encoding="utf-8").read()
+    c, bagian = {g: 0 for g in "ABXCDS"}, None
+    for ln in teks.splitlines():
+        m = re.match(r"^## ([A-D])\. ", ln)
+        if m:
+            bagian = m.group(1)
+        if bagian and re.match(r"^\|\s*[A-D]\d{1,2}\s*\|", ln):
+            g = golongan_status(sel_tabel(ln)[2])
+            assert g, ln[:80]
+            c[g] += 1
+    m = re.search(r"Status Terkini \(v(\d+), ([^)]+)\)", teks)
+    return c, (m.group(1), m.group(2)) if m else ("?", "?")
+
+
 def neraca():
     W, H = 1200, 560
+    c, (ver, tgl_ver) = cacah_neraca()
     kelas = [
-        ("A", "lolos", 26, "#2f6fd6"),
-        ("B", "difalsifikasi", 23, "#d9622b"),
-        ("C", "aktif-berisiko", 9, "#e3a21a"),
-        ("D", "belum diuji", 11, "#8a94a6"),
-        ("", "sebagian diuji", 1, "#b9c2d3"),
+        ("A", "lolos", c["A"], "#2f6fd6"),
+        ("B", "difalsifikasi", c["B"], "#d9622b"),
+        ("", "dicabut", c["X"], "#8e6bb3"),
+        ("C", "aktif-berisiko", c["C"], "#e3a21a"),
+        ("D", "belum diuji", c["D"], "#8a94a6"),
+        ("", "sebagian diuji", c["S"], "#b9c2d3"),
     ]
+    kelas = [k for k in kelas if k[2] > 0]
     total = sum(k[2] for k in kelas)
     s = []
     w = s.append
     w(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
-      f'role="img" aria-label="Neraca falsifikasi v36 dan koreksi sesudahnya">')
+      f'role="img" aria-label="Neraca falsifikasi v{ver}: ' + ", ".join(f"{n} {nama}" for _, nama, n, _ in kelas) + '">')
     w(f'<rect width="{W}" height="{H}" rx="16" fill="#ffffff" stroke="#d8dee9"/>')
     w(f'<text x="40" y="54" font-family="{FONT}" font-size="26" font-weight="700" fill="#111827">'
       'Neraca falsifikasi</text>')
     w(f'<text x="40" y="82" font-family="{FONT}" font-size="15" fill="#4b5563">'
-      f'{total} entri pada versi terakhir (v36, 9 September 2026), dicacah dari kolom status tiap baris</text>')
+      f'{total} entri pada versi terakhir (v{ver}, {esc(tgl_ver)}), dicacah dari kolom status tiap baris</text>')
     x, y, bw, bh = 40, 108, W - 80, 54
     for kode, nama, n, col in kelas:
         wd = bw * n / total
         w(f'<rect x="{x:.1f}" y="{y}" width="{wd:.1f}" height="{bh}" fill="{col}"/>')
-        if wd > 60:
+        if wd > 24:
             w(f'<text x="{x + wd / 2:.1f}" y="{y + 35}" text-anchor="middle" font-family="{FONT}" '
               f'font-size="22" font-weight="700" fill="#ffffff">{n}</text>')
         x += wd
@@ -149,15 +184,17 @@ def neraca():
         lab = f"{kode} · {nama}" if kode else nama
         w(f'<rect x="{lx}" y="182" width="14" height="14" rx="3" fill="{col}"/>')
         w(f'<text x="{lx + 20}" y="194" font-family="{FONT}" font-size="14" fill="#374151">{esc(lab)} ({n})</text>')
-        lx += 40 + 9 * len(lab) + 30
+        lx += 40 + 8 * len(lab) + 24
+    assert lx < W + 120, lx
     w(f'<line x1="40" y1="226" x2="{W - 40}" y2="226" stroke="#e5e7eb"/>')
     w(f'<text x="40" y="262" font-family="{FONT}" font-size="18" font-weight="700" fill="#111827">'
-      'Sesudah v36: temuan yang belum dijahit ke neraca</text>')
+      f'Yang berubah sejak v36 — semuanya kini dijahit ke neraca v{ver}</text>')
+    # Kartu temuan diketik tangan dari TIME_LINE.md (bagian Koreksi dan pembalikan); perbarui bila neraca berubah.
     kartu = [
-        ("27 Okt", "𝔻 = 0,035 gugur", ["Limit estimator pada torus-4D", "tepat 4; A8 gugur oleh", "kriterianya sendiri (7,9σ)."], "#d9622b"),
-        ("2 Nov", "Audit neraca", ["Ke-26 entri lolos tercatat", "sebelum pra-registrasi;", "9 entri sesudahnya gugur."], "#6b7280"),
-        ("3 Nov", "Hukum ukuran-hingga", ["(d_s − 4)L² → 2π²⟨1/c⟩ = 91,59:", "kelebihan d_s adalah", "konvensi jendela."], "#2f6fd6"),
-        ("19 Nov", "PSI v1.0 dan KJ1", ["3 dimensi ruang diturunkan", "tanpa dipasang; panah waktu", "pembawa difusif gugur."], "#1f9d6b"),
+        ("27 Okt", "𝔻 = 0,035 gugur", ["Limit penggaris torus-4D", "4 − 4,95×10⁻⁹; A8 gugur oleh", "kriterianya sendiri (7,9σ)."], "#d9622b"),
+        ("2 Nov", "Audit neraca", ["Semua entri lolos tercatat", "sebelum pra-registrasi; tak", "ada entri lolos sesudahnya."], "#6b7280"),
+        ("19 Nov", "PSI v1.0 dan KJ1", ["3 dimensi ruang, bersyarat", "PSI V; panah waktu pembawa", "difusif gugur (B23)."], "#2f6fd6"),
+        ("2 Des", "D13: PSI v1.0 bertemu data", ["Foton kristal K4 bebas:", "polarisasi GRB menuntut", "ℓ ≤ 2,5×10⁻¹⁵ panjang Planck."], "#1f9d6b"),
     ]
     cw, ch, gap = (W - 80 - 3 * 20) / 4, 170, 20
     for i, (tgl, judul, baris, col) in enumerate(kartu):
@@ -178,32 +215,50 @@ def neraca():
       'argumen, mutu pengujian, dan daya prediksi yang membedakan model.</text>')
     w('</svg>')
     open(os.path.join(OUT, "neraca.svg"), "w", encoding="utf-8").write("\n".join(s))
+    print(f"neraca v{ver}:", {nama: n for _, nama, n, _ in kelas})
 
 
 # ------------------------------------------------------------------------------------------
 # 3. Garis waktu fase
 # ------------------------------------------------------------------------------------------
+def cacah_fase():
+    """Cacah entri dokumen per fase di TIME_LINE.md (pola entri sama dengan kode/build_index.py)."""
+    entri = re.compile(r"^- \*\*\[([A-Z-]+)\] (.*?)\*\*(.*?)— \[dokumen\]\((docs/[^)]+)\)")
+    c, f = {}, None
+    for ln in open(os.path.join(ROOT, "TIME_LINE.md"), encoding="utf-8").read().splitlines():
+        m = re.match(r"^## Fase (\d+) — ", ln)
+        if m:
+            f = int(m.group(1))
+        if ln.startswith('<a name="neraca">'):
+            f = None
+        if f and entri.match(ln):
+            c[f] = c.get(f, 0) + 1
+    return [c.get(i, 0) for i in range(1, max(c) + 1)]
+
+
 def fase():
     data = [
-        ("1", "10–11 Jul", "Fondasi dan", "\"mengapa empat\"", 32),
-        ("2", "12–13 Jul", "Lorentzian, gravitasi,", "ranah kuantum", 26),
-        ("3", "14–16 Jul", "Materi, waktu,", "gauge, kosmologi", 62),
-        ("4", "17–20 Jul", "Neraca dan", "uji penentu L = 20", 25),
-        ("5", "21–26 Jul", "Jangkar pengamatan,", "Model Standar", 33),
-        ("6", "27–29 Jul", "Serangan aksi atas", "utang dimensi", 35),
-        ("7", "30 Jul–1 Agu", "Pra-registrasi,", "fondasi analitik", 42),
-        ("8", "27 Agu–9 Sep", "Penyajian dan", "tinjauan luar", 6),
-        ("9", "27 Okt–1 Nov", "Tinjauan menyeluruh,", "uji ulang", 9),
-        ("10", "2–26 Nov", "Audit, hasil negatif,", "PSI v1.0", 6),
+        ("1", "10–11 Jul", "Fondasi dan", "\"mengapa empat\""),
+        ("2", "12–13 Jul", "Lorentzian, gravitasi,", "ranah kuantum"),
+        ("3", "14–16 Jul", "Materi, waktu,", "gauge, kosmologi"),
+        ("4", "17–20 Jul", "Neraca dan", "uji penentu L = 20"),
+        ("5", "21–26 Jul", "Jangkar pengamatan,", "Model Standar"),
+        ("6", "27–29 Jul", "Serangan aksi atas", "utang dimensi"),
+        ("7", "30 Jul–1 Agu", "Pra-registrasi,", "fondasi analitik"),
+        ("8", "27 Agu–9 Sep", "Penyajian dan", "tinjauan luar"),
+        ("9", "27 Okt–1 Nov", "Tinjauan menyeluruh,", "uji ulang"),
+        ("10", "2 Nov–2 Des", "Audit, hasil negatif,", "PSI v1.0, neraca v37"),
     ]
+    nd_fase = cacah_fase()
+    assert len(nd_fase) == len(data), (nd_fase, len(data))
     W, H = 1200, 300
     s = []
     w = s.append
     w(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
-      f'role="img" aria-label="Sepuluh fase kerja Teori Idris, 10 Juli sampai 26 November 2026">')
+      f'role="img" aria-label="Sepuluh fase kerja Teori Idris, 10 Juli sampai 2 Desember 2026">')
     w(f'<rect width="{W}" height="{H}" rx="16" fill="#ffffff" stroke="#d8dee9"/>')
     w(f'<text x="40" y="46" font-family="{FONT}" font-size="22" font-weight="700" fill="#111827">'
-      'Sepuluh fase kerja, 10 Juli – 26 November 2026</text>')
+      'Sepuluh fase kerja, 10 Juli – 2 Desember 2026</text>')
     w(f'<text x="{W - 40}" y="46" text-anchor="end" font-family="{FONT}" font-size="13" fill="#6b7280">'
       'lingkaran sebanding cacah dokumen per fase</text>')
     x0, x1, yl = 80, W - 80, 160
@@ -212,7 +267,7 @@ def fase():
       f'y2="{yl + 100}" stroke="#d9622b" stroke-dasharray="4 4"/>')
     w(f'<text x="{x0 + (x1 - x0) * 5.55 / 9:.1f}" y="{yl + 118}" text-anchor="middle" font-family="{FONT}" '
       f'font-size="12" fill="#d9622b">pra-registrasi pertama, 30 Jul</text>')
-    for i, (no, tgl, a, b, nd) in enumerate(data):
+    for i, ((no, tgl, a, b), nd) in enumerate(zip(data, nd_fase)):
         x = x0 + (x1 - x0) * i / 9
         r = 7 + math.sqrt(nd) * 1.6
         col = "#2f6fd6" if i < 6 else ("#1f9d6b" if i == 9 else "#5b6b8c")

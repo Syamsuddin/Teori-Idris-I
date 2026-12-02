@@ -10,8 +10,8 @@
   <img src="https://img.shields.io/badge/status-arsip%20kerja%20berjalan-orange" alt="Status: arsip kerja berjalan">
   <br>
   <img src="https://img.shields.io/badge/prinsip-falsifiabilitas%20%3E%20keindahan-8A2BE2" alt="Prinsip: falsifiabilitas di atas keindahan">
-  <a href="docs/PSI-SIG_Daftar_Falsifikasi.md"><img src="https://img.shields.io/badge/neraca%20v36-26%20lolos%20%C2%B7%2023%20gugur-informational" alt="Neraca v36: 26 lolos, 23 gugur"></a>
-  <a href="INDEX.md#3-daftar-uji-ber-pra-registrasi"><img src="https://img.shields.io/badge/pra--registrasi-32%20beku-2ea44f" alt="32 pra-registrasi beku"></a>
+  <a href="docs/PSI-SIG_Daftar_Falsifikasi.md"><img src="https://img.shields.io/badge/neraca%20v37-24%20lolos%20%C2%B7%2027%20gugur-informational" alt="Neraca v37: 24 lolos, 27 gugur"></a>
+  <a href="INDEX.md#3-daftar-uji-ber-pra-registrasi"><img src="https://img.shields.io/badge/pra--registrasi-33%20beku-2ea44f" alt="33 pra-registrasi beku"></a>
   <img src="https://img.shields.io/github/last-commit/Syamsuddin/Teori-Idris-I" alt="Commit terakhir">
 </p>
 
@@ -30,6 +30,10 @@
 
 ## Ringkasan
 
+> **Baca lebih dulu:** [`STATUS_KLAIM.md`](STATUS_KLAIM.md) menggolongkan setiap klaim utama arsip ini
+> dalam satu halaman: teorema, bersyarat pada postulat PSI V, numerik internal, dibandingkan dengan
+> data, atau gugur.
+
 **Teori Idris I** adalah arsip kerja program riset fondasi fisika oleh **Syamsuddin B. Idris**,
 peneliti independen fisika teoretis. Program ini menguji satu postulat: informasi adalah
 substrat fundamental realitas, sedangkan ruang-waktu, materi, dan dinamika muncul dari
@@ -40,17 +44,20 @@ Postulat itu disebut **Postulat Supremasi Informasi (PSI)** dan diformalkan seba
 Hipotesis yang diturunkan darinya divalidasi secara komputasi, lewat simulasi numerik, uji
 konvergensi spektral, dan analisis dimensi emergen dengan prototipe Python `tifpy`.
 
-Prioritas metodologisnya adalah **falsifiabilitas di atas keindahan matematis**. Setiap uji
-dibekukan lebih dulu dalam berkas pra-registrasi yang memuat kriteria lulus dan gugur sebelum
-data pertama dihitung. Hasil yang menggugurkan hipotesis disimpan setara dengan hasil yang
+Prioritas metodologisnya adalah **falsifiabilitas di atas keindahan matematis**. Sejak 30 Juli
+2026, kriteria lulus dan gugur sebuah uji dibekukan lebih dulu dalam berkas pra-registrasi
+sebelum datanya dihitung; arsip memuat 33 berkas semacam itu. Uji sebelum tanggal itu tidak
+berpra-registrasi, dan pra-registrasi yang dibekukan sesudah sebagian angka terlihat menyatakannya
+sendiri. Hasil yang menggugurkan hipotesis disimpan setara dengan hasil yang
 mendukungnya, termasuk hasil yang menggugurkan klaim program ini sendiri.
 
 > **In brief (English).** A working archive of an independent research programme on the
 > foundations of physics. It tests whether spacetime can emerge from a spectral information
-> graph, using computation as the arbiter. Every test since 30 July 2026 was pre-registered
-> with frozen pass/fail criteria. The archive keeps its failures: the programme's own headline
-> constant was falsified by its own exact recomputation, and the resulting negative-results
-> manuscript, [*Pitfalls in claiming emergent four-dimensionality from finite graphs*](docs/Naskah_HasilNegatif_DimensiEmergen.md),
+> graph, using computation as the arbiter. From 30 July 2026 on, the archive holds 33
+> pre-registrations with frozen pass/fail criteria; earlier tests were not pre-registered. The
+> archive keeps its failures: the programme's own headline constant was falsified by its own
+> exact recomputation, and the resulting negative-results manuscript, [*Pitfalls in claiming
+> emergent four-dimensionality from finite graphs*](docs/Naskah_HasilNegatif_DimensiEmergen.md),
 > is written in English for the discrete quantum-gravity community.
 
 ## Status program
@@ -60,31 +67,39 @@ menyatakan sendiri klaim mana yang masih berdiri dan mana yang sudah digugurkan 
 program ini, termasuk beberapa yang semula diumumkan sebagai capaian.
 
 <p align="center">
-  <img src="assets/neraca.svg" alt="Neraca falsifikasi v36: 26 lolos, 23 difalsifikasi, 9 aktif-berisiko, 11 belum diuji, 1 sebagian; empat temuan sesudah v36" width="100%">
+  <img src="assets/neraca.svg" alt="Neraca falsifikasi v37: 24 lolos, 27 difalsifikasi, 2 dicabut, 9 aktif-berisiko, 12 belum diuji, 1 sebagian diuji; perubahan sejak v36" width="100%">
 </p>
 
-Keadaan per 26 November 2026:
+Keadaan per 2 Desember 2026 (neraca v37):
 
 - **Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 sudah gugur.** Pada torus-4D, limit estimator yang
-  tertulis tepat bernilai 4. Angka 0,035 adalah ekor ukuran-hingga dari ekstrapolasi berlengan
-  pendek, sehingga relasi turunannya (n_s = 5 − d_s, w = −1 + 𝔻/3) kehilangan dasar.
-- **Ke-26 entri lolos tercatat sebelum pra-registrasi pertama** (30 Juli 2026). Sesudah itu,
-  sembilan entri baru masuk neraca dan semuanya difalsifikasi.
+  tertulis adalah 4 − 4,95×10⁻⁹. Angka 0,035 adalah ekor ukuran-hingga dari ekstrapolasi berlengan
+  pendek, sehingga A8 gugur (7,9σ), A7 (w = −1 + 𝔻/3) dicabut, dan relasi n_s = 5 − d_s (C1)
+  terjebak dilema: kedua cabangnya tertolak data.
+- **Ke-24 entri lolos semuanya tercatat sebelum pra-registrasi pertama** (30 Juli 2026). Sesudah
+  itu 14 entri baru masuk neraca: 12 difalsifikasi, 1 aktif-berisiko, 1 belum diuji, dan tak satu
+  pun lolos. Menurut penggolongan di [`STATUS_KLAIM.md`](STATUS_KLAIM.md), 14 dari 24 entri lolos
+  adalah teorema atau benar menurut konstruksi, 8 sifat numerik graf buatan program sendiri, dan 2
+  dibandingkan dengan data.
 - **Vonis tinjauan menyeluruh (27 Oktober 2026):** belum ada prediksi hidup yang sekaligus
   berhadapan dengan data eksternal, bernilai tanpa parameter bebas, dan belum gugur. Kontribusi
-  program saat ini bersifat metodologis dan negatif.
+  program saat ini bersifat metodologis dan negatif. Entri baru D13 berhadapan dengan data
+  eksternal: bila foton adalah eksitasi simpul spin-1 kristal K₄ bebas, polarimetri GRB menuntut
+  sisi graf ℓ ≤ 2,5×10⁻¹⁵ ℓ_P pada arah terburuk. D13 masih memuat ℓ sebagai parameter bebas,
+  jadi belum dapat gagal.
 - **Arah aktif:** makalah PSI v1.0 menurunkan tiga dimensi ruang tanpa memasangnya, dan rantai
   derivasinya terverifikasi. Batasnya ikut dinyatakan: angka 3 ditanggung postulat PSI V, waktu
   belum menjadi dimensi, dan panah waktu dari pembawa difusif gugur pada uji KJ1.
 
-Neraca v36 (9 September 2026) adalah versi terakhir yang dijahit. Koreksi sesudahnya tercatat di
-bagian [Koreksi dan pembalikan](TIME_LINE.md#koreksi) pada garis waktu.
+Neraca v37 (2 Desember 2026) menjahit semua koreksi sesudah v36; riwayatnya ada di bagian
+[Koreksi dan pembalikan](TIME_LINE.md#koreksi) pada garis waktu. Makalah-master, Daftar Utang, dan
+papan skor belum diperbarui dan masih memuat klaim lama.
 
 ## Mulai dari mana
 
 | tujuan | berkas |
 |---|---|
-| Menilai program secara adil (baca ini **lebih dulu**) | [`docs/PSI-SIG_Daftar_Falsifikasi.md`](docs/PSI-SIG_Daftar_Falsifikasi.md) · [`docs/Naskah_HasilNegatif_DimensiEmergen.md`](docs/Naskah_HasilNegatif_DimensiEmergen.md) |
+| Menilai program secara adil (baca ini **lebih dulu**) | [`STATUS_KLAIM.md`](STATUS_KLAIM.md) · [`docs/PSI-SIG_Daftar_Falsifikasi.md`](docs/PSI-SIG_Daftar_Falsifikasi.md) · [`docs/Naskah_HasilNegatif_DimensiEmergen.md`](docs/Naskah_HasilNegatif_DimensiEmergen.md) |
 | Vonis menyeluruh dan rekomendasi | [`docs/Teori_Idris_Tinjauan_Menyeluruh.md`](docs/Teori_Idris_Tinjauan_Menyeluruh.md) |
 | Arah aktif: tiga dimensi ruang dari graf | [`makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf`](makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf) · [dosir penilaiannya](docs/PSI-SIG_Dosir_MakalahPSI_v1.md) |
 | Apa yang belum diturunkan dan penghalangnya | [`docs/PSI-SIG_Daftar_Utang_ToE.md`](docs/PSI-SIG_Daftar_Utang_ToE.md) |
@@ -128,7 +143,7 @@ Aturan yang mengikat setiap klaim "dimensi muncul", dari §8 naskah hasil-negati
 7. **Kriteria gagal dibekukan sebelum data.**
 
 <p align="center">
-  <img src="assets/fase.svg" alt="Sepuluh fase kerja dari 10 Juli sampai 26 November 2026, dengan penanda pra-registrasi pertama pada 30 Juli" width="100%">
+  <img src="assets/fase.svg" alt="Sepuluh fase kerja dari 10 Juli sampai 2 Desember 2026, dengan penanda pra-registrasi pertama pada 30 Juli" width="100%">
 </p>
 
 ## Temuan yang paling bisa dipakai
@@ -142,8 +157,10 @@ kecil meleset 0,56 dari limit sejati, pada data tanpa derau.
   <img src="figur/fss_trap.png" alt="Kisi empat dimensi terbaca d_s = 4,56 bila hanya kotak kecil yang dilihat; hukum ukuran-hingga eksak dan konstantanya yang bergantung jendela" width="100%">
 </p>
 
-**Audit neraca.** Sejak pra-registrasi pertama, neraca hanya bertambah entri gugur. Dari 26 entri
-lolos, tidak ada yang merupakan ramalan baru yang dikonfirmasi pengamatan.
+**Audit neraca.** Sejak pra-registrasi pertama, tak satu pun entri baru lolos: di v37, 12 dari 14
+entri baru gugur, satu tak terputuskan, dan satu belum diuji. Dari 24 entri lolos, tidak ada yang
+merupakan ramalan baru yang dikonfirmasi pengamatan. Figur di bawah memotret keadaan v36 pada audit
+2 November.
 
 <p align="center">
   <img src="figur/audit_neraca.png" alt="Audit neraca falsifikasi: semua entri lolos tercatat sebelum pra-registrasi" width="100%">
@@ -161,6 +178,7 @@ Keluarga tanda-tangannya dapat dihitung, dan angka 4 tidak pernah muncul di dala
 
 | alat | kegunaan |
 |---|---|
+| [`STATUS_KLAIM.md`](STATUS_KLAIM.md) | Status setiap klaim utama dalam satu halaman; diperbarui dalam komit yang sama dengan neraca |
 | [`INDEX.md`](INDEX.md) | Peta seluruh dokumen dan artefak: titik masuk, 13 topik, daftar uji ber-pra-registrasi, indeks terbalik berkas → dokumen, konvensi nama |
 | [`TIME_LINE.md`](TIME_LINE.md) | Garis waktu per tanggal, dengan status setiap dokumen dan neraca per entri |
 | [`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md) | Laporan graf pengetahuan `docs/`, `kode/`, `makalah/`: 3.376 node, 6.365 edge |
@@ -171,10 +189,10 @@ Keluarga tanda-tangannya dapat dihitung, dan angka 4 tidak pernah muncul di dala
 
 ```text
 makalah/        5 berkas   buku dan makalah terbit (PDF)
-docs/         276 berkas   makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
-figur/        268 berkas   figur hasil (PNG), masing-masing dengan keterangan metode di dalamnya
-kode/          54 berkas   skrip uji dan modul tifpy (Python, LaTeX, notebook)
-data/         198 berkas   32 pra-registrasi beku dan hasil terhitung (JSON, CSV)
+docs/         277 berkas   makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
+figur/        269 berkas   figur hasil (PNG), masing-masing dengan keterangan metode di dalamnya
+kode/          58 berkas   skrip uji dan modul tifpy (Python, LaTeX, notebook)
+data/         201 berkas   33 pra-registrasi beku dan hasil terhitung (JSON, CSV)
 assets/                    gambar README (dibangkitkan kode/build_readme_assets.py)
 graphify-out/              graf pengetahuan dan tampilan 2D/3D-nya
 ```

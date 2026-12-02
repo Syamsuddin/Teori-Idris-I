@@ -1,6 +1,6 @@
 # Garis Waktu Teori Idris I
 
-Dokumen ini mencatat urutan pekerjaan dan pengujian Teori Idris — Postulat Supremasi Informasi (PSI) yang diformalkan sebagai Graf Informasi Spektral (SIG) — dari sesi pertama pada 10 Juli 2026 sampai 26 November 2026. Setiap entri menautkan dokumen, figur, skrip, dan data di repositori ini: 276 dokumen Markdown, 5 PDF, 268 figur, 52 skrip, dan 198 berkas data, termasuk 32 pra-registrasi beku.
+Dokumen ini mencatat urutan pekerjaan dan pengujian Teori Idris — Postulat Supremasi Informasi (PSI) yang diformalkan sebagai Graf Informasi Spektral (SIG) — dari sesi pertama pada 10 Juli 2026 sampai 2 Desember 2026. Repositori ini berisi 277 dokumen Markdown, 5 PDF, 269 figur, 58 berkas kode, dan 201 berkas data, termasuk 33 pra-registrasi beku; setiap entri menautkan dokumen, figur, skrip, dan datanya.
 
 Status setiap entri adalah status pada tanggal itu, sebagaimana tertulis di dokumennya. Beberapa klaim kemudian dikoreksi atau dibalik oleh uji yang lebih ketat. Entri seperti itu diberi *catatan kemudian*, dan koreksinya dirangkum di bagian [Koreksi dan pembalikan](#koreksi).
 
@@ -25,13 +25,14 @@ Status setiap entri adalah status pada tanggal itu, sebagaimana tertulis di doku
 - **13 Juli 2026** — Daftar Utang dan papan skor dimulai. — [PSI-SIG_Daftar_Utang_ToE.md](docs/PSI-SIG_Daftar_Utang_ToE.md) · [toe_scorecard.png](figur/toe_scorecard.png)
 - **19 Juli 2026** — Daftar Falsifikasi dimulai; versi tercacah pertamanya memuat 9 entri lolos dan 13 difalsifikasi dari 36 entri. Uji penentu L = 20 untuk Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 dirancang. — [PSI-SIG_Daftar_Falsifikasi.md](docs/PSI-SIG_Daftar_Falsifikasi.md) · [PSI-SIG_Algoritma_Uji_L20_MonteCarlo.md](docs/PSI-SIG_Algoritma_Uji_L20_MonteCarlo.md)
 - **28 Juli 2026** — Aksi lokal S_BD − γ₀ r_AB^α gugur pada lever N ≤ 24.000; γ₀ hanyut −28% (A27). — [PSI-SIG_UjiAlphaNbesar.md](docs/PSI-SIG_UjiAlphaNbesar.md)
-- **30 Juli 2026** — Pra-registrasi pertama dibekukan. Sesudahnya sembilan entri baru masuk neraca (B14–B22), dan semuanya difalsifikasi. — [prereg_serangan1_kriteria_fase.json](data/prereg_serangan1_kriteria_fase.json)
-- **9 September 2026** — Versi terakhir neraca (v36): 26 lolos, 23 difalsifikasi, 9 aktif-berisiko, 1 sebagian-diuji, 11 belum diuji. — [PSI-SIG_Daftar_Falsifikasi.md](docs/PSI-SIG_Daftar_Falsifikasi.md)
-- **27 Oktober 2026** — Tinjauan menyeluruh menghitung ulang estimator secara eksak: limit definisinya pada torus-4D tepat 4, sehingga 𝔻 = 0,035 adalah artefak ekstrapolasi. — [Teori_Idris_Tinjauan_Menyeluruh.md](docs/Teori_Idris_Tinjauan_Menyeluruh.md)
+- **30 Juli 2026** — Pra-registrasi pertama dibekukan. Sampai v36, sembilan entri baru masuk neraca sesudahnya (B14–B22), dan semuanya difalsifikasi; di v37 jumlahnya 14, dan tak satu pun lolos. — [prereg_serangan1_kriteria_fase.json](data/prereg_serangan1_kriteria_fase.json)
+- **9 September 2026** — Neraca v36: 26 lolos, 23 difalsifikasi, 9 aktif-berisiko, 1 sebagian-diuji, 11 belum diuji. — [PSI-SIG_Daftar_Falsifikasi.md](docs/PSI-SIG_Daftar_Falsifikasi.md)
+- **27 Oktober 2026** — Tinjauan menyeluruh menghitung ulang estimator secara eksak: limit definisinya pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹, dikoreksi 27 November), sehingga 𝔻 = 0,035 adalah artefak ekstrapolasi. — [Teori_Idris_Tinjauan_Menyeluruh.md](docs/Teori_Idris_Tinjauan_Menyeluruh.md)
 - **2 November 2026** — Audit neraca: ke-26 entri lolos pertama kali lolos sebelum pra-registrasi pertama. — [audit_neraca.png](figur/audit_neraca.png) · [audit_series.json](data/audit_series.json)
 - **3 November 2026** — Naskah hasil-negatif tentang jebakan klaim dimensi emergen dari graf berhingga (bahasa Inggris). — [Naskah_HasilNegatif_DimensiEmergen.md](docs/Naskah_HasilNegatif_DimensiEmergen.md) · [fss_trap.png](figur/fss_trap.png)
 - **19 November 2026** — Makalah PSI v1.0 menurunkan tiga dimensi ruang tanpa memasangnya, dan rantainya terverifikasi. Uji KJ1 menggugurkan pembawa difusif sebagai panah waktu. — [Teori_Idris_Postulat_Supremasi_Informasi.pdf](makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf) · [PSI-SIG_Dosir_MakalahPSI_v1.md](docs/PSI-SIG_Dosir_MakalahPSI_v1.md) · [PSI-SIG_ArsitekturDuaPanah_KJ1.md](docs/PSI-SIG_ArsitekturDuaPanah_KJ1.md)
 - **26 November 2026** — Repositori publik diterbitkan dengan lisensi GPL-3.0. — [README.md](README.md) · [LICENSE](LICENSE)
+- **2 Desember 2026** — Neraca v37 menjahit temuan sesudah 9 September: 24 lolos, 27 difalsifikasi, 2 dicabut, 9 aktif-berisiko, 12 belum diuji, 1 sebagian-diuji. Register status klaim ditulis, dan ramalan pelanggaran Lorentz kristal K₄ dibekukan sebagai D13. — [PSI-SIG_Daftar_Falsifikasi.md](docs/PSI-SIG_Daftar_Falsifikasi.md) · [STATUS_KLAIM.md](STATUS_KLAIM.md) · [PSI-SIG_LIV_K4_Ramalan.md](docs/PSI-SIG_LIV_K4_Ramalan.md)
 
 ## Ringkasan fase
 
@@ -782,7 +783,7 @@ Program meluas ke materi (keadaan terikat pada cacat topologis), waktu (hipotesi
   *Langkah:* Menguji mekanisme pembekuan-horizon pada spektrum mode L_sym untuk menurunkan n_s  
   *Diuji:* Mekanisme pembekuan-horizon meluncurkan n_s dari 2,9 menuju 1 dan menjelaskan tilt-merah via n_s=5−d_s  
   *Hasil:* n_s meluncur dari 2,906 (statik, biru) menjadi 1,0000 (beku-horizon, w=−1); relasi n_s=5−d_s memberi 0,9650 vs CMB 0,9649, tapi ber-syarat ambiguitas-volume  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
   *Rujukan:* figur [cmb_full.png](figur/cmb_full.png) · data [cmb_full.json](data/cmb_full.json)
 
 - **[LOLOS] U-CMB Tier-3 — resep-pembekuan DITURUNKAN dari dinamika-graf (bukan diimpor)** — [dokumen](docs/PSI-SIG_U-CMB-Tier3-PembekuanDiturunkan.md)  
@@ -795,7 +796,7 @@ Program meluas ke materi (keadaan terikat pada cacat topologis), waktu (hipotesi
   *Langkah:* Menguji warisan volume-spektral via difusi-anomali Sierpinski dan sign-check tilt-merah d_s>4  
   *Diuji:* Tilt-merah teramati menuntut d_s>4, sign-check volume-spektral diuji terhadap nilai independen U-FSS  
   *Hasil:* U-FSS memberi d_s=4,035>4, tanda benar; Sierpinski terukur d_s=1,234 (eksak 1,365), d_H=1,510 (eksak 1,585), d_w=2,337 (eksak 2,322), relasi Einstein terkonfirmasi  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
   *Rujukan:* figur [cmb_tilt_resolusi.png](figur/cmb_tilt_resolusi.png) · data [cmb_diffusion.json](data/cmb_diffusion.json)
 
 - **[LOLOS] U-CDT L=20 — analisis-biaya & jalan-termurah (uji-penentu #1)** — [dokumen](docs/PSI-SIG_U-CDT-L20-OptimasiMurah.md)  
@@ -829,14 +830,14 @@ Pengguna menyusun analisis menyeluruh dan paket terobosan utang. Protokol status
   *Langkah:* Rediagnosis konfigurasi L=20 dengan estimator return-probability eksak tanpa KPM  
   *Diuji:* Apakah transit menembus 4,0 pada kurva ds(t) adalah bacaan fisis genuin atau artefak ukuran-hingga  
   *Hasil:* Transit menembus 4,0 adalah artefak saturasi; plateau sejati dinamik 4,277, statik 4,138, selisih terhadap FSS Pak Syams 0,015; baris CMB terkait dicabut  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
   *Rujukan:* figur [rediagnosis_L20.png](figur/rediagnosis_L20.png) · kode [estimator_walk_sub.py](kode/estimator_walk_sub.py)
 
 - **[NASKAH] Analisis Menyeluruh & Paket Terobosan Utang Teori Idris** *(tulisan pengguna)* — [dokumen](docs/PSI-SIG_Analisis_Terobosan_Utang%281%29.md)  
   *Langkah:* Rediagnosis d_s L20 pakai estimator walk-sub tanpa KPM; uji toy invarian Jarlskog  
   *Diuji:* Apakah transit d_s menembus 4,0 fisis, dan apakah invarian Jarlskog J tak-nol hanya untuk n=3 generasi  
   *Hasil:* Transit 4,0 terbukti artefak saturasi ukuran-hingga; plateau sejati dinamik 4,277, statik 4,138 (selisih FSS 0,015); J=0 untuk n=2, J≠0 97% untuk n=3  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
   *Rujukan:* figur [rediagnosis_L20.png](figur/rediagnosis_L20.png) · kode [estimator_walk_sub.py](kode/estimator_walk_sub.py), [jarlskog_toy.py](kode/jarlskog_toy.py)
 
 - **[CAMPURAN] U-Jarlskog (G-1): Cacah-Generasi-3 sebagai Anak Panah-Waktu** — [dokumen](docs/PSI-SIG_U-Jarlskog-Cacah3-G1.md)  
@@ -860,13 +861,13 @@ Pengguna menyusun analisis menyeluruh dan paket terobosan utang. Protokol status
   *Langkah:* Mendiagnosis ulang L=20 dengan estimator walk eksak; menguji FSS statik dan Jarlskog  
   *Diuji:* Apakah transit ds(t) menembus 4,0 bersifat fisis atau artefak saturasi ukuran-hingga; apakah cacah-3 muncul dari Jarlskog  
   *Hasil:* Transit ke 4,0 terbukti artefak; plateau dinamik=4,277, statik=4,138 (selisih validasi 0,015); baris CMB dicabut; FSS statik d∞=4,046±0,006; Jarlskog n=2 nol, n=3 tak-nol (97%)  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
   *Rujukan:* figur [mesin_uji_gelombang2.png](figur/mesin_uji_gelombang2.png), [rediagnosis_L20.png](figur/rediagnosis_L20.png) · kode [estimator_walk_sub.py](kode/estimator_walk_sub.py), [jarlskog_real.py](kode/jarlskog_real.py), [jarlskog_toy.py](kode/jarlskog_toy.py)
 
 - **[KAJIAN] Katalog Temuan-Numerik Khas Teori Idris** — [dokumen](docs/PSI-SIG_Katalog_Temuan_Numerik.md)  
   *Langkah:* Mengkatalogkan 38 temuan-numerik Teori Idris beserta status verifikasi dan arti fisikanya  
   *Hasil:* Katalog mencantumkan 38 temuan-numerik: 8 MAPAN, 19 SEBAGIAN, 4 TEGANGAN, 7 HASIL-NEGATIF; diklaim 38/38 angka-headline cocok teks-asli, nol halusinasi.  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
 
 - *Berkas lain bertanggal sama yang tidak dirujuk dokumen di atas:* data [driston_butirwaktu_MT.json](data/driston_butirwaktu_MT.json), [driston_c_lightcone.json](data/driston_c_lightcone.json), [driston_dispersi_lorentz.json](data/driston_dispersi_lorentz.json), [driston_necessity.json](data/driston_necessity.json), [gerbang_deltaN.json](data/gerbang_deltaN.json), [gerbang_dinamik_wip.json](data/gerbang_dinamik_wip.json), [gerbang_vonis_3titik.json](data/gerbang_vonis_3titik.json), [gpt2_diag_v2.json](data/gpt2_diag_v2.json), [konstanta_idris.json](data/konstanta_idris.json), [konstanta_idris_turunan.json](data/konstanta_idris_turunan.json), [temuan_numerik.json](data/temuan_numerik.json), [verifikasi_terobosan3.json](data/verifikasi_terobosan3.json) · figur [driston_butirwaktu_MT.png](figur/driston_butirwaktu_MT.png), [driston_c_lightcone.png](figur/driston_c_lightcone.png), [driston_dispersi_lorentz.png](figur/driston_dispersi_lorentz.png), [gerbang_deltaN_interim.png](figur/gerbang_deltaN_interim.png), [gerbang_dinamik_interim.png](figur/gerbang_dinamik_interim.png), [gerbang_vonis_3titik.png](figur/gerbang_vonis_3titik.png), [gpt2_effdim_real.png](figur/gpt2_effdim_real.png), [katalog_temuan_ledger.png](figur/katalog_temuan_ledger.png), [konstanta_idris.png](figur/konstanta_idris.png), [konstanta_idris_turunan.png](figur/konstanta_idris_turunan.png), [ml_transformer_diagnostic.png](figur/ml_transformer_diagnostic.png), [verifikasi_terobosan3.png](figur/verifikasi_terobosan3.png) · kode [gpt2_diag_v2.py](kode/gpt2_diag_v2.py), [petajalan_gen.py](kode/petajalan_gen.py), [scorecard_gen.py](kode/scorecard_gen.py)
 
@@ -875,20 +876,20 @@ Pengguna menyusun analisis menyeluruh dan paket terobosan utang. Protokol status
 - **[RANCANGAN] Protokol Status-Derivasi — Teori Idris (PSI/SIG)** — [dokumen](docs/PSI-SIG_Protokol_Status-Derivasi.md)  
   *Langkah:* Menetapkan protokol tag status-derivasi T1–T4 dan dua mandat kerja-analitik untuk proyek Teori Idris  
   *Hasil:* Protokol disahkan 19 Juli 2026; ditetapkan empat tag T1–T4; Mandat B menargetkan pembuktian Δ(N)→0 via koefisien heat-kernel/Seeley–DeWitt  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
 
 - **[TAK-TERPUTUSKAN] Uji Dimensi-Spektral CDT-4D — Paket Jupyter (Teori Idris / PSI-SIG)** — [dokumen](docs/CATATAN_README_lama.md)  
   *Langkah:* Mengukur dimensi-spektral d_s CDT-4D dinamik L=20, membandingkan dengan kisi-Kuhn reguler  
   *Diuji:* Apakah dimensi-spektral dinamik melebihi kisi reguler dan Konstanta Idris D konsisten dengan target langit 1−n_s  
   *Hasil:* d_s statik-reguler L=20 4,185/4,172; d_s dinamik L=20 snap-3 4,299/4,253; D_KPM diferensial plateau/robust 0,114/0,081; D dijangkar dua-saksi, bukan satu-estimator  
   *Direvisi sampai 26 November 2026 (3 versi).*  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
   *Rujukan:* kode [uji_L20.ipynb](kode/uji_L20.ipynb), [tifpy_L20.py](kode/tifpy_L20.py), [jalankan_L20.py](kode/jalankan_L20.py)
 
 - **[RANCANGAN] Algoritma Uji Dimensi-Spektral CDT-4D dengan Metode Monte-Carlo (L=20)** — [dokumen](docs/PSI-SIG_Algoritma_Uji_L20_MonteCarlo.md)  
   *Langkah:* Merumuskan algoritma formal uji dimensi spektral CDT-4D Monte-Carlo pada kisi-Kuhn 4-torus terfoliasi L=20.  
   *Diuji:* Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035: d_s dinamik jenuh di 4,035 (teori tegak) atau menuju 4,000 (ramalan CMB jatuh).  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
 
 - **[KAJIAN] Audit Penjangkaran-Teorema Teori Idris** — [dokumen](docs/PSI-SIG_Audit_Penjangkaran_Teorema.md)  
   *Langkah:* Mengaudit klaim Teori Idris untuk penjangkaran teorema-baku, memilah tiga kategori LANGSUNG/JEMBATAN/SUKAR  
@@ -934,12 +935,12 @@ Pengguna menyusun analisis menyeluruh dan paket terobosan utang. Protokol status
   *Merujuk:* 1 skrip (masing-masing ditautkan pada tanggal entrinya).
 
 - **[DOKUMEN-MASTER] Daftar Lengkap Falsifikasi Teori Idris — Status Terkini** — [dokumen](docs/PSI-SIG_Daftar_Falsifikasi.md)  
-  Neraca klaim berstatus lolos, difalsifikasi, aktif-berisiko, dan belum diuji; rincian per entri ada di [Neraca falsifikasi per entri](#neraca). Dimulai 19 Juli 2026; 36 versi; terakhir diperbarui 9 September 2026.  
+  Neraca klaim berstatus lolos, difalsifikasi, aktif-berisiko, dan belum diuji; rincian per entri ada di [Neraca falsifikasi per entri](#neraca). Dimulai 19 Juli 2026; versi terakhir v37, 2 Desember 2026.  
 
 - **[RANCANGAN] Utang Falsifikasi Paling Berbobot — Analisis Pembobotan** — [dokumen](docs/PSI-SIG_Utang_Falsifikasi_Terberbobot.md)  
   *Langkah:* Membobot tujuh kandidat uji Kelas-C untuk menentukan utang falsifikasi paling layak dikerjakan berikutnya  
   *Hasil:* C1, C2, dan C4 disimpulkan satu utang berporos pada d∞^dyn; diusulkan ulang-ensembel-dinamik L=8/12/16 sebagai langkah berikutnya, belum dijalankan  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
 
 - *Berkas lain bertanggal sama yang tidak dirujuk dokumen di atas:* data [darkmatter.json](data/darkmatter.json), [gerbang_vonis_4titik.json](data/gerbang_vonis_4titik.json), [peras_L20.json](data/peras_L20.json) · figur [absalg_teorigrup.png](figur/absalg_teorigrup.png), [alfa_gershgorin_psd.png](figur/alfa_gershgorin_psd.png), [audit_penjangkaran_teorema.png](figur/audit_penjangkaran_teorema.png), [dua_teorema_didaktik.png](figur/dua_teorema_didaktik.png), [gerbang_vonis_4titik.png](figur/gerbang_vonis_4titik.png), [makna_B_euclid_lorentz.png](figur/makna_B_euclid_lorentz.png), [neraca_falsifikasi.png](figur/neraca_falsifikasi.png), [pemetaan_A_bound.png](figur/pemetaan_A_bound.png), [pemetaan_B_stone.png](figur/pemetaan_B_stone.png), [pemetaan_C_tsirelson.png](figur/pemetaan_C_tsirelson.png), [pemetaan_D_sylvester.png](figur/pemetaan_D_sylvester.png), [pemetaan_E_fadellneuwirth.png](figur/pemetaan_E_fadellneuwirth.png), [peras_L20.png](figur/peras_L20.png), [uji_materi_gelap.png](figur/uji_materi_gelap.png)
 
@@ -949,14 +950,14 @@ Pengguna menyusun analisis menyeluruh dan paket terobosan utang. Protokol status
   *Langkah:* Mengekstrak d_∞^dyn dengan estimator lazy-walk identik di kedua lengan untuk uji diferensial falsifikasi  
   *Diuji:* Apakah diferensial d_∞^dyn−d_∞^stat memenuhi syarat ≤0,03 (lulus) atau >0,15 (gagal-tegas)  
   *Hasil:* Fit 3-titik ekuilibrium: diferensial +0,0086 (lulus-tajam). Titik L=20 belum-setimbang beri Δ=+0,3308; fit-4-titik naik ke +0,2401 dinilai artefak, bukan vonis-jatuh.  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
   *Rujukan:* dokumen [PSI-SIG_Utang_Falsifikasi_Terberbobot.md](docs/PSI-SIG_Utang_Falsifikasi_Terberbobot.md)
 
 - **[TAK-TERPUTUSKAN] Uji-Konvergensi Dua-Arah $d_s^{\rm dyn}(L{=}20)$ — Temuan: HISTERESIS Dua-Cabang** — [dokumen](docs/PSI-SIG_Histeresis_DuaCabang_L20.md)  
   *Langkah:* Merelaksasi konfigurasi L=20 dari dua titik-mula berlawanan (reguler & crumpled), membandingkan konvergensi d_s  
   *Diuji:* Apakah relaksasi dua-arah (lengan reguler & crumpled) konvergen ke satu titik-setimbang dinamik d_s tunggal  
   *Hasil:* Lengan reguler plateau di d_s≈4,205 (dari 4,142); lengan crumpled naik ke d_s≈4,506 (dari 4,471), deg_max tumbuh 115→120; celah ≈0,30 tetap terbuka  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
   *Rujukan:* data [relax_2arm_final.json](data/relax_2arm_final.json) · dokumen [PSI-SIG_UjiDiferensial_dinf_dyn.md](docs/PSI-SIG_UjiDiferensial_dinf_dyn.md)
 
 - **[CAMPURAN] numba-JIT & Profiling Hot-Loop MC — Temuan (CAEM: ukur sebelum optimasi)** — [dokumen](docs/PSI-SIG_Numba_Profiling_MC.md)  
@@ -1020,11 +1021,11 @@ Program beralih ke jangkar pengamatan: ketidakpastian Heisenberg dari komutator 
   *Langkah:* Menghitung rasio-tensor r dari cacah-polarisasi graviton dan membandingkan dengan batas observasi BICEP/Keck  
   *Diuji:* Prediksi r=2 dari DOF geometri-fundamental, dan prediksi-kualitatif r≠0 dari graviton dinamis dua-polarisasi  
   *Hasil:* r=2 ditolak-tegas (observasi r<0,036); penekanan-emergen r=2/b menjelaskan r kecil otomatis, butuh b>56 node/sel; n_t=-𝔻=-0,035 dugaan-terarah  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
 
 - **[RANCANGAN] Usulan Tiga Jangkar Teori Idris — dari mekanisme menuju prediksi-numerik** — [dokumen](docs/PSI-SIG_Usulan_Tiga_Jangkar.md)  
   *Langkah:* Mengusulkan satu jangkar primer dan dua jangkar sektoral untuk uji-silang falsifikasi teori  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
 
 - **[LOLOS] Rantai-$\eta_B$ Tertutup — langkah-(2) Protokol-Jangkar** — [dokumen](docs/PSI-SIG_RantaiEta_Tertutup.md)  
   *Langkah:* Menguji penutupan rantai-bariogenesis η_B dengan Jangkar-C sektor-massa terpaku  
@@ -1035,7 +1036,7 @@ Program beralih ke jangkar pengamatan: ketidakpastian Heisenberg dari komutator 
   *Langkah:* Menguji peta-R lintas skala, jaring-D vs data, dan konsistensi internal dokumen  
   *Diuji:* Adakah jangkar-baru yang bisa-diserang dan apakah jaring-D serta peta-R konsisten dengan data terkini  
   *Hasil:* Ditemukan kandidat Jangkar-D (ΔR=1,8, Λ–ν); skala SM tergugus di R=14–45; n_s cocok 0,0σ; w cocok 0,4σ; tak-ada tegangan-internal-baru  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
 
 - **[CAMPURAN] Jangkar-D (Λ–ν) — uji ΔR≈2: hipotesis-awal gugur, mekanisme-lebih-baik ditemukan** — [dokumen](docs/PSI-SIG_JangkarD_Lambda_Neutrino.md)  
   *Langkah:* Menguji rasio ΔR≈2 antara modus-vakum global dan modus-ν pada satu-cacat ring  
@@ -1121,7 +1122,7 @@ Program beralih ke jangkar pengamatan: ketidakpastian Heisenberg dari komutator 
 - **[RANCANGAN] Peta-Serangan Model-Standar — tiga-utang-SM dirangkai dari benih-kun, berbekal empat-dosir** — [dokumen](docs/PSI-SIG_PetaSerangan_SM.md)  
   *Langkah:* Menyusun peta-serangan tiga-utang-SM (hipermuatan/anomali, kuark, CKM) dari benih-kun via empat-dosir  
   *Hasil:* Audit-silang: beberapa utang-dosir sudah-tertutup (Bekenstein–Hawking, causal-set, Clifford/Dirac–Kähler, RMT GOE→GUE, MaxEnt); zeta-Ihara, ER=EPR, Fisher–Rao, Partanen–Tulkki terkonfirmasi masih-nol-hit  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
 
 - **[CAMPURAN] U-SM-Anomali — uji-jatuh-terkeras: hipermuatan & pembatalan-anomali dari SIG** — [dokumen](docs/PSI-SIG_USMAnomali.md)  
   *Langkah:* Mengukur nol-mode Hodge pada kompleks-kubikal-torus-4 dan menguji teorema pembatalan-anomali versus pola-SM-khiral  
@@ -1416,7 +1417,7 @@ Pra-registrasi pertama dibekukan 30 Juli untuk tiga serangan atas utang berbobot
   *Langkah:* Merekap posisi internal Teori Idris dan membandingkannya dengan kandidat ToE lain  
   *Diuji:* Status tiga prediksi novel dan ketahanan pilar ruang-waktu, spektrum massa, serta Teorema A terhadap tiga serangan  
   *Hasil:* Dua vonis negatif tegas, satu kemajuan parsial: pilar ruang-waktu turun ke 2/3, front massa ditutup (+2 kelas-B), H1 lolos uji-buta β=1,0004±0,0004  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
 
 - **[KAJIAN] Program Analitik-Matematika Teori Idris — Analisis & Daftar Tugas** — [dokumen](docs/PSI-SIG_Program_Analitik_Matematika.md)  
   *Langkah:* Menilai status pembuktian hasil Teori Idris dan menyusun 14 tugas teorema berjenjang  
@@ -1656,7 +1657,7 @@ Setelah jeda, program disajikan untuk pembaca luar: narasi populer (27 Agustus) 
   *Langkah:* Merangkum status seluruh uji Teori Idris (PSI/SIG) untuk review ahli  
   *Diuji:* Postulat Supremasi Informasi dan Graf Informasi Spektral — empat pilar P1–P4 serta turunannya  
   *Hasil:* Neraca kolom-status: 26 LOLOS, 21 DIFALSIFIKASI, 9 AKTIF-BERISIKO, 11 BELUM-DIUJI (+1 sebagian-diuji); hasil campuran lintas sektor kuantum, termodinamika, signature, dan materi  
-  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D tepat 4 — lihat [Koreksi](#koreksi).  
+  *Catatan kemudian:* dokumen ini memakai Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 atau relasi n_s = 5 − d_s. Keduanya dinyatakan tidak didukung pada 27 Oktober 2026, karena limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹) — lihat [Koreksi](#koreksi).  
   *Rujukan:* figur [AUDIT_review.png](figur/AUDIT_review.png) · dokumen [PSI-SIG_Tanggapan_KajianReview.md](docs/PSI-SIG_Tanggapan_KajianReview.md)
 
 - **[KAJIAN] Kajian_Teori_Idris_Derivasi_dan_Perbaikan.md** *(tulisan pengguna)* — [dokumen](docs/Kajian_Teori_Idris_Derivasi_dan_Perbaikan.md)  
@@ -1763,9 +1764,9 @@ Pengguna mengirim dua makalah — *Norma Idrisy dan Interferensi Idrisy* dan *Si
 <a name="fase-10"></a>
 ## Fase 10 — Audit, hasil negatif, dan arsitektur baru
 
-*2 November 2026 – 26 November 2026*
+*2 November 2026 – 2 Desember 2026*
 
-Pengguna menyatakan skeptis terhadap arah riset, dan neraca diaudit dari kolom status setiap versinya. Hasilnya menjadi naskah hasil-negatif (3 November), dan lampiran rujukan matematis Grinberg dinilai pada hari yang sama. Pada 19 November pengguna mengirim makalah PSI v1.0 yang menurunkan tiga dimensi ruang tanpa memasangnya; rantai derivasinya diverifikasi, arsitektur dua panah dirumuskan, dan uji KJ1 menggugurkan pembawa difusif sebagai panah waktu. Repositori publik diterbitkan 26 November dengan lisensi GPL-3.0.
+Pengguna menyatakan skeptis terhadap arah riset, dan neraca diaudit dari kolom status setiap versinya. Hasilnya menjadi naskah hasil-negatif (3 November), dan lampiran rujukan matematis Grinberg dinilai pada hari yang sama. Pada 19 November pengguna mengirim makalah PSI v1.0 yang menurunkan tiga dimensi ruang tanpa memasangnya; rantai derivasinya diverifikasi, arsitektur dua panah dirumuskan, dan uji KJ1 menggugurkan pembawa difusif sebagai panah waktu. Repositori publik diterbitkan 26 November dengan lisensi GPL-3.0. Sebuah telaah ilmiah atas repositori, dikirim pengguna, diverifikasi pada 27 November; pada 2 Desember tiga langkah rekomendasinya dikerjakan: register status klaim, neraca v37 dengan kolom kronologi, dan ramalan pelanggaran Lorentz kristal K₄ sebagai entri D13.
 
 ### 2 November 2026
 
@@ -1816,10 +1817,26 @@ Pengguna menyatakan skeptis terhadap arah riset, dan neraca diaudit dari kolom s
 
 - Repositori publik github.com/Syamsuddin/Teori-Idris-I diterbitkan (komit 949cf01, 801 berkas). Pustaka pihak ketiga, dokumen pribadi, dan data mentah .npz tidak disertakan. Lisensi GPL-3.0 ditambahkan (komit 689d908), lalu garis waktu ini. — [README.md](README.md) · [LICENSE](LICENSE)
 
+### 27 November 2026
+
+- Telaah ilmiah atas repositori (komit 9b3612a), dikirim pengguna, diverifikasi angka demi angka. Satu koreksi: limit penggaris torus-4D yang tertulis adalah 4 − 4,95×10⁻⁹, bukan tepat 4; kelebihan terkoreksi (d_s − 4 + δ_u)L² mendatar di 91,587, sesuai prediksi 2π²⟨1/c⟩. Vonis A8 tidak berubah. Skrip pembangkit datanya ditambahkan 2 Desember. — [torus_koreksi.json](data/torus_koreksi.json) · [torus_koreksi.py](kode/torus_koreksi.py)
+
+### 2 Desember 2026
+
+- Neraca v37 dijahit: A8 difalsifikasi, A7 dan A28 dicabut (status baru DICABUT), dan lima entri baru masuk, yaitu B23 (KJ1), B24 dan C9 (KMR1), B25 (panah waktu makalah Sintesis), serta D13. Kolom Kronologi baru menandai setiap entri sebelum atau sesudah pra-registrasi pertama: ke-24 entri lolos semuanya sebelum, dan ke-14 entri sesudahnya terdiri dari 12 difalsifikasi, 1 aktif-berisiko, dan 1 belum diuji. Infografis README kini dicacah dari kolom status yang sama. — [PSI-SIG_Daftar_Falsifikasi.md](docs/PSI-SIG_Daftar_Falsifikasi.md) · [build_readme_assets.py](kode/build_readme_assets.py)
+
+- Register status klaim satu halaman ditulis dan ditautkan pertama dari README. Setiap klaim utama digolongkan sebagai teorema, bersyarat pada PSI V, numerik internal, dibandingkan dengan data, atau gugur. — [STATUS_KLAIM.md](STATUS_KLAIM.md)
+
+- **[RANCANGAN] D13 — Ramalan pelanggaran Lorentz dari simpul spin-1 kristal $K_4$ bebas** — [dokumen](docs/PSI-SIG_LIV_K4_Ramalan.md)  
+  *Langkah:* Menurunkan hukum sudut eksak koreksi dispersi orde dua di simpul spin-1 kristal K₄ bebas, lalu membekukan aturan gugurnya sebagai entri D13  
+  *Diuji:* Bila foton adalah eksitasi simpul spin-1 dengan sisi graf ℓ, koreksi orde pertamanya murni birefringen dengan pola sudut S₂(n̂) = Σ n_i²n_j²  
+  *Hasil:* Hukum c(n̂) = S₂(n̂)/8 eksak pada 4.000 arah (residu 3×10⁻¹⁶); tujuh kontrol lulus. Polarimetri GRB 160623A (|η| < 5,8×10⁻¹⁶, 95%) menuntut ℓ ≤ 2,5×10⁻¹⁵ ℓ_P pada arah terburuk, dan dua sumber berarah umum memberi ℓ_maks = (0,66–2,8)×10⁻¹⁴ ℓ_P. Ramalan agen untuk dua sumber bertahan. Entri ini belum dapat gagal sebelum ℓ diturunkan.  
+  *Rujukan:* figur [LIV_K4.png](figur/LIV_K4.png) · kode [liv_k4.py](kode/liv_k4.py), [fig_liv_k4.py](kode/fig_liv_k4.py) · data [prereg_LIV_K4.json](data/prereg_LIV_K4.json), [LIV_K4_hasil.json](data/LIV_K4_hasil.json)
+
 <a name="neraca"></a>
 ## Neraca falsifikasi per entri
 
-Tabel ini memuat ke-70 entri Daftar Falsifikasi pada versi terakhirnya (v36, 9 September 2026), dengan tanggal entri pertama tercatat dan setiap perubahan statusnya. Status dibaca dari penanda awal kolom status, bukan dari kolom kriteria gagal. Versi v1 memakai format status lain dan tidak dicacah, sehingga entri tertua tercatat mulai v2 (19 Juli 2026). Temuan sesudah 9 September belum dimasukkan ke neraca; ringkasannya ada di bagian berikut.
+Tabel ini memuat ke-75 entri Daftar Falsifikasi pada versi terakhirnya (v37, 2 Desember 2026), dengan tanggal entri pertama tercatat dan setiap perubahan statusnya. Status dibaca dari penanda awal kolom status, bukan dari kolom kriteria gagal. Versi v1 memakai format status lain dan tidak dicacah, sehingga entri tertua tercatat mulai v2 (19 Juli 2026). Status DICABUT, baru di v37, berarti klaim ditarik karena masukannya gugur atau targetnya terpasang, tanpa vonis data. Temuan yang dijahit di v37 diringkas di bagian berikut.
 
 | entri | klaim | status di versi terakhir | tercatat pertama | perubahan status |
 |---|---|---|---|---|
@@ -1829,8 +1846,8 @@ Tabel ini memuat ke-70 entri Daftar Falsifikasi pada versi terakhirnya (v36, 9 S
 | A4 | Jacobson $\delta U=T\delta S$ | LOLOS | 19 Juli 2026 | — |
 | A5 | $c$-universal (Lieb–Robinson) | LOLOS | 19 Juli 2026 | — |
 | A6 | Dispersi mode-Dirac linear+isotropik IR | LOLOS | 19 Juli 2026 | — |
-| A7 | Energi-gelap $w=-1+\mathbb{D}/3$ | LOLOS | 19 Juli 2026 | — |
-| A8 | $\mathbb{D}$ dua-saksi (langit↔substrat) | LOLOS | 19 Juli 2026 | — |
+| A7 | Energi-gelap $w=-1+\mathbb{D}/3$ | DICABUT | 19 Juli 2026 | LOLOS (19 Juli 2026) → DICABUT (2 Desember 2026) |
+| A8 | $\mathbb{D}$ dua-saksi (langit↔substrat) | DIFALSIFIKASI | 19 Juli 2026 | LOLOS (19 Juli 2026) → DIFALSIFIKASI (2 Desember 2026) |
 | A9 | Struktur-gauge Model Standar (holonomi) | LOLOS | 19 Juli 2026 | — |
 | A10 | Heisenberg $\Delta X\Delta P\to\hbar/2$ (IR) dari $[X,P]{=}i\hbar(I{-}L_{\rm sym})$ | LOLOS | 23 Juli 2026 | — |
 | A11 | Struktur-δ kanonik-4D $[X_\mu,P_\nu]{=}i\hbar\delta_{\mu\nu}(I{-}L_\mu)$ (ruang-waktu ortogonal) | LOLOS | 23 Juli 2026 | — |
@@ -1850,7 +1867,7 @@ Tabel ini memuat ke-70 entri Daftar Falsifikasi pada versi terakhirnya (v36, 9 S
 | A25 | No-go: tak-ada fungsional-informasi-STATIK DARI MOMEN-SPEKTRAL-RENDAH, TANPA target-dimensi terpasang, memilih $d{=}4$ | LOLOS | 27 Juli 2026 | — |
 | A26 | Aksi Benincasa–Dowker menekan fase-crumpled-KR di-bawah-entropinya | LOLOS | 27 Juli 2026 | — |
 | A27 | Aksi-LOKAL $S_{BD}-\gamma_0 r_{AB}^\alpha$ ($\alpha,\gamma_0$ konstan): seleksi-4D size-invariant | DIFALSIFIKASI | 27 Juli 2026 | LOLOS (27 Juli 2026) → AKTIF (27 Juli 2026) → DIFALSIFIKASI (28 Juli 2026) |
-| A28 | Aksi-NON-LOKAL (BD-ter-smear-Sorkin + $d_{MM}$-intensif, mesoskala $\epsilon{=}c/N$): seleksi-4D size-invariant + uniter | AKTIF | 29 Juli 2026 | AKTIF (29 Juli 2026) → LOLOS (30 Juli 2026) → AKTIF (30 Juli 2026) |
+| A28 | Aksi-NON-LOKAL (BD-ter-smear-Sorkin + $d_{MM}$-intensif, mesoskala $\epsilon{=}c/N$): seleksi-4D size-invariant + uniter | DICABUT | 29 Juli 2026 | AKTIF (29 Juli 2026) → LOLOS (30 Juli 2026) → AKTIF (30 Juli 2026) → DICABUT (2 Desember 2026) |
 | B1 | T3 — aturan-tumbuh "sambung-tetangga-spektral" melahirkan manifold | DIFALSIFIKASI | 19 Juli 2026 | — |
 | B2 | T5 — aliran Forman–Ricci konservatif memilih $d=4$ | DIFALSIFIKASI | 19 Juli 2026 | — |
 | B3 | T5b — KPM+aliran-non-konservatif memilih $d=4$ | DIFALSIFIKASI | 19 Juli 2026 | — |
@@ -1873,6 +1890,9 @@ Tabel ini memuat ke-70 entri Daftar Falsifikasi pada versi terakhirnya (v36, 9 S
 | B20 | DAG-urutan-lahir kun adalah causal-set manifold-like (dimensi Myrheim–Meyer sejati) | DIFALSIFIKASI | 31 Juli 2026 | — |
 | B21 | Lokalitas HC-M adalah sifat STRUKTURAL (bukan artefak kotak-berhingga) | DIFALSIFIKASI | 8 September 2026 | — |
 | B22 | Cutoff-derajat kovarian menekan hub TANPA merusak struktur kausal | DIFALSIFIKASI | 8 September 2026 | — |
+| B23 | Urutan-lahir pembawa difusif (graf jejak Uji 7, makalah PSI v1.0) memberi urutan kausal manifold-like — calon panah waktu PSI VI | DIFALSIFIKASI | 2 Desember 2026 | — |
+| B24 | Statistik spektrum $H=L_{\rm sym}+i\varepsilon K_n$ melupakan kemiringan $\varepsilon$ (prediksi P-a, KMR1) | DIFALSIFIKASI | 2 Desember 2026 | — |
+| B25 | Panah waktu "dari pertumbuhan" (makalah *Sintesis Terpadu Makalah I–IV*, Prediksi 5 dan Postulat 6) adalah sifat dinamika graf yang tumbuh, bukan sekadar asimetri protokol | DIFALSIFIKASI | 2 Desember 2026 | — |
 | C1 | Prediksi-CMB $n_s=5-d_s$ (diferensial) | AKTIF | 19 Juli 2026 | — |
 | C2 | Gerbang-dinamik $\Delta(N)\to0$ (satu-angka $\mathbb{D}=0{,}035$) | AKTIF | 19 Juli 2026 | — |
 | C3 | Cacah-generasi $=3$ dari panah-waktu (rute-Jarlskog) | AKTIF | 19 Juli 2026 | — |
@@ -1881,6 +1901,7 @@ Tabel ini memuat ke-70 entri Daftar Falsifikasi pada versi terakhirnya (v36, 9 S
 | C6 | Penyatuan GR–QM penuh (limit-kontinum orde-2) | AKTIF | 19 Juli 2026 | — |
 | C7 | Koreksi-normalisasi Burnside pada bobot-ensembel R5 | AKTIF | 19 Juli 2026 | — |
 | C8 | Problem-horizon: keseragaman dari benih-tunggal | AKTIF | 25 Juli 2026 | — |
+| C9 | $J$ menyimpan kemiringan $\varepsilon$ sebagai angka yang dapat dibaca kembali (prediksi P-b, KMR1) | AKTIF | 2 Desember 2026 | — |
 | D1 | Eksponen kelengkungan $a_1/a_0\sim N^{-2/d}$ (tervalidasi $S^2,S^3$, blok-4) | BELUM-DIUJI | 19 Juli 2026 | — |
 | D2 | Fluktuasi-kurvatur-gravitasi-kuantum $\sigma(a_1)\propto N_4^{-1/2}$ | BELUM-DIUJI | 19 Juli 2026 | — |
 | D3 | Butir-waktu-universal $t_\perp^{\rm ML}=\tfrac{\pi}{2}t_P$ | BELUM-DIUJI | 19 Juli 2026 | — |
@@ -1893,29 +1914,33 @@ Tabel ini memuat ke-70 entri Daftar Falsifikasi pada versi terakhirnya (v36, 9 S
 | D10 | Kuantisasi-massa via indeks-aksi $n$ (tangga $E_n{=}{-}V_0{+}Cn^2$, Bohr–Sommerfeld) — bukan jarak-$R$ | BELUM-DIUJI | 26 Juli 2026 | — |
 | D11 | Massa-generasi tertaut CP: K_skew-mati $\to$ 3-lepton DEGENERAT | BELUM-DIUJI | 26 Juli 2026 | — |
 | D12 | Aturan-tumbuh-KAUSAL PSI ber-atraktor-4D | SEBAGIAN-DIUJI | 27 Juli 2026 | BELUM-DIUJI (27 Juli 2026) → SEBAGIAN-DIUJI (27 Juli 2026) |
+| D13 | Pelanggaran Lorentz dari simpul spin-1 kristal $K_4$ bebas (foton = eksitasi simpul; satu sisi graf sepanjang $\ell$; identifikasi satu-simpul H-LIV-a) | BELUM-DIUJI | 2 Desember 2026 | — |
 
 <a name="koreksi"></a>
 ## Koreksi dan pembalikan
 
-Daftar ini memuat pembalikan yang tercatat di neraca sendiri dan temuan sesudah versi terakhir neraca (9 September 2026). Temuan sesudah tanggal itu belum dimasukkan ke dokumen-master.
+Daftar ini memuat pembalikan yang tercatat di neraca sendiri dan temuan sesudah neraca v36 (9 September 2026). Neraca v37 (2 Desember 2026) menjahit semuanya; makalah-master, Daftar Utang, dan papan skor belum diperbarui.
 
 - **28 Juli 2026** — A27 (aksi lokal) diturunkan dari lolos (27 Juli) ke difalsifikasi: γ₀ hanyut −28% secara monoton sampai N ≤ 24.000. — [PSI-SIG_UjiAlphaNbesar.md](docs/PSI-SIG_UjiAlphaNbesar.md)
 - **30 Juli 2026** — A28 (aksi non-lokal) dicatat lolos lalu diturunkan ke aktif-berisiko pada hari yang sama: asimtot Richardson deret tujuh titik (N = 1.000–32.000) memberi 0,0684, bukan 1/9 (−9,6σ), sehingga syarat-4 dirancang ulang. — [PSI-SIG_SeranganAksiNonLokal.md](docs/PSI-SIG_SeranganAksiNonLokal.md)
 - **8 September 2026** — Tanggapan atas kajian review pengguna: sebelas temuan diterima, dua obstruksi baru terbukti, satu klaim dicabut. — [Kajian_Teori_Idris_Derivasi_dan_Perbaikan.md](docs/Kajian_Teori_Idris_Derivasi_dan_Perbaikan.md) · [PSI-SIG_Tanggapan_KajianReview.md](docs/PSI-SIG_Tanggapan_KajianReview.md)
-- **27 Oktober 2026** — Limit definisi estimator pada torus-4D adalah tepat 4; (d_s − 4)L² mendatar di 91,5–91,6 untuk L = 640–4.000. Konsekuensinya: A8 gugur pada kriteria gagalnya sendiri (7,9σ), A7 dan D8 kehilangan masukan, dan relasi n_s = 5 − d_s tak lagi punya titik kerja yang cocok dengan data. Belum dimasukkan ke neraca. — [Teori_Idris_Tinjauan_Menyeluruh.md](docs/Teori_Idris_Tinjauan_Menyeluruh.md)
-- **28 Oktober 2026** — Panah waktu "dari pertumbuhan" di makalah Sintesis (Prediksi 5, Postulat 6) ternyata tautologis: sistem kembali sampai 10⁻¹² bila pertumbuhan dicerminkan, jadi panahnya adalah asimetri protokol. — [PSI-SIG_Penilaian_MakalahSintesis.md](docs/PSI-SIG_Penilaian_MakalahSintesis.md)
-- **1 November 2026** — Bunyi G-1b, "tanda J mengikuti orientasi panah waktu", benar di dalam satu realisasi tetapi tidak antar-realisasi. Belum dimasukkan ke neraca. — [PSI-SIG_KMR1_MemoriKemiringan.md](docs/PSI-SIG_KMR1_MemoriKemiringan.md)
+- **27 Oktober 2026** — Limit definisi estimator pada torus-4D adalah 4 (tepatnya 4 − 4,95×10⁻⁹, dikoreksi 27 November); (d_s − 4)L² mendatar di 91,5–91,6 untuk L = 640–4.000. Konsekuensinya: A8 gugur pada kriteria gagalnya sendiri (7,9σ), A7 dan D8 kehilangan masukan, dan relasi n_s = 5 − d_s tak lagi punya titik kerja yang cocok dengan data. Masuk neraca v37: A8 difalsifikasi dan A7 dicabut. Verifikasi 27 November mengoreksi limitnya menjadi 4 − 4,95×10⁻⁹. — [Teori_Idris_Tinjauan_Menyeluruh.md](docs/Teori_Idris_Tinjauan_Menyeluruh.md)
+- **28 Oktober 2026** — Panah waktu "dari pertumbuhan" di makalah Sintesis (Prediksi 5, Postulat 6) ternyata tautologis: sistem kembali sampai 10⁻¹² bila pertumbuhan dicerminkan, jadi panahnya adalah asimetri protokol. Masuk neraca v37 sebagai B25. — [PSI-SIG_Penilaian_MakalahSintesis.md](docs/PSI-SIG_Penilaian_MakalahSintesis.md)
+- **1 November 2026** — Bunyi G-1b, "tanda J mengikuti orientasi panah waktu", benar di dalam satu realisasi tetapi tidak antar-realisasi. Masuk neraca v37 sebagai B24 (gugur) dan C9 (aktif-berisiko, tak terputuskan). — [PSI-SIG_KMR1_MemoriKemiringan.md](docs/PSI-SIG_KMR1_MemoriKemiringan.md)
 - **2 November 2026** — Audit neraca: ke-26 entri lolos pertama kali lolos sebelum pra-registrasi pertama, sesudahnya sembilan entri baru semuanya difalsifikasi, dan dua entri (A27, A28) pernah lolos lalu diturunkan. — [audit_neraca.png](figur/audit_neraca.png) · [audit_series.json](data/audit_series.json)
-- **3 November 2026** — Setiap rute "mengapa 4" yang tampak berhasil ternyata memasang dimensi di aksi, koefisien, atau embedding-nya — termasuk A28 lewat koefisien b = (1, −9, 16, −8) dan penalti γ(d_MM − 4)². — [PSI-SIG_ArahBaru_PascaStagnasi.md](docs/PSI-SIG_ArahBaru_PascaStagnasi.md)
+- **3 November 2026** — Setiap rute "mengapa 4" yang tampak berhasil ternyata memasang dimensi di aksi, koefisien, atau embedding-nya — termasuk A28 lewat koefisien b = (1, −9, 16, −8) dan penalti γ(d_MM − 4)². A28 dicabut di neraca v37 karena alasan ini. — [PSI-SIG_ArahBaru_PascaStagnasi.md](docs/PSI-SIG_ArahBaru_PascaStagnasi.md)
 - **3 November 2026** — Kelebihan ukuran-hingga mengikuti (d_s − 4)L² → C = 2π²⟨1/c⟩ = 91,59 untuk jendela program, yaitu konvensi pilihan peneliti, bukan sifat kisi; konvensi jendela lain memberi kelebihan yang berselisih faktor 8,5. Kisi 4D sejati terbaca 4,677 pada L = 12. — [Naskah_HasilNegatif_DimensiEmergen.md](docs/Naskah_HasilNegatif_DimensiEmergen.md) · [fss_trap.png](figur/fss_trap.png)
 - **3 November 2026** — Dosir lampiran Grinberg versi 2 membetulkan arah A26 yang terbalik di versi 1 (kolom syarat gagal sempat terbaca sebagai hasil). Hiperkubus Q_n tidak pernah membaca dimensi n: langit-langitnya 0,557n. — [PSI-SIG_Dosir_LampiranGrinberg.md](docs/PSI-SIG_Dosir_LampiranGrinberg.md) · [hiperkubus_uji.png](figur/hiperkubus_uji.png)
-- **19 November 2026** — Dalam makalah PSI v1.0, angka 3 ditanggung PSI V (penutup abelian maksimal), bukan PSI III–IV; lantai β₁ ≥ 3 terbukti tanpa memerlukan minimalitas. Urutan-lahir pembawa pejalan-acak bukan urutan kausal manifold (KJ1). — [PSI-SIG_Dosir_MakalahPSI_v1.md](docs/PSI-SIG_Dosir_MakalahPSI_v1.md) · [PSI-SIG_ArsitekturDuaPanah_KJ1.md](docs/PSI-SIG_ArsitekturDuaPanah_KJ1.md)
+- **19 November 2026** — Dalam makalah PSI v1.0, angka 3 ditanggung PSI V (penutup abelian maksimal), bukan PSI III–IV; lantai β₁ ≥ 3 terbukti tanpa memerlukan minimalitas. Urutan-lahir pembawa pejalan-acak bukan urutan kausal manifold (KJ1); masuk neraca v37 sebagai B23. — [PSI-SIG_Dosir_MakalahPSI_v1.md](docs/PSI-SIG_Dosir_MakalahPSI_v1.md) · [PSI-SIG_ArsitekturDuaPanah_KJ1.md](docs/PSI-SIG_ArsitekturDuaPanah_KJ1.md)
+- **27 November 2026** — Verifikasi telaah ilmiah: limit penggaris torus-4D yang tertulis adalah 4 − 4,95×10⁻⁹, bukan tepat 4 seperti tertulis pada 27 Oktober. Kelebihan terkoreksi (d_s − 4 + δ_u)L² → 91,587 sesuai prediksi 2π²⟨1/c⟩; vonis A8 tidak berubah. — [torus_koreksi.json](data/torus_koreksi.json)
+- **2 Desember 2026** — Rekomendasi pasca-telaah 27 November menulis bahwa kristal K₄ bebas tertolak faktor sekitar 4,7 oleh batas waktu-tempuh LHAASO, sehingga ℓ ≤ 0,21 ℓ_P. Kanalnya keliru: di bawah identifikasi satu-simpul koreksi linearnya murni birefringen, sehingga batas yang mengikat adalah polarisasi, sekitar empat belas orde besaran lebih ketat; arah sumber juga tidak boleh diabaikan. Pra-registrasi D13 salah menyebut penulis *Phys. Rev. D* 109, L081501 (Piran dan Ofengeim, bukan Finke dan Razzaque); angkanya benar. — [PSI-SIG_LIV_K4_Ramalan.md](docs/PSI-SIG_LIV_K4_Ramalan.md)
 
 ## Cara garis waktu ini dibuat
 
 - Tanggal setiap entri adalah tanggal artefak pertama kali disimpan di lingkungan kerja (WITA, UTC+8), bukan tanggal komit git. Ke-801 berkas repositori dicocokkan ke artefak asalnya lewat checksum SHA-256, dan semuanya tercocok. Berkas di repositori adalah versi terakhirnya; dokumen yang direvisi pada hari lain diberi keterangan *Direvisi sampai*.
 - Butir *Langkah*, *Diuji*, *Hasil*, dan label status setiap dokumen diringkas oleh model bahasa dari teks dokumen itu sendiri, dengan aturan bahwa kriteria pra-registrasi, titik gagal, dan prediksi tidak dihitung sebagai hasil. Setiap angka dalam ringkasan dicocokkan secara mekanis ke teks sumbernya, ketidakcocokan yang tersisa diperiksa manual, dan lima dokumen yang gagal diringkas otomatis ditulis tangan. Dokumen aslinya tetap rujukan yang berwenang.
 - Rujukan figur, skrip, dan data per dokumen diambil dari penyebutan nama berkas dan penanda gambar di dalam dokumen. Berkas yang tidak dirujuk dokumen mana pun dicantumkan pada tanggalnya sendiri, sehingga setiap berkas repositori tertaut minimal sekali.
-- Neraca per entri diambil dari 35 versi Daftar Falsifikasi (v2–v36).
+- Neraca per entri diambil dari 35 versi Daftar Falsifikasi (v2–v36). Perubahan v37 (2 Desember 2026) dicatat dari selisih kolom status v36 → v37.
+- Entri sesudah 26 November 2026 ditulis tangan saat berkasnya ditambahkan, dengan format yang sama, sehingga `kode/build_index.py` tetap membacanya.
 - Arsip ini memuat keluaran kerja, bukan percakapannya. Uji yang tidak menghasilkan dokumen tersimpan tidak tercatat di sini.
 - Sebagian dokumen di docs/ memuat penanda gambar internal lingkungan kerja yang tidak dirender GitHub. Figurnya tetap tersedia di figur/ dan ditautkan dari garis waktu ini.

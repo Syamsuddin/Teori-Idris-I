@@ -40,11 +40,12 @@ TOPIK = [
       r"Posisi_Kandidat_ToE", r"Naskah_HasilNegatif", r"Naskah_Fondasi_Gelombang1", r"Penjelasan_Populer",
       r"PSI-SIG_Makalah_", r"Status_Penyatuan", r"Status_Penyeberangan", r"Rxx_BingkaiUtuh"]),
     ("arah", "Arah baru dan penilaian makalah pengguna",
-     "Usulan arah setelah stagnasi, makalah PSI v1.0, kajian review pengguna, dan penilaian naskah kiriman.",
+     "Usulan arah setelah stagnasi, makalah PSI v1.0 dan ramalan pelanggaran Lorentz kristal K4-nya (D13), "
+     "kajian review pengguna, dan penilaian naskah kiriman.",
      [r"ArahBaru", r"Arah_Baru", r"Dosir_MakalahPSI", r"Dosir_LampiranGrinberg", r"^Lampiran",
       r"Penilaian_Makalah", r"Usulan_Postulat", r"^Kajian_Teori_Idris", r"Tanggapan_KajianReview",
       r"Dosir_TinjauanDimensiSignature", r"Analisis_Naskah", r"Analisis_MakalahImajiner",
-      r"Analisis_Kerangka_Lain", r"Analisis_Terobosan_Utang", r"ArsitekturDuaPanah"]),
+      r"Analisis_Kerangka_Lain", r"Analisis_Terobosan_Utang", r"ArsitekturDuaPanah", r"LIV_K4"]),
     ("dimensi", "Dimensi emergen, estimator, dan seleksi dimensi",
      "Fondasi PSI/SIG, kalibrasi estimator d_s, aturan tumbuh awal, uji seleksi-4D (statik, variasional, "
      "dinamis), dan finite-size scaling.",

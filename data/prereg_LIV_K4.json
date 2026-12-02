@@ -1,0 +1,89 @@
+{
+ "judul": "LIV-K4 — ramalan pelanggaran Lorentz dari simpul spin-1 kristal K4 bebas (entri neraca D13)",
+ "dibekukan_utc": "2026-12-02T14:32:46Z",
+ "induk": "Rekomendasi pasca-telaah 27 Nov 2026, langkah 4 ('bekukan ramalan pelanggaran Lorentz linear sebagai entri D'), disetujui pengguna 2 Des 2026. Telaah sumber: 'Telaah ilmiah atas Teori Idris I' (arsip komit 9b3612a).",
+ "status_buta": {
+  "TIDAK_BUTA": "Sebelum pembekuan SUDAH DILIHAT: (1) 27 Nov — laju simpul dan koefisien c(n) pada 300 arah acak; angka kappa 2,12/3,23 dan klaim 'kristal bebas tertolak ~4,7x, perlu ell <= 0,21 ell_P' (dihitung dengan batas '10 E_P' dan arah terburuk). (2) 2 Des — c(n) pada 4000 arah Fibonacci: kappa min 2,1213 di <111>, kappa tak hingga di <100>; hukum c = S2/8 cocok 1,8e-16; pita datar -1/16 + S4/8; simpul Weyl 1/(24 sqrt3) +- xyz/4; selisih frekuensi helisitas nol di [100], 0,0625 q^2 di [110], 0,0833 q^2 di [111]; frekuensi rerata helisitas tanpa suku q^2. (3) Pecahan arah lolos dihitung sekali dengan batas sementara yang sebagian SALAH (21,1e19 dan 13,8e19 GeV tidak didukung sumber mana pun; dibuang).",
+  "BELUM_DIHITUNG": "sigma(psi) dua-sumber; seluruh tabel akhir dengan batas terverifikasi di bawah; rentang E_QG,2 rerata helisitas."
+ },
+ "objek": "Kristal K4 = penutup abelian maksimal graf lengkap K4 (Sunada 2008), kisi bcc, empat simpul per sel; H = A (matriks ketetanggaan); L = 3I - A dan L_sym = I - A/3 punya vektor eigen sama, sehingga rasio kappa tak bergantung pilihan operator. Satuan t = 1, a = 1, d_nn = sqrt2/4. Bebas, tanpa interaksi, tanpa respons-balik geometri.",
+ "identifikasi_dibekukan": {
+  "H-LIV-a (UTAMA)": "Foton = eksitasi simpul spin-1 di Gamma (E = -1); dua helisitas = kerucut atas dan bawah simpul yang sama (medan nyata / Riemann-Silberstein; satu keadaan acuan). v_simpul = c. Satu sisi graf sepanjang ell; E_P = hbar c/ell_P = 1,22e19 GeV.",
+  "H-LIV-b (dicatat hanya untuk menutup peralihan pasca-hoc)": "Dua helisitas dari dua simpul (partikel Gamma + lubang H, atau cerminnya). Menuntut dua keadaan acuan pada E = -1 dan E = +1, bertentangan dengan syarat gerbang kerucut (iii). Peralihan ke H-LIV-b sesudah ell diturunkan hanya sah lewat entri neraca BARU dengan argumen mandiri, bukan dengan menyunting D13.",
+  "orientasi": "Orientasi kristal terhadap langit = 3 sudut Euler bebas, SATU orientasi untuk semua sumber; arah rambat n = arah sumber dalam bingkai kubik kristal."
+ },
+ "ramalan_bersyarat": {
+  "bentuk": "Di bawah H-LIV-a: koreksi orde-pertama murni birefringen, w_pm = k(1 pm eta(n) k/E_P) dengan eta(n) = (S2(n)/sqrt2)(ell/ell_P), S2 = nx^2 ny^2 + ny^2 nz^2 + nz^2 nx^2 in [0, 1/3]; tanpa geser waktu-tempuh linear pada rerata helisitas; rerata helisitas hanya koreksi kuadratik subluminal.",
+  "konvensi_eta": "Sama dengan Wei 2025: w_pm = k(1 pm eta k/E_Pl), E_QG = E_Pl/(2 eta).",
+  "konvensi_waktu_tempuh": "Sama dengan LHAASO 2024: v = c(1 - s (n+1)/2 (E/E_QG,n)^n)."
+ },
+ "batas_data": {
+  "polarisasi": [
+   {
+    "sumber": "Wei 2025, arXiv:2503.18277",
+    "objek": "GRB 160623A (polarimetri terpilah-energi)",
+    "eta_maks": 5.8e-16,
+    "kutipan": "η<5.8×10^(-16), which corresponds to E_(QG)>1.1×10^(34)GeV"
+   }
+  ],
+  "waktu_tempuh_n1": [
+   {
+    "sumber": "LHAASO Collaboration 2024, PRL 133, 071501 (arXiv:2402.06009)",
+    "E_QG1_sub_GeV": 1e+20,
+    "E_QG1_sup_GeV": 1.1e+20,
+    "kutipan": "E_(QG,1)>1.0×10^(20)GeV (E_(QG,1)>1.1×10^(20)GeV), considering a subluminal (superluminal) LIV effect"
+   },
+   {
+    "sumber": "Yang dkk. 2024, JCAP 04, 060 (arXiv:2312.09079), metode ML",
+    "E_QG1_sub_GeV": 1.47e+20,
+    "E_QG1_sup_GeV": 6.5e+19,
+    "kutipan": "E_QG,1 > 14.7 (6.5) × 10^19 GeV for the subluminal (superluminal) scenario of n = 1"
+   },
+   {
+    "sumber": "Finke & Razzaque 2024, PRD 109, L081501 (arXiv:2308.03031)",
+    "E_QG1_sub_EP": 5.9,
+    "E_QG1_sup_EP": 6.2,
+    "kutipan": "lower limit on the subluminal (superluminal) LIV scale of 5.9(6.2)E_(pl)"
+   }
+  ],
+  "waktu_tempuh_n2": [
+   {
+    "sumber": "LHAASO Collaboration 2024",
+    "E_QG2_EP": 6e-08,
+    "kutipan": "E_QG,2>6×10^−8 E_Pl for the quadratic LIV effect"
+   }
+  ],
+  "E_Pl_GeV": 1.22e+19,
+  "catatan": "Ketiga batas waktu-tempuh berasal dari SATU sumber (GRB 221009A). Batas polarisasi mengandaikan sudut polarisasi intrinsik tak bergantung energi."
+ },
+ "kontrol_wajib": {
+  "K1": "laju simpul: |v_spin1 - 1/2| dan |v_Weyl - 1/(2 sqrt3)| < 1e-9; pita datar w = 0",
+  "K2": "isotropi kuadrat dasar spektrum (Gamma, E = 3): simpangan relatif < 1e-9",
+  "K3": "pembalikan waktu di Gamma dan H: c kerucut atas = c kerucut bawah, < 1e-10",
+  "K4": "gangguan terdegenerasi vs cocok polinom: < 1e-5",
+  "K5": "simetri kiral (kisi bipartit): c_H(n) = -c_Gamma(n), < 1e-10",
+  "K6": "hukum sudut: max |c(n) - S2(n)/8| < 1e-12 atas 4000 arah",
+  "K7": "rerata helisitas tanpa suku q^2 dan selisih helisitas nol sepanjang [100]: < 1e-9",
+  "aturan": "Bila satu kontrol gagal, tak satu angka pun dari skrip ini dibekukan ke neraca."
+ },
+ "aturan_ell_maks": {
+  "polarisasi_H-LIV-a": "ell_maks/ell_P = max_R min_i [sqrt2 eta_i / S2(R n_i)] atas semua sumber terpolarisasi beserta posisinya",
+  "dua_sumber_eta_sama": "ell_maks(psi)/ell_P = sqrt2 eta / sigma(psi), sigma(psi) = min_{a.b = cos psi} max(S2(a), S2(b))",
+  "waktu_tempuh_H-LIV-b": "ell_maks/ell_P = max_R min_i [1/(sqrt2 S2(R n_i) B_i)], B_i = batas E_QG,1/E_P sesuai tanda cabang",
+  "satu_sumber": "orientasi bebas selalu meloloskan satu sumber (S2 = 0 di <100>); dilaporkan sebagai pecahan orientasi (ukuran Haar) yang lolos pada ell = ell_P"
+ },
+ "ramalan_agen": "sigma(psi) = min(sin^2 psi, cos^2 psi)/4 (optimum sebidang), sehingga sigma(psi) <= 1/8 dan nol hanya di psi = 0, 90, 180 derajat. Gugur bila pencarian numerik menemukan konfigurasi tak-sebidang dengan sigma lebih kecil sebesar > 1e-6.",
+ "titik_gagal_D13": {
+  "F1": "Sektor gravitasi (atau derivasi apa pun di dalam program) menetapkan ell > ell_maks polarisasi di bawah H-LIV-a -> D13 DIFALSIFIKASI.",
+  "F2": "Dalam H-LIV-b (hanya lewat entri baru): ell > ell_maks waktu-tempuh -> entri itu DIFALSIFIKASI.",
+  "dicabut_bila": "Program menetapkan bahwa foton BUKAN eksitasi simpul kristal K4, atau interaksi mengubah koefisien; D13 dicabut dan diganti entri baru, bukan disunting.",
+  "tak_dapat_difalsifikasi_sekarang": "Selama ell bebas, D13 hanya membatasi ell; ia baru dapat gagal setelah ell diturunkan."
+ },
+ "larangan": [
+  "identifikasi foton tidak diganti sesudah ell diturunkan",
+  "satu orientasi untuk semua sumber",
+  "sumber data boleh ditambah, tidak boleh dibuang",
+  "ambang dan konvensi tidak digeser",
+  "semua kontrol dan hasil dilaporkan"
+ ]
+}

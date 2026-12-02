@@ -22,25 +22,30 @@ klaim.
   yang konsisten dengan ruang-waktu 4D teramati. Pertanyaan lanjutannya mencakup perilaku skala
   Planck dan kausalitas emergen, untuk mendukung atau menggugurkan postulat.
 
-## 2. Keadaan program saat ini (per 26 November 2026)
+## 2. Keadaan program saat ini (per 2 Desember 2026)
 
 Jangan berangkat dari papan skor atau dari klaim lama di makalah-master. Keadaan sebenarnya:
 
-- **Neraca v36 (9 September 2026)** di `docs/PSI-SIG_Daftar_Falsifikasi.md`: 26 lolos,
-  23 difalsifikasi, 9 aktif-berisiko, 11 belum diuji, 1 sebagian diuji. Neraca ini **sudah basi**.
-  Temuan sesudah 9 September belum dijahit ke dokumen-master. Daftarnya ada di bagian
-  *Koreksi dan pembalikan* di `TIME_LINE.md`.
-- **Audit 2 November 2026:** ke-26 entri lolos semuanya tercatat sebelum pra-registrasi pertama
-  (30 Juli 2026). Sesudah itu tidak ada entri lolos baru, dan sembilan entri baru (B14–B22)
-  semuanya difalsifikasi. Entri lolos yang menanggung beban tetapi belum diuji ulang di bawah
+- **Neraca v37 (2 Desember 2026)** di `docs/PSI-SIG_Daftar_Falsifikasi.md`: 24 lolos,
+  27 difalsifikasi, 2 dicabut, 9 aktif-berisiko, 12 belum diuji, 1 sebagian diuji. v37 menjahit
+  semua temuan sesudah v36; riwayatnya ada di bagian *Koreksi dan pembalikan* di `TIME_LINE.md`.
+  Status tiap klaim utama ada di `STATUS_KLAIM.md`. Perbarui neraca, register itu, dan
+  `assets/neraca.svg` (lewat `kode/build_readme_assets.py`) dalam komit yang sama. Makalah-master,
+  Daftar Utang, dan papan skor **belum** diperbarui dan masih memuat klaim lama.
+- **Audit 2 November 2026, diperbarui di v37:** ke-24 entri lolos semuanya tercatat sebelum
+  pra-registrasi pertama (30 Juli 2026). Sesudah itu 14 entri baru masuk neraca (B14–B25
+  difalsifikasi, C9 aktif-berisiko, D13 belum diuji) dan tak satu pun lolos. Entri lolos yang menanggung beban tetapi belum diuji ulang di bawah
   pra-registrasi diperlakukan sebagai **pra-protokol**.
 - **Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 sudah gugur.** Pada torus-4D, limit estimator yang
-  tertulis tepat bernilai 4, jadi 0,035 adalah ekor C/L² dari ekstrapolasi berlengan pendek.
-  Akibatnya A8 gugur oleh kriteria gagalnya sendiri (7,9σ), dan relasi n_s = 5 − d_s serta
-  w = −1 + 𝔻/3 kehilangan dasarnya. Jangan pakai 𝔻 sebagai masukan apa pun.
+  tertulis adalah 4 − 4,95×10⁻⁹, jadi 0,035 adalah ekor C/L² dari ekstrapolasi berlengan pendek.
+  Akibatnya A8 gugur oleh kriteria gagalnya sendiri (7,9σ), A7 (w = −1 + 𝔻/3) dicabut, dan
+  relasi n_s = 5 − d_s (C1) terjebak dilema: kedua cabangnya tertolak data. Jangan pakai 𝔻
+  sebagai masukan apa pun.
 - **Vonis tinjauan menyeluruh (27 Oktober 2026):** belum ada entri hidup yang sekaligus
   berhadapan dengan data eksternal, memberi angka tanpa parameter bebas, dan belum gugur.
-  Kontribusi program saat ini bersifat metodologis dan negatif.
+  Kontribusi program saat ini bersifat metodologis dan negatif. D13 (2 Desember) berhadapan
+  dengan data eksternal tetapi masih memuat satu parameter bebas, panjang sisi graf ℓ
+  (`docs/PSI-SIG_LIV_K4_Ramalan.md`).
 - **Arah aktif:** makalah PSI v1.0 (`makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf`,
   dinilai di `docs/PSI-SIG_Dosir_MakalahPSI_v1.md`). Makalah ini menurunkan tiga dimensi ruang
   tanpa memasangnya, dan rantainya terverifikasi. Batas yang wajib ikut disebut:
@@ -59,10 +64,10 @@ Jangan berangkat dari papan skor atau dari klaim lama di makalah-master. Keadaan
 
 ```
 makalah/  PDF terbit: buku, sintesis, PSI v1.0, R4-Kesatuan, Norma Interferensi
-docs/     276 Markdown: makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
-kode/     52 skrip: modul tifpy, skrip uji, pembangun figur dan dosir
-data/     198 berkas: 32 pra-registrasi beku (prereg_*.json) dan hasil (JSON/CSV)
-figur/    268 PNG hasil, masing-masing dengan keterangan metode di dalam gambar
+docs/     277 Markdown: makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
+kode/     58 berkas: modul tifpy, skrip uji, pembangun figur dan dosir
+data/     201 berkas: 33 pra-registrasi beku (prereg_*.json) dan hasil (JSON/CSV)
+figur/    269 PNG hasil, masing-masing dengan keterangan metode di dalam gambar
 ```
 
 **Mencari berkas: pakai `INDEX.md` lewat grep, jangan dibaca utuh (~190 KB).** Isinya: titik masuk,
@@ -74,7 +79,7 @@ data, atau kode (dan setelah entri TIME_LINE-nya ditulis). Jangan menyunting IND
 Dokumen baru di `docs/` perlu cocok dengan salah satu aturan `TOPIK` di skrip itu; jika tidak, ia
 masuk "Lain-lain" dan aturannya perlu ditambah.
 
-Urutan baca untuk konteks: `README.md` → `docs/PSI-SIG_Daftar_Falsifikasi.md` →
+Urutan baca untuk konteks: `README.md` → `STATUS_KLAIM.md` → `docs/PSI-SIG_Daftar_Falsifikasi.md` →
 `docs/Naskah_HasilNegatif_DimensiEmergen.md` → `docs/Teori_Idris_Tinjauan_Menyeluruh.md` →
 `TIME_LINE.md` (cari entri per tanggal atau kode uji). `docs/Teori_Idris_Makalah.md` adalah
 dokumen terpanjang. Bacalah per bagian, jangan seluruhnya.
