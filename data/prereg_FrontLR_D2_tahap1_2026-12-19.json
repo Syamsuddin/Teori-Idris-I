@@ -1,0 +1,27 @@
+{
+ "aturan": "Bila F1-F3 lolos, tahap 2 dibekukan dengan sha ini.",
+ "dibekukan_utc": "2026-12-18T22:49:11.187848+00:00",
+ "estimator": "front-epsilon: untuk tiap arah d (48 arah Fibonacci) dan kerucut sudut a (20 dan 30 derajat), r_eps(d) = jari-jari terbesar sel dalam kerucut dengan peluang per sel p(y) = sum_flag |psi|^2 >= p_eps. Rasio = maks_d r_eps / min_d r_eps. Posisi sel = indeks @ Tm (sama dengan v4).",
+ "gerbang": {
+  "F1": {
+   "nilai_diketahui": "rasio 1 (isotrop); r_eps untuk p_eps = 1e-6 = 60 + sqrt(8 ln 1e6) = 70.51",
+   "objek": "medan sintetis kulit bola p(y) = exp(-(r - 60)^2 / 8) pada grid sel L = 150 (posisi indeks @ Tm)",
+   "titik_gugur": "rasio 20 derajat > 1.01, atau |rmaks - 70.51| > 1.0"
+  },
+  "F2": {
+   "nilai_diketahui": "rasio 1.10 (sumbu z 1.10 kali), pada p_eps = 1e-6",
+   "objek": "medan sintetis kulit elipsoid: r diganti sqrt(x^2 + y^2 + (z/1.10)^2)",
+   "titik_gugur": "rasio 20 derajat di luar [1.09, 1.11]"
+  },
+  "F3": {
+   "nilai_diketahui": "L56: jari-jari dukungan (p > 0) <= 6.633 t",
+   "objek": "proses D2 (skrip v4) L = 60, t = 1..8, keadaan v4",
+   "titik_gugur": "dukungan melampaui 6.633 t di salah satu t"
+  }
+ },
+ "id": "prereg_FrontLR_D2_tahap1_2026-12-19",
+ "label": "TIDAK BUTA secara keseluruhan: rasio front massa 99% proses D2 (v4, prereg 61a20a5d) sudah terlihat",
+ "lema_rancangan": "L56 (kerucut tegas): satu langkah U_D2 menggeser amplitudo sejauh paling banyak 2 max|tau Tm| = 6.633 satuan koordinat, sehingga amplitudo tepat nol di luar jari-jari 6.633 t. Teorema (komposisi dua geseran per langkah); longgar sekitar 20 kali terhadap laju IR 2 kappa = 0.3172.",
+ "permintaan": "Pak Syams 19 Des 2026 06:47 WITA: 'lanjut jalan pengembangan selanjutnya dari naskah PDF catatan kuliah' = R3 di Telaah_Passarelli_InformasiKuantum_2026-12-19.md (estimator front Lieb-Robinson untuk U-C-Front-VPS)",
+ "tahap": "1 (gerbang pada kontrol; belum ada front-epsilon D2 yang dihitung)"
+}
