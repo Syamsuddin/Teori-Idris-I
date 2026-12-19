@@ -1,0 +1,24 @@
+{
+ "uji": "Uji Ulang Relaksasi Driston (pemisahan sektor, waktu panjang, daftar nada), tahap 1: gerbang",
+ "waktu": "2026-12-19 10:27 WITA (jam dibaca dari alat waktu pada 10:21; cap ini perkiraan sesudahnya)",
+ "konteks": "Uji ulang hasil ambigu PSI-SIG_UjiRelaksasiDriston_2026-12-19.md (aturan 7): pangkat peluruhan sekitar 1 pada t <= 72, dua bacaan belum terpisah: (a) asimtotik dari singularitas tak generik pada kerapatan keadaan, (b) peralihan. Uji ini menggabungkan UR-1 dan UR-2 naskah itu, karena Lema 77 membuat waktu panjang murah.",
+ "label_tidak_buta": "TIDAK BUTA untuk: pangkat sekitar 1 pada t <= 72, frekuensi ekor simpul 2.76 dan sisi 0.88 rad per detak. BUTA untuk: semua nilai pada t > 72, relaksasi per sektor, dan bentuk kerapatan keadaan.",
+ "pengembangan_sebelum_beku": "Kode jalan cepat (cepat_lib.py, sha256 367914e05e994a2de3eb342557d1d2f64214c4864f6d19f29453fa177b1740ae) sudah diperiksa: spektrum penuh 4+2+4 fase eigen cocok dengan jalan lama pada 20 titik q acak (selisih maks 1.5e-15). Tidak ada nilai relaksasi, histogram, atau kerapatan keadaan yang dihitung atau dibaca. Rancangan pertama berkas ini (lebar bin 1e-5, ambang G2 1e-8, G3 1e-7) diganti SEBELUM dibekukan dan sebelum gerbang apa pun dijalankan, karena taksiran galat pembulatan bin menunjukkan ambang itu tak tercapai (galat sekitar 2e-7); kini lebar bin 1e-6 dan ambang 1e-6, jauh di bawah sinyal yang diharapkan (sekitar 1e-3 pada t = 300).",
+ "lema_beku": {
+  "L77": "Pemisahan sektor. Misalkan eps_s,i(q), i = 1..4 (sektor skalar: nilai singular blok diskriminan sisi-simpul), eps_g,j(q), j = 1,2 (sektor foton: nilai singular tak nol blok sisi-muka), eps_u,k(q), k = 1..4 (sektor ubin: nilai singular blok ubin-muka), dengan eps = 2 arcsin(nilai singular). Tulis F_X(t) = rata-rata q dari jumlah pita cos(2 eps_X t). Maka delta_v = F_s/8, delta_e = -(F_s + F_g)/12, delta_f = (F_g + F_u)/12, delta_t = -F_u/8. Bukti: Lema 76; cos(2ht) fungsi h^2; h^2 blok-diagonal per kelas karena d1 d0 = 0 dan d2 d1 = 0; blok simpul hanya memuat sektor skalar, blok sisi skalar + foton, blok muka foton + ubin, blok ubin hanya ubin. Akibat: F_g = -12 delta_e - 8 delta_v adalah relaksasi sektor foton murni."
+ },
+ "setelan": {
+  "jalan_tepat": "jumlah cos langsung atas separuh kisi tergeser N^3 (cepat_lib.F_exact)",
+  "jalan_histogram": "histogram fase eigen berlebar 1e-6 pada [0, 2.0) per sektor (cepat_lib.hist), lalu jumlah cos atas pusat bin (F_from_hist); N utama 256, pembanding 224; t = 0..400",
+  "penduga_pangkat_panjang": "cepat_lib.alpha_long: akar rata-rata kuadrat pada [t0, 1.5 t0) untuk t0 dalam [100,115,132,152,175,200,230,265]; kemiringan kuadrat terkecil ln A terhadap ln tc",
+  "penduga_singularitas": "cepat_lib.sing_scale: letak fitur tertajam kerapatan keadaan dan pangkat skala s (0: lompatan, 1/2: akar, 1: mulus)"
+ },
+ "gerbang": {
+  "G1": "Jalan tepat pada N = 64 memulihkan delta_v, delta_f, delta_e, delta_t hasil uji pertama (occ_N64.npz, rata-rata kelas) untuk t = 0..72: maks selisih <= 1e-10. Ini sekaligus menguji Lema 77.",
+  "G2": "Jalan histogram lawan jalan tepat pada N = 64, t = 0..72: maks selisih keempat delta <= 1e-6.",
+  "G3": "Konvergensi kisi jalan histogram, N = 224 lawan N = 256, t = 0..400: maks selisih keempat delta <= 1e-6. Hanya selisih yang dicetak sebelum tahap 2 beku.",
+  "G4": "Kalibrasi penduga pangkat panjang pada (1/2) J0(4t)^d, t = 0..400: alpha = 0.5, 1.0, 1.5 untuk d = 1, 2, 3 dalam +-0.1.",
+  "G5": "Kalibrasi penduga singularitas pada kerapatan yang diketahui, dengan cacah sampel setara (sekitar 3.3e7): (i) kubus sederhana 3D, x = (cos kx + cos ky + cos kz + 3)/3, kisi tergeser 320^3, jendela cari [0.3, 1.7]: fitur tertajam harus singularitas van Hove (x = 2/3 atau 4/3 dalam +-0.005) dengan s dalam [0.35, 0.70]; (ii) pita 2D, x = 0.3 + 0.35 (cos kx + cos ky + 2)/2, kisi tergeser 5800^2, jendela cari [0.1, 0.5]: fitur tertajam harus tepi pita x = 0.3 dalam +-0.005 dengan |s| <= 0.15 (lompatan)."
+ },
+ "aturan": "Gagal gerbang mana pun: tahap 2 tidak dievaluasi sebelum adendum bertanggal. Ambang tidak digeser."
+}

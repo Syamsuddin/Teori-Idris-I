@@ -1,0 +1,25 @@
+{
+ "uji": "Uji Relaksasi Driston (proses D2, sektor materi, medan bebas), tahap 1: gerbang",
+ "waktu": "2026-12-19 10:00 WITA",
+ "konteks": "Arah U-a dari Telaah_Usulan_InformasiEnergi_2026-12-19.md. Pertanyaan: sesudah detak pertama, apakah bit awal tiap Driston benar-benar larut setempat (bukan hanya rata-rata waktunya, Lema 75), dan dengan hukum apa. Cakupan dipersempit dari rumusan telaah: hanya okupasi setempat; laju tumbuh keterjeratan TIDAK diuji di sini.",
+ "sudah_terlihat_tidak_buta": "Rata-rata waktu okupasi = 1/2 dan diagonal h_eff = 0 (cek deskriptif 19 Des, cek_deskriptif_InformasiEnergi.json). Kurva n_x(t) terhadap waktu belum pernah dihitung.",
+ "setelan": {
+  "operator": "V(q) = W^dagger U_D2 W, 20x20, basis Loewdin (cp_lib.heff_disc), urutan orbital v[0-3], f[4-9], e[10-15], t[16-19]",
+  "keadaan_awal": "Neel klasik: C0 = diag(1 pada v,f; 0 pada e,t), sama di tiap sel (angkatan klasik, Lema 53)",
+  "evolusi": "C(q,t) = V^t C0 V^-t; n_x(t) = rata-rata q dari C(q,t)_xx; delta_x(t) = n_x(t) - 1/2",
+  "kisi_q": "kisi tergeser cp_lib.grid(N); separuh kisi (indeks pertama < N/2) dengan simetri q -> -q; N utama 64, N pembanding 56",
+  "waktu": "t = 0..72 detak",
+  "kelas": "delta_v = rata-rata 4 orbital v; delta_e = rata-rata 6 orbital e; demikian pula f, t"
+ },
+ "lema_beku": {
+  "L76": "delta_x(t) = (1/2) S_x Integral rho_x(eps) cos(2 eps t) d eps, dengan rho_x kerapatan keadaan lokal orbital x dan S_x = +1 (v,f), -1 (e,t). Bukti: C0 = (1+S)/2 dan S h = -h S (Lema 69) memberi V^t S V^-t = exp(-2iht) S."
+ },
+ "penduga_pangkat": "A(t0) = akar rata-rata kuadrat delta(t) pada t0 <= t < 1.5 t0 (t <= 72), untuk t0 dalam [12,14,17,20,24,29,35,42,48]; tc = akar(t_awal * t_akhir) jendela; alpha = minus kemiringan kuadrat terkecil ln A terhadap ln tc.",
+ "gerbang": {
+  "G1": "N=8: n_x(0) = C0 (simpangan <= 1e-12); jumlah partikel per sel = 10 untuk semua t <= 72 (simpangan <= 1e-10); separuh kisi sama dengan kisi penuh (simpangan <= 1e-12).",
+  "G2": "Kalibrasi penduga pangkat pada fungsi yang diketahui, f_d(t) = (1/2) J0(4t)^d, t = 0..72: alpha = 0.5, 1.0, 1.5 untuk d = 1, 2, 3, masing-masing dalam +-0.1.",
+  "G3": "Konvergensi kisi: maks atas t <= 72 dan semua orbital dari |delta(N=56) - delta(N=64)| <= 1e-7. Hanya selisih yang dicetak; nilai delta tidak dibaca sebelum tahap 2 beku.",
+  "G4": "Dua jalan bebas (N=8): evolusi langsung lawan rumus L76 lewat nilai eigen dan vektor eigen, maks selisih <= 1e-10."
+ },
+ "aturan": "Gagal gerbang mana pun: tahap 2 tidak dibekukan sebelum adendum bertanggal. Ambang tidak digeser."
+}
