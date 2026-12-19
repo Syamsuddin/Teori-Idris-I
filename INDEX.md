@@ -2,7 +2,7 @@
 
 <!-- Dibangkitkan oleh kode/build_index.py dari TIME_LINE.md. Jangan disunting manual; ubah skripnya lalu jalankan ulang: python3 kode/build_index.py -->
 
-Peta seluruh isi repositori: 277 dokumen, 5 PDF, 269 figur, 201 berkas data (33 pra-registrasi), dan 58 berkas kode. Status dan ringkasan tiap dokumen diambil dari [TIME_LINE.md](TIME_LINE.md), yang tetap menjadi rujukan lengkap per tanggal. Status adalah status **pada tanggal dokumen itu**; beberapa klaim kemudian dikoreksi (lihat [Koreksi dan pembalikan](TIME_LINE.md#koreksi)).
+Peta seluruh isi repositori: 327 dokumen, 5 PDF, 269 figur, 254 berkas data (82 pra-registrasi), dan 59 berkas kode. Status dan ringkasan tiap dokumen diambil dari [TIME_LINE.md](TIME_LINE.md), yang tetap menjadi rujukan lengkap per tanggal. Status adalah status **pada tanggal dokumen itu**; beberapa klaim kemudian dikoreksi (lihat [Koreksi dan pembalikan](TIME_LINE.md#koreksi)).
 
 ## Cara memakai indeks ini
 
@@ -15,7 +15,7 @@ Peta seluruh isi repositori: 277 dokumen, 5 PDF, 269 figur, 201 berkas data (33 
 | arti awalan nama berkas (T3, R3g, U-…, B1′) | [§5 Konvensi nama](#5-konvensi-nama-berkas-dan-kode-uji) | — |
 | apa yang terjadi pada tanggal tertentu | [TIME_LINE.md](TIME_LINE.md) | `grep -n '### 19 November' TIME_LINE.md` |
 
-Label status: **GUGUR** 23, **LOLOS** 53, **SEBAGIAN** 12, **CAMPURAN** 85, **TAK-TERPUTUSKAN** 4, **TERKONFIRMASI** 11, **KOREKSI** 2, **RANCANGAN** 17, **KAJIAN** 47, **NASKAH** 18, **DOKUMEN-MASTER** 4, **CATATAN** 1. Definisinya ada di kepala [TIME_LINE.md](TIME_LINE.md). Penanda ✍ berarti dokumen ditulis pengguna, bukan keluaran sesi kerja.
+Label status: **GUGUR** 26, **LOLOS** 64, **SEBAGIAN** 17, **CAMPURAN** 93, **TAK-TERPUTUSKAN** 4, **TERKONFIRMASI** 11, **KOREKSI** 2, **RANCANGAN** 25, **KAJIAN** 59, **NASKAH** 21, **DOKUMEN-MASTER** 4, **CATATAN** 1. Definisinya ada di kepala [TIME_LINE.md](TIME_LINE.md). Penanda ✍ berarti dokumen ditulis pengguna, bukan keluaran sesi kerja.
 
 ## 1. Titik masuk
 
@@ -58,17 +58,18 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
 |---|---|---|
 | 2.1 | [Dokumen-master, neraca, dan protokol](#21-dokumen-master-neraca-dan-protokol) | 13 |
 | 2.2 | [Tinjauan, sintesis, naskah, dan narasi](#22-tinjauan-sintesis-naskah-dan-narasi) | 14 |
-| 2.3 | [Arah baru dan penilaian makalah pengguna](#23-arah-baru-dan-penilaian-makalah-pengguna) | 21 |
-| 2.4 | [Dimensi emergen, estimator, dan seleksi dimensi](#24-dimensi-emergen-estimator-dan-seleksi-dimensi) | 25 |
-| 2.5 | [Teorema keluarga graf kun dan diagnosis fase-blob](#25-teorema-keluarga-graf-kun-dan-diagnosis-fase-blob) | 36 |
-| 2.6 | [Serangan aksi atas seleksi-4D](#26-serangan-aksi-atas-seleksi-4d) | 14 |
-| 2.7 | [Lorentzian, kausalitas, CDT, dan uji L = 20](#27-lorentzian-kausalitas-cdt-dan-uji-l--20) | 32 |
-| 2.8 | [Gravitasi](#28-gravitasi) | 13 |
-| 2.9 | [Ranah kuantum](#29-ranah-kuantum) | 17 |
-| 2.10 | [Materi, gauge, generasi, dan Model Standar](#210-materi-gauge-generasi-dan-model-standar) | 37 |
-| 2.11 | [Waktu, Driston, kosmologi, dan skala Planck](#211-waktu-driston-kosmologi-dan-skala-planck) | 27 |
-| 2.12 | [Kajian pustaka dan dosir bidang](#212-kajian-pustaka-dan-dosir-bidang) | 21 |
-| 2.13 | [Proyek sampingan dan terapan](#213-proyek-sampingan-dan-terapan) | 7 |
+| 2.3 | [Arah baru dan penilaian makalah pengguna](#23-arah-baru-dan-penilaian-makalah-pengguna) | 22 |
+| 2.4 | [Bibit dan kristal K4, proses D2, dan sektor partikel (Desember 2026)](#24-bibit-dan-kristal-k4-proses-d2-dan-sektor-partikel-desember-2026) | 49 |
+| 2.5 | [Dimensi emergen, estimator, dan seleksi dimensi](#25-dimensi-emergen-estimator-dan-seleksi-dimensi) | 25 |
+| 2.6 | [Teorema keluarga graf kun dan diagnosis fase-blob](#26-teorema-keluarga-graf-kun-dan-diagnosis-fase-blob) | 36 |
+| 2.7 | [Serangan aksi atas seleksi-4D](#27-serangan-aksi-atas-seleksi-4d) | 14 |
+| 2.8 | [Lorentzian, kausalitas, CDT, dan uji L = 20](#28-lorentzian-kausalitas-cdt-dan-uji-l--20) | 32 |
+| 2.9 | [Gravitasi](#29-gravitasi) | 13 |
+| 2.10 | [Ranah kuantum](#210-ranah-kuantum) | 17 |
+| 2.11 | [Materi, gauge, generasi, dan Model Standar](#211-materi-gauge-generasi-dan-model-standar) | 37 |
+| 2.12 | [Waktu, Driston, kosmologi, dan skala Planck](#212-waktu-driston-kosmologi-dan-skala-planck) | 27 |
+| 2.13 | [Kajian pustaka dan dosir bidang](#213-kajian-pustaka-dan-dosir-bidang) | 21 |
+| 2.14 | [Proyek sampingan dan terapan](#214-proyek-sampingan-dan-terapan) | 7 |
 
 ### 2.1 Dokumen-master, neraca, dan protokol
 
@@ -209,8 +210,140 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
 - **[RANCANGAN]** [PSI-SIG_LIV_K4_Ramalan.md](docs/PSI-SIG_LIV_K4_Ramalan.md) · 2 Des — D13 — Ramalan pelanggaran Lorentz dari simpul spin-1 kristal $K_4$ bebas
   <br>↳ Hukum c(n̂) = S₂(n̂)/8 eksak pada 4.000 arah (residu 3×10⁻¹⁶); tujuh kontrol lulus. Polarimetri GRB 160623A (|η| < 5,8×10⁻¹⁶, 95%) menuntut ℓ ≤ 2,5×10⁻¹⁵ ℓ_P pada arah terburuk …
   <br>⤷ `figur/LIV_K4.png` · `data/prereg_LIV_K4.json`, `data/LIV_K4_hasil.json` · `kode/liv_k4.py`, `kode/fig_liv_k4.py`
+- **[RANCANGAN]** [Arah_Baru_Teori_Idris_2026-12-15.md](docs/Arah_Baru_Teori_Idris_2026-12-15.md) · 15 Des — Arah baru pengembangan Teori Idris I sesudah analisis graf
+  <br>↳ D13 dan konjektur spin-1 memakai simpul pita yang sama untuk dua peran; roda-C₃ adalah subdivisi K₄; jalan Grover simetris balik-waktu sedangkan sektor K_skew menuntut sebaliknya.
 
-### 2.4 Dimensi emergen, estimator, dan seleksi dimensi
+### 2.4 Bibit dan kristal K4, proses D2, dan sektor partikel (Desember 2026)
+
+*Jalur PSI III–V: kristal K4, jalan Grover, foton-siklus, proses Hodge–Dirac D2 dan versi waktu diskretnya, Teorema 3+1, kamus Planck, vakum dan kopling materi–foton, massa, vakum kopling kuat Néel, dinding domain, foton tautan kuantum, Driston, dan telaah arah yang menyertainya.*
+
+- **[NASKAH]** [PSI-0_Kiralitas_Graf_Lengkap.md](docs/PSI-0_Kiralitas_Graf_Lengkap.md) · 10 Des — PSI-0 dan kiralitas graf lengkap — bukti umum dan rumusan postulat
+  <br>↳ Kristal penutup abelian maksimal Kₙ kiral tepat bila n genap; dicek numerik untuk K₄–K₈. Kiralitas menyingkirkan K₃.
+- **[RANCANGAN]** [PSI_v1.1_Usulan_Revisi_Postulat.md](docs/PSI_v1.1_Usulan_Revisi_Postulat.md) · 10 Des — Usulan revisi postulat — PSI v1.1
+  <br>↳ Prinsip bibit dinamai "informasi minimal". PSI V tetap postulat. Kemudian ditambah PSI VI′-M (Prinsip Satu Metrik).
+- **[NASKAH]** [Rangkuman_Sesi_2026-12-10.md](docs/Rangkuman_Sesi_2026-12-10.md) · 10 Des — Rangkuman sesi 10 Desember 2026 — arah baru Teori Idris I
+  <br>↳ Dengan ketiga arus K₄ dipertahankan, dimensi melompat dari 3 ke 5, jadi dimensi 4 mustahil di jalur grup. H-RW v1 gugur (d = 3,678); v2 sebagian (z = 1,006, d = 3,805, rasio front …
+- **[KAJIAN]** [Telaah_Teori_Terdekat.md](docs/Telaah_Teori_Terdekat.md) · 10 Des — Teori terdekat dengan Teori Idris: telaah dari sudut rekayasa balik
+  <br>↳ Kiralitas kristal K₄ dan menu dimensi Bass–Guivarc'h sudah dikenal; yang mungkin baru hanya tafsiran fisisnya.
+- **[KAJIAN]** [Telaah_Graf_Arah_Program_2026-12-10.md](docs/Telaah_Graf_Arah_Program_2026-12-10.md) · 10 Des — Telaah graf pengetahuan Teori Idris I — diagnosis stagnasi dan usulan arah
+  <br>↳ Ke-18 entri sesudah pra-registrasi pertama jatuh di lima area dan tak satu pun lolos; klaster hijau belum pernah diserang. Diusulkan satu rantai kerja dan pembekuan enam jalur …
+- **[KAJIAN]** [Telaah_ReverseEngineering_Unifisika_2026-12-13.md](docs/Telaah_ReverseEngineering_Unifisika_2026-12-13.md) · 13 Des — Rekayasa balik dari Unifisika: teori mapan sebagai keluaran utang Teori Idris
+  <br>↳ Lima jalur lolos saringan (QCA, Hořava–Lifshitz, quantum graphity, Model 331, himpunan kausal). Klaim awal soal birefringen QCA tersalip sesudah makalah asli dibaca.
+- **[CAMPURAN]** [PSI-SIG_UjiJ1_KristalK4_2026-12-13.md](docs/PSI-SIG_UjiJ1_KristalK4_2026-12-13.md) · 13 Des — Uji J1 pada kristal K₄: graf Cayley, jalan skalar, dan dispersi jalan Grover
+  <br>↳ Graf Cayley (lolos); jalan skalar tetangga-terdekat trivial (Lema 5, keluarga tertutup); dispersi genap (Lema 6), kerucut isotrop v = 1/√6 ber-Chern 0, trio spin-1 ber-Chern (−2 …
+- **[KAJIAN]** [Analisis_Jalur_Teori_Idris_2026-12-15.md](docs/Analisis_Jalur_Teori_Idris_2026-12-15.md) · 15 Des — Analisis jalur graf pengetahuan Teori Idris I
+  <br>↳ K_skew simpul paling sentral; tujuh klaim hidup bergantung pada 𝔻 yang gugur; 68 dari 90 observabel tanpa jalur dari postulat.
+- **[KAJIAN]** [Telaah_ReverseEngineering_Unifisika_Putaran2_2026-12-17.md](docs/Telaah_ReverseEngineering_Unifisika_Putaran2_2026-12-17.md) · 17 Des — Rekayasa balik dari Unifisika, putaran kedua
+  <br>↳ Lima lintasan L1–L5; orientasi dari bipartisi adalah gauge murni (Lema 7); model Kitaev pada kisi hiperoktagon memberi logam Majorana (literatur).
+- **[KAJIAN]** [Telaah_Menyeluruh_Teori_Idris_2026-12-17.md](docs/Telaah_Menyeluruh_Teori_Idris_2026-12-17.md) · 17 Des — Telaah menyeluruh Teori Idris I per 17 Desember 2026
+  <br>↳ Penutup nilpoten langkah-2 dari K₄ bergirth 20 dan bertumbuh polinomial berderajat 9, jadi prinsip girth maksimum gugur (Lema 12). Dokumen master dinilai tidak selaras dengan …
+  <br>⤷ `data/prereg_girth_nilpoten2_K4.json`
+- **[LOLOS]** [PSI-SIG_UjiL1_FotonSiklus_2026-12-17.md](docs/PSI-SIG_UjiL1_FotonSiklus_2026-12-17.md) · 17 Des — Uji L1–L3: foton-siklus tanpa birefringen
+  <br>↳ Selisih cabang ≤ 3,8×10⁻¹⁴; Chern trio (2, 0, −2) untuk X dan (−2, 0, 2) untuk X*. Komponen j = 4 hukum D13 tak mungkin berasal dari medan gauge.
+  <br>⤷ `data/prereg_L1_fotonSiklus_2026-12-17.json`
+- **[LOLOS]** [PSI-SIG_UjiL1b_AnisotropiFoton_2026-12-17.md](docs/PSI-SIG_UjiL1b_AnisotropiFoton_2026-12-17.md) · 17 Des — Uji L1b: anisotropi dispersi foton-siklus
+  <br>↳ α(n̂) = −13/80 + K₄/24; foton subluminal dengan E_QG,2 = 1,70–1,85 E_P di bawah ℓ = ℓ_P, lolos tanpa daya gugur.
+  <br>⤷ `data/prereg_L1b_anisotropiFoton_2026-12-17.json`
+- **[LOLOS]** [PSI-SIG_UjiL1c_Bukti_dan_Pemisah_2026-12-17.md](docs/PSI-SIG_UjiL1c_Bukti_dan_Pemisah_2026-12-17.md) · 17 Des — Uji L1c: bukti eksak degenerasi foton-siklus dan uji pemisah anisotropi
+  <br>↳ Lema 13 kini teorema; dispersi foton adalah fonon BCC dua tetangga. Kesamaan a₄ juga muncul di intan, jadi konjektur C-a4 turun menjadi sifat generik.
+  <br>⤷ `data/prereg_L1c_bukti_pemisah_a4_2026-12-17.json`
+- **[KAJIAN]** [Telaah_Unifisika_AturanGerak_D_2026-12-17.md](docs/Telaah_Unifisika_AturanGerak_D_2026-12-17.md) · 17 Des — Telaah Unifisika untuk keputusan aturan gerak sektor siklus (D1–D3)
+  <br>↳ D4 versi kerucut skalar tertutup; direkomendasikan D2 dengan D4 sebagai pesaing.
+- **[LOLOS]** [PSI-SIG_UjiD2_SatuKerucut_2026-12-17.md](docs/PSI-SIG_UjiD2_SatuKerucut_2026-12-17.md) · 17 Des — Uji D2: satu kerucut cahaya sama dengan satu metrik
+  <br>↳ |A_f|² = 8 tepat; bobot (1, 4, 1/4) memenuhi w₀w₂/w₁² = 1/64; kedua laju 1 dengan selisih 9,7×10⁻⁸. B1 memberi rasio laju 4 dan gugur sebagai prinsip.
+  <br>⤷ `data/prereg_D2_satuKerucut_2026-12-17.json`
+- **[LOLOS]** [PSI-SIG_UjiD2_WaktuDiskret_2026-12-17.md](docs/PSI-SIG_UjiD2_WaktuDiskret_2026-12-17.md) · 17 Des — Uji D2-diskret: jalan Szegedy berbobot Hodge
+  <br>↳ Satu kerucut bertahan di waktu diskret: semua sektor berlaju 2κ = 0,3171614 (selisih 9,7×10⁻⁸). Vonis "gagal sebagian" pada R6 dikoreksi sore hari sebagai galat konvensi K₄ dalam …
+  <br>⤷ `data/prereg_D2diskret_SzegedyHodge_2026-12-17.json`
+- **[SEBAGIAN]** [PSI-SIG_UjiHRW_v3_IntanKausal_D2_2026-12-17.md](docs/PSI-SIG_UjiHRW_v3_IntanKausal_D2_2026-12-17.md) · 17 Des — Uji H-RW v3: intan kausal di ruang nyata untuk proses D2-diskret
+  <br>↳ z = 1,003; d = 3,868 (masuk jendela lolos untuk pertama kali); rasio front 1,076 di atas ambang 1,05.
+  <br>⤷ `data/prereg_HRW_v3_D2diskret_2026-12-17.json`
+- **[SEBAGIAN]** [PSI-SIG_UjiHRW_v4_KotakBesar_D2_2026-12-17.md](docs/PSI-SIG_UjiHRW_v4_KotakBesar_D2_2026-12-17.md) · 17 Des — Uji H-RW v4: kotak besar untuk proses D2-diskret
+  <br>↳ d = 3,955 dan naik; z = 0,9996; rasio front turun sampai 1,055, masih di atas 1,05. Laju grup terbesar sama dengan laju IR 2κ, jadi kerucut terluar bulat.
+  <br>⤷ `data/prereg_HRW_v4_D2_kotakBesar_2026-12-17.json`
+- **[LOLOS]** [PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md](docs/PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md) · 17 Des — Teorema 3+1: ruang-waktu tiga ruang dan satu waktu sebagai keluaran postulat PSI
+  <br>↳ Uji jatuh buta lolos: Hessian fase tak pernah nol (0 dari 14.355), bobot pita datar 4,9×10⁻³¹. Teorema bersyarat pada PSI V, VI′, VI′-M; tidak dihitung sebagai entri lolos neraca.
+  <br>⤷ `data/prereg_Teorema31_ujiJatuh_2026-12-17.json`
+- **[LOLOS]** [PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md](docs/PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md) · 17 Des — Kamus Planck: arti h dalam proses D2-diskret
+  <br>↳ cτ/ℓ = 2√2κ = 0,4485; energi trio 3,06 ħc/ℓ; batas LHAASO memberi ℓ ≤ 3×10⁷ ℓ_P, sehingga trio tidak dapat dibaca langsung sebagai fermion yang dikenal.
+  <br>⤷ `data/prereg_KamusPlanck_D2_2026-12-17.json`
+- **[SEBAGIAN]** [PSI-SIG_UjiEntropiVakum_K4_2026-12-17.md](docs/PSI-SIG_UjiEntropiVakum_K4_2026-12-17.md) · 17 Des — Uji entropi keterjeratan vakum: mengunci ℓ/ℓ_P pada kristal K₄
+  <br>↳ Hukum luas tepat; η = 0,250–0,311 pada lima potongan, sehingga ℓ/ℓ_P = 1,00–1,11 bersyarat pada V1 dan V2. Isotropi gagal sebagian, jadi hasilnya rentang.
+  <br>⤷ `data/prereg_EntropiVakum_K4_2026-12-17.json`
+- **[LOLOS]** [PSI-SIG_UjiIsiIR_V1_K4_2026-12-17.md](docs/PSI-SIG_UjiIsiIR_V1_K4_2026-12-17.md) · 17 Des — Uji isi energi rendah di bawah V1
+  <br>↳ Tepat delapan moda tak bermassa di Γ: dua medan Dirac tak bermassa, tanpa pengganda, kiralitas bersih nol.
+  <br>⤷ `data/prereg_IsiIR_V1_K4_2026-12-17.json`
+- **[KAJIAN]** [Telaah_Unifisika_KoplingMateriFoton_2026-12-17.md](docs/Telaah_Unifisika_KoplingMateriFoton_2026-12-17.md) · 17 Des — Telaah Unifisika: mencari aturan kopling materi ke foton
+  <br>↳ Usulan aturan K-b: turunan luar kovarian dengan fase foton di tiap sisi.
+- **[LOLOS]** [PSI-SIG_UjiKoplingKb_K4_2026-12-17.md](docs/PSI-SIG_UjiKoplingKb_K4_2026-12-17.md) · 17 Des — Uji kopling materi–foton (aturan K-b)
+  <br>↳ Kovarian gauge sampai ketelitian mesin; aras Landau relativistik E²ₙ = 2nB dengan c = 1. Jalur K₄ dengan K-b adalah elektrodinamika dua medan Dirac bermuatan sama, tak kiral.
+  <br>⤷ `data/prereg_KoplingKb_K4_2026-12-17.json`
+- **[CAMPURAN]** [PSI-SIG_UjiBocorKiralitas_K4_2026-12-17.md](docs/PSI-SIG_UjiBocorKiralitas_K4_2026-12-17.md) · 17 Des — Uji Bocor Kiralitas
+  <br>↳ Paritas umum (Lema 33) melindungi foton di bawah pengisian barisentrik (|h| ≤ 2,1×10⁻¹⁵); pengisian fluks rata bocor sekitar 9,6 orde di atas batas data. Data memilih cara …
+  <br>⤷ `data/prereg_BocorKiralitas_K4_2026-12-17.json`, `data/adendum1_BocorKiralitas_K4_2026-12-17.json`, `data/adendum2_BocorKiralitas_K4_2026-12-17.json`
+- **[RANCANGAN]** [Rancangan_UjiMassa_K4_2026-12-17.md](docs/Rancangan_UjiMassa_K4_2026-12-17.md) · 17 Des — Rancangan Uji Massa
+  <br>↳ Dibekukan dengan perubahan tercatat sebagai prereg d9486009.
+- **[CAMPURAN]** [PSI-SIG_UjiMassa_K4_2026-12-17.md](docs/PSI-SIG_UjiMassa_K4_2026-12-17.md) · 17 Des — Uji Massa: bentuk, keunikan, dan keamanan suku massa materi bermuatan
+  <br>↳ Massa nol terkunci di teori sekarang; suku massa invarian rotasi hanya keluarga aS + bN dengan semua medan bermassa sama. Massa menuntut bahan baru, dan isinya dua fermion kembar.
+  <br>⤷ `data/prereg_UjiMassa_K4_2026-12-17.json`, `data/adendum1_UjiMassa_K4_2026-12-17.json`
+- **[RANCANGAN]** [Daftar_Periksa_PraRegistrasi_2026-12-17.md](docs/Daftar_Periksa_PraRegistrasi_2026-12-17.md) · 17 Des — Daftar Periksa Pra-Registrasi
+  <br>↳ Berlaku untuk setiap pra-registrasi sesudah 17 Desember 2026.
+- **[KAJIAN]** [Telaah_ReverseEngineering_Unifisika_Putaran3_2026-12-17.md](docs/Telaah_ReverseEngineering_Unifisika_Putaran3_2026-12-17.md) · 17 Des — Rekayasa balik dari Unifisika, putaran ketiga
+  <br>↳ Lintasan terkuat: elektrodinamika kisi berfermion staggered, tempat massa lahir spontan pada kopling kuat.
+- **[RANCANGAN]** [Rancangan_UjiKoplingKuat_K4_2026-12-17.md](docs/Rancangan_UjiKoplingKuat_K4_2026-12-17.md) · 17 Des — Rancangan Uji Vakum Kopling Kuat
+  <br>↳ Dibekukan sebagai prereg KoplingKuat tahap 1–2.
+- **[CAMPURAN]** [PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md](docs/PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md) · 18 Des — Uji Kopling Kuat: vakum memecah simetri sendiri, tetapi massanya bukan massa Dirac murni
+  <br>↳ Vakum Néel minimum global tunggal di ketiga varian. Massa spontan orde nol bukan mS murni.
+  <br>⤷ `data/prereg_KoplingKuat_K4_tahap1_2026-12-18.json`, `data/prereg_KoplingKuat_K4_tahap1v2_2026-12-18.json`, `data/prereg_KoplingKuat_K4_tahap1v3_2026-12-18.json`, `data/prereg_KoplingKuat_K4_tahap2_2026-12-18.json`
+- **[KAJIAN]** [Telaah_Passarelli_InformasiKuantum_2026-12-19.md](docs/Telaah_Passarelli_InformasiKuantum_2026-12-19.md) · 19 Des — Telaah: arah Teori Idris dari Physical Principles of Quantum Information (Passarelli)
+  <br>↳ Tidak ada teori target; yang dipakai hanya alat.
+- **[CAMPURAN]** [PSI-SIG_UjiDindingDomain_K4_2026-12-19.md](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md) · 19 Des — Uji Dinding Domain: dua vakum Néel dihubungkan simetri eksak
+  <br>↳ Konjugasi muatan C dan paritas umum memetakan +Néel ke −Néel (Lema 47–49); pemecahnya sekelas dengan massa tegas yang sudah ditutup (dilema, Akibat 50). Dinding netral bertegangan …
+  <br>⤷ `data/prereg_DindingDomain_K4_tahap1_2026-12-19.json`, `data/prereg_DindingDomain_K4_tahap1v2_2026-12-19.json`, `data/prereg_DindingDomain_K4_tahap1v3_2026-12-19.json`, `data/prereg_DindingDomain_K4_tahap1v4_2026-12-19.json`, `data/prereg_DindingDomain_K4_tahap2_2026-12-19.json`
+- **[CAMPURAN]** [PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md](docs/PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md) · 19 Des — Uji η kopling kuat: panjang sisi graf turun di bawah panjang Planck
+  <br>↳ η(x) = κx² ln(1/x²) (Lema 51); di tepi wilayah sah η = 0,053–0,100, sehingga ℓ/ℓ_P = 0,46–0,63. Nilai C12 tidak tercapai di rezim yang memberi massa.
+  <br>⤷ `data/prereg_EtaKoplingKuat_K4_tahap1_2026-12-19.json`, `data/prereg_EtaKoplingKuat_K4_tahap1v2_2026-12-19.json`, `data/prereg_EtaKoplingKuat_K4_tahap2_2026-12-19.json`
+- **[RANCANGAN]** [Rancangan_UjiSatuDomain_K4_2026-12-19.md](docs/Rancangan_UjiSatuDomain_K4_2026-12-19.md) · 19 Des — Rancangan Uji Satu Domain
+  <br>↳ Dibekukan sebagai prereg SatuDomain tahap 1–2.
+- **[SEBAGIAN]** [PSI-SIG_UjiSatuDomain_K4_2026-12-19.md](docs/PSI-SIG_UjiSatuDomain_K4_2026-12-19.md) · 19 Des — Uji Satu Domain: angkatan informasi minimal bertahan hanya di kopling sangat kuat
+  <br>↳ Tata Néel meleleh pada T 30–90 kali di bawah celah loncat; satu domain bertahan hanya pada kopling sangat kuat, tempat ℓ/ℓ_P ≤ 0,27–0,35. Ketegangan dengan C12 menajam.
+  <br>⤷ `data/prereg_SatuDomain_K4_tahap1_2026-12-19.json`, `data/prereg_SatuDomain_K4_tahap2_2026-12-19.json`, `data/prereg_SatuDomain_K4_tahap2v2_2026-12-19.json`
+- **[LOLOS]** [PSI-SIG_UjiFrontLR_D2_2026-12-19.md](docs/PSI-SIG_UjiFrontLR_D2_2026-12-19.md) · 19 Des — Uji Front Lieb–Robinson: tepi gelombang D2 bulat dalam 2%
+  <br>↳ Front-ε isotrop dalam 2% dan terus membulat; rasio 1,055 lama milik sebaran massa. Vonis memakai T = 250 (tidak buta).
+  <br>⤷ `data/prereg_FrontLR_D2_tahap1_2026-12-19.json`, `data/prereg_FrontLR_D2_tahap1v2_2026-12-19.json`, `data/prereg_FrontLR_D2_tahap2_2026-12-19.json`
+- **[KAJIAN]** [Telaah_ReverseEngineering_EraPlanck_2026-12-19.md](docs/Telaah_ReverseEngineering_EraPlanck_2026-12-19.md) · 19 Des — Telaah reverse engineering: era Planck dan awal alam semesta
+  <br>↳ Tiga arah uji: batas kerapatan energi, pantulan, spektrum primordial.
+- **[CAMPURAN]** [PSI-SIG_UjiR1_RhoMax_D2_2026-12-19.md](docs/PSI-SIG_UjiR1_RhoMax_D2_2026-12-19.md) · 19 Des — Uji R1: batas kerapatan energi dari lingkaran energi proses D2
+  <br>↳ Sektor fermion terbatas, ρ_max = 2,5–3,9 ρ_P; sektor foton Kogut–Susskind tak terbatas karena okupasinya tak terbatas.
+  <br>⤷ `data/prereg_R1_RhoMax_tahap1_2026-12-19.json`, `data/prereg_R1_RhoMax_tahap2_2026-12-19.json`
+- **[RANCANGAN]** [Rancangan_UjiR3R2_SpektrumPrimordial_2026-12-19.md](docs/Rancangan_UjiR3R2_SpektrumPrimordial_2026-12-19.md) · 19 Des — Rancangan uji R3 + R2: spektrum fluktuasi primordial dari proses D2
+  <br>↳ Tahap A dijalankan sebagai Uji R3A.
+- **[LOLOS]** [PSI-SIG_UjiFotonTautan_K4_2026-12-19.md](docs/PSI-SIG_UjiFotonTautan_K4_2026-12-19.md) · 19 Des — Uji foton tautan kuantum pada kristal K₄
+  <br>↳ Ruang Gauss-sah sama dengan penutupan dimer rapat jaring srs (Lema 64); energi foton per volume terbatas (Lema 65); fase Coulomb 3D dengan p = 1,022, isotrop sampai 1,7%.
+  <br>⤷ `data/prereg_FotonTautan_K4_tahap1_2026-12-19.json`, `data/prereg_FotonTautan_K4_tahap1v2_2026-12-19.json`, `data/prereg_FotonTautan_K4_tahap2_2026-12-19.json`
+- **[GUGUR]** [PSI-SIG_UjiCP_D2_2026-12-19.md](docs/PSI-SIG_UjiCP_D2_2026-12-19.md) · 19 Des — Uji simetri C dan P pada waktu diskret D2
+  <br>↳ Hamiltonian efektif tetap kiral (Lema 69) dan Θ = PK simetri eksak (Lema 68), jadi Z₂ ±Néel eksak juga di waktu diskret. Jalan keluar 4 tertutup.
+  <br>⤷ `data/prereg_CP_D2_tahap1_2026-12-19.json`, `data/prereg_CP_D2_tahap1v2_2026-12-19.json`, `data/prereg_CP_D2_tahap2_2026-12-19.json`
+- **[GUGUR]** [PSI-SIG_UjiLatarFoton_K4_2026-12-19.md](docs/PSI-SIG_UjiLatarFoton_K4_2026-12-19.md) · 19 Des — Uji muatan latar foton tautan kuantum
+  <br>↳ Latar menata sektor sisi–muka tetapi merusak tata Néel; P1 gugur di ketiga varian, jadi latar seragam tidak memilih satu tanda Néel.
+  <br>⤷ `data/prereg_LatarFoton_K4_tahap1_2026-12-19.json`, `data/prereg_LatarFoton_K4_tahap2_2026-12-19.json`
+- **[KAJIAN]** [Telaah_Usulan_InformasiEnergi_2026-12-19.md](docs/Telaah_Usulan_InformasiEnergi_2026-12-19.md) · 19 Des — Telaah usulan Pak Syams: satu entitas dasar, dan kesetaraan informasi–energi
+  <br>↳ Rata-rata waktu isi tiap sel menuju ½ (Lema 75); bahan untuk definisi Driston dan uji relaksasi.
+- **[NASKAH]** [Definisi_Driston_K4_2026-12-19.md](docs/Definisi_Driston_K4_2026-12-19.md) · 19 Des — Driston: entitas dasar Teori Idris I (definisi jalur K₄)
+  <br>↳ Empat jenis, 20 Driston per sel satuan; ruang, waktu, energi, dan partikel dibaca dari hubungan dan proses atas Driston.
+- **[SEBAGIAN]** [PSI-SIG_UjiRelaksasiDriston_2026-12-19.md](docs/PSI-SIG_UjiRelaksasiDriston_2026-12-19.md) · 19 Des — Uji Relaksasi Driston
+  <br>↳ Bit awal larut, tetapi ekornya meluruh dengan pangkat sekitar 1, bukan 3/2 seperti ramalan generik.
+  <br>⤷ `data/prereg_RelaksasiDriston_tahap1_2026-12-19.json`, `data/prereg_RelaksasiDriston_tahap2_2026-12-19.json`
+- **[CAMPURAN]** [PSI-SIG_UjiRelaksasiDriston2_2026-12-19.md](docs/PSI-SIG_UjiRelaksasiDriston2_2026-12-19.md) · 19 Des — Uji Ulang Relaksasi Driston: pemisahan sektor, waktu panjang, dan daftar nada
+  <br>↳ Ramalan "peralihan" gugur untuk sektor skalar (pangkat 1,03); penyebabnya nilai eigen ±1 yang bertahan pada empat keluarga bidang (Lema 78). Sektor foton sebagian.
+  <br>⤷ `data/prereg_RelaksasiDriston2_tahap1_2026-12-19.json`, `data/prereg_RelaksasiDriston2_tahap2_2026-12-19.json`, `data/adendum1_RelaksasiDriston2_2026-12-19.json`
+- **[GUGUR]** [PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19.md](docs/PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19.md) · 19 Des — Uji R3 tahap A: dapatkah dispersi D2 saja memberi spektrum primordial hampir datar?
+  <br>↳ Dimensi spektral ruang D2 menuju 0 di UV (Lema 80); n_s − 1 tidak pernah turun di bawah 2 di 303 arah (Lema 81). Keluarga "spektrum hampir datar dari dispersi D2 tanpa pemuaian" …
+  <br>⤷ `data/prereg_R3A_SpektrumDispersi_tahap1_2026-12-19.json`, `data/prereg_R3A_SpektrumDispersi_tahap2_2026-12-19.json`
+- **[RANCANGAN]** [Rumusan_Postulat_Kunci_2026-12-19.md](docs/Rumusan_Postulat_Kunci_2026-12-19.md) · 19 Des — Rumusan postulat kunci Teori Idris I
+  <br>↳ Angkatan tidak meregangkan gelombang (Lema 82), jadi PSI-Angkat saja memberi alam yang tidak memuai. Dua paket postulat yang konsisten disusun untuk dipilih.
+
+### 2.5 Dimensi emergen, estimator, dan seleksi dimensi
 
 *Fondasi PSI/SIG, kalibrasi estimator d_s, aturan tumbuh awal, uji seleksi-4D (statik, variasional, dinamis), dan finite-size scaling.*
 
@@ -287,7 +420,7 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
   <br>↳ D_weyl naik dengan N untuk m=4 (7,7→12,6) dan m=8 (15,0→32,7), selisih ~20; p_L=0,116/0,041 di bawah band 0,18–0,30 — SIRKULAR dan KOLAPS terpicu sekaligus
   <br>⤷ `figur/EMG1_vonis.png` · `data/prereg_EMG1.json` · `docs/EMG1_bukti.md`
 
-### 2.5 Teorema keluarga graf kun dan diagnosis fase-blob
+### 2.6 Teorema keluarga graf kun dan diagnosis fase-blob
 
 *Fondasi analitik keluarga graf-tumbuh kun: limit lokal, atom spektral, kovariansi, konsentrasi d_s, parameter orde, serangan lokalisasi, empat syarat aturan-tumbuh, dan bukti manual.*
 
@@ -387,7 +520,7 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
 - **[KAJIAN]** `KMR1` [KMR1_bukti.md](docs/KMR1_bukti.md) · 31 Okt — KMR1 — bukti manual (ditulis SEBELUM komputasi pada substrat apa pun)
   <br>↳ Lema a dan b terbukti elementer; lema c bersyarat: statistik spektrum melupakan ε hanya bila p > 1/4; J tak melupakan pada keluarga ekspansi; heuristik D memprediksi |J|/ε menurun …
 
-### 2.6 Serangan aksi atas seleksi-4D
+### 2.7 Serangan aksi atas seleksi-4D
 
 *Aksi Benincasa–Dowker, aksi lokal dan non-lokal, lever-arm N besar, hub dan Pachner-4D.*
 
@@ -425,7 +558,7 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
 - **[LOLOS]** [PSI-SIG_VonisPlateauN32k.md](docs/PSI-SIG_VonisPlateauN32k.md) · 29 Jul — Vonis-Plateau Aksi-Non-Lokal (N=32000, lever 32×) — §4.41
   <br>↳ γ_min N=32000 = 0,0170, turun-tipis dari N=20000 (0,0171); tren-naik berhenti; γ_min=0,0166±0,0003 (CV 2,0%) size-invariant atas lever-32×
 
-### 2.7 Lorentzian, kausalitas, CDT, dan uji L = 20
+### 2.8 Lorentzian, kausalitas, CDT, dan uji L = 20
 
 *Jembatan Lorentzian R3, foliasi kausal, ensembel CDT, uji penentu L = 20, dan infrastruktur komputasi.*
 
@@ -524,7 +657,7 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
   <br>↳ Kriteria-awal GAGAL (drift +25%, Spearman p=0,0048); setelah koreksi γ_min→1/9, dua uji out-of-sample LULUS (+1,1% dan +1,4%); plateau keluarga-lama §4.41d dilemahkan, terpaku …
   <br>⤷ `data/pra_registrasi_lever.json`
 
-### 2.8 Gravitasi
+### 2.9 Gravitasi
 
 *Persamaan Einstein dari informasi, gravitasi kuantum, graviton, gravitasi entropik, nilai G.*
 
@@ -568,7 +701,7 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
   <br>↳ Hukum-pertama R²=0,999999; T_eff·t=1,97±0,03 konstan (T=2/t); corr(U,κ)=-1,000 eksak; S naik monoton 5,7878→5,7936; κ runtuh 0,221→0,020 (-91%); kontrol torus-datar lolos
   <br>⤷ `figur/jacobson_quant.png` · `data/jacobson_result.json`
 
-### 2.9 Ranah kuantum
+### 2.10 Ranah kuantum
 
 *Evolusi uniter, kaidah Born, statistik spektral, Bell/CHSH, keterjeratan multipartit, Heisenberg.*
 
@@ -618,7 +751,7 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
 - **[CAMPURAN]** [PSI-SIG_U-Heisenberg-4D.md](docs/PSI-SIG_U-Heisenberg-4D.md) · 23 Jul — U-Heisenberg-4D — Aljabar-Heisenberg penuh dari SIG ruang-waktu
   <br>↳ Galat-maks 0,0 untuk Xμ,Xν; Pμ,Pν; dan Xμ,Pν silang; diagonal-bulk 10^-16; GUP tetap-minus; isotropi selisih <1%; produk ketidakpastian memuncak ≈0,463, bukan-persis 0,5 pada L=10
 
-### 2.10 Materi, gauge, generasi, dan Model Standar
+### 2.11 Materi, gauge, generasi, dan Model Standar
 
 *Cacat topologis sebagai materi, grup gauge, fermion dan tiga generasi, Jarlskog/CP, khiralitas, Koide, massa, dan memori kemiringan (KMR1).*
 
@@ -725,7 +858,7 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
   <br>↳ ⟨r⟩ INGAT di ketiga keluarga, kun γ_r=-0,49 (P-a gugur); J TAK-TERPUTUSKAN pada kun γ_J=0,08 (P-b tidak terpenuhi); lema c1 gugur (1 dari 3); P-c lulus rasio 1,000; P-d gugur …
   <br>⤷ `figur/KMR1_vonis.png` · `data/KMR1_tambahan.json`, `data/KMR1_mentah.json`, `data/KMR1_hasil.json`, `data/cek_urutan_eigsh.json`, `data/KMR0_benih_K6.json`, `data/prereg_KMR1.json` · `docs/KMR1_bukti.md`
 
-### 2.11 Waktu, Driston, kosmologi, dan skala Planck
+### 2.12 Waktu, Driston, kosmologi, dan skala Planck
 
 *Hipotesis Driston dan panah waktu, CMB, horizon, rasio tensor, bariogenesis, energi gelap, rezim Planck, kesetaraan informasi–energi, jangkar numerik.*
 
@@ -805,7 +938,7 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
 - **[CAMPURAN]** [PSI-SIG_Analisis_JangkarLanjut_CrossCheck.md](docs/PSI-SIG_Analisis_JangkarLanjut_CrossCheck.md) · 25 Jul — Analisis Jangkar-Lanjut & Cross-Check Menyeluruh Teori Idris
   <br>↳ Ditemukan kandidat Jangkar-D (ΔR=1,8, Λ–ν); skala SM tergugus di R=14–45; n_s cocok 0,0σ; w cocok 0,4σ; tak-ada tegangan-internal-baru
 
-### 2.12 Kajian pustaka dan dosir bidang
+### 2.13 Kajian pustaka dan dosir bidang
 
 *Penilaian buku dan makalah luar (vonis membantu/tidak), dan dosir fondasi per bidang.*
 
@@ -861,7 +994,7 @@ Setiap dokumen muncul tepat di satu topik, berurutan menurut tanggal. Baris kedu
 - **[KAJIAN]** [PSI-SIG_Triase_5PDF_Graf.md](docs/PSI-SIG_Triase_5PDF_Graf.md) · 28 Jul — Triase 5-PDF-Graf — 4 Homonim Metric-Dimension + 1 Alat-Sejati (Bollobás)
   <br>↳ Empat makalah metric-dimension divonis homonim/tidak-membantu; Bollobás Modern Graph Theory berguna: spektral 201, random-walk 223, kausal/fisika 17 kemunculan, fondasi …
 
-### 2.13 Proyek sampingan dan terapan
+### 2.14 Proyek sampingan dan terapan
 
 *X-Propulsion, insight teknologi, dan masalah ML. Di luar inti uji PSI/SIG.*
 
@@ -895,22 +1028,68 @@ Pra-registrasi dibekukan sebelum data pertama dihitung (yang pertama 30 Juli 202
 | `AK4` | [prereg_AK4.json](data/prereg_AK4.json) | 2026-07-31 | — | [PSI-SIG_AK4_SignatureLorentzian.md](docs/PSI-SIG_AK4_SignatureLorentzian.md) (LOLOS) | [AK4_signature_vonis.png](figur/AK4_signature_vonis.png) |
 | `B1prime` | [prereg_B1prime.json](data/prereg_B1prime.json) | 2026-07-31 | [B1prime_bukti.md](docs/B1prime_bukti.md) | [PSI-SIG_B1prime_NonKomutativitas.md](docs/PSI-SIG_B1prime_NonKomutativitas.md) (CAMPURAN) | [B1prime_vonis.png](figur/B1prime_vonis.png) |
 | `B2_heisenberg` | [prereg_B2_heisenberg.json](data/prereg_B2_heisenberg.json) | 2026-07-31 | [B2_bukti.md](docs/B2_bukti.md) | [PSI-SIG_B2_Heisenberg.md](docs/PSI-SIG_B2_Heisenberg.md) (LOLOS) | [B2_heisenberg.png](figur/B2_heisenberg.png) |
+| `BocorKiralitas_K4_2026-12-17` | [prereg_BocorKiralitas_K4_2026-12-17.json](data/prereg_BocorKiralitas_K4_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_UjiBocorKiralitas_K4_2026-12-17.md](docs/PSI-SIG_UjiBocorKiralitas_K4_2026-12-17.md) (CAMPURAN) | [adendum1_BocorKiralitas_K4_2026-12-17.json](data/adendum1_BocorKiralitas_K4_2026-12-17.json), [adendum2_BocorKiralitas_K4_2026-12-17.json](data/adendum2_BocorKiralitas_K4_2026-12-17.json) |
 | `CLIF` | [prereg_CLIF.json](data/prereg_CLIF.json) | 2026-07-31 | [CLIF_bukti.md](docs/CLIF_bukti.md) | [PSI-SIG_CLIF_SignatureAljabar.md](docs/PSI-SIG_CLIF_SignatureAljabar.md) (LOLOS) | [CLIF_vonis.png](figur/CLIF_vonis.png) |
+| `CP_D2_tahap1_2026-12-19` | [prereg_CP_D2_tahap1_2026-12-19.json](data/prereg_CP_D2_tahap1_2026-12-19.json) | — | — | [PSI-SIG_UjiCP_D2_2026-12-19.md](docs/PSI-SIG_UjiCP_D2_2026-12-19.md) (GUGUR) | — |
+| `CP_D2_tahap1v2_2026-12-19` | [prereg_CP_D2_tahap1v2_2026-12-19.json](data/prereg_CP_D2_tahap1v2_2026-12-19.json) | — | — | [PSI-SIG_UjiCP_D2_2026-12-19.md](docs/PSI-SIG_UjiCP_D2_2026-12-19.md) (GUGUR) | — |
+| `CP_D2_tahap2_2026-12-19` | [prereg_CP_D2_tahap2_2026-12-19.json](data/prereg_CP_D2_tahap2_2026-12-19.json) | — | — | [PSI-SIG_UjiCP_D2_2026-12-19.md](docs/PSI-SIG_UjiCP_D2_2026-12-19.md) (GUGUR) | — |
+| `D2_satuKerucut_2026-12-17` | [prereg_D2_satuKerucut_2026-12-17.json](data/prereg_D2_satuKerucut_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_UjiD2_SatuKerucut_2026-12-17.md](docs/PSI-SIG_UjiD2_SatuKerucut_2026-12-17.md) (LOLOS) | — |
+| `D2diskret_SzegedyHodge_2026-12-17` | [prereg_D2diskret_SzegedyHodge_2026-12-17.json](data/prereg_D2diskret_SzegedyHodge_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_UjiD2_WaktuDiskret_2026-12-17.md](docs/PSI-SIG_UjiD2_WaktuDiskret_2026-12-17.md) (LOLOS) | — |
 | `DEG1` | [prereg_DEG1.json](data/prereg_DEG1.json) | 2026-07-31 | [DEG1_bukti.md](docs/DEG1_bukti.md) | [PSI-SIG_DEG1_DerajatTerbatas.md](docs/PSI-SIG_DEG1_DerajatTerbatas.md) (CAMPURAN) | [DEG1_vonis.png](figur/DEG1_vonis.png) |
 | `DK1_dimkausal` | [prereg_DK1_dimkausal.json](data/prereg_DK1_dimkausal.json) | 2026-07-31 | — | [PSI-SIG_DK1_DimensiKausal.md](docs/PSI-SIG_DK1_DimensiKausal.md) (GUGUR) | [DK1_bercabang_vonis.png](figur/DK1_bercabang_vonis.png) |
+| `DindingDomain_K4_tahap1_2026-12-19` | [prereg_DindingDomain_K4_tahap1_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiDindingDomain_K4_2026-12-19.md](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md) (CAMPURAN) | — |
+| `DindingDomain_K4_tahap1v2_2026-12-19` | [prereg_DindingDomain_K4_tahap1v2_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1v2_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiDindingDomain_K4_2026-12-19.md](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md) (CAMPURAN) | — |
+| `DindingDomain_K4_tahap1v3_2026-12-19` | [prereg_DindingDomain_K4_tahap1v3_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1v3_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiDindingDomain_K4_2026-12-19.md](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md) (CAMPURAN) | — |
+| `DindingDomain_K4_tahap1v4_2026-12-19` | [prereg_DindingDomain_K4_tahap1v4_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1v4_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiDindingDomain_K4_2026-12-19.md](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md) (CAMPURAN) | — |
+| `DindingDomain_K4_tahap2_2026-12-19` | [prereg_DindingDomain_K4_tahap2_2026-12-19.json](data/prereg_DindingDomain_K4_tahap2_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiDindingDomain_K4_2026-12-19.md](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md) (CAMPURAN) | — |
 | `EMG1` | [prereg_EMG1.json](data/prereg_EMG1.json) | 2026-07-31 | [EMG1_bukti.md](docs/EMG1_bukti.md) | [PSI-SIG_EMG1_DimensiEmergen.md](docs/PSI-SIG_EMG1_DimensiEmergen.md) (GUGUR) | [EMG1_vonis.png](figur/EMG1_vonis.png) |
+| `EntropiVakum_K4_2026-12-17` | [prereg_EntropiVakum_K4_2026-12-17.json](data/prereg_EntropiVakum_K4_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_UjiEntropiVakum_K4_2026-12-17.md](docs/PSI-SIG_UjiEntropiVakum_K4_2026-12-17.md) (SEBAGIAN) | — |
+| `EtaKoplingKuat_K4_tahap1_2026-12-19` | [prereg_EtaKoplingKuat_K4_tahap1_2026-12-19.json](data/prereg_EtaKoplingKuat_K4_tahap1_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md](docs/PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md) (CAMPURAN) | — |
+| `EtaKoplingKuat_K4_tahap1v2_2026-12-19` | [prereg_EtaKoplingKuat_K4_tahap1v2_2026-12-19.json](data/prereg_EtaKoplingKuat_K4_tahap1v2_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md](docs/PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md) (CAMPURAN) | — |
+| `EtaKoplingKuat_K4_tahap2_2026-12-19` | [prereg_EtaKoplingKuat_K4_tahap2_2026-12-19.json](data/prereg_EtaKoplingKuat_K4_tahap2_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md](docs/PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md) (CAMPURAN) | — |
+| `FotonTautan_K4_tahap1_2026-12-19` | [prereg_FotonTautan_K4_tahap1_2026-12-19.json](data/prereg_FotonTautan_K4_tahap1_2026-12-19.json) | — | — | [PSI-SIG_UjiFotonTautan_K4_2026-12-19.md](docs/PSI-SIG_UjiFotonTautan_K4_2026-12-19.md) (LOLOS) | — |
+| `FotonTautan_K4_tahap1v2_2026-12-19` | [prereg_FotonTautan_K4_tahap1v2_2026-12-19.json](data/prereg_FotonTautan_K4_tahap1v2_2026-12-19.json) | — | — | [PSI-SIG_UjiFotonTautan_K4_2026-12-19.md](docs/PSI-SIG_UjiFotonTautan_K4_2026-12-19.md) (LOLOS) | — |
+| `FotonTautan_K4_tahap2_2026-12-19` | [prereg_FotonTautan_K4_tahap2_2026-12-19.json](data/prereg_FotonTautan_K4_tahap2_2026-12-19.json) | — | — | [PSI-SIG_UjiFotonTautan_K4_2026-12-19.md](docs/PSI-SIG_UjiFotonTautan_K4_2026-12-19.md) (LOLOS) | — |
+| `FrontLR_D2_tahap1_2026-12-19` | [prereg_FrontLR_D2_tahap1_2026-12-19.json](data/prereg_FrontLR_D2_tahap1_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiFrontLR_D2_2026-12-19.md](docs/PSI-SIG_UjiFrontLR_D2_2026-12-19.md) (LOLOS) | — |
+| `FrontLR_D2_tahap1v2_2026-12-19` | [prereg_FrontLR_D2_tahap1v2_2026-12-19.json](data/prereg_FrontLR_D2_tahap1v2_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiFrontLR_D2_2026-12-19.md](docs/PSI-SIG_UjiFrontLR_D2_2026-12-19.md) (LOLOS) | — |
+| `FrontLR_D2_tahap2_2026-12-19` | [prereg_FrontLR_D2_tahap2_2026-12-19.json](data/prereg_FrontLR_D2_tahap2_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiFrontLR_D2_2026-12-19.md](docs/PSI-SIG_UjiFrontLR_D2_2026-12-19.md) (LOLOS) | — |
+| `HRW_v3_D2diskret_2026-12-17` | [prereg_HRW_v3_D2diskret_2026-12-17.json](data/prereg_HRW_v3_D2diskret_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_UjiHRW_v3_IntanKausal_D2_2026-12-17.md](docs/PSI-SIG_UjiHRW_v3_IntanKausal_D2_2026-12-17.md) (SEBAGIAN) | — |
+| `HRW_v4_D2_kotakBesar_2026-12-17` | [prereg_HRW_v4_D2_kotakBesar_2026-12-17.json](data/prereg_HRW_v4_D2_kotakBesar_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_UjiHRW_v4_KotakBesar_D2_2026-12-17.md](docs/PSI-SIG_UjiHRW_v4_KotakBesar_D2_2026-12-17.md) (SEBAGIAN) | — |
 | `HUB1` | [prereg_HUB1.json](data/prereg_HUB1.json) | 2026-07-31 | — | [PSI-SIG_HUB1_TigaSyarat.md](docs/PSI-SIG_HUB1_TigaSyarat.md) (SEBAGIAN) | [HUB1_vonis.png](figur/HUB1_vonis.png) |
+| `IsiIR_V1_K4_2026-12-17` | [prereg_IsiIR_V1_K4_2026-12-17.json](data/prereg_IsiIR_V1_K4_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_UjiIsiIR_V1_K4_2026-12-17.md](docs/PSI-SIG_UjiIsiIR_V1_K4_2026-12-17.md) (LOLOS) | — |
 | `KAP` | [prereg_KAP.json](data/prereg_KAP.json) | 2026-08-01 | — | *(tak dirujuk dokumen mana pun)* | — |
 | `KJ1` | [prereg_KJ1.json](data/prereg_KJ1.json) | 2026-11-19 | — | [PSI-SIG_ArsitekturDuaPanah_KJ1.md](docs/PSI-SIG_ArsitekturDuaPanah_KJ1.md) (GUGUR) | [KJ1_vonis.png](figur/KJ1_vonis.png), [KJ1_kalibrasi.json](data/KJ1_kalibrasi.json), [KJ1_hasil.json](data/KJ1_hasil.json) |
 | `KMR1` | [prereg_KMR1.json](data/prereg_KMR1.json) | 2026-10-31 | [KMR1_bukti.md](docs/KMR1_bukti.md) | [PSI-SIG_KMR1_MemoriKemiringan.md](docs/PSI-SIG_KMR1_MemoriKemiringan.md) (CAMPURAN) | [KMR1_vonis.png](figur/KMR1_vonis.png), [KMR1_tambahan.json](data/KMR1_tambahan.json), [KMR1_mentah.json](data/KMR1_mentah.json), [KMR1_hasil.json](data/KMR1_hasil.json) |
 | `KOV` | [prereg_KOV.json](data/prereg_KOV.json) | 2026-07-31 | [KOV_bukti.md](docs/KOV_bukti.md) | [PSI-SIG_KOV_KovarianSejati.md](docs/PSI-SIG_KOV_KovarianSejati.md) (CAMPURAN) | [KOV_vonis.png](figur/KOV_vonis.png) |
 | `KP1` | [prereg_KP1.json](data/prereg_KP1.json) | 2026-10-27 | [KP1_bukti.md](docs/KP1_bukti.md) | [PSI-SIG_KP1_KelengkunganPlaket.md](docs/PSI-SIG_KP1_KelengkunganPlaket.md) (CAMPURAN) | [KP1_vonis.png](figur/KP1_vonis.png), [KP1_hasil.json](data/KP1_hasil.json) |
+| `KamusPlanck_D2_2026-12-17` | [prereg_KamusPlanck_D2_2026-12-17.json](data/prereg_KamusPlanck_D2_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md](docs/PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md) (LOLOS) | — |
+| `KoplingKb_K4_2026-12-17` | [prereg_KoplingKb_K4_2026-12-17.json](data/prereg_KoplingKb_K4_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_UjiKoplingKb_K4_2026-12-17.md](docs/PSI-SIG_UjiKoplingKb_K4_2026-12-17.md) (LOLOS) | — |
+| `KoplingKuat_K4_tahap1_2026-12-18` | [prereg_KoplingKuat_K4_tahap1_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap1_2026-12-18.json) | 2026-12-17 | — | [PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md](docs/PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md) (CAMPURAN) | — |
+| `KoplingKuat_K4_tahap1v2_2026-12-18` | [prereg_KoplingKuat_K4_tahap1v2_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap1v2_2026-12-18.json) | 2026-12-17 | — | [PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md](docs/PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md) (CAMPURAN) | — |
+| `KoplingKuat_K4_tahap1v3_2026-12-18` | [prereg_KoplingKuat_K4_tahap1v3_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap1v3_2026-12-18.json) | 2026-12-17 | — | [PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md](docs/PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md) (CAMPURAN) | — |
+| `KoplingKuat_K4_tahap2_2026-12-18` | [prereg_KoplingKuat_K4_tahap2_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap2_2026-12-18.json) | 2026-12-17 | — | [PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md](docs/PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md) (CAMPURAN) | — |
+| `L1_fotonSiklus_2026-12-17` | [prereg_L1_fotonSiklus_2026-12-17.json](data/prereg_L1_fotonSiklus_2026-12-17.json) | 2026-12-16 | — | [PSI-SIG_UjiL1_FotonSiklus_2026-12-17.md](docs/PSI-SIG_UjiL1_FotonSiklus_2026-12-17.md) (LOLOS) | — |
+| `L1b_anisotropiFoton_2026-12-17` | [prereg_L1b_anisotropiFoton_2026-12-17.json](data/prereg_L1b_anisotropiFoton_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_UjiL1b_AnisotropiFoton_2026-12-17.md](docs/PSI-SIG_UjiL1b_AnisotropiFoton_2026-12-17.md) (LOLOS) | — |
+| `L1c_bukti_pemisah_a4_2026-12-17` | [prereg_L1c_bukti_pemisah_a4_2026-12-17.json](data/prereg_L1c_bukti_pemisah_a4_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_UjiL1c_Bukti_dan_Pemisah_2026-12-17.md](docs/PSI-SIG_UjiL1c_Bukti_dan_Pemisah_2026-12-17.md) (LOLOS) | — |
 | `LIV_K4` | [prereg_LIV_K4.json](data/prereg_LIV_K4.json) | 2026-12-02 | — | [PSI-SIG_LIV_K4_Ramalan.md](docs/PSI-SIG_LIV_K4_Ramalan.md) (RANCANGAN) | [LIV_K4.png](figur/LIV_K4.png), [LIV_K4_hasil.json](data/LIV_K4_hasil.json) |
+| `LatarFoton_K4_tahap1_2026-12-19` | [prereg_LatarFoton_K4_tahap1_2026-12-19.json](data/prereg_LatarFoton_K4_tahap1_2026-12-19.json) | — | — | [PSI-SIG_UjiLatarFoton_K4_2026-12-19.md](docs/PSI-SIG_UjiLatarFoton_K4_2026-12-19.md) (GUGUR) | — |
+| `LatarFoton_K4_tahap2_2026-12-19` | [prereg_LatarFoton_K4_tahap2_2026-12-19.json](data/prereg_LatarFoton_K4_tahap2_2026-12-19.json) | — | — | [PSI-SIG_UjiLatarFoton_K4_2026-12-19.md](docs/PSI-SIG_UjiLatarFoton_K4_2026-12-19.md) (GUGUR) | — |
+| `R1_RhoMax_tahap1_2026-12-19` | [prereg_R1_RhoMax_tahap1_2026-12-19.json](data/prereg_R1_RhoMax_tahap1_2026-12-19.json) | — | — | [PSI-SIG_UjiR1_RhoMax_D2_2026-12-19.md](docs/PSI-SIG_UjiR1_RhoMax_D2_2026-12-19.md) (CAMPURAN) | — |
+| `R1_RhoMax_tahap2_2026-12-19` | [prereg_R1_RhoMax_tahap2_2026-12-19.json](data/prereg_R1_RhoMax_tahap2_2026-12-19.json) | — | — | [PSI-SIG_UjiR1_RhoMax_D2_2026-12-19.md](docs/PSI-SIG_UjiR1_RhoMax_D2_2026-12-19.md) (CAMPURAN) | — |
+| `R3A_SpektrumDispersi_tahap1_2026-12-19` | [prereg_R3A_SpektrumDispersi_tahap1_2026-12-19.json](data/prereg_R3A_SpektrumDispersi_tahap1_2026-12-19.json) | — | — | [PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19.md](docs/PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19.md) (GUGUR) | — |
+| `R3A_SpektrumDispersi_tahap2_2026-12-19` | [prereg_R3A_SpektrumDispersi_tahap2_2026-12-19.json](data/prereg_R3A_SpektrumDispersi_tahap2_2026-12-19.json) | — | — | [PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19.md](docs/PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19.md) (GUGUR) | — |
 | `RE1_reembed` | [prereg_RE1_reembed.json](data/prereg_RE1_reembed.json) | 2026-07-31 | — | [PSI-SIG_RE1_BuangReembed.md](docs/PSI-SIG_RE1_BuangReembed.md) (CAMPURAN) | [RE1_reembed_vonis.png](figur/RE1_reembed_vonis.png) |
+| `RelaksasiDriston2_tahap1_2026-12-19` | [prereg_RelaksasiDriston2_tahap1_2026-12-19.json](data/prereg_RelaksasiDriston2_tahap1_2026-12-19.json) | — | — | [PSI-SIG_UjiRelaksasiDriston2_2026-12-19.md](docs/PSI-SIG_UjiRelaksasiDriston2_2026-12-19.md) (CAMPURAN) | [adendum1_RelaksasiDriston2_2026-12-19.json](data/adendum1_RelaksasiDriston2_2026-12-19.json) |
+| `RelaksasiDriston2_tahap2_2026-12-19` | [prereg_RelaksasiDriston2_tahap2_2026-12-19.json](data/prereg_RelaksasiDriston2_tahap2_2026-12-19.json) | — | — | [PSI-SIG_UjiRelaksasiDriston2_2026-12-19.md](docs/PSI-SIG_UjiRelaksasiDriston2_2026-12-19.md) (CAMPURAN) | [adendum1_RelaksasiDriston2_2026-12-19.json](data/adendum1_RelaksasiDriston2_2026-12-19.json) |
+| `RelaksasiDriston_tahap1_2026-12-19` | [prereg_RelaksasiDriston_tahap1_2026-12-19.json](data/prereg_RelaksasiDriston_tahap1_2026-12-19.json) | — | — | [PSI-SIG_UjiRelaksasiDriston_2026-12-19.md](docs/PSI-SIG_UjiRelaksasiDriston_2026-12-19.md) (SEBAGIAN) | — |
+| `RelaksasiDriston_tahap2_2026-12-19` | [prereg_RelaksasiDriston_tahap2_2026-12-19.json](data/prereg_RelaksasiDriston_tahap2_2026-12-19.json) | — | — | [PSI-SIG_UjiRelaksasiDriston_2026-12-19.md](docs/PSI-SIG_UjiRelaksasiDriston_2026-12-19.md) (SEBAGIAN) | — |
 | `SINT` | [prereg_SINT.json](data/prereg_SINT.json) | 2026-10-27 | — | [PSI-SIG_Penilaian_MakalahSintesis.md](docs/PSI-SIG_Penilaian_MakalahSintesis.md) (KAJIAN) | [SINT_ujijatuh.png](figur/SINT_ujijatuh.png), [SINT_ujijatuh_data.json](data/SINT_ujijatuh_data.json) |
 | `SINT_T5b` | [prereg_SINT_T5b.json](data/prereg_SINT_T5b.json) | 2026-10-27 | — | [PSI-SIG_Penilaian_MakalahSintesis.md](docs/PSI-SIG_Penilaian_MakalahSintesis.md) (KAJIAN) | [SINT_ujijatuh.png](figur/SINT_ujijatuh.png), [SINT_ujijatuh_data.json](data/SINT_ujijatuh_data.json) |
 | `SINT_T5c` | [prereg_SINT_T5c.json](data/prereg_SINT_T5c.json) | 2026-10-28 | — | [PSI-SIG_Penilaian_MakalahSintesis.md](docs/PSI-SIG_Penilaian_MakalahSintesis.md) (KAJIAN) | [SINT_ujijatuh.png](figur/SINT_ujijatuh.png), [SINT_ujijatuh_data.json](data/SINT_ujijatuh_data.json) |
 | `SINT_T6` | [prereg_SINT_T6.json](data/prereg_SINT_T6.json) | 2026-10-28 | — | [PSI-SIG_Penilaian_MakalahSintesis.md](docs/PSI-SIG_Penilaian_MakalahSintesis.md) (KAJIAN) | [SINT_ujijatuh.png](figur/SINT_ujijatuh.png), [SINT_ujijatuh_data.json](data/SINT_ujijatuh_data.json) |
+| `SatuDomain_K4_tahap1_2026-12-19` | [prereg_SatuDomain_K4_tahap1_2026-12-19.json](data/prereg_SatuDomain_K4_tahap1_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiSatuDomain_K4_2026-12-19.md](docs/PSI-SIG_UjiSatuDomain_K4_2026-12-19.md) (SEBAGIAN) | — |
+| `SatuDomain_K4_tahap2_2026-12-19` | [prereg_SatuDomain_K4_tahap2_2026-12-19.json](data/prereg_SatuDomain_K4_tahap2_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiSatuDomain_K4_2026-12-19.md](docs/PSI-SIG_UjiSatuDomain_K4_2026-12-19.md) (SEBAGIAN) | — |
+| `SatuDomain_K4_tahap2v2_2026-12-19` | [prereg_SatuDomain_K4_tahap2v2_2026-12-19.json](data/prereg_SatuDomain_K4_tahap2v2_2026-12-19.json) | 2026-12-18 | — | [PSI-SIG_UjiSatuDomain_K4_2026-12-19.md](docs/PSI-SIG_UjiSatuDomain_K4_2026-12-19.md) (SEBAGIAN) | — |
 | `T1_BS` | [prereg_T1_BS.json](data/prereg_T1_BS.json) | 2026-07-30 | — | [PSI-SIG_T1_LimitLokalKun.md](docs/PSI-SIG_T1_LimitLokalKun.md) (CAMPURAN) | — |
 | `T2_atom` | [prereg_T2_atom.json](data/prereg_T2_atom.json) | 2026-07-30 | — | [PSI-SIG_T2_KetiadaanAtom.md](docs/PSI-SIG_T2_KetiadaanAtom.md) (CAMPURAN) | — |
 | `T2c_dikotomi` | [prereg_T2c_dikotomi.json](data/prereg_T2c_dikotomi.json) | 2026-07-31 | [T2c_bukti.md](docs/T2c_bukti.md) | [PSI-SIG_T2c_DikotomiAutomorfisme.md](docs/PSI-SIG_T2c_DikotomiAutomorfisme.md) (CAMPURAN) | [T2c_dikotomi.png](figur/T2c_dikotomi.png) |
@@ -919,8 +1098,11 @@ Pra-registrasi dibekukan sebelum data pertama dihitung (yang pertama 30 Juli 202
 | `T6_parameter_orde` | [prereg_T6_parameter_orde.json](data/prereg_T6_parameter_orde.json) | 2026-07-30 | — | [PSI-SIG_T6_ParameterOrde.md](docs/PSI-SIG_T6_ParameterOrde.md) (LOLOS) | — |
 | `T8_pandeymehta` | [prereg_T8_pandeymehta.json](data/prereg_T8_pandeymehta.json) | 2026-07-30 | — | [PSI-SIG_T8_TeoremaA_PandeyMehta.md](docs/PSI-SIG_T8_TeoremaA_PandeyMehta.md) (CAMPURAN) | — |
 | `TINJ_D` | [prereg_TINJ_D.json](data/prereg_TINJ_D.json) | 2026-10-27 | — | [Teori_Idris_Tinjauan_Menyeluruh.md](docs/Teori_Idris_Tinjauan_Menyeluruh.md) (NASKAH) | [TINJAUAN_ringkas.png](figur/TINJAUAN_ringkas.png), [TINJ_D_eksak.json](data/TINJ_D_eksak.json) |
+| `Teorema31_ujiJatuh_2026-12-17` | [prereg_Teorema31_ujiJatuh_2026-12-17.json](data/prereg_Teorema31_ujiJatuh_2026-12-17.json) | 2026-12-17 | — | [PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md](docs/PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md) (LOLOS) | — |
+| `UjiMassa_K4_2026-12-17` | [prereg_UjiMassa_K4_2026-12-17.json](data/prereg_UjiMassa_K4_2026-12-17.json) | — | — | [PSI-SIG_UjiMassa_K4_2026-12-17.md](docs/PSI-SIG_UjiMassa_K4_2026-12-17.md) (CAMPURAN) | [adendum1_UjiMassa_K4_2026-12-17.json](data/adendum1_UjiMassa_K4_2026-12-17.json) |
 | `anisotropi_z2` | [prereg_anisotropi_z2.json](data/prereg_anisotropi_z2.json) | 2026-07-31 | — | [PSI-SIG_UjiAnisotropi_z2_Vonis.md](docs/PSI-SIG_UjiAnisotropi_z2_Vonis.md) (TAK-TERPUTUSKAN) | [anisotropi_z2_vonis.png](figur/anisotropi_z2_vonis.png) |
 | `anisotropi_z2_revisi_kun` | [prereg_anisotropi_z2_revisi_kun.json](data/prereg_anisotropi_z2_revisi_kun.json) | 2026-07-31 | — | [PSI-SIG_UjiAnisotropi_z2_Vonis.md](docs/PSI-SIG_UjiAnisotropi_z2_Vonis.md) (TAK-TERPUTUSKAN) | [anisotropi_z2_vonis.png](figur/anisotropi_z2_vonis.png) |
+| `girth_nilpoten2_K4` | [prereg_girth_nilpoten2_K4.json](data/prereg_girth_nilpoten2_K4.json) | — | — | [Telaah_Menyeluruh_Teori_Idris_2026-12-17.md](docs/Telaah_Menyeluruh_Teori_Idris_2026-12-17.md) (KAJIAN) | — |
 | `ruteD_lam2puncak` | [prereg_ruteD_lam2puncak.json](data/prereg_ruteD_lam2puncak.json) | 2026-07-31 | — | [PSI-SIG_RuteD_Lam2Puncak.md](docs/PSI-SIG_RuteD_Lam2Puncak.md) (LOLOS) | [ruteD_lam2_puncak.png](figur/ruteD_lam2_puncak.png) |
 | `serangan1_kriteria_fase` | [prereg_serangan1_kriteria_fase.json](data/prereg_serangan1_kriteria_fase.json) | 2026-07-30 | — | [PSI-SIG_Serangan1_KriteriaFase.md](docs/PSI-SIG_Serangan1_KriteriaFase.md) (GUGUR) | — |
 | `serangan2_rasio_massa` | [prereg_serangan2_rasio_massa.json](data/prereg_serangan2_rasio_massa.json) | 2026-07-30 | — | [PSI-SIG_Serangan2_RasioMassa.md](docs/PSI-SIG_Serangan2_RasioMassa.md) (GUGUR) | [serangan2_rasio_massa.png](figur/serangan2_rasio_massa.png) |
@@ -1259,6 +1441,10 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [T8_epsc_test.json](data/T8_epsc_test.json) | *(tanpa dokumen, 30 Jul 2026)* |
 | [T8_pandeymehta.json](data/T8_pandeymehta.json) | *(tanpa dokumen, 30 Jul 2026)* |
 | [TINJ_D_eksak.json](data/TINJ_D_eksak.json) | [Teori_Idris_Tinjauan_Menyeluruh](docs/Teori_Idris_Tinjauan_Menyeluruh.md) |
+| [adendum1_BocorKiralitas_K4_2026-12-17.json](data/adendum1_BocorKiralitas_K4_2026-12-17.json) | [PSI-SIG_UjiBocorKiralitas_K4_2026-12-17](docs/PSI-SIG_UjiBocorKiralitas_K4_2026-12-17.md) |
+| [adendum1_RelaksasiDriston2_2026-12-19.json](data/adendum1_RelaksasiDriston2_2026-12-19.json) | [PSI-SIG_UjiRelaksasiDriston2_2026-12-19](docs/PSI-SIG_UjiRelaksasiDriston2_2026-12-19.md) |
+| [adendum1_UjiMassa_K4_2026-12-17.json](data/adendum1_UjiMassa_K4_2026-12-17.json) | [PSI-SIG_UjiMassa_K4_2026-12-17](docs/PSI-SIG_UjiMassa_K4_2026-12-17.md) |
+| [adendum2_BocorKiralitas_K4_2026-12-17.json](data/adendum2_BocorKiralitas_K4_2026-12-17.json) | [PSI-SIG_UjiBocorKiralitas_K4_2026-12-17](docs/PSI-SIG_UjiBocorKiralitas_K4_2026-12-17.md) |
 | [alpha_Nbesar.json](data/alpha_Nbesar.json) | *(tanpa dokumen, 28 Jul 2026)* |
 | [anisotropi_kun.json](data/anisotropi_kun.json) | *(tanpa dokumen, 31 Jul 2026)* |
 | [audit_4syarat.json](data/audit_4syarat.json) | *(tanpa dokumen, 31 Jul 2026)* |
@@ -1335,22 +1521,68 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [prereg_AK4.json](data/prereg_AK4.json) | [PSI-SIG_AK4_SignatureLorentzian](docs/PSI-SIG_AK4_SignatureLorentzian.md) |
 | [prereg_B1prime.json](data/prereg_B1prime.json) | [PSI-SIG_B1prime_NonKomutativitas](docs/PSI-SIG_B1prime_NonKomutativitas.md) |
 | [prereg_B2_heisenberg.json](data/prereg_B2_heisenberg.json) | [PSI-SIG_B2_Heisenberg](docs/PSI-SIG_B2_Heisenberg.md) |
+| [prereg_BocorKiralitas_K4_2026-12-17.json](data/prereg_BocorKiralitas_K4_2026-12-17.json) | [PSI-SIG_UjiBocorKiralitas_K4_2026-12-17](docs/PSI-SIG_UjiBocorKiralitas_K4_2026-12-17.md) |
 | [prereg_CLIF.json](data/prereg_CLIF.json) | [PSI-SIG_CLIF_SignatureAljabar](docs/PSI-SIG_CLIF_SignatureAljabar.md) |
+| [prereg_CP_D2_tahap1_2026-12-19.json](data/prereg_CP_D2_tahap1_2026-12-19.json) | [PSI-SIG_UjiCP_D2_2026-12-19](docs/PSI-SIG_UjiCP_D2_2026-12-19.md) |
+| [prereg_CP_D2_tahap1v2_2026-12-19.json](data/prereg_CP_D2_tahap1v2_2026-12-19.json) | [PSI-SIG_UjiCP_D2_2026-12-19](docs/PSI-SIG_UjiCP_D2_2026-12-19.md) |
+| [prereg_CP_D2_tahap2_2026-12-19.json](data/prereg_CP_D2_tahap2_2026-12-19.json) | [PSI-SIG_UjiCP_D2_2026-12-19](docs/PSI-SIG_UjiCP_D2_2026-12-19.md) |
+| [prereg_D2_satuKerucut_2026-12-17.json](data/prereg_D2_satuKerucut_2026-12-17.json) | [PSI-SIG_UjiD2_SatuKerucut_2026-12-17](docs/PSI-SIG_UjiD2_SatuKerucut_2026-12-17.md) |
+| [prereg_D2diskret_SzegedyHodge_2026-12-17.json](data/prereg_D2diskret_SzegedyHodge_2026-12-17.json) | [PSI-SIG_UjiD2_WaktuDiskret_2026-12-17](docs/PSI-SIG_UjiD2_WaktuDiskret_2026-12-17.md) |
 | [prereg_DEG1.json](data/prereg_DEG1.json) | [PSI-SIG_DEG1_DerajatTerbatas](docs/PSI-SIG_DEG1_DerajatTerbatas.md) |
 | [prereg_DK1_dimkausal.json](data/prereg_DK1_dimkausal.json) | [PSI-SIG_DK1_DimensiKausal](docs/PSI-SIG_DK1_DimensiKausal.md) |
+| [prereg_DindingDomain_K4_tahap1_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1_2026-12-19.json) | [PSI-SIG_UjiDindingDomain_K4_2026-12-19](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md) |
+| [prereg_DindingDomain_K4_tahap1v2_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1v2_2026-12-19.json) | [PSI-SIG_UjiDindingDomain_K4_2026-12-19](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md) |
+| [prereg_DindingDomain_K4_tahap1v3_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1v3_2026-12-19.json) | [PSI-SIG_UjiDindingDomain_K4_2026-12-19](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md) |
+| [prereg_DindingDomain_K4_tahap1v4_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1v4_2026-12-19.json) | [PSI-SIG_UjiDindingDomain_K4_2026-12-19](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md) |
+| [prereg_DindingDomain_K4_tahap2_2026-12-19.json](data/prereg_DindingDomain_K4_tahap2_2026-12-19.json) | [PSI-SIG_UjiDindingDomain_K4_2026-12-19](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md) |
 | [prereg_EMG1.json](data/prereg_EMG1.json) | [PSI-SIG_EMG1_DimensiEmergen](docs/PSI-SIG_EMG1_DimensiEmergen.md) |
+| [prereg_EntropiVakum_K4_2026-12-17.json](data/prereg_EntropiVakum_K4_2026-12-17.json) | [PSI-SIG_UjiEntropiVakum_K4_2026-12-17](docs/PSI-SIG_UjiEntropiVakum_K4_2026-12-17.md) |
+| [prereg_EtaKoplingKuat_K4_tahap1_2026-12-19.json](data/prereg_EtaKoplingKuat_K4_tahap1_2026-12-19.json) | [PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19](docs/PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md) |
+| [prereg_EtaKoplingKuat_K4_tahap1v2_2026-12-19.json](data/prereg_EtaKoplingKuat_K4_tahap1v2_2026-12-19.json) | [PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19](docs/PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md) |
+| [prereg_EtaKoplingKuat_K4_tahap2_2026-12-19.json](data/prereg_EtaKoplingKuat_K4_tahap2_2026-12-19.json) | [PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19](docs/PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md) |
+| [prereg_FotonTautan_K4_tahap1_2026-12-19.json](data/prereg_FotonTautan_K4_tahap1_2026-12-19.json) | [PSI-SIG_UjiFotonTautan_K4_2026-12-19](docs/PSI-SIG_UjiFotonTautan_K4_2026-12-19.md) |
+| [prereg_FotonTautan_K4_tahap1v2_2026-12-19.json](data/prereg_FotonTautan_K4_tahap1v2_2026-12-19.json) | [PSI-SIG_UjiFotonTautan_K4_2026-12-19](docs/PSI-SIG_UjiFotonTautan_K4_2026-12-19.md) |
+| [prereg_FotonTautan_K4_tahap2_2026-12-19.json](data/prereg_FotonTautan_K4_tahap2_2026-12-19.json) | [PSI-SIG_UjiFotonTautan_K4_2026-12-19](docs/PSI-SIG_UjiFotonTautan_K4_2026-12-19.md) |
+| [prereg_FrontLR_D2_tahap1_2026-12-19.json](data/prereg_FrontLR_D2_tahap1_2026-12-19.json) | [PSI-SIG_UjiFrontLR_D2_2026-12-19](docs/PSI-SIG_UjiFrontLR_D2_2026-12-19.md) |
+| [prereg_FrontLR_D2_tahap1v2_2026-12-19.json](data/prereg_FrontLR_D2_tahap1v2_2026-12-19.json) | [PSI-SIG_UjiFrontLR_D2_2026-12-19](docs/PSI-SIG_UjiFrontLR_D2_2026-12-19.md) |
+| [prereg_FrontLR_D2_tahap2_2026-12-19.json](data/prereg_FrontLR_D2_tahap2_2026-12-19.json) | [PSI-SIG_UjiFrontLR_D2_2026-12-19](docs/PSI-SIG_UjiFrontLR_D2_2026-12-19.md) |
+| [prereg_HRW_v3_D2diskret_2026-12-17.json](data/prereg_HRW_v3_D2diskret_2026-12-17.json) | [PSI-SIG_UjiHRW_v3_IntanKausal_D2_2026-12-17](docs/PSI-SIG_UjiHRW_v3_IntanKausal_D2_2026-12-17.md) |
+| [prereg_HRW_v4_D2_kotakBesar_2026-12-17.json](data/prereg_HRW_v4_D2_kotakBesar_2026-12-17.json) | [PSI-SIG_UjiHRW_v4_KotakBesar_D2_2026-12-17](docs/PSI-SIG_UjiHRW_v4_KotakBesar_D2_2026-12-17.md) |
 | [prereg_HUB1.json](data/prereg_HUB1.json) | [PSI-SIG_HUB1_TigaSyarat](docs/PSI-SIG_HUB1_TigaSyarat.md) |
+| [prereg_IsiIR_V1_K4_2026-12-17.json](data/prereg_IsiIR_V1_K4_2026-12-17.json) | [PSI-SIG_UjiIsiIR_V1_K4_2026-12-17](docs/PSI-SIG_UjiIsiIR_V1_K4_2026-12-17.md) |
 | [prereg_KAP.json](data/prereg_KAP.json) | *(tanpa dokumen, 1 Agu 2026)* |
 | [prereg_KJ1.json](data/prereg_KJ1.json) | [PSI-SIG_ArsitekturDuaPanah_KJ1](docs/PSI-SIG_ArsitekturDuaPanah_KJ1.md) |
 | [prereg_KMR1.json](data/prereg_KMR1.json) | [PSI-SIG_KMR1_MemoriKemiringan](docs/PSI-SIG_KMR1_MemoriKemiringan.md) |
 | [prereg_KOV.json](data/prereg_KOV.json) | [PSI-SIG_KOV_KovarianSejati](docs/PSI-SIG_KOV_KovarianSejati.md) |
 | [prereg_KP1.json](data/prereg_KP1.json) | [PSI-SIG_KP1_KelengkunganPlaket](docs/PSI-SIG_KP1_KelengkunganPlaket.md) |
+| [prereg_KamusPlanck_D2_2026-12-17.json](data/prereg_KamusPlanck_D2_2026-12-17.json) | [PSI-SIG_Kamus_Planck_h_D2_2026-12-17](docs/PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md) |
+| [prereg_KoplingKb_K4_2026-12-17.json](data/prereg_KoplingKb_K4_2026-12-17.json) | [PSI-SIG_UjiKoplingKb_K4_2026-12-17](docs/PSI-SIG_UjiKoplingKb_K4_2026-12-17.md) |
+| [prereg_KoplingKuat_K4_tahap1_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap1_2026-12-18.json) | [PSI-SIG_UjiKoplingKuat_K4_2026-12-18](docs/PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md) |
+| [prereg_KoplingKuat_K4_tahap1v2_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap1v2_2026-12-18.json) | [PSI-SIG_UjiKoplingKuat_K4_2026-12-18](docs/PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md) |
+| [prereg_KoplingKuat_K4_tahap1v3_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap1v3_2026-12-18.json) | [PSI-SIG_UjiKoplingKuat_K4_2026-12-18](docs/PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md) |
+| [prereg_KoplingKuat_K4_tahap2_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap2_2026-12-18.json) | [PSI-SIG_UjiKoplingKuat_K4_2026-12-18](docs/PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md) |
+| [prereg_L1_fotonSiklus_2026-12-17.json](data/prereg_L1_fotonSiklus_2026-12-17.json) | [PSI-SIG_UjiL1_FotonSiklus_2026-12-17](docs/PSI-SIG_UjiL1_FotonSiklus_2026-12-17.md) |
+| [prereg_L1b_anisotropiFoton_2026-12-17.json](data/prereg_L1b_anisotropiFoton_2026-12-17.json) | [PSI-SIG_UjiL1b_AnisotropiFoton_2026-12-17](docs/PSI-SIG_UjiL1b_AnisotropiFoton_2026-12-17.md) |
+| [prereg_L1c_bukti_pemisah_a4_2026-12-17.json](data/prereg_L1c_bukti_pemisah_a4_2026-12-17.json) | [PSI-SIG_UjiL1c_Bukti_dan_Pemisah_2026-12-17](docs/PSI-SIG_UjiL1c_Bukti_dan_Pemisah_2026-12-17.md) |
 | [prereg_LIV_K4.json](data/prereg_LIV_K4.json) | [PSI-SIG_LIV_K4_Ramalan](docs/PSI-SIG_LIV_K4_Ramalan.md) |
+| [prereg_LatarFoton_K4_tahap1_2026-12-19.json](data/prereg_LatarFoton_K4_tahap1_2026-12-19.json) | [PSI-SIG_UjiLatarFoton_K4_2026-12-19](docs/PSI-SIG_UjiLatarFoton_K4_2026-12-19.md) |
+| [prereg_LatarFoton_K4_tahap2_2026-12-19.json](data/prereg_LatarFoton_K4_tahap2_2026-12-19.json) | [PSI-SIG_UjiLatarFoton_K4_2026-12-19](docs/PSI-SIG_UjiLatarFoton_K4_2026-12-19.md) |
+| [prereg_R1_RhoMax_tahap1_2026-12-19.json](data/prereg_R1_RhoMax_tahap1_2026-12-19.json) | [PSI-SIG_UjiR1_RhoMax_D2_2026-12-19](docs/PSI-SIG_UjiR1_RhoMax_D2_2026-12-19.md) |
+| [prereg_R1_RhoMax_tahap2_2026-12-19.json](data/prereg_R1_RhoMax_tahap2_2026-12-19.json) | [PSI-SIG_UjiR1_RhoMax_D2_2026-12-19](docs/PSI-SIG_UjiR1_RhoMax_D2_2026-12-19.md) |
+| [prereg_R3A_SpektrumDispersi_tahap1_2026-12-19.json](data/prereg_R3A_SpektrumDispersi_tahap1_2026-12-19.json) | [PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19](docs/PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19.md) |
+| [prereg_R3A_SpektrumDispersi_tahap2_2026-12-19.json](data/prereg_R3A_SpektrumDispersi_tahap2_2026-12-19.json) | [PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19](docs/PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19.md) |
 | [prereg_RE1_reembed.json](data/prereg_RE1_reembed.json) | [PSI-SIG_RE1_BuangReembed](docs/PSI-SIG_RE1_BuangReembed.md) |
+| [prereg_RelaksasiDriston2_tahap1_2026-12-19.json](data/prereg_RelaksasiDriston2_tahap1_2026-12-19.json) | [PSI-SIG_UjiRelaksasiDriston2_2026-12-19](docs/PSI-SIG_UjiRelaksasiDriston2_2026-12-19.md) |
+| [prereg_RelaksasiDriston2_tahap2_2026-12-19.json](data/prereg_RelaksasiDriston2_tahap2_2026-12-19.json) | [PSI-SIG_UjiRelaksasiDriston2_2026-12-19](docs/PSI-SIG_UjiRelaksasiDriston2_2026-12-19.md) |
+| [prereg_RelaksasiDriston_tahap1_2026-12-19.json](data/prereg_RelaksasiDriston_tahap1_2026-12-19.json) | [PSI-SIG_UjiRelaksasiDriston_2026-12-19](docs/PSI-SIG_UjiRelaksasiDriston_2026-12-19.md) |
+| [prereg_RelaksasiDriston_tahap2_2026-12-19.json](data/prereg_RelaksasiDriston_tahap2_2026-12-19.json) | [PSI-SIG_UjiRelaksasiDriston_2026-12-19](docs/PSI-SIG_UjiRelaksasiDriston_2026-12-19.md) |
 | [prereg_SINT.json](data/prereg_SINT.json) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
 | [prereg_SINT_T5b.json](data/prereg_SINT_T5b.json) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
 | [prereg_SINT_T5c.json](data/prereg_SINT_T5c.json) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
 | [prereg_SINT_T6.json](data/prereg_SINT_T6.json) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
+| [prereg_SatuDomain_K4_tahap1_2026-12-19.json](data/prereg_SatuDomain_K4_tahap1_2026-12-19.json) | [PSI-SIG_UjiSatuDomain_K4_2026-12-19](docs/PSI-SIG_UjiSatuDomain_K4_2026-12-19.md) |
+| [prereg_SatuDomain_K4_tahap2_2026-12-19.json](data/prereg_SatuDomain_K4_tahap2_2026-12-19.json) | [PSI-SIG_UjiSatuDomain_K4_2026-12-19](docs/PSI-SIG_UjiSatuDomain_K4_2026-12-19.md) |
+| [prereg_SatuDomain_K4_tahap2v2_2026-12-19.json](data/prereg_SatuDomain_K4_tahap2v2_2026-12-19.json) | [PSI-SIG_UjiSatuDomain_K4_2026-12-19](docs/PSI-SIG_UjiSatuDomain_K4_2026-12-19.md) |
 | [prereg_T1_BS.json](data/prereg_T1_BS.json) | [PSI-SIG_T1_LimitLokalKun](docs/PSI-SIG_T1_LimitLokalKun.md) |
 | [prereg_T2_atom.json](data/prereg_T2_atom.json) | [PSI-SIG_T2_KetiadaanAtom](docs/PSI-SIG_T2_KetiadaanAtom.md) |
 | [prereg_T2c_dikotomi.json](data/prereg_T2c_dikotomi.json) | [PSI-SIG_T2c_DikotomiAutomorfisme](docs/PSI-SIG_T2c_DikotomiAutomorfisme.md) |
@@ -1359,8 +1591,11 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [prereg_T6_parameter_orde.json](data/prereg_T6_parameter_orde.json) | [PSI-SIG_T6_ParameterOrde](docs/PSI-SIG_T6_ParameterOrde.md) |
 | [prereg_T8_pandeymehta.json](data/prereg_T8_pandeymehta.json) | [PSI-SIG_T8_TeoremaA_PandeyMehta](docs/PSI-SIG_T8_TeoremaA_PandeyMehta.md) |
 | [prereg_TINJ_D.json](data/prereg_TINJ_D.json) | [Teori_Idris_Tinjauan_Menyeluruh](docs/Teori_Idris_Tinjauan_Menyeluruh.md) |
+| [prereg_Teorema31_ujiJatuh_2026-12-17.json](data/prereg_Teorema31_ujiJatuh_2026-12-17.json) | [PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17](docs/PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md) |
+| [prereg_UjiMassa_K4_2026-12-17.json](data/prereg_UjiMassa_K4_2026-12-17.json) | [PSI-SIG_UjiMassa_K4_2026-12-17](docs/PSI-SIG_UjiMassa_K4_2026-12-17.md) |
 | [prereg_anisotropi_z2.json](data/prereg_anisotropi_z2.json) | [PSI-SIG_UjiAnisotropi_z2_Vonis](docs/PSI-SIG_UjiAnisotropi_z2_Vonis.md) |
 | [prereg_anisotropi_z2_revisi_kun.json](data/prereg_anisotropi_z2_revisi_kun.json) | [PSI-SIG_UjiAnisotropi_z2_Vonis](docs/PSI-SIG_UjiAnisotropi_z2_Vonis.md) |
+| [prereg_girth_nilpoten2_K4.json](data/prereg_girth_nilpoten2_K4.json) | [Telaah_Menyeluruh_Teori_Idris_2026-12-17](docs/Telaah_Menyeluruh_Teori_Idris_2026-12-17.md) |
 | [prereg_ruteD_lam2puncak.json](data/prereg_ruteD_lam2puncak.json) | [PSI-SIG_RuteD_Lam2Puncak](docs/PSI-SIG_RuteD_Lam2Puncak.md) |
 | [prereg_serangan1_kriteria_fase.json](data/prereg_serangan1_kriteria_fase.json) | [PSI-SIG_Serangan1_KriteriaFase](docs/PSI-SIG_Serangan1_KriteriaFase.md) |
 | [prereg_serangan2_rasio_massa.json](data/prereg_serangan2_rasio_massa.json) | [PSI-SIG_Serangan2_RasioMassa](docs/PSI-SIG_Serangan2_RasioMassa.md) |
@@ -1439,6 +1674,7 @@ Setiap figur, data, dan kode beserta dokumen yang merujuknya. Berkas yang tidak 
 | [jarlskog_toy.py](kode/jarlskog_toy.py) | [PSI-SIG_Analisis_Terobosan_Utang(1)](docs/PSI-SIG_Analisis_Terobosan_Utang%281%29.md), [PSI-SIG_U-Jarlskog-Cacah3-G1](docs/PSI-SIG_U-Jarlskog-Cacah3-G1.md), [PSI-SIG_Analisis_Terobosan_Utang(2)](docs/PSI-SIG_Analisis_Terobosan_Utang%282%29.md) |
 | [kecepatan.py](kode/kecepatan.py) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |
 | [liv_k4.py](kode/liv_k4.py) | [PSI-SIG_LIV_K4_Ramalan](docs/PSI-SIG_LIV_K4_Ramalan.md) |
+| [papan_skor_neraca_gen.py](kode/papan_skor_neraca_gen.py) | *(tanpa dokumen, 19 Des 2026)* |
 | [petajalan_gen.py](kode/petajalan_gen.py) | *(tanpa dokumen, 18 Jul 2026)* |
 | [planck.py](kode/planck.py) | [PSI-SIG_Usulan_Postulat_dari_Sintesis](docs/PSI-SIG_Usulan_Postulat_dari_Sintesis.md) |
 | [psi_jembatan.py](kode/psi_jembatan.py) | [PSI-SIG_Penilaian_MakalahSintesis](docs/PSI-SIG_Penilaian_MakalahSintesis.md) |

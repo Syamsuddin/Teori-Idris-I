@@ -46,6 +46,16 @@ TOPIK = [
       r"Penilaian_Makalah", r"Usulan_Postulat", r"^Kajian_Teori_Idris", r"Tanggapan_KajianReview",
       r"Dosir_TinjauanDimensiSignature", r"Analisis_Naskah", r"Analisis_MakalahImajiner",
       r"Analisis_Kerangka_Lain", r"Analisis_Terobosan_Utang", r"ArsitekturDuaPanah", r"LIV_K4"]),
+    ("kristal", "Bibit dan kristal K4, proses D2, dan sektor partikel (Desember 2026)",
+     "Jalur PSI III–V: kristal K4, jalan Grover, foton-siklus, proses Hodge–Dirac D2 dan versi waktu diskretnya, "
+     "Teorema 3+1, kamus Planck, vakum dan kopling materi–foton, massa, vakum kopling kuat Néel, dinding "
+     "domain, foton tautan kuantum, Driston, dan telaah arah yang menyertainya.",
+     [r"PSI-0_Kiralitas", r"^PSI_v1\.1_", r"UjiJ1_", r"UjiL1", r"UjiD2_", r"UjiHRW_", r"Teorema_3plus1",
+      r"Kamus_Planck", r"UjiEntropiVakum", r"UjiIsiIR", r"UjiKopling", r"UjiBocorKiralitas", r"UjiMassa_",
+      r"UjiDindingDomain", r"UjiEtaKoplingKuat", r"UjiSatuDomain", r"UjiFrontLR", r"UjiR1_RhoMax",
+      r"UjiFotonTautan", r"UjiCP_D2", r"UjiLatarFoton", r"UjiRelaksasiDriston", r"UjiR3A_", r"Definisi_Driston",
+      r"^Rancangan_Uji", r"^Telaah_", r"Analisis_Jalur", r"Rangkuman_Sesi", r"Daftar_Periksa_PraRegistrasi",
+      r"Rumusan_Postulat_Kunci"]),
     ("dimensi", "Dimensi emergen, estimator, dan seleksi dimensi",
      "Fondasi PSI/SIG, kalibrasi estimator d_s, aturan tumbuh awal, uji seleksi-4D (statik, variasional, "
      "dinamis), dan finite-size scaling.",
