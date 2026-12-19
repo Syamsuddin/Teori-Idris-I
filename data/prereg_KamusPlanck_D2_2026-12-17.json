@@ -1,0 +1,18 @@
+{
+ "cek_dokumen": "Program sudah memegang: hbar=1 alami (energi = frekuensi), ontologi konstanta (angka berdimensi bukan wilayah teori; hanya rasio tak berdimensi dan sifat), A10 [X,P]=i hbar (I-L_sym), butir waktu ML/MT (par. 4.15, 4.35). Uji ini hanya menambah kamus satuan untuk proses D2-diskret.",
+ "dibekukan_utc": "2026-12-17T04:45:30.858821+00:00",
+ "id": "prereg_KamusPlanck_D2_2026-12-17",
+ "lema_deduktif_tidak_buta": {
+  "Lema21_kamus": "Dengan panjang sisi ell dan lama satu langkah tau: c = 2*sqrt2*kappa*ell/tau; E = hbar*eps/tau dengan eps = pi - |fase U| (titik IR ada di fase pi); p = hbar*q. Rasio tak berdimensi c*tau/ell = 2*sqrt2*kappa = 0.4485339892.",
+  "Lema22_arcsin": "Untuk semua pita tak-datar: sin(E*tau/(2 hbar)) = kappa*sigma = E_c*tau/(2 hbar), E_c energi waktu-kontinu. Akibat: energi periodik dengan periode h/tau; koreksi waktu-diskret universal +(E_c*tau/hbar)^2/24 (superluminal), sama dengan geser kappa^2/3 pada a0.",
+  "Prop23_skala": "Energi trio di Gamma: E0 = (2 hbar/tau) arcsin(4 kappa). Pita datar (64/sel) di E = pi*hbar/tau = h/(2 tau). E_QG,2 foton (konvensi L1b: v = c[1-(3/2)(E/E_QG)^2]) = hbar*c/(ell*sqrt(2|alpha|)), alpha = -13/80 + kappa^2/3 + K4h/24, K4h = sum n_i^4 - 3/5 in [-4/15, 2/5]."
+ },
+ "perbandingan_data": "Aturan L1b R4 dipakai ulang: di bawah ell = ell_P, D15 gugur bila min E_QG,2 < 6e-8 E_P (LHAASO, dikutip dari dosir D13). Tanpa hipotesis ell: hasilnya batas atas ell.",
+ "permintaan": "Pak Syams 17 Des 2026 12:41 WITA: apakah konstanta h dapat dimasukkan ke hasil-hasil di atas; teori diskret sehingga h semestinya bermakna.",
+ "ramalan_buta_numerik": {
+  "H1": "nilai singular terbesar Hodge-Dirac di seluruh zona Brillouin = 2*sqrt6 (sektor skalar/ubin, titik bipartit q.e_i = pi), selisih < 1e-6; maka E_maks pita tak-datar = (2 hbar/tau) arcsin(2 sqrt6 kappa). GUGUR bila ada sigma > 2 sqrt6 + 1e-6.",
+  "H2": "alpha foton dari fit langsung di arah <100> dan <111> cocok dengan rumus Prop23, selisih < 1e-5."
+ },
+ "reanalisis_tidak_buta": "R6 uji D2-diskret (prereg 65e62002) difit ulang dengan K4h = sum n^4 - 3/5 (konvensi L1b/L1c yang diwarisi rumus prereg); kode R6 semula memakai sum n^4 tanpa -3/5. Identitas aljabar: a0_h = a0 + 0.6*a4. Bila a0_h cocok dengan -3/80+kappa^2/3 dan -13/80+kappa^2/3 (< 1e-5), vonis 'gagal sebagian' pada R6 adalah galat konvensi analisis dan dikoreksi dengan penanda.",
+ "vonis": "Kamus tegak bila H1 dan H2 lolos. Tidak ada klaim menurunkan angka h; h diperlakukan sebagai faktor konversi fase ke aksi."
+}
