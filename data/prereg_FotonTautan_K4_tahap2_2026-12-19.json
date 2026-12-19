@@ -1,0 +1,13 @@
+{
+ "nama": "Uji Foton Tautan Kuantum K4 — tahap 2 (ramalan)",
+ "tanggal": "2026-12-19T01:10Z",
+ "tahap1_sha256": "c9caa6a24335c4de900f36f8a77e8478cc11c72097c85d3741129675d426f987",
+ "status_gerbang": "G0 v2 (tidak buta) lolos: kubik p=0.012, srs L=2 p=0.20, 0 konfigurasi asing; G1 kubik p_eksponen=1.001 lolos; G2 honeycomb p_eksponen=-0.034 lolos; G3 srs bipartit derajat 3 lolos. Nilai srs L>2 belum dihitung.",
+ "ukuran": "srs L=4,6,8,10,12; 3000 sampel; penjarangan n/8 worm; termalisasi 300 x penjarangan; benih 200+L; protokol identik dengan gerbang G1",
+ "ramalan": {
+  "P1": "eksponen p dari <Phi^2> ~ L^p pada srs di [0.8, 1.2] (fase Coulomb 3D). Gugur bila p<0.5 (fluks terkunci atau perilaku 2D). Ambigu bila 0.5<=p<0.8 atau p>1.2: wajib uji ulang dengan L lebih besar, bukan ditafsirkan.",
+  "P2": "isotropi: pada L=12 ketiga komponen <Phi^2> berbeda paling banyak 10% dari rata-ratanya (simetri kubik jaring srs). Gugur bila lebih."
+ },
+ "aturan_vonis": "P1 dan P2 menurut rentang; ambang tidak digeser. Kekakuan K=1/kemiringan dilaporkan deskriptif.",
+ "cakupan_klaim": "Hasil ini hanya tentang fase klasik ruang Gauss-sah (setara titik Rokhsar-Kivelson model dimer kuantum). Keberadaan foton kuantum di luar titik RK bersandar pada pustaka (Moessner-Sondhi, Hermele-Fisher-Balents), bukan pada uji ini."
+}
