@@ -47,6 +47,24 @@ ional sampai fase R4c (ranah kuantum: dinamika uniter, kaidah Born, kelas univer
 
 ---
 
+> **Versi 90 (17 Desember 2026, 19:45 WITA).** Menambah §4.49 (uji massa: massa nol terkunci di bahan yang ada; suku massa invarian rotasi hanya $aS+bN$ dengan massa kembar; $mS$ tanpa bocor kiralitas; pra-registrasi `d9486009`, adendum `8bfd48b6`). Catatan rujuk pada Lema 4.46.3, Batas §4.47, dan Batas §4.48. Neraca rujukan: v43 (A36, B35 baru).
+>
+> **Versi 89 (17 Desember 2026, 16:55 WITA).** Menambah §4.47 (kopling materi–foton K-b: materi jalur $K_4$ bermuatan; pra-registrasi `04a1a164`) dan §4.48 (uji bocor kiralitas: paritas umum melindungi foton, pengisian fluks rata gugur terhadap data; pra-registrasi `5ee4ecd4`). Penanda tersalip pada §4.46 ("belum punya aturan kopling" dan "gelap"). Neraca rujukan: v42 (A34, A35, B34 baru).
+>
+> **Versi 88 (17 Desember 2026, 13:41 WITA).** Menambah §4.46 (isi energi rendah di bawah V1: dua medan Dirac tak bermassa, tanpa pengganda; pra-registrasi `d0df003c`). Cakupan V1 diputuskan (a): materi fermion, foton boson terpisah. Neraca rujukan: v41 (A33, B33, D16 baru).
+>
+> **Versi 87 (17 Desember 2026, 13:21 WITA).** V1 (aturan isi vakum) diterima sebagai postulat kerja; penanda pada Batas §4.45. §2 belum diubah.
+>
+> **Versi 86 (17 Desember 2026, sore).** Menambah §4.45 (Kamus Planck dan entropi vakum: arti $h$; $\ell/\ell_P=1{,}00$–$1{,}11$ bersyarat pada hipotesis V1 dan V2; pra-registrasi `a47bf2f4`, `612a8985`). Penanda tersalip pada Batas §4.43 (D15). Neraca rujukan: v40 (B32, C12 baru; D15 sebagian diuji; entri lolos tetap 28).
+>
+> **Versi 85 (17 Desember 2026, 12:50 WITA).** Koreksi §4.43: laporan "ramalan $a_0$ gagal" pada Uji D2-diskret adalah galat konvensi analisis; R6 lolos (penanda tersalip di abstrak §4.43 dan Lema 4.43.5).
+>
+> **Versi 84 (17 Desember 2026, siang).** Menambah §4.44 (Teorema 3+1: ruang-waktu tiga ruang dan satu waktu sebagai keluaran postulat PSI V, VI′, VI′-M; uji jatuh prereg `af428335`). Neraca rujukan: v39 (teorema tidak menambah entri).
+>
+> **Versi 83 (17 Desember 2026).** Nama berkas tetap `…_v82.md`. Menambah §4.43 (kristal $K_4$ sebagai kompleks sel, foton siklus, satu kerucut, proses D2 waktu diskret, dan intan kausal $1{+}3$) dari Uji J1, Telaah Menyeluruh Lampiran A, dan uji 17 Des. PSI VI′-M (Prinsip Satu Metrik) diterima sebagai arah kerja (PSI v1.1 §3b); §2 belum diubah. Neraca rujukan: v39.
+>
+> **Versi 82 (10 Desember 2026).** Menambah §4.42 (arah baru pasca-stagnasi: jalur grup, kiralitas bibit, dan uji H-RW) dari `Rangkuman_Sesi_2026-12-10.md`. Usulan revisi postulat ada di `PSI_v1.1_Usulan_Revisi_Postulat.md` dan belum diterapkan pada §2. Neraca rujukan: v38.
+
 ## Abstrak
 
 Kami memaparkan **Teori Idris**: postulat bahwa **informasi** — bukan ruang, waktu, materi, atau medan — adalah substrat fundamental realitas, dan bahwa ruang-waktu beserta dinamikanya **muncul (emergent)** dari struktur relasional informasi. Postulat diformalkan sebagai **Graf Informasi Spektral** (*Spectral Information Graph*, SIG): himpunan simpul (distingsi informasi) dan sisi (relasi), yang dari spektrum operator Laplacian-ternormalisasinya kita ukur **dimensi spektral** emergen. Teori bertumpu pada empat pilar: informasi sebagai primitif relasional (P1), ketiadaan latar ruang-waktu (P2), proses generatif-timeless yang kovarian terhadap urutan-tumbuh (P3), dan determinisme (P4).
@@ -1473,6 +1491,477 @@ Interpretasi filosofis: **syarat-4 lama dibangun atas harapan bahwa BD-theorem (
 **Satu petunjuk yang selamat (belum-diuji).** Pada graf kausal yang benar, $\\lambda_2$ terhadap dimensi sprinkling **memuncak di $d=4$**: $0{,}7254/0{,}8141/0{,}8599/0{,}8355/0{,}8089$ untuk $d=2\\ldots6$ ($N{=}2000$, 3 seed, sd $\\le0{,}0066$; jarak $d{=}4$ ke $d{=}3$ sekitar $7\\sigma$). Ini lever-**dimensi**, yang berjangkauan $19\\%$ — dua-orde di atas lever-$N$ yang tenggelam di derau. Status: **petunjuk satu-$N$, satu-$\\kappa$, belum-diuji**; ia bukan pengganti klaim yang dicabut, dan sebelum dipakai ia harus lulus pra-registrasi terpisah (ketahanan terhadap $N$, $\\kappa$, dan seed).
 
 
+
+### 4.42 Arah baru pasca-stagnasi: lapisan grup, kiralitas bibit, dan waktu dari proses (10 Desember 2026)
+
+**Abstrak.** Kami menguji gagasan bahwa dimensi tidak lahir langsung dari graf spektral, melainkan lewat lapisan perantara: grup simetri yang ditinggalkan proses informasi. Rantai teorema Varopoulos → Gromov/Trofimov → Bass–Guivarc'h menghubungkan dimensi spektral, laju pertumbuhan, dan grup nilpoten. Hasilnya: satu no-go (B27), satu teorema (kiralitas $K_n$), satu konjektur sebagian diuji (D14), dan satu uji waktu yang gugur lalu sebagian (B26, C10).
+
+**Lema 4.42.1 (menu dimensi jalur grup; impor Bass–Guivarc'h).** Untuk penutup bibit $K_4$ yang mempertahankan ketiga arus bersih ($r_1=3$) dan bertumbuh polinomial, derajat pertumbuhan $D=\sum_k k\,r_k\in\{3,5,7,9,\ldots\}$; $D=4$ mustahil. *Status: teorema (impor).* Uji numerik (pra-registrasi `ae273e29`): arus bersih $2{,}998$; Heisenberg pada bibit theta $4{,}006$; fase luas kompak mod $q$ kembali ke $\beta_1$ ($1{,}994$ pada theta); label kompak $0$. Entri neraca B27.
+
+**Teorema 4.42.2 (kiralitas bibit lengkap).** Untuk $\pi\in S_n=\mathrm{Aut}(K_n)$, $\det_{H_1}(\pi)=\mathrm{sgn}(\pi)^n$; kristal penutup abelian maksimal $K_n$ kiral jika dan hanya jika $n$ genap.
+*Bukti.* Barisan eksak $0\to H_1\to C_1\to C_0^0\to0$ memberi $\det_{C_1}=\det_{H_1}\det_{C_0^0}$; $\det_{C_0^0}=\mathrm{sgn}$; $C_1\cong\Lambda^2\mathbb R^n$ dan Sylvester–Franke memberi $\det_{C_1}=\mathrm{sgn}^{n-1}$. $\square$ *Status: teorema; dicek numerik $K_4$–$K_8$.* Akibat: kiralitas menyingkirkan $K_3$ (ruang satu dimensi); $K_4$ adalah graf lengkap terkecil yang punya siklus dan kiral.
+
+**Konjektur 4.42.3 (keunikan bibit).** $K_4$ adalah satu-satunya graf inti terkecil yang transitif-simpul, isotrop lokal penuh, dan kiral. *Status: numerik internal, sampel 25 graf (pra-registrasi `d04f993f`); entri D14, sebagian diuji.* Tiga himpunan prinsip berbeda sampai pada $K_4$ (PSI III–IV; informasi minimal + kiral + minimal; simetri penuh + minimal).
+
+**Uji 4.42.4 (H-RW: tiga ruang dari grup, satu waktu dari proses).** Jalan kuantum koin Grover pada kristal $K_4$ (realisasi standar Kotani–Sunada). v1 (`d3c176f9`, $L=80$): balistik $z=1{,}019$, dimensi intan kausal $3{,}678$ < batas gugur $3{,}70$ → **GUGUR** (B26). v2 (`93998250`, $L=144$, tidak buta): $z=1{,}006$, $d=3{,}805$, rasio front $1{,}018$; DFT $d=3{,}627$ → **SEBAGIAN** (C10). Kontrol klasik $z=2{,}0$, $d=2{,}49$. Catatan: dimensi $1{+}3$ dari proses balistik di kisi 3D tidak terlalu berisiko; isotropi $1{,}018$ belum dibandingkan dengan estimator yang sama. *(17 Des 2026: dilanjutkan untuk proses D2 di §4.43, Uji 4.43.6.)*
+
+**Batas.** PSI V tetap postulat; kiralitas kristal belum kekidalan bersih; kebaruan Lema 4.42.1 dan Teorema 4.42.2 belum diperiksa terhadap literatur. Kandidat PSI VI′ belum diterapkan.
+
+**Rujukan yang dipakai.** H. Bass (1972), *Proc. London Math. Soc.* 25, 603–614; Y. Guivarc'h (1973), *Bull. Soc. Math. France* 101, 333–379; M. Gromov (1981), *Publ. Math. IHÉS* 53, 53–73; N. Th. Varopoulos (1987), *C. R. Acad. Sci. Paris* 304; M. Kotani, T. Sunada (2001), *Trans. AMS* 353, 1–20; T. Sunada (2008), *Notices AMS* 55, 208–215. *(Dari pengetahuan agen; belum diverifikasi ulang di sesi ini.)*
+
+### 4.43 Kristal $K_4$ sebagai kompleks sel: foton siklus, satu kerucut, dan proses waktu diskret (13–17 Desember 2026)
+
+**Abstrak.** Kristal $K_4$ (jaring srs, graf Laves) dilengkapi menjadi kompleks sel $V{:}E{:}F{:}C=4{:}6{:}6{:}4$ per sel: muka = enam kelas dekagon (siklus nol-arus terpendek, sejalan dengan PSI V), ubin = empat kelas sel-3. Kami menurunkan foton sebagai dua moda transversal siklus, menunjukkan bahwa satu bobot Hodge (realisasi standar) memberi satu kerucut cahaya bagi semua sektor, membangun versi waktu diskret tanpa parameter bebas, dan mengukur intan kausal di ruang nyata. Hasil: empat entri lolos (A29–A32, internal), empat gugur (B28–B31), satu konjektur aktif (C11), dimensi intan $3{,}955$ menuju 4 (C10 sebagian). ~~Satu ramalan sampingan gagal ($a_0$ mutlak), dan~~ satu butir isotropi front belum lolos. *[Tersalip 17 Des 2026 siang: ramalan $a_0$ benar; laporan "gagal" adalah galat konvensi dalam kode fit. Lihat Lema 4.43.5.]*
+
+**Lema 4.43.1 (graf Cayley; Lema 4 J1).** Kristal $K_4\cong\mathrm{Cay}(\pi^{-1}(H),S)$, $\lvert S\rvert=3$, untuk $H=V_4$ atau $Z_4$. Jalan skalar tetangga-terdekat yang uniter di atasnya trivial (Lema 5, girth $\ge5$). *Status: teorema; entri B31 menutup rute koarse-graining skalar.*
+
+**Lema 4.43.2 (jalan Grover; Lema 6 J1).** $U(-\mathbf q)=\overline{U(\mathbf q)}$; dispersi genap, kerucut isotrop $v=1/\sqrt6$, trio lipat-3 ber-Chern $(-2,0,+2)$ di $\cos\theta=-1/3$. *Status: teorema + numerik (A29).* Kerucut energi rendah adalah pita skalar ($C=0$), bukan spinor Weyl: reduksi literal ke automaton Weyl BCC gagal.
+
+**Lema 4.43.3 (foton siklus; Lema 13–14).** Kompleks sel memberi dua moda transversal ($\operatorname{rank}d_1=2$); kedua moda merosot di seluruh zona (tanpa birefringen); $\omega^2=\sum_\Delta(1-\cos\mathbf q\cdot\Delta)$ untuk himpunan $\Delta$ BCC tertentu. Kompleks dual $X^*$ adalah cermin $X$ (Chern terbalik). *Status: teorema (SymPy eksak) + numerik (A30).* Kesamaan $a_4=1/24$ foton–skalar generik: kristal intan juga memberi kesamaan ($a_4=1/36$) (B28).
+
+**Lema 4.43.4 (satu kerucut; Lema 16–18).** Laju IR sektor skalar dan foton sama bila dan hanya bila $w_0w_2/w_1^2=1/64$. Bobot derajat (Szegedy kombinatorik) memberi rasio 4 (B29). Bintang Hodge realisasi standar, yang lolos uji tambalan, memberi $w=(1,4,\tfrac14,1)$, rasio tepat $1/64$, dan $c=1$ untuk skalar, foton, dan ubin. *Status: teorema + numerik (A31).* Atas dasar ini Pak Syams menerima **PSI VI′-M**: semua lapis sel membaca bobot dari satu sumber (PSI v1.1 §3b).
+
+**Lema 4.43.5 (waktu diskret; Lema 19).** Jalan Szegedy dua-rantai pada 84 bendera/sel dengan diskriminan $\kappa\mathcal D$ ($\mathcal D$ = Hodge–Dirac berbobot) ada dan tunggal: $\kappa^2=(217-5\sqrt{409})/4608$. Fase eigen $\pm2\arccos(\kappa\sigma)$; laju semua sektor $2\kappa=0{,}3172$ per langkah; $a_4=1/24$ tetap, $a_0$ bergeser $\kappa^2/3$; $U$ riil (simetri balik-waktu). *Status: teorema + numerik (A32).* ~~Nilai $a_0$ mutlak yang dipra-registrasi salah (terbawa dari operator Grover); nilai benar $-1/16$ (skalar, ubin) dan $-3/16$ (foton) dicatat tidak buta.~~ *[Tersalip 17 Des 2026 siang: kode fit memakai $\sum n_i^4$, sedangkan rumus pra-registrasi memakai $K_4=\sum n_i^4-\tfrac35$. Dalam konvensi pra-registrasi, $a_0=-\tfrac3{80}+\tfrac{\kappa^2}3$ (skalar, ubin) dan $-\tfrac{13}{80}+\tfrac{\kappa^2}3$ (foton) cocok sampai $3\times10^{-10}$; R6 lolos. Reanalisis tidak buta; `PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md` §4.]* Pemisahan sektor di $\Gamma$: trio skalar $(-2,0,2)$ bertahan, trio ubin $(2,0,-2)$ merosot dengannya; kiralitas bersih nol (C11).
+
+**Uji 4.43.6 (intan kausal proses D2).** Gelombang dari satu simpul di bawah $U_{D2}$, estimator H-RW yang direkonstruksi dan dikalibrasi (Grover $d=3{,}836$ lawan v2 $3{,}805$; klasik $2{,}494$). v3 ($L=80$, $T=166$): $z=1{,}003$, $d=3{,}868$, front $1{,}076$. v4 ($L=150$, $T=330$, float32 terkalibrasi): $z=0{,}9996$, $d=3{,}955$ (kemiringan lokal $3{,}867\to3{,}944\to3{,}967$), front $1{,}055$ dan masih turun. Vonis **sebagian** (C10): balistik dan dimensi lolos, front gagal di ambang $1{,}05$. Grover pada estimator yang sama: front $1{,}057$.
+
+**Proposisi 4.43.7 (kerucut terluar bulat; tidak buta).** Pada $U_{D2}$, $\sup\lvert v_g\rvert=2\kappa$, dicapai oleh moda IR; karena laju IR sama di semua arah, fungsi penyangga front isotrop. Sisa anisotropi front 99% adalah sebaran massa di dalam kerucut pada $T$ berhingga. *Status: numerik internal (sampel 6000 titik); bukti analitik utang.*
+
+**Lema 4.43.8 (prinsip girth; Lema 12 Telaah Menyeluruh).** Penutup nilpoten langkah-2 $X_2$ bergirth 20 dan bertumbuh berderajat 9; girth $X_c\to\infty$. Jadi prinsip girth maksimum di antara penutup bertumbuh polinomial tidak memilih kristal $K_4$ (B30). *Status: teorema + uji mesin.* PSI V tetap postulat.
+
+**Batas.** Semua hasil di bagian ini numerik internal atau teorema atas graf program sendiri; tak satu pun berhadapan dengan data. D13 (birefringen orde pertama) dicabut; penggantinya D15 (kuadratik subluminal) ~~masih bersyarat pada $\ell$~~ *[tersalip 17 Des 2026 sore: $\ell$ terkunci bersyarat lewat entropi vakum, §4.45; D15 lolos tanpa daya gugur]*. Kiralitas bersih belum lahir (C11). PSI VI′ belum diterapkan karena butir isotropi front belum lolos. Matematika tulang punggung (jaring srs, Szegedy, Bass–Guivarc'h) sudah dikenal; yang khas program ini adalah seleksi dan pembacaan fisisnya.
+
+**Rujukan yang dipakai.** M. Szegedy, FOCS 2004 (korespondensi spektral; diverifikasi numerik di uji ini). G. Sabidussi, *Proc. AMS* 9 (1958) 800. G. M. D'Ariano, M. Erba, P. Perinotti, arXiv:1902.10227. H. B. Nielsen, M. Ninomiya, *Nucl. Phys. B* 185 (1981) 20. M. Hermanns, S. Trebst (2014), model Kitaev pada kisi hiperoktagon. T. Fukui, Y. Hatsugai, H. Suzuki, *J. Phys. Soc. Jpn.* 74 (2005) 1674. Naskah uji: `PSI-SIG_UjiJ1_KristalK4_2026-12-13.md`, `PSI-SIG_UjiL1_FotonSiklus_2026-12-17.md`, `…L1b…`, `…L1c…`, `PSI-SIG_UjiD2_SatuKerucut_2026-12-17.md`, `PSI-SIG_UjiD2_WaktuDiskret_2026-12-17.md`, `PSI-SIG_UjiHRW_v3_IntanKausal_D2_2026-12-17.md`, `PSI-SIG_UjiHRW_v4_KotakBesar_D2_2026-12-17.md`, `Telaah_Menyeluruh_Teori_Idris_2026-12-17.md`. *(Rujukan luar dikutip lewat naskah uji; tidak dibaca ulang di sesi penjahitan ini.)*
+
+### 4.44 Teorema 3+1: ruang-waktu tiga ruang dan satu waktu sebagai keluaran postulat (17 Desember 2026)
+
+**Abstrak.** Struktur $3+1$ diturunkan sebagai teorema bersyarat pada PSI I–V, PSI VI′, dan PSI VI′-M, tanpa angka 3 atau 4 yang dimasukkan sebagai target. Angka 3 adalah bilangan Betti pertama bibit, angka 1 adalah banyaknya proses, tanda $(1,3)$ berasal dari persamaan gelombang IR satu-$c$, dan dimensi intan kausal tepat $1+3$ di limit waktu panjang. Dua syarat tak-merosot untuk bagian terakhir diuji jatuh secara buta dan lolos. Rincian: `PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md`.
+
+*Catatan 19 Des 2026 (§4.54):* PSI VI′ kini diterapkan atas keputusan Pak Syams, setelah syarat front dirumuskan ulang memakai estimator front-ε dan terpenuhi (tidak buta). Teorema ini karena itu tidak lagi menggantung pada syarat front; konfirmasi buta ada di Konjektur 57 (neraca D17).
+
+**Teorema 4.44.1 (3+1; bersyarat pada PSI I–V, VI′, VI′-M).** Pada kristal $K_4$ dengan proses $U_{D2}$ (§4.43):
+
+- (A) graf keadaan bertumbuh polinomial berderajat tepat $\beta_1(K_4)=|E|-|V|+1=3$;
+- (B) parameter waktu tunggal (aksi $\mathbb Z$ dari satu proses);
+- (C) operator gelombang IR semua sektor adalah $\partial_t^2-c^2\nabla^2$ dengan satu $c$, bertanda $(1,3)$;
+- (D) volume intan kausal $V(T)=\sum_{t\le T}N_{99}(t)$ memenuhi $\log V/\log T\to4$.
+
+*Bukti (ringkas).*
+- (A): PSI V memberi grup dek $H_1(K_4;\mathbb Z)\cong\mathbb Z^3$ yang bekerja kokompak dan bebas; Švarc–Milnor memberi $|B(r)|\asymp r^3$.
+- (B): menurut konstruksi PSI VI′.
+- (C): Lema 4.43.4–4.43.5. Banyaknya tanda plus sama dengan peringkat kisi translasi menurut (A).
+- (D): teorema limit lemah jalan kuantum terjemahan-invarian (Grimmett–Janson–Scudo 2004; Ahlbrecht–Vogts–Werner–Werner 2011) memberi $X_T/T\to\nabla\theta_b(\mathbf q)$ dalam sebaran. Hessian fase yang tak merosot hampir di mana-mana, bersama bobot pita datar nol, membuat sebaran itu kontinu mutlak di $\mathbb R^3$. Ketatan memberi $N_{99}\le CT^3$. Estimasi fase-stasioner di luar lingkungan kaustik memberi $N_{99}\ge cT^3$ (sketsa). Jadi $V\asymp T^4$. $\square$
+
+*Status:* teorema bersyarat; (B) menurut konstruksi; langkah batas bawah (D) masih sketsa (utang U-Bukti-Batas-Bawah-D).
+
+**Uji jatuh (pra-registrasi `af428335`).**
+
+| uji | hasil |
+|---|---|
+| F1 (buta): Hessian fase tak merosot | 0 dari 14.355 sampel ($\mathbf q$, pita); pasangan foton merosot tepat dihitung satu pita (penyimpangan prosedur, ambang tetap) |
+| F2 (buta): bobot keadaan awal pada pita datar | $4{,}9\times10^{-31}$ |
+| F3 (tidak buta): eksponen lokal $N_{99}$ dari Uji 4.43.6 | $2{,}94\to2{,}97\to2{,}98\to2{,}98$ |
+
+**Akibat 4.44.2 (mengapa bukan angka lain).** $d_{\rm intan}=1+\mathrm{rank}\,H_1^{\rm bertahan}$ untuk proses uniter balistik dengan sebaran kecepatan kontinu mutlak. Mengubah satu postulat mengubah angkanya:
+- proses difusif memberi $1+3/2$ (kontrol klasik $2{,}49$);
+- arus tak disimpan penuh memberi ruang 0–2 (PSI v1.1 Prop. 4);
+- memori urutan yang tumbuh memberi ruang 5, 7, 9 (B27);
+- bobot tanpa satu metrik tidak memberi satu kerucut (B29).
+
+Angka $d=3{,}955$ (C10) adalah koreksi waktu berhingga yang menuju 4 dari bawah. Ini mengoreksi bacaan Uji 4.42.4 bahwa "dimensi $1+3$ dari proses balistik tidak terlalu berisiko": yang berisiko adalah syarat tak-merosot dan angka 3 dari PSI V, bukan kemiringannya.
+
+**Batas.** Teorema tidak menurunkan PSI V maupun PSI VI′; ia menunjukkan bahwa $3+1$ adalah keluaran keduanya. Isotropi front 99% pada $T$ berhingga (C10) adalah soal bentuk, bukan dimensi. Tidak ada perbandingan dengan data. Garis SIG lama (ruang-waktu 4D dari graf informasi lewat CDT dan aksi) tetap gugur; jalur ini terpisah.
+
+**Rujukan yang dipakai.** G. Grimmett, S. Janson, P. F. Scudo, *Phys. Rev. E* 69, 026119 (2004), arXiv:quant-ph/0309135. A. Ahlbrecht, H. Vogts, A. H. Werner, R. F. Werner, *J. Math. Phys.* 52, 042201 (2011), arXiv:1009.2019. C. Cedzich dkk., arXiv:2408.02108. A. D. Gottlieb, S. Janson, P. F. Scudo, arXiv:quant-ph/0406072. *(Abstrak dan pernyataan utama diperiksa lewat penelusuran web 17 Des; Švarc–Milnor dan fase-stasioner dari pengetahuan baku.)*
+
+### 4.45 Kamus Planck dan entropi vakum: arti $h$ dan ukuran satu sisi graf (17 Desember 2026)
+
+**Abstrak.** Proses waktu diskret $U_{D2}$ (§4.43) punya detak yang tegas, sehingga konstanta Planck mendapat arti geometris: $h$ adalah aksi satu putaran penuh fase. Kamus satuan mengikat detak dan panjang sisi tanpa parameter, dan menyisakan satu besaran bebas, $\ell/\ell_P$. Besaran itu lalu dihitung dari entropi keterjeratan vakum, di bawah dua hipotesis tertulis. Hasil: hukum luas berlaku tepat, koefisiennya bilangan murni milik kompleks sel, dan $\ell/\ell_P=1{,}00$–$1{,}11$ sebagai rentang. Akibatnya semua skala energi proses ini jatuh di energi Planck, dan pembacaan langsung trio fermion sebagai partikel yang dikenal tertutup (B32). Rincian: `PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md` dan `PSI-SIG_UjiEntropiVakum_K4_2026-12-17.md`.
+
+**Lema 4.45.1 (kamus satuan; Lema 21).** Dengan panjang sisi $\ell$ dan lama satu langkah $\tau$: $c=2\sqrt2\,\kappa\,\ell/\tau$, $E=\hbar\varepsilon/\tau$ dengan $\varepsilon=\pi-\lvert\text{fase eigen }U\rvert$, dan $\mathbf p=\hbar\mathbf q$. Jadi $c\tau/\ell=0{,}4485$: sinyal perlu $2{,}23$ langkah untuk menempuh satu sisi. *Status: definisi + teorema (A32).*
+
+**Lema 4.45.2 (relasi arcsin; Lema 22).** Untuk setiap pita tak-datar, $\sin(E\tau/2\hbar)=\kappa\sigma=E_c\tau/2\hbar$, dengan $E_c$ energi proses waktu-kontinu. Akibatnya energi hidup pada lingkaran berkeliling $h/\tau$; tiap pita menempati volume ruang fase $h^3$ per sel (84 pita per sel: 20 dispersif, 64 datar); dan koreksi waktu diskret bersifat universal dan superluminal, $E=E_c[1+(E_c\tau/\hbar)^2/24+\dots]$. *Status: teorema (korespondensi Szegedy).* Uji buta H1 ($\sigma_{\max}=2\sqrt6$, selisih $3{,}6\times10^{-15}$) dan H2 ($\alpha$ foton, selisih $\le2\times10^{-10}$) lolos (pra-registrasi `a47bf2f4`).
+
+**Proposisi 4.45.3 (skala energi bawaan; Prop. 23–24).** Dalam satuan $\hbar c/\ell$: trio fermion $3{,}064$; puncak pita tak-datar $3{,}967$; pita datar $7{,}004$; $E_{QG,2}$ foton $1{,}740$–$1{,}907$. Batas kuadratik LHAASO, $E_{QG,2}>6\times10^{-8}E_{\rm Pl}$, memberi $\ell\le(2{,}9$–$3{,}2)\times10^{7}\ell_P$ dan energi trio $\ge1{,}2\times10^{12}$ GeV. *Status: dibandingkan dengan data, bersyarat pada pembacaan foton siklus.* Jadi trio tidak dapat dibaca langsung sebagai fermion yang dikenal (B32; ditarik sesudah hasil, tidak buta).
+
+**Lema 4.45.4 (vakum kombinatorik; Lema 25).** $\operatorname{sgn}\mathcal D$ untuk Hodge–Dirac berbobot hanya bergantung pada $d_0,d_1,d_2$. Ia bebas dari bobot per-lapis sel dan dari $\kappa$.
+
+*Bukti.* $\mathcal D=a\,d_0\oplus b\,d_1^\dagger\oplus c\,d_2$ bekerja pada sektor yang saling tegak lurus, karena $d_1d_0=0$ dan $d_2d_1=0$. Faktor polar jumlah langsung adalah jumlah langsung faktor polar, dan faktor polar tidak berubah oleh skalar positif. $\square$
+
+*Status: teorema; dicek buta, selisih relatif $2{,}8\times10^{-14}$ pada tiga set bobot.* Akibat: vakum proses waktu-kontinu dan waktu-diskret sama pada tingkat ini.
+
+**Uji 4.45.5 (entropi keterjeratan vakum; pra-registrasi `612a8985`).** Hipotesis tertulis:
+
+- **V1:** vakum adalah laut Dirac operator $D=d+\delta$ pada 20 orbital per sel, berstatistik fermion;
+- **V2:** $S_{\rm jerat}=A/4\ell_P^2$, dengan hanya medan kompleks sel yang dihitung.
+
+Potongan setengah-ruang sepanjang bidang kisi; $\eta=S\,\ell^2/A$; $\ell/\ell_P=2\sqrt\eta$. Gerbang kalibrasi G1–G3 lolos (dimer $\ln2$ sampai $5{,}8\times10^{-13}$; rantai kritis $c=1$ sampai $3{,}0\times10^{-4}$; jejak tepat).
+
+| potongan | $\eta$ | $\ell/\ell_P$ |
+|---|---|---|
+| (110) lewat $n_3$ | $0{,}2915$ | $1{,}080$ |
+| (110) lewat $n_1$ | $0{,}2502$ | $1{,}000$ |
+| (110) lewat $n_2$ | $0{,}2502$ | $1{,}000$ |
+| (100) | $0{,}3107$ | $1{,}115$ |
+| (111) | $0{,}2910$ | $1{,}079$ |
+
+Hukum luas konvergen sampai $2{,}7\times10^{-8}$ ($N_3=64$ lawan $96$). Butir isotropi: rasio maks/min $1{,}242$ (ambang "satu angka" $1{,}15$, ambang "sebagian" $1{,}5$); sebaran tiga potongan (110) $16{,}5\%$. Vonis menurut aturan beku: **tegak bersyarat, sebagai rentang** (C12).
+
+**Akibat 4.45.6 (bersyarat pada V1 dan V2).**
+
+| besaran | nilai |
+|---|---|
+| $\ell/\ell_P$ | $1{,}00$–$1{,}11$ |
+| $G$ dalam satuan $\ell^2c^3/\hbar$ | $0{,}80$–$1{,}00$ |
+| lama satu detak $\tau$ | $0{,}45$–$0{,}50\,t_P$ |
+| $E_{QG,2}$ foton (D15) | $1{,}56$–$1{,}91\,E_P$ |
+| energi trio fermion | $2{,}75$–$3{,}06\,E_P$ |
+
+D15 menjadi angka tanpa parameter bebas. Lawan batas LHAASO ia lolos dengan selisih lebih dari tujuh orde, jadi tanpa daya gugur. Nilai $G$ searah dengan $G=a^2$ dari garis lama (§4.12, §4.16), lewat jalur yang berbeda; ketergantungan pada regulator yang dicatat di sana muncul kembali sebagai ketergantungan pada potongan.
+
+**Batas.**
+
+- ~~V1 dan V2 adalah hipotesis kerja, bukan postulat PSI dan bukan turunan.~~ *[Tersalip 17 Des 2026 13:21 WITA: V1 diterima Pak Syams sebagai postulat kerja (PSI v1.1 §3c); V2 tetap hipotesis; keduanya belum diturunkan. ~~Cakupan V1 atas sektor foton belum diputuskan: seperti tertulis, moda foton siklus menjadi berstatistik fermion.~~ Cakupan diputuskan 13:25 WITA: pilihan (a), lihat §4.46.]*
+- Hanya vakum fermion yang dihitung; foton sebagai boson dan graviton tidak.
+- $\eta$ bergantung pada orientasi dan letak potongan, sehingga hasilnya rentang. Nilai $\eta=0{,}2502$ pada dua potongan tidak diklaim sebagai $1/4$.
+- Angka $h$ sendiri tidak diturunkan: ia faktor konversi fase ke aksi.
+- Dengan $\ell\approx\ell_P$, teori ini belum punya ramalan energi rendah yang dapat digugurkan data sekarang (utang U-Ramalan-IR).
+
+**Rujukan yang dipakai.** M. Szegedy, FOCS 2004 (korespondensi spektral; diverifikasi numerik di Uji D2-diskret). LHAASO Collaboration, *Phys. Rev. Lett.* 133, 071501 (2024), arXiv:2402.06009 (angka batas $E_{QG,2}$ diperiksa pada abstrak, 17 Des 2026; konvensi faktor $\tfrac32$ dari pengetahuan). I. Peschel, *J. Phys. A* 36 (2003) L205 (metode matriks korelasi; dari pengetahuan, dikalibrasi lewat G1–G3). Bekenstein–Hawking dan gagasan gravitasi terinduksi (Sakharov; Jacobson): dari pengetahuan, tidak dibaca ulang.
+
+### 4.46 Isi energi rendah di bawah V1: dua medan Dirac tak bermassa, tanpa pengganda (17 Desember 2026)
+
+**Abstrak.** Sesudah V1 (aturan isi vakum) diterima sebagai postulat kerja dengan cakupan (a), yaitu materi Dirac–Kähler berstatistik fermion dan foton sebagai medan boson terpisah (PSI v1.1 §3c), isi energi rendah medan materi dapat dihitung. Hasilnya: tepat delapan moda tak bermassa di satu titik (Γ), yang membentuk dua medan Dirac tak bermassa (empat medan Weyl, dua kiri dan dua kanan), tanpa pengganda dan tanpa kiralitas bersih. Pembacaan langsungnya sebagai fermion Model Standar gugur (B33). Hasil ini tidak khas $K_4$: kompleks kubik memberi isi yang sama. Rincian: `PSI-SIG_UjiIsiIR_V1_K4_2026-12-17.md` (pra-registrasi `d0df003c`).
+
+**Lema 4.46.1 (moda nol; Lema 26).** Bila kompleks sel adalah selulasi torus-3, $\ker H(\Gamma)$ berdimensi $b_0+b_1+b_2+b_3=1+3+3+1=8$, dan untuk $\mathbf q\ne\Gamma$ tidak ada moda nol.
+
+*Bukti.* $\ker(d+\delta)\cong\bigoplus_pH^p$; kohomologi torus-3 dengan koefisien trivial berdimensi $\binom3p$, dan dengan karakter tak-trivial lenyap. $\square$ *Status: teorema bersyarat; syaratnya diuji buta.*
+
+**Lema 4.46.2 (aljabar Clifford dan kiralitas; Lema 27).** Dengan $A_j=P_0(\partial H/\partial q_j)P_0$ pada ruang moda nol: $\{A_i,A_j\}=2c^2\delta_{ij}$; unsur volume $\omega=iA_1A_2A_3/c^3$ memenuhi $\omega^2=I$ dan $\operatorname{tr}\omega=0$. Jadi ruang itu terurai menjadi dua salinan Weyl kanan dan dua salinan Weyl kiri, dengan komutan berdimensi 8 (simetri rasa muncul $U(2)\times U(2)$).
+
+*Bukti.* Satu kerucut (A31) memberi $H_{\rm eff}^2=c^2\lvert\mathbf q\rvert^2I$, sehingga relasi Clifford berlaku. Gradasi $S=(-1)^{\rm derajat}$ antikomut dengan $H$, jadi $SA_jS=-A_j$ dan $S\omega S=-\omega$; maka $\operatorname{tr}\omega=0$. $\square$ *Status: teorema bersyarat pada A31; dicek buta.*
+
+**Lema 4.46.3 (suku massa; Lema 28).** $H+mS$ berspektrum $\pm\sqrt{\sigma^2+m^2}$. Suku massa Dirac diizinkan secara aljabar dalam bentuk $m(-1)^{\rm derajat}$, tetapi tidak muncul karena operator PSI VI′-M murni $d+\delta$. *Status: teorema; cek numerik $7{,}8\times10^{-15}$.* *[17 Des 2026 19:45 WITA: lihat §4.49. Lema 4.49.1 menunjukkan suku itu tidak dapat muncul untuk bobot apa pun; Lema 4.49.2 memberi seluruh ruang suku massa.]*
+
+**Akibat 4.46.4 (pemecahan rasa; Akibat 29).** $\sigma_{1,2}/\sigma_{0,3}=1-(q\ell)^2/8+O(q^4)$, isotrop. Pemecahan rasa tertekan $(E/E_P)^2$.
+
+**Uji 4.46.5 (pra-registrasi `d0df003c`).** Gerbang kalibrasi lolos: estimator memulihkan kompleks kubik (8 moda, satu titik nol, kiralitas bersih 0) dan Hamiltonian Weyl kisi (8 titik nol, kiralitas bersih 1).
+
+| ramalan | hasil |
+|---|---|
+| P1 (buta): 8 moda nol di Γ, belahan (1,3,3,1) | 8; (1,3,3,1); celah berikut $4{,}000$ |
+| P2 (buta): tepat satu titik nol di seluruh zona | satu titik (Γ); tak ada minimum lokal lain pada kisi $32^3$ |
+| P4 (buta): $\operatorname{tr}\omega=0$, nilai eigen $\pm1$ masing-masing empat | $1{,}3\times10^{-15}$; 4 dan 4 |
+| P5 (buta): komutan berdimensi 8 | 8 |
+| P6 (turunan lema lama): koefisien pemecahan rasa $-\tfrac18$ | $-0{,}1250000$ pada tiga arah (galat $\le4\times10^{-8}$) |
+
+Vonis menurut aturan beku: **tegak** (A33). Satu penyimpangan prosedur: galat kode pada gerbang sebelum hasil terlihat; ambang tidak berubah.
+
+**Konfrontasi (aturan dibekukan sebelum hitungan).**
+
+- Sektor tak bermassa ini tidak kiral, tak bermassa, dan ~~belum punya aturan kopling ke foton~~ *[tersalip 17 Des 2026 16:55 WITA: aturan kopling K-b ada, §4.47; vonis B33 tidak berubah karena materi itu tetap tak kiral dan tak bermassa]*. Fermion Model Standar kiral, bermuatan, dan bermassa. Pembacaan langsung gugur (B33), sejalan dengan no-go Nielsen–Ninomiya di §4.22.
+- Yang tersisa adalah calon radiasi gelap. Bila keempat medan Weyl pernah setimbang termal dan lepas di atas skala elektrolemah, $\Delta N_{\rm eff}=0{,}19$. ACT DR6 mengukur $N_{\rm eff}=2{,}86\pm0{,}13$, sehingga ujung atas itu berjarak $2{,}9\sigma$. Teori belum menurunkan sejarah termal, jadi ini rentang $0\le\Delta N_{\rm eff}\le0{,}19$ (D16), bukan uji gugur. *[17 Des 2026 16:55 WITA: anggapan "gelap" ditinjau. Di bawah K-b materi itu bermuatan; rentang ini hanya berlaku bila muatan K-b bukan muatan listrik biasa. Lihat §4.48, Batas.]*
+
+**Batas.**
+
+- Hasil ini tidak khas $K_4$. Cacah 8 adalah jumlah bilangan Betti torus-3. Bibit masuk hanya lewat angka 3, pita bercelah, dan koefisien $\tfrac18$.
+- Jalur $K_4$ memberi 8 komponen, bukan 16 seperti hitungan torus-4 di §4.39 (A17). Waktu di sini satu proses, bukan dimensi kisi keempat, dan waktu diskret tidak menambah pengganda ($\kappa\sigma_{\max}=0{,}777<1$).
+- Bersama B32, jalur $K_4$ pada tingkat medan bebas belum memuat calon materi yang dikenal: isinya foton, dua medan Dirac ~~gelap~~ tak bermassa *[tersalip 17 Des 2026 16:55 WITA: bermuatan di bawah K-b, §4.47]*, dan pita berat di energi Planck.
+- V1 dan cakupan (a) adalah postulat kerja; aturan "siapa boson, siapa fermion" dipasang, belum diturunkan.
+
+**Rujukan yang dipakai.** P. Becher, H. Joos, *Z. Phys. C* 15 (1982) 343 dan H. B. Nielsen, M. Ninomiya, *Nucl. Phys. B* 185 (1981) 20 (lewat §4.22; tidak dibaca ulang). ACT Collaboration (E. Calabrese dkk.), *JCAP* 11 (2025) 063, arXiv:2503.14454 (angka $N_{\rm eff}$ diperiksa pada abstrak, 17 Des 2026). Nilai $0{,}047$ per medan Weyl dari pengetahuan baku.
+
+### 4.47 Kopling materi–foton K-b: materi jalur $K_4$ bermuatan (17 Desember 2026)
+
+**Abstrak.** Aturan K-b menggandeng medan materi Dirac–Kähler pada kompleks sel kristal $K_4$ ke medan foton latar lewat turunan luar kovarian: tiap insidensi sel membawa fase angkut sepanjang garis lurus antar-jangkar sel. Aturan ini kovarian gauge, dan di medan magnet lemah seragam memberi aras Landau relativistik dengan aras nol. Di energi rendah, jalur $K_4$ dengan K-b adalah elektrodinamika dengan dua medan Dirac bermuatan satuan sama, tak kiral. Besar muatan tetap bebas, foton masih medan latar, dan hasil ini tidak khas $K_4$. Rincian: `PSI-SIG_UjiKoplingKb_K4_2026-12-17.md` (pra-registrasi `04a1a164`).
+
+**Lema 4.47.1 (kovarians gauge; Lema 30).** Untuk jangkar apa pun, $H_{A+\nabla\chi}=G\,H_A\,G^\dagger$ dengan $G=\operatorname{diag}e^{i\chi(\text{jangkar})}$.
+
+*Bukti.* Integral garis gradien sama dengan selisih nilai di ujung. $\square$ *Status: teorema; dicek buta.*
+
+**Lema 4.47.2 (kelengkungan; Lema 31).** $d_{1,A}d_{0,A}\ne0$, dengan unsur matriks sebanding $(e^{i\varphi}-1)$, $\varphi$ fluks layang-layang; $H_A$ tetap antikomut dengan $S=(-1)^{\rm derajat}$. *Status: teorema.* Percampuran sektor di bawah medan adalah asal momen magnet, bukan kerusakan kompleks.
+
+**Proposisi 4.47.3 (aras Landau; Proposisi 32, numerik internal).** $E_n^2=2nB\,[1-\gamma\,nB+O(B^2)]$ dengan $\gamma\approx0{,}188$ pada $K_4$ dan $0{,}125$ pada kompleks kubik (satuan $c=1$, muatan 1, $\ell=1/\sqrt2$). Kedekatan $\gamma$ dengan $3/16$ tidak diklaim.
+
+**Uji 4.47.4 (pra-registrasi `04a1a164`).** Gerbang lolos: medan nol memulihkan spektrum Bloch ($2{,}0\times10^{-14}$); kompleks kubik memulihkan aras Landau fermion staggered ($E_1^2/2B=0{,}9967$, 4 keadaan aras nol).
+
+| ramalan | hasil |
+|---|---|
+| P1 (buta): momen spektral bebas gauge dan arah medan | selisih relatif $2{,}2\times10^{-16}$ |
+| P3 (buta): $E_n^2/2nB$ dalam 3% dari 1, $n=1,2,3$ | $0{,}9975$; $0{,}9951$; $0{,}9926$; ekstrapolasi $B\to0$: $1{,}0000036$ |
+| P4 (buta): cacah aras nol $4m$; dispersi $\lvert E\rvert=k_z$ | 4; 4; 8; $\lvert E\rvert/k_z=0{,}9996$ |
+| P5 (buta): pengisian lain memberi cacah sama, selisih mengecil bersama $B$ | lolos untuk Bc dan V |
+
+Vonis menurut aturan beku: **tegak** (A34).
+
+**Batas.**
+
+- Kopling ini dipasang, bukan diturunkan dari PSI. Besar muatan ($\alpha$) bebas; foton medan latar klasik.
+- Tidak khas $K_4$: kompleks kubik memberi struktur yang sama; yang khas hanya $\gamma$.
+- ~~Pengisian utama uji ini adalah "fluks rata" (R).~~ *[Tersalip 17 Des 2026 16:55 WITA: R gugur terhadap data (§4.48, B34). Kovarians gauge, aras Landau, dan cacah muatan berlaku juga untuk pengisian barisentrik (Bc) menurut P5.]*
+- Materi yang bermuatan ini tak bermassa; lihat §4.48, Batas, dan §4.49.
+
+**Rujukan yang dipakai.** `Telaah_Unifisika_KoplingMateriFoton_2026-12-17.md`; S. Catterall, bahan seminar INT (April 2023), untuk kesetaraan Dirac–Kähler diskret dengan aksi staggered (cuplikan diperiksa). Aras Landau fermion Weyl dan fase Peierls dari pengetahuan baku, dikalibrasi lewat gerbang kubik.
+
+### 4.48 Uji bocor kiralitas: paritas umum melindungi foton (17 Desember 2026)
+
+**Abstrak.** Kristal $K_4$ kiral (§4.42). Bila kiralitas itu bocor ke foton lewat materi bermuatan, cahaya putar-kiri dan putar-kanan berlaju beda pada orde pertama $E/E_P$, dan pengamatan polarisasi semburan sinar gamma melarangnya sampai $\lvert\xi\rvert<2{,}4\times10^{-15}$. Uji ini karena itu punya daya gugur. Hasilnya: kompleks sel $K_4$ punya paritas umum yang eksak, dan kopling K-b dengan pengisian barisentrik menghormatinya, sehingga kebocoran nol identik. Pengisian "fluks rata" melanggarnya dan gugur terhadap data bila $\ell\approx\ell_P$ (C12) dipegang. Rincian: `PSI-SIG_UjiBocorKiralitas_K4_2026-12-17.md` (pra-registrasi `5ee4ecd4`; adendum `77696904`, `15e15f0d`).
+
+**Lema 4.48.1 (paritas umum; Lema 33).** Misalkan $\iota:\mathbf x\mapsto2\mathbf p_0-\mathbf x$ dan $\pi$ pertukaran simpul↔ubin, sisi↔muka. Ada tanda $s_a=\pm1$ sehingga $\mathcal P\lvert a\rangle=s_a\lvert\pi(a)\rangle$ memenuhi $\mathcal PH\mathcal P^\dagger=H$. Untuk pengisian Bc, $\mathcal P\,H[A']\,\mathcal P^\dagger=H[A]$ dengan $A'(\mathbf x)=-A(\iota\mathbf x)$, sehingga tensor polarisasi vakum memenuhi $\Pi=\Pi^{\top}$: bagian ganjil-paritasnya nol untuk semua $\mathbf q$ dan $\omega$.
+
+*Bukti.* $\iota$ memetakan jangkar barisentrik ke jangkar barisentrik, dan ke-84 suku $H$ terpetakan dengan tanda konsisten; keduanya pernyataan berhingga yang diperiksa langsung, dan bersandar pada kompleks dual = cermin (Lema 13) serta bobot dual-diri $(2,\tfrac14,2)$. Garis lurus dipetakan ke garis lurus dengan $d\mathbf l$ berbalik, sehingga fase lompatan citra adalah fase dalam medan $A'$. Untuk gelombang bidang, amplitudo $A'$ pada $\mathbf q$ yang sama adalah $-\mathbf a^*e^{-2i\mathbf q\cdot\mathbf p_0}$, dan $\mathbf a^\dagger\Pi\mathbf a=\mathbf a^\dagger\Pi^{\top}\mathbf a$. $\square$ *Status: teorema; diuji jatuh buta.*
+
+Paritas umum ini menjelaskan tiga temuan lama sekaligus: dua moda foton yang merosot (Lema 14), trio dan trio cermin (C11), dan kiralitas bersih nol (Lema 4.46.2).
+
+**Lema 4.48.2 (konversi; heuristik).** Dengan aksi foton $(1/2e^2)(E^2-B^2)$ dan bagian ganjil-paritas $\Pi^{A}_{ij}=i\epsilon_{ijk}q_k\,\ell\,\lvert q\rvert^2h$: $\xi=2\pi\alpha\,\beta_{\rm os}\,(\ell/\ell_P)$, dengan $\beta_{\rm os}$ taksiran pada-kulit dari kelanjutan linear frekuensi Euklides.
+
+**Uji 4.48.3.** Gerbang lolos: identitas Ward ($\le1{,}1\times10^{-12}$); kompleks kubik memberi nol ($1{,}5\times10^{-17}$); kemiringan muatan berjalan kubik $0{,}9994$ kali nilai baku $-2/6\pi^2$; rumus tanggapan cocok dengan turunan kedua energi eksak sel-super ($\le3{,}4\times10^{-8}$). Kontrol kiral yang dibekukan tak terlihat pada dua arah simetri tinggi dan diganti lewat adendum bertanggal sebelum ada hasil $K_4$.
+
+| ramalan | hasil |
+|---|---|
+| P5 (buta): solusi tanda untuk $\mathcal P$ ada | 84 suku, 0 konflik |
+| P1 (buta): Bc, $\lvert h\rvert<10^{-8}$ | maks $2{,}1\times10^{-15}$ (84 nilai) |
+| P2 (buta, terarah): R tak nol | $\beta_0=1{,}73$–$2{,}12\times10^{-4}$; $\beta_{\rm os}=2{,}17$–$2{,}25\times10^{-4}$ |
+| P4 (buta): kemiringan muatan berjalan $K_4$ = nilai dua medan Dirac | rasio $0{,}990$ (Bc), $1{,}020$ (R) |
+| P0 (buta): tanggapan statik sebanding $q^2$ | terpicu pada ⟨100⟩ (rasio $3{,}28$); uji ulang tidak buta lolos ($1{,}10$) |
+
+Vonis menurut aturan beku: Bc **terlindung** (A35); R **bocor** (B34), dengan butir P0 terurai lewat uji ulang tidak buta.
+
+**Konfrontasi.** Untuk R, $\xi=(1{,}00$–$1{,}15)\times10^{-5}$, sekitar $9{,}6$ orde di atas batas. Untuk Bc, $\xi=0$ pada orde ini. Konfrontasi ini bersyarat pada tiga hal di luar postulat PSI: muatan K-b adalah muatan listrik biasa, $\alpha$ diambil dari alam, dan $\ell\approx\ell_P$ (C12).
+
+**Batas.**
+
+- Satu putaran, foton latar; kelanjutan ke frekuensi nyata hanya taksiran.
+- Perlindungan ini tidak khas $K_4$: ia berlaku untuk kompleks mana pun yang dual-diri sampai cermin. Di sektor foton tak ada tanda khas $K_4$ pada orde pertama.
+- Pelanggaran paritas tidak dapat datang dari kiralitas kristal selama materi menghuni seluruh kompleks dengan bobot dual-diri. Jalan yang tersisa harus mematahkan $\mathcal P$ secara tegas (U-Kiralitas-Cermin).
+- Bc memerlukan medan di dalam sel; untuk medan gauge kisi diperlukan aturan interpolasi yang komut dengan $\mathcal P$ (U-Pengisian-Kanonik).
+- Materi jalur $K_4$ kini bermuatan dan tak bermassa. Bila muatannya muatan listrik biasa, itu bertentangan dengan alam (U-Massa-Materi-Bermuatan); entri D16 ditinjau. *[17 Des 2026 19:45 WITA: jalan keluar lewat suku massa diuji di §4.49; jalan itu sendirian tertutup.]*
+
+**Rujukan yang dipakai.** F. W. Stecker, arXiv:1102.2784 (batas $\lvert\xi\rvert<2{,}4\times10^{-15}$; abstrak diperiksa 17 Des 2026). D. Götz dkk., arXiv:1408.4121 (konvensi $\omega_\pm=\lvert k\rvert(1\pm\xi k/M_{\rm Pl})$; cuplikan diperiksa). Koefisien muatan berjalan QED dari pengetahuan baku, dikalibrasi lewat gerbang kubik.
+
+### 4.49 Uji massa: massa nol terkunci, dan massa yang mungkin hanya kembar (17 Desember 2026)
+
+**Abstrak.** Di bawah K-b materi tak bermassa jalur $K_4$ bermuatan (§4.47), padahal alam tidak punya partikel bermuatan tak bermassa. Uji ini menyerang jalan keluar pertama: adakah suku massa, seperti apa bentuknya, dan amankah ia terhadap batas birefringen. Hasilnya: di dalam teori sekarang massa nol terkunci untuk bobot apa pun; suku massa yang invarian rotasi kisi hanya keluarga dua-parameter dengan $M^2$ skalar, sehingga kedua medan Dirac bermassa sama; suku $mS$ tidak membocorkan kiralitas ke foton; dan isi bermassanya dua medan Dirac bermuatan satu. Keenam ramalan buta lolos. Akibatnya jalan "suku massa" sendirian tidak memberi materi bermuatan yang dikenal. Hasil ini tidak khas $K_4$. Rincian: `PSI-SIG_UjiMassa_K4_2026-12-17.md` (pra-registrasi `d9486009`; adendum `8bfd48b6`, dibekukan sebelum ada besaran $K_4$ dihitung).
+
+**Lema 4.49.1 (massa nol terlindung; Lema 37).** Untuk bobot Hodge positif apa pun dan medan $A$ apa pun: (i) $\{S,H_A\}=0$, sehingga $H_A$ tidak memuat suku yang komut dengan $S$, termasuk $mS$; (ii) $\dim\ker H(\Gamma)=\sum_pb_p=8$.
+
+*Bukti.* (i) Lema 4.47.2. (ii) Dengan bobot diagonal $M_p$, $\tilde d_p=M_{p+1}^{1/2}d_pM_p^{-1/2}$ tetap memenuhi $\tilde d\tilde d=0$, dan $\ker(\tilde d+\tilde d^{\top})$ isomorf dengan kohomologi, yang tidak bergantung pada bobot. $\square$ *Status: teorema; diuji jatuh buta (P3).*
+
+**Lema 4.49.2 (bentuk massa; massa kembar; Lema 38).** Misalkan $A_j$ seperti di Lema 4.46.2 (satuan $c=1$) dan $\mathcal M=\{M=M^\dagger:\{M,A_j\}=0,\ j=1,2,3\}$ pada ruang delapan moda nol.
+
+- (a) $\dim_{\mathbb R}\mathcal M=8$, terbelah 4 (komut dengan $S$) + 4 (antikomut dengan $S$).
+- (b) Bila grup rotasi kisi bekerja pada moda nol sebagai $A_1\oplus T_1\oplus T_1\oplus A_1$, subruang $\mathcal M$ yang invarian berdimensi 2, direntang $S$ dan $N=A_1A_2A_3S=-i\omega S$.
+- (c) $S^2=N^2=\mathbb 1$ dan $\{S,N\}=0$, sehingga $(aS+bN)^2=(a^2+b^2)\mathbb 1$: semua medan bermassa sama.
+- (d) Dalam basis riil $A_j$ imajiner, jadi $N$ imajiner (ganjil balik-waktu); yang genap balik-waktu hanya $S$.
+
+*Bukti.* $M\in\mathcal M$ setara dengan $MS$ komut dengan semua $A_j$. Unsur volume $\omega$ sentral, $\omega^2=\mathbb 1$, dan antikomut dengan $S$, jadi kedua ruang eigennya berdimensi 4; komutan $\{A_j\}$ adalah $M_2(\mathbb C)\oplus M_2(\mathbb C)$ (Lema 4.46.2), dan syarat Hermitian menyisakan 8 dimensi riil (a). Isi wakilan $A_1\oplus T_1$ per blok berarti ruang kelipatan dua-dimensi itu berputar sebagai spin-½; menurut lema Schur yang invarian hanya $\alpha+\beta\omega$, dan syarat Hermitian memaksa $\alpha$ riil dan $\beta$ imajiner (b). (c) dari $(A_1A_2A_3)^2=-\mathbb 1$ dan antikomutasi dengan $S$. (d) dari $H(\mathbf q)^*=H(-\mathbf q)$. $\square$ *Status: teorema bersyarat pada isi wakilan; diuji jatuh buta (P1, P2). Tidak khas $K_4$: kompleks kubik memberi angka yang sama.*
+
+**Lema 4.49.3 (massa aman dari birefringen; Lema 39).** Untuk pengisian yang menghormati paritas umum $\mathcal P$ (Bc), tensor polarisasi vakum $H_A+mS$ memenuhi $\Pi(\mathbf q,i\omega)=\Pi(\mathbf q,i\omega)^{\top}$ untuk semua $\mathbf q$ dan $\omega$.
+
+*Bukti.* $\mathcal PS\mathcal P^\dagger=-S$ dan $\mathcal PH_A\mathcal P^\dagger=H_{A'}$ (Lema 4.48.1), sehingga $C=S\mathcal P$ memberi $C\,(H_A+mS)\,C^\dagger=-(H_{A'}+mS)$. Aksi efektif Euklides lautan terisi, $-\operatorname{Tr}\ln(\partial_\tau+H_A+mS)$, karena itu sama untuk $A(\tau)$ dan $A'(-\tau)$; untuk gelombang bidang pemetaan itu mengganti $\mathbf a\to-\mathbf a^*e^{-2i\mathbf q\cdot\mathbf p_0}$, sehingga $\mathbf a^\dagger\Pi\mathbf a=\mathbf a^\dagger\Pi^{\top}\mathbf a$. $\square$ *Status: teorema, bersandar pada Lema 4.48.1; diuji jatuh buta (P4).* Secara statik: $(H_A+mS)^2=H_A^2+m^2$.
+
+**Akibat 4.49.4 (Akibat 40).** $mS$ memecah simetri kiral $S$ dan paritas umum $\mathcal P$ sekaligus; yang selamat adalah gabungan $S\mathcal P$. Harfiahnya, sel kristal dan sel kristal dual berbeda energi diam. Bahan yang ada tidak membedakan keduanya, jadi sumber $m$ harus bahan baru.
+
+**Uji 4.49.5.** Gerbang lolos: spektrum $\pm\sqrt{\sigma^2+m^2}$ ($\le1{,}1\times10^{-14}$); rumus tanggapan bermassa kembali ke rumus tak bermassa pada $m=0$ ($\le1{,}3\times10^{-14}$) dan cocok dengan turunan kedua energi eksak sel-super ($5{,}3\times10^{-9}$ kubik; $1{,}2\times10^{-9}$ $K_4$ dengan pengisian R); ke-24 rotasi kristal terbangun sebagai permutasi bertanda (0 konflik tanda, kovarian $3{,}8\times10^{-15}$); protokol penyaringan pada kompleks kubik cocok dengan rumus kontinu ($d$ maks $0{,}71\%$). Dua gerbang gagal menurut teks beku dan diganti lewat adendum 1: objek kalibrasi aljabar salah tanda (yang benar $i(e_j\wedge-\iota_j)$), dan pembanding konvergensi terlalu kasar ($N=32$; pengganti $N=128$ lawan $64$, beda maks $1{,}6\times10^{-4}$).
+
+| ramalan (semua buta) | hasil |
+|---|---|
+| P1: $\{A_i,A_j\}=2\delta_{ij}$; $\dim\mathcal M=8=4+4$ | simpangan $6{,}7\times10^{-15}$; 8 = 4 + 4 |
+| P2: karakter $A_1,T_1,T_1,A_1$; invarian rotasi 2; $M^2$ skalar; dengan balik-waktu 1, sama dengan $S$ | simpangan $1{,}3\times10^{-15}$; 2; simpangan $9{,}6\times10^{-15}$; 1, tumpang-tindih 1,0 |
+| P3: 20 undian bobot acak per orbital tetap memberi 8 moda nol | 20 dari 20; nol maks $1{,}1\times10^{-15}$; tak-nol terkecil $1{,}48$ |
+| P4: Bc bermassa, $\lvert h\rvert<10^{-8}$ | maks $6{,}0\times10^{-17}$ (64 nilai; $m=0{,}1$ dan $0{,}3$) |
+| P5: identitas $E^2=\lambda+m^2$ di medan seragam (uji kode) | $1{,}4\times10^{-13}$ (Bc); aras nol terbelah 2 dan 2 |
+| P6: penyaringan muatan bermassa cocok dengan dua medan Dirac, simpangan $\le5\%$ | maks $1{,}18\%$ (tujuh titik, dua arah); konvergensi $3{,}3\times10^{-8}$ |
+
+Vonis menurut aturan beku: cabang **semua P lolos** (A36, B35). Deskriptif: pengisian R bermassa tetap bocor ($\lvert h\rvert$ dari $1{,}4\times10^{-6}$ sampai $1{,}5\times10^{-3}$ pada 96 nilai).
+
+**Akibat untuk utang.** Massa tidak lahir dari bahan yang ada (B35). Bila sumbernya ditambahkan, isinya dua fermion bermuatan sama dan bermassa sama, pasangan yang tidak dikenal di antara partikel bermuatan listrik. Jalan (a) U-Massa-Materi-Bermuatan sendirian tertutup; yang tersisa keputusan postulat: (b) sektor gelap dengan fotonnya sendiri, atau (c) pembacaan materi ini ditutup.
+
+**Batas.**
+
+- Catatan kesalahan uji ini: 1 adendum (sebelum ada besaran $K_4$ dihitung), 3 klausul cacat rumusan (dua gerbang di atas dan klausul Ward P4, yang hanya identitas pada frekuensi nol; di sana terpenuhi, $1{,}0\times10^{-13}$), 0 butir tidak buta.
+- P5 identitas eksak, bukan ramalan teori. Lema 4.49.2 tidak khas $K_4$.
+- Tidak dijawab: besar $m$ dan sumbernya (U-Hierarki-Massa); massa tak seragam; foton dinamis (U-Foton-Dinamis).
+- Pecah simetri kiral spontan hanya ditutup oleh pustaka hampiran, bukan teorema.
+- Satu putaran, foton latar; kisi $N=32$ (P4) dan $N=64$ (P6); satu pasangan massa ($0{,}2$; $0{,}4$) untuk P6.
+
+**Rujukan yang dipakai.** V. P. Gusynin, A. W. Schreiber, T. Sizer, A. G. Williams, arXiv:hep-th/9811184, dan A. Bashir, M. R. Pennington, arXiv:hep-ph/9407350 (dalam hampiran quenched/pelangi massa dinamis hanya muncul di atas kopling kritis $\alpha_c=\pi/3$; abstrak dan pendahuluan diperiksa 17 Des 2026). Rumus polarisasi vakum satu putaran medan Dirac bermassa dari pengetahuan baku, dikalibrasi lewat gerbang kubik.
+
+
+### 4.50 Uji kopling kuat: vakum Néel, dan massa yang belum murni (18 Desember 2026)
+
+**Abstrak.** Uji Massa (§4.49) menuntut bahan baru yang memecah $S$ dan $\mathcal P$. Uji ini mencarinya di foton teori sendiri, pada kopling kuat orde nol (Kogut–Susskind): energi listrik $E=\tfrac12\rho^\top G\rho$ dengan $\rho=n-\tfrac12$, untuk tiga pilihan $G$ (I-1 Laplace graf, I-$\ell$ bobot 1/panjang, II Ewald). Hasilnya: vakumnya Néel (simpul dan muka terisi, sisi dan ubin kosong) untuk ketiga varian, dan Néel memecah $S$ serta $\mathcal P$. Tetapi suku massa yang lahir bukan massa Dirac murni: kembar terbelah menjadi pasangan skalar dan vektor dengan nisbah $\beta'$. Rincian: `PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md` (prereg `ab801082`).
+
+**Lema 4.50.1 (Lema 41–45, ringkas).** Untuk varian I, Néel $\rho^*=\tfrac12S$ adalah minimum global tunggal (sampai tanda), dengan $E_C=41/120$ per sel (I-1) dan $0{,}125748$ (I-$\ell$); bukti lewat sertifikat dual. *Status: teorema; varian II numerik internal (sertifikat 2228 titik dan cari-habis).*
+
+**Lema 4.50.2 (Lema 46).** Orde kedua dalam loncatan memberi potensial satu-partikel tanpa suku diri; suku massanya murni $mS$ tepat bila $\beta'=(\varphi'_f-\varphi'_e)/(\varphi'_v-\varphi'_t)=1$. ~~Akibat 46~~ *(tersalip sebelum beku: memuat suku diri)*.
+
+| ramalan | hasil |
+|---|---|
+| A37: Néel minimum global, tiga varian | lolos; celah $0{,}0295$ / $0{,}0224$ / $0{,}0871$ |
+| B36: massa murni otomatis ($\beta'\in[0{,}95;1{,}05]$) | gugur: $\beta'=1{,}405$ / $1{,}248$ / $0{,}598$ |
+
+**Batas.** Orde nol, model tak-kompak, tiga varian dipilih agen, bukan diturunkan dari PSI. Massa berskala $g^2$; massa kecil hanya dekat ambang kopling. Catatan kesalahan: 0 adendum sesudah tahap 2, 6 klausul cacat rumusan, 1 butir tidak buta.
+
+### 4.51 Uji dinding domain: $C$ eksak, ±Néel setara (19 Desember 2026)
+
+**Abstrak.** Néel punya pasangan −Néel. Uji ini menanyakan apakah bahan yang ada memilih salah satunya. Jawabannya tidak: konjugasi muatan $C$ eksak, sehingga transisi ke Néel di wilayah yang tak saling berhubungan meninggalkan dinding domain. Rincian: `PSI-SIG_UjiDindingDomain_K4_2026-12-19.md` (prereg tahap 2 `7dd307fc`).
+
+**Lema 4.51.1 (Lema 47–49).** $C:\psi_x\to S_x\psi_x^\dagger$, $A\to-A$, $E\to-E$ adalah simetri eksak Hamiltonian K-b untuk pengisian apa pun dan memetakan +Néel ke −Néel. Pembias setempat yang invarian translasi dan rotasi hanya berjenis $S$ dan $R'$, keduanya ganjil-$C$. *Status: teorema; diuji jatuh (Q1, Q2).*
+
+**Akibat 4.51.2 (Akibat 50).** Dilema: $\mathbb Z_2$ eksak (dinding domain), atau bahan ganjil-$C$ baru yang sekaligus massa tegas.
+
+Tegangan dinding konvergen: $\sigma=0{,}0061405$ (I-1), $0{,}0049395$ (I-$\ell$), $0{,}0217062$ (II), dalam satuan $g^2$ per luas koordinat. Neraca: A38, B37, C13. Konteks fisika: ini masalah Zel'dovich–Kobzarev–Okun; dinding berskala Planck akan mendominasi energi alam semesta, sedangkan tafsiran dinding untuk latar gelombang gravitasi nano-Hz memerlukan tegangan jauh di bawah skala Planck. Catatan kesalahan: 5 klausul cacat rumusan, 1 butir tidak buta.
+
+### 4.52 Uji $\eta$ kopling kuat: $\ell\approx\ell_P$ tidak sejalan dengan massa spontan (19 Desember 2026)
+
+**Abstrak.** C12 ($\ell/\ell_P=1{,}00$–$1{,}11$) dihitung pada vakum kopling lemah (V1). Uji ini menghitung entropi keterjeratan vakum Néel yang dikoreksi loncatan. Rincian: `PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md` (prereg `f93d95df`).
+
+**Lema 4.52.1 (Lema 51).** Pada orde terendah dalam $x$ (nisbah loncatan dan celah), $\eta(x)=\kappa x^2\ln(1/x^2)$. *Status: teorema; gerbang J1–J3 lolos (J1 v2 tidak buta).*
+
+Di tepi wilayah sah ($x_v=0{,}0304$ untuk I-1, $0{,}0108$ untuk I-$\ell$) $\eta=0{,}053$–$0{,}100$, jadi $\ell/\ell_P=0{,}46$–$0{,}63$. Nilai C12 hanya tercapai di luar wilayah sah. Neraca: C14 (aktif-berisiko); C12 dibatasi ke rezim kopling lemah.
+
+### 4.53 Uji satu domain: PSI-Angkat (19 Desember 2026)
+
+**Abstrak.** Jalan keluar pertama dari §4.51: alam semesta mulai sebagai salinan satu sel bibit (bacaan M1 dari informasi minimal; kandidat PSI-Angkat), sehingga hanya ada satu domain. Rincian: `PSI-SIG_UjiSatuDomain_K4_2026-12-19.md` (prereg tahap 2 v2 `b89a85d7`, **tidak buta**: grid suhu v1 berada di atas skala tata dan dihentikan sesudah 18 dari 120 titik).
+
+**Lema 4.53.1 (Lema 52–55).** (52) Angkatan tetap angkatan di bawah dinamika. (53) Angkatan klasik adalah ±Néel. (54) Invariansi dek tidak melarang dinding. (55) Kelebihan energi angkatan $\Delta E=x^2\Sigma$, dengan $\Sigma=295{,}76$ (I-1) dan $822{,}77$ (I-$\ell$). *Status: teorema.*
+
+Monte Carlo Coulomb klasik: tata Néel leleh di $T\in(0{,}006;0{,}010)$ (I-1) dan $(0{,}0036;0{,}010)$ (I-$\ell$). Satu domain bertahan hanya bila $\Delta E$ di bawah energi leleh, yaitu $x\le0{,}0149$ (paling banyak 49% dari $x_v$, I-1) dan $x\le0{,}0086$ (I-$\ell$). Di jendela itu $\ell/\ell_P\le0{,}27$–$0{,}35$ (I-1), sehingga C14 menajam. Neraca: C15 (aktif-berisiko, bersyarat termalisasi). Catatan kesalahan: 1 adendum sesudah tahap 2, 4 klausul cacat rumusan, 1 butir tidak buta.
+
+### 4.54 Uji front Lieb–Robinson: PSI VI′ diterapkan (19 Desember 2026)
+
+**Abstrak.** Syarat ketiga PSI VI′ (isotropi front) tertahan di $1{,}055$ (§4.43). Uji ini menunjukkan bahwa estimator lama (jari-jari massa 99%) mengukur keadaan awal, bukan kerucut, lalu mengukur kerucut dengan estimator front-ε. Rincian: `PSI-SIG_UjiFrontLR_D2_2026-12-19.md` (prereg `de6139f6`, **tidak buta**).
+
+**Lema 4.54.1 (Lema 56).** Dukungan tegas proses D2 sesudah $t$ langkah terkandung dalam bola berjari-jari $6{,}633\,t$. *Status: teorema.*
+
+**Konjektur 4.54.2 (Konjektur 57).** Rasio front-ε menuju 1 dan $r_\varepsilon/t\to2\kappa=0{,}3172$, untuk keadaan awal apa pun.
+
+| $T$ | 100 | 150 | 200 | 250 |
+|---|---|---|---|---|
+| rasio front-ε ($10^{-12}$), keadaan a | 1,052 | 1,038 | 1,023 | 1,020 |
+| rasio front-ε ($10^{-12}$), keadaan b | 1,032 | 1,027 | 1,019 | 1,014 |
+
+Rasio massa 99% di $T=300$: $1{,}057$ (a) lawan $1{,}262$ (b). Laju tepi turun $0{,}353\to0{,}326$. Atas keputusan Pak Syams (19 Des 2026 07:30 WITA), syarat front dibaca dengan front-ε, sehingga C10 lolos dan PSI VI′ diterapkan. Karena estimator dipilih sesudah hasil lama terlihat, penerapan ini tidak buta; konfirmasi buta ditaruh di D17. Catatan kesalahan: 0 adendum, 1 klausul cacat rumusan, 2 butir tidak buta.
+
+
+### 4.55 Uji R1: plafon kerapatan energi dari lingkaran energi (19 Desember 2026)
+
+**Abstrak.** Arah R1 telaah era Planck. Waktu diskret membatasi energi satu partikel, dan Pauli membatasi okupasi, sehingga kerapatan energi materi punya plafon tanpa parameter tambahan. Rincian: `PSI-SIG_UjiR1_RhoMax_D2_2026-12-19.md` (prereg tahap 1 `5e8f1c81`, tahap 2 `26ca2756`).
+
+**Lema 4.55.1 (Lema 58).** Setiap pita $U_{D2}$ memenuhi $|E|\le\pi\hbar/\tau=7{,}004\,\hbar c/\ell$. *Status: teorema (Lema 21).*
+
+**Lema 4.55.2 (Lema 59).** Di bawah V1 cakupan (a), energi eksitasi sektor fermion per volume $\le\rho_{\max}=\hbar S_A/(\tau V_{\rm sel})$, dengan $S_A=\langle\sum_{20}|\varepsilon|\rangle_{\rm BZ}=19{,}631$, sehingga $\rho_{\max}=3{,}868\,(\ell_P/\ell)^4\rho_P$. *Status: teorema; $S_A$ numerik internal.*
+
+**Lema 4.55.3 (Lema 60).** Sektor boson Kogut–Susskind tidak punya batas kerapatan (okupasi tak terbatas). *Status: teorema.*
+
+**Akibat 4.55.4 (Akibat 61).** Energi vakum laut Dirac $=-\tfrac12\rho_{\max}$: berhingga, tetapi berskala Planck.
+
+| ramalan (buta) | hasil |
+|---|---|
+| P1: $Q_A\in[2{,}5;5{,}5]$ | $3{,}868$, lolos |
+| P2: $Q_A/1{,}11^4>0{,}41$ (deskriptif, angka LQC) | $2{,}548$ |
+| P3: $Q_B/Q_A\in[6;20]$ | $11{,}24$, lolos |
+
+Neraca: A39, B38, D18 (Konjektur 62, pantulan). Batas: belum ada pantulan karena gravitasi jalur $K_4$ belum ada; status pita datar belum diputuskan. Catatan kesalahan: 0/0/0.
+
+### 4.56 Uji foton tautan kuantum: fase Coulomb pada kristal $K_4$ (19 Desember 2026)
+
+**Abstrak.** Jawaban atas Lema 4.55.3: medan listrik setiap sisi dibatasi pada $\pm\tfrac12$ (tautan kuantum spin-1/2). Rincian: `PSI-SIG_UjiFotonTautan_K4_2026-12-19.md` (prereg tahap 1 v2 `c9caa6a2`, tahap 2 `e099213e`; tahap 1 v1 `ded250b6` tersalip).
+
+**Lema 4.56.1 (Lema 63).** Jaring srs bipartit (siklus memproyeksi ke jalan berhomologi nol, yang panjangnya genap). *Status: teorema.*
+
+**Lema 4.56.2 (Lema 64).** Dengan muatan latar $\pm\tfrac12$ berselang, ruang Gauss-sah spin-1/2 = penutupan dimer rapat pada srs; model tautan kuantum = model dimer kuantum dengan flip dekagon. *Status: teorema.*
+
+**Lema 4.56.3 (Lema 65).** Energi sektor foton per volume terbatas. *Status: teorema.*
+
+| ramalan (buta) | hasil |
+|---|---|
+| P1: $\langle\Phi^2\rangle\propto L^p$, $p\in[0{,}8;1{,}2]$ | $p=1{,}022$, lolos |
+| P2: anisotropi $\le10\%$ di $L=12$ | $1{,}7\%$, lolos |
+
+Gerbang: kubik $p=1{,}001$; honeycomb $p=-0{,}034$; G0 v1 gagal (klausul cacat: sampel berkorelasi), v2 tidak buta lolos.
+
+**Proposisi 4.56.4 (Proposisi 66, bersyarat pada pustaka).** Fase Coulomb klasik adalah keadaan dasar titik Rokhsar–Kivelson; di sekitarnya model dimer kuantum 3D bipartit punya fase cair $U(1)$ dengan foton emergen (Hermele, Fisher, Balents, PRB 69, 064404). Untuk srs belum dibuktikan (Konjektur 67, D19).
+
+Neraca: A40, D19. Batas: fase klasik saja; di titik RK $\omega\propto k^2$; muatan latar berselang belum dicocokkan dengan vakum Néel; A37 harus dihitung ulang di model tautan. Catatan kesalahan: 0 adendum, 1 klausul cacat, 1 butir tidak buta.
+
+
+### 4.57 Uji simetri waktu diskret: $\mathbb Z_2$ ±Néel bertahan (19 Desember 2026)
+
+**Abstrak.** Jalan keluar 4 masalah dinding domain: apakah waktu diskret D2 memecah kesetaraan ±Néel? Tidak. Rincian: `PSI-SIG_UjiCP_D2_2026-12-19.md` (prereg tahap 1 v2 `69dfdda2`, tahap 2 `e0ad8e34`; tahap 1 v1 `3b729126` tersalip).
+
+**Lema 4.57.1 (Lema 68).** Bila paritas umum $\mathcal P$ menukar subruang kolom dan baris, $\mathcal PU\mathcal P^\dagger=U^{-1}$ dan $\Theta=\mathcal PK$ simetri eksak $h_{\rm eff}$ yang memetakan +Néel ke −Néel. *Status: teorema bersyarat premis; premis diuji lewat tanda khasnya (P1: $3\times10^{-15}$).*
+
+**Lema 4.57.2 (Lema 69).** Dalam basis Löwdin sektor materi, $h_{\rm eff}$ hanya menghubungkan kolom dengan baris. *Bukti:* penguraian dua subruang menjadi bidang; tiap langkah rotasi; generatornya silang. *Status: teorema; cek $2{,}8\times10^{-30}$.*
+
+**Akibat 4.57.3 (Akibat 70).** Kelas simetri materi waktu diskret sama dengan waktu kontinu; jalan keluar 4 C13 tertutup (B39). Ramalan beku agen bahwa waktu diskret mematahkan kiralitas gugur (B40). Catatan kesalahan: 0 adendum, 1 klausul cacat (G1 v1), 1 butir tidak buta, satu galat analisis agen yang tertangkap.
+
+
+### 4.58 Uji muatan latar foton tautan kuantum: latar seragam bukan pemilih Néel yang bersih (19 Desember 2026)
+
+**Abstrak.** Calon pertama jalan keluar 2 masalah dinding domain (C13). Foton tautan kuantum dipasang pada 84 ikatan graf orbital $K_4$; hukum Gauss lalu memaksa muatan latar. Uji ini menanyakan apakah latar itu memilih satu tanda Néel. Jawabannya: tidak dengan bersih. Rincian: `PSI-SIG_UjiLatarFoton_K4_2026-12-19.md` (prereg tahap 1 `10d22f25`, tahap 2 `307effae`).
+
+**Lema 4.58.1 (Lema 71, paritas Gauss).** Derajat orbital $v=t=3$, $e=f=12$. Dengan $E_b\in\{\pm\tfrac12\}$ dan $\rho=n-\tfrac12$, hukum Gauss menuntut $q\in\mathbb Z$ di $v,t$ dan $q\in\mathbb Z+\tfrac12$ di $e,f$. *Status: teorema.*
+
+**Lema 4.58.2 (Lema 72).** Latar invarian grup ruang yang netral adalah $q_e=-q_f=\sigma/2$, dan tak ada simetri kisi yang membaliknya; jadi $C$ tidak eksak dalam satu teori. *Status: teorema.*
+
+| ramalan | hasil |
+|---|---|
+| B41: latar seragam memilih +Néel tunggal tanpa merusak vakum | gugur di ketiga varian: I-1 dan I-$\ell$ memberi minimum 6 kali merosot yang bukan Néel (sektor sisi–muka tertata, simpul–ubin rusak); II memberi −Néel tunggal |
+
+**Batas.** Model campuran: syarat latar dari spin-½, energi dari Coulomb tak-kompak A37; varian II tanpa swa-energi. Hasil ambigu (separuh vakum tertata); uji ulang dengan variabel terpisah wajib (aturan 7). Catatan kesalahan: 0 adendum sesudah tahap 2, 0 klausul cacat, 0 butir tidak buta.
+
+### 4.59 Driston: batu penyusun, informasi, dan energi (19 Desember 2026)
+
+*Dijahit 19 Des 2026 21:11 WITA dari `Definisi_Driston_K4_2026-12-19.md` dan `Telaah_Usulan_InformasiEnergi_2026-12-19.md`. Lema 73–75 hanya disertai cek deskriptif; tidak dipra-registrasi.*
+
+**Definisi (Driston, jalur $K_4$).** Driston adalah satu orbital kompleks sel kristal $K_4$: satu $p$-sel beserta satu moda fermion, berkapasitas satu bit, bergradasi $S=(-1)^p$. Per sel satuan ada 20 Driston (4 simpul, 6 sisi, 6 muka, 4 ubin) dan 84 ikatan. Nama diputuskan Pak Syams (19 Des 2026). Ini definisi atas bahan yang sudah ada, bukan postulat baru. ~~Driston = sepasang fungsional entropi pada spektrum $L_{\rm sym}$ (§4.35, §5.3)~~ *[tersalip untuk jalur $K_4$: nama dipakai ulang; bagian lama tetap terbaca dengan arti lamanya]*.
+
+**Lema 73 (kurs informasi–energi).** Bila fase eigen terisi berada dalam busur selebar $W<\pi$, banyaknya langkah sampai keadaan terbedakan memenuhi $n_\perp\ge\pi/W$; setara dengan $\Delta E\,t_\perp\ge\pi\hbar=h/2$. *Status: teorema.*
+
+**Lema 74 (energi bit klasik).** Setiap keadaan Fock orbital berenergi rata-rata nol. Pada isi setengah ia berada $\tfrac12S_A\hbar/\tau$ per sel di atas laut Dirac, yaitu $0{,}491\,\hbar/\tau=1{,}094\,\hbar c/\ell$ per Driston. *Status: teorema; angka numerik internal.* Dengan C12 nilainya $0{,}99$–$1{,}09\,E_P$ per bit; skala Planck di sini masuk lewat C12, jadi bukan ramalan.
+
+**Lema 75 (bit larut, informasi tetap).** Dari keadaan Néel, isi rata-rata waktu tiap Driston dan tiap moda adalah $\tfrac12$, sedangkan entropi total tetap nol. *Status: teorema; cek deskriptif $2{,}9\times10^{-15}$ dan $1{,}3\times10^{-14}$.*
+
+**Tafsir.** Usulan "informasi setara energi" dibaca ulang: energi adalah laju fase informasi (Lema 21), kursnya $h/2$ per langkah terbedakan (Lema 73), dan informasi awal tidak berubah menjadi energi melainkan pindah ke korelasi (Lema 75). Kandidat PSI-E dicatat di PSI v1.1 §3f; belum postulat.
+
+### 4.60 Relaksasi Driston dan dua nada panjang kristal $K_4$ (19 Desember 2026)
+
+*Dijahit 19 Des 2026 21:11 WITA dari `PSI-SIG_UjiRelaksasiDriston_2026-12-19.md` (prereg tahap 2 `a49a680a`) dan `PSI-SIG_UjiRelaksasiDriston2_2026-12-19.md` (prereg tahap 2 `05a15f91`, adendum 1 `03fb0b57`).*
+
+**Lema 76.** Simpangan isi Driston dari keadaan Néel adalah $\delta_x(t)=\tfrac12S_x\int\rho_x(\varepsilon)\cos(2\varepsilon t)\,d\varepsilon$, alih ragam Fourier kerapatan keadaan lokalnya. *Status: teorema.*
+
+**Lema 77 (pemisahan sektor).** Dengan $F_X(t)$ rata-rata zona dari $\sum_{\rm pita}\cos(2\varepsilon_Xt)$ untuk sektor skalar $s$, foton $g$, dan ubin $u$: $\delta_{\rm simpul}=F_s/8$, $\delta_{\rm sisi}=-(F_s+F_g)/12$, $\delta_{\rm muka}=(F_g+F_u)/12$, $\delta_{\rm ubin}=-F_u/8$, dan $F_u=F_s$. *Status: teorema; memulihkan uji pertama sampai $1{,}6\times10^{-12}$.*
+
+**Lema 78 (bidang datar; tidak buta).** Untuk matriks ketetanggaan Bloch $A(\mathbf q)$ graf hasil bagi $K_4$ dan fluks $\varphi_T$ keempat segitiganya, $\det(A+1)^2=16\prod_T(1-\cos\varphi_T)$ dan $\det(A-1)^2=16\prod_T(1+\cos\varphi_T)$. *Status: teorema; uji jatuh $1{,}7\times10^{-9}$ pada skala 247.*
+
+**Akibat 79.** (a) Nilai eigen $\mp1$ terkunci pada empat keluarga bidang momentum; satu fase eigen skalar tetap di $\varepsilon_-=1{,}374265$ atau $\varepsilon_+=0{,}930249$ rad per detak. *Teorema.* (b) Di garis potong bidang pita berbentuk pelana seragam, kerapatan keadaan divergen logaritmik, dan gaung meluruh seperti $t^{-1}$. *Argumen yang didukung numerik; konjektur D21.*
+
+| ramalan beku | hasil |
+|---|---|
+| B42: pangkat sekitar 1 pada sektor skalar hanyalah peralihan menuju $t^{-3/2}$ | gugur: pangkat $1{,}029$ pada $t=100$–$400$; fitur tertajam kerapatan keadaan di $\varepsilon=1{,}377$ (pangkat skala $-0{,}39$); frekuensi cocok ($2{,}749$ lawan $2{,}754$) |
+| D20: sektor foton | sebagian: tebing di $\varepsilon=0{,}479$, frekuensi cocok ($0{,}956$ lawan $0{,}958$), pangkat terukur $1{,}250$ tercemar nada tepi pita |
+
+**Batas.** Materi bebas tanpa interaksi; hanya isi lokal, bukan keterjeratan; pustaka pita jaring srs belum diperiksa, jadi Lema 78 tidak diklaim baru. Catatan kesalahan: uji pertama 0, 0, 0; uji kedua 0 adendum sesudah tahap 2, 1 klausul cacat (gerbang G5, diganti sebelum data nyata dibuka), 0 butir tidak buta.
+
+### 4.61 Uji R3 tahap A: dispersi D2 saja tidak memberi spektrum hampir datar (19 Desember 2026)
+
+*Dijahit 19 Des 2026 21:11 WITA dari `PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19.md` (prereg tahap 1 `10dcf51e`, tahap 2 `2aac9a6b`).*
+
+**Lema 80.** Untuk setiap sektor proses D2, dimensi spektral ruang memenuhi $d_s(s)\le2s\varepsilon_{\max}^2$, jadi menuju 0 di UV. *Status: teorema.*
+
+**Lema 81.** Bila pada zona Brillouin pertama $m\lvert\mathbf q\rvert\le\varepsilon(\mathbf q)\le M\lvert\mathbf q\rvert$, rata-rata kemiringan $n_s-1=3-d\ln\omega/d\ln k$ pada setiap jendela satu dekade sekurangnya $2-\log_{10}(M/m)$. *Status: teorema bersyarat pada $M/m$ terhitung.*
+
+| ramalan beku | hasil |
+|---|---|
+| A1: $d_s(10^{-3})$ di bawah batas Lema 80 | lolos: $0{,}0029$ (skalar, ubin), $0{,}0004$ (foton) |
+| A2: $\log_{10}(M/m)<1{,}9$ dan lebar jendela hampir datar di bawah satu dekade | lolos: $M/m=1{,}257$ dan $1{,}796$; kemiringan minimum $2{,}0000$; lebar 0 |
+| A3: makin biru menuju UV | lolos: di batas zona $2{,}41$–$3{,}00$, semua arah di atas 2 |
+| B43: spektrum hampir datar dari dispersi D2 saja | gugur |
+
+**Batas.** Tidak ada perbandingan dengan data; $n_s$ dan $r$ tidak diramalkan. Rumus vakum yang dipakai adalah rumus medan boson bebas, formal untuk sektor skalar. Jalan yang tersisa menuju spektrum primordial: keadaan awal (tahap B) dan pemuaian (tahap C), yang menunggu aturan pemuaian (`Rumusan_Postulat_Kunci_2026-12-19.md`). Catatan kesalahan: 0, 0, 0.
+
 ---
 
 ## 5. Prediksi Terukur
@@ -1683,6 +2172,8 @@ Fermion 🟡 rep-fermion=mode-nol Dirac-Kähler topologis (indeks-diskret 5/5); 
 Jarlskog 🟢 CACAH-3 DARI PANAH-WAKTU (§4.34): substrat-4torus asli n=3→J≠0 generik 60/60, n=2→J=0 (teorema KM), J ganjil-pembalikan; E-terungkap Driston linear-ganjil dlm J → J=0 non-kritis → aliran-kun MEMAKSA J≠0 (10/10, 12/12 arah-panah); "input-semesta"→"DIPAKSA panah-waktu" (tingkat-efektif); gate: konfirmasi-substrat (aliran-Pachner geser-lubang)
 Driston 🟡 waktu: TEOREMA dE/dτ≥0 (panah), jam π/2 t_P universal, τ≠s (dekoherensi praktis)
 ─────────────────────────────────────────────────────────────────
+EraPlanck 🟢 19 Des: plafon kerapatan materi 3,87(ℓ_P/ℓ)⁴ρ_P (A39); foton Kogut–Susskind membobol (B38); foton tautan kuantum spin-1/2 = dimer rapat srs, fase Coulomb p=1,022 (A40); pantulan & foton kuantum masih konjektur (D18, D19)
+K4-jalur 🟡 19 Des: PSI VI′ DITERAPKAN (front-ε, tidak buta; konfirmasi buta D17) · vakum kopling kuat Néel (A37) tapi massa murni tak otomatis (B36) · C eksak → dinding domain (A38, B37, C13) · ℓ≈ℓ_P vs massa (C14) · satu domain PSI-Angkat bersyarat (C15)
 BERIKUT  CDT-L≥24  uji-penentu L=20 SELESAI (d_s=4,299, non-monoton, diagnostik d_s(t)=puncak-crumpling bukan-plateau) → gate #1 & nasib-CMB BELUM-TERPUTUS: butuh L≥24 (N≈330k) geser roll-off-finite-size, bedakan plateau-bersih-4 (teori tegak) vs aliran-4→2 (relasi larut) — di-luar-jangkauan lokal & VPS-4core
          Gauge-turunan  turunkan grup/rep-fermion & 3-generasi dari spektrum-cacat (utang-inti #6, terberat); PRASYARAT KINI MATANG — muatan m=±1 & multiplet-B₄ (U-Materi+ §4.32) = bahan-baku "mengapa spinor-2/SU(2)"
          Generasi-3  TIGA jalur-geometrik tertutup (§4.19-4.21: topologi; μ/κ κ=0; R² ortogonal-b₁; orbifold no-go) → kemungkinan input-semesta

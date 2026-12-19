@@ -1,0 +1,26 @@
+{
+ "uji": "Uji R3 tahap A: spektrum hampir datar dari dispersi D2 saja (mekanisme Amelino-Camelia dkk. dipakai langsung). Pra-registrasi tahap 1: lema dan gerbang",
+ "waktu": "2026-12-19 11:16 WITA (alat waktu menunjukkan 11:16:15 sesaat sebelum berkas ini ditulis)",
+ "dasar": "Rancangan_UjiR3R2_SpektrumPrimordial_2026-12-19.md par. 2 Tahap A; Lema 21-22 (kamus Planck D2), Lema 58 (energi jenuh), Proposisi 20 (laju grup maksimum = c), Lema 77 (sektor).",
+ "cakupan_jujur": "Tahap A TIDAK membandingkan apa pun dengan pengamatan. Ia hanya menjawab: apakah dispersi D2 sendiri, tanpa pemuaian, dapat memberi spektrum fluktuasi vakum yang hampir datar lewat mekanisme reduksi dimensi. Perbandingan dengan n_s dan r menunggu aturan pemuaian (tahap C, terhalang).",
+ "kode": {
+  "prim_lib.py": "d32df990cfda01f872f541a5e1bbe98c6abba32352e5ef754c92c624f813a0c3",
+  "cepat_lib.py": "367914e05e994a2de3eb342557d1d2f64214c4864f6d19f29453fa177b1740ae"
+ },
+ "pengembangan_sebelum_beku": "Hanya konvensi peta momentum yang diperiksa: theta = Tm q memberi sebaran isotropi 1.8e-8 pada |q| = 1e-3, sedangkan transposnya 1.13. Zona Brillouin pertama: dodekahedron rombik, 12 vektor resiprokal terpendek, k_BZ = pi, 2.221, 2.721 pada [100], [110], [111]. Tidak ada laju, kemiringan, M/m, atau dimensi spektral yang dihitung atau dibaca.",
+ "definisi": {
+  "cabang": "cabang tak bercelah proses D2: pita skalar terendah, dan dua pita foton (cepat_lib.eps_sgu; sektor ubin identik dengan skalar, Lema 77)",
+  "kemiringan": "T(k) = n_s - 1 = dln(Delta^2)/dln k = 3 - dln(omega)/dln(k) sepanjang sinar dari Gamma di dalam zona Brillouin pertama, dengan Delta^2(k) sebanding k^3/omega(k) (fluktuasi vakum medan bebas)",
+  "dimensi_spektral_ruang": "d_s(s) = -2 dlnP/dlns, P(s) = rata-rata zona dari jumlah pita exp(-s eps^2). Catatan konvensi: angka 2 di rancangan adalah dimensi ruang-waktu model rujukan = 1 (waktu kontinu) + 1 (ruang); penduga di sini mengukur bagian ruang, sehingga nilai yang diketahui untuk model rujukan adalah 1 di UV dan 3 di IR."
+ },
+ "lema_beku": {
+  "A1": "Untuk setiap sektor D2, d_s(s) <= 2 s eps_maks^2, jadi d_s menuju 0 saat s menuju 0. Bukti: eps terbatas (Lema 58) dan zona kompak, maka d_s(s) = 2 s <eps^2 exp(-s eps^2)> / <exp(-s eps^2)> <= 2 s eps_maks^2. Titik gagal: ada sektor dengan d_s(1e-3) > 2e-3 eps_maks^2 + 1e-9.",
+  "A2": "Misalkan pada zona Brillouin pertama suatu cabang memenuhi m |q| <= eps(q) <= M |q| dengan 0 < m <= M. Maka pada setiap jendela satu dekade [k1, 10 k1] sepanjang sinar di dalam zona, rata-rata T terhadap ln k adalah 3 - log10(eps(10 k1)/eps(k1)) >= 2 - log10(M/m). Akibat: jendela satu dekade dengan |T| <= 0.1 mustahil bila log10(M/m) < 1.9. Bukti: eps(10 k1)/eps(k1) <= 10 M/m. Titik gagal (yang justru menyelamatkan R3): log10(M/m) >= 1.9, atau ditemukan jendela selebar satu dekade dengan |T| <= 0.1."
+ },
+ "gerbang": {
+  "G1": "Model rujukan omega^2 = k^2 (1 + k^4) pada R^3 (nilai yang diketahui): prim_lib.ac_ds(1e-8) = 1 +- 0.02 dan ac_ds(1e6) = 3 +- 0.02; kemiringan dengan rumus beda-hingga yang sama pada satu sinar k = 1e-3..1e3 (400 titik log): T(1e-3) = 2 +- 1e-4, T(1e3) = 0 +- 1e-4; prim_lib.longest_flat menemukan jendela |T| <= 0.1 mulai k dalam [2.0878, 2.17] dengan lebar >= 2.66 dekade (analitik: T = 2/(1 + k^4)).",
+  "G2": "Kisi kubik sederhana, omega = 2 sqrt(jumlah sin^2(q_i/2)), 300 arah Fibonacci ditambah [100], [110], [111]: M/m = pi/2 dalam 0.5 persen; T di batas zona sepanjang [100] = 3 +- 0.01; T pada k terkecil = 2 +- 1e-4; lebar jendela datar terpanjang = 0.",
+  "G3": "Peta momentum kristal K4: pada |q| = 1e-3, 300 arah Fibonacci, ketiga cabang berlaju rata-rata eps/|q| = 2 kappa = 0.3171614 dalam 1e-4 relatif (satu kerucut, Lema 21, A31-A32), dengan sebaran relatif antar-arah <= 1e-6 (sebaran 1.8e-8 sudah terlihat saat pengembangan: butir sebaran TIDAK BUTA; butir laju buta)."
+ },
+ "aturan": "Gagal gerbang mana pun: tahap 2 tidak dievaluasi sebelum adendum bertanggal. Ambang tidak digeser."
+}
