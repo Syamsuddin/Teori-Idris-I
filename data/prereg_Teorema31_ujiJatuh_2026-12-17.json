@@ -1,0 +1,15 @@
+{
+ "dibekukan_utc": "2026-12-17T04:31:28.825765+00:00",
+ "id": "prereg_Teorema31_ujiJatuh_2026-12-17",
+ "permintaan": "Pak Syams 17 Des 2026 12:30 WITA: 3+1 adalah hasil yang harus ada dari postulat; temukan jawabannya.",
+ "pernyataan": "Teorema 3+1 (bersyarat PSI I-V, VI', VI'-M): (A) dimensi ruang = beta1(K4) = 3; (B) dimensi waktu = 1 (satu proses U, aksi Z); (C) operator gelombang IR semua sektor bertanda (1,3) dengan c sama; (D) dimensi intan kausal = 1 + 3 tepat untuk T->inf, lewat teorema limit lemah (X_T/T -> v_g) bila sebaran v_g kontinu mutlak di R^3 dan bobot pita datar < 0.99.",
+ "titik_gagal": "(D) gugur bila (i) determinan Hessian fase pita tak-datar nol pada himpunan berukuran positif (sebaran v_g menempel permukaan -> N99 ~ T^(2+1/3)), atau (ii) keadaan awal menaruh >= 99% bobot pada pita datar (lokal).",
+ "uji_jatuh_buta": {
+  "F1": "pada 3000 q acak di zona Brillouin, untuk 10 pita fase positif U_D2 yang terpisah >1e-2 dari tetangga: fraksi (q,pita) dengan |det Hess theta| < 1e-9 harus < 1e-3. Gugur bila >= 1e-2.",
+  "F2": "bobot bintang simpul 0 pada ruang eigen U_D2(q) bernilai +-1 (pita datar) < 1e-10 pada 200 q acak. Gugur bila > 1e-2."
+ },
+ "uji_tidak_buta": {
+  "F3": "data v4 sudah dilihat: eksponen lokal dlogN99/dlogT pada T in [250,300] dicatat; ramalan teorema: -> 3 dari bawah."
+ },
+ "vonis": "Teorema (D) tegak bersyarat bila F1 dan F2 lolos; (A)-(C) diperiksa sebagai bukti, bukan numerik."
+}
