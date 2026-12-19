@@ -1,0 +1,15 @@
+{
+ "aturan_vonis": "bila gerbang lolos dan girth(X2) > 10: titik gugur Arah 4 terpicu (prinsip girth maksimum di antara penutup bertumbuh polinomial tidak memilih kristal K4). Bila girth(X2) = 10: lema gugur, Arah 4 tetap terbuka. Bila gerbang gagal: tak ada vonis.",
+ "gerbang_kalibrasi": [
+  "mesin yang sama pada K4 (grup trivial) harus memberi girth 3",
+  "pada penutup abelian maksimal (komponen u dibuang) harus memberi girth 10",
+  "cacah jalan tertutup tak-mundur siklik panjang 10 dari satu simpul kristal harus 30 (= 15 dekagon x 2 arah, Sunada)"
+ ],
+ "id": "prereg_girth_nilpoten2_K4_2026-12-17",
+ "konteks": "Titik gugur Arah 4 / J3 (Telaah 13 Des 2026 dan Arah Baru 15 Des 2026): 'bila ada penutup nilpoten langkah-2 dari K4 bergirth lebih dari 10, prinsip girth maksimum memilih dimensi 9 dan usulan gugur'.",
+ "label": "kriteria gugur berasal dari dokumen 13 Des; ramalan arah diturunkan deduktif sebelum hitung; tak ada angka X2 yang pernah dilihat",
+ "objek": "X2 = penutup K4 dengan grup dek F3/gamma_3(F3) (nilpoten bebas kelas 2, rank 3), dibangun sebagai graf voltase: sisi pohon 0-1,0-2,0-3 bervoltase identitas; sisi 1-2,1-3,2-3 bervoltase x1,x2,x3. Grup: pasangan (t,u) di Z^3 x Z^3, (t,u)(t',u')=(t+t',u+u'+(t1t2',t1t3',t2t3')).",
+ "pernyataan_lema": "girth(X2) >= 12. Alasan: gamma_3 subset gamma_2, jadi X2 menutupi kristal K4 (girth 10); semua siklus-10 kristal adalah angkatan komutator [x,y] dari dua unsur basis bebas (Lema 8, 17 Des), yang tak nol di gamma_2/gamma_3, sehingga tak satu pun terangkat tertutup; X2 bipartit sehingga girth genap.",
+ "titik_gagal_lema": "girth(X2) = 10, atau ada jalan tertutup tak-mundur panjang 10 di X2 -> lema salah",
+ "ukuran": "girth lewat BFS dari satu simpul sampai kedalaman 9 (graf transitif-simpul); cacah jalan tertutup tak-mundur panjang 10 dan 12 dari simpul akar di X2"
+}
