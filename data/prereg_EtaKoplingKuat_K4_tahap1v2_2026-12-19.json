@@ -1,0 +1,34 @@
+{
+ "aturan": "Bila semua lolos, tahap 2 dibekukan dengan sha ini. Bila gagal, rumusan diperbaiki dan tahap 1 dibekukan ulang.",
+ "dasar": "C12 (prereg_EntropiVakum 612a8985): eta = 0.250-0.311 pada lima potongan dari laut Dirac bebas (V1). Vakum kopling kuat orde nol = Neel (keadaan hasil-kali, entropi 0).",
+ "dibekukan_utc": "2026-12-18T21:04:22.817140+00:00",
+ "gerbang": {
+  "J1": {
+   "jenis": "kalibrasi estimator lawan perhitungan eksak",
+   "nilai_diketahui": "(a) celah lompat melintasi ikatan tengah = 1/4 (Berruto dkk. 1998); (b) suku utama benar: simpangan relatif d(x) = |S_ED/S_pert - 1| hilang sebagai eps^2: d(0.005) < 0.01 dan d(0.01)/d(0.005) dalam [3, 5]",
+   "objek": "rantai Schwinger kisi terbuka N = 12, H = x sum (c+_{n+1} c_n + h.c.) + (1/2) sum_{n=0}^{N-2} E_n^2, E_n = -1/4 + sum_{k<=n} (n_k - 1/2); vakum Neel tunggal (situs genap terisi)",
+   "titik_gugur": "(a) selisih > 1e-12; (b) seperti tertulis",
+   "wilayah": "x = 0.005, 0.01, 0.02 (eps <= 0.08)"
+  },
+  "J2": {
+   "jenis": "uji kode",
+   "nilai_diketahui": "4 per sel bidang (kisi kubik sederhana jarak 1/2: 4 situs per lapis per sel, masing-masing satu ikatan ke atas)",
+   "objek": "cacah ikatan yang memotong bidang antar-lapis sel: kubik (basis identitas, potongan tegak lurus arah ketiga)",
+   "titik_gugur": "bukan 4"
+  },
+  "J3": {
+   "jenis": "uji kode",
+   "nilai_diketahui": "A2D = 2.828, 2.828, 2.828, 4.000, 6.928",
+   "objek": "pemakaian ulang kode potongan C12: basis lima potongan (ORI di .cache/entropi_vakum.py) dan A2D",
+   "titik_gugur": "selisih > 1e-3"
+  }
+ },
+ "id": "prereg_EtaKoplingKuat_K4_tahap1v2_2026-12-19",
+ "lema_rancangan": "L51: pada orde pertama gangguan lompat di sekitar Neel, |psi> = |N> + sum_b eps_b |b>, eps_b = t_b/(g^2 Delta_b), Delta_b celah lompat lokal (Uji Kopling Kuat P6). Entropi potongan = sum atas ikatan yang memotong s(eps_b^2), s(p) = -p ln p - (1-p) ln(1-p) (konvensi ruang Hilbert diperluas, label fluks batas dihitung); koefisien suku utama eps^2 ln(1/eps^2) tidak bergantung konvensi penempatan sisi batas. Koreksi relatif berorde z eps^2 dengan z sebanding cacah ikatan yang ikut menormalisasi; wilayah sah gangguan ditentukan oleh peluang loncat per orbital P_x = sum_{b ber-x} eps_b^2.",
+ "permintaan": "Pak Syams 19 Des 2026 05:01 WITA: 'Lanjut dulu ke arah kedua' (R2 di Telaah_Passarelli_InformasiKuantum_2026-12-19.md: eta sebagai fungsi kopling)",
+ "riwayat": {
+  "alasan": "J1(b) v1 gagal: rasio S_ED/S_pert = 0.9968, 0.9877, 0.9548 pada x = 0.005, 0.01, 0.02 (ambang 3%). Simpangan berskala eps^2 dengan koefisien sekitar 7.5, bukan sekitar 1 seperti yang saya anggap; asalnya normalisasi oleh loncatan di ikatan lain (tumpang-tindih Neel 0.967 pada x = 0.02). J1(b) diganti uji penskalaan; berstatus tidak buta. J2, J3 lolos di v1.",
+  "menggantikan": "tahap1 v1 sha 0f99512602c230243bb2d16d9f9d8c72706bd9e1cae73a117ded03367a7f9efc (TERSALIP 19 Des 2026)"
+ },
+ "tahap": "1 (gerbang saja; belum ada besaran K4 yang dihitung)"
+}

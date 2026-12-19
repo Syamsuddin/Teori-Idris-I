@@ -1,0 +1,32 @@
+{
+ "batas": "orde utama gangguan; hanya sektor fermion (entropi foton dari suku magnet berorde lebih tinggi); konvensi ruang Hilbert diperluas",
+ "definisi": "x = t/g^2 (t skala lompat, koefisien suku Hodge-Dirac w = (2, 1/4, 2)); eps_b = x |w_b| / Delta_b, Delta_b celah lompat lokal varian I-1 dan I-ell dari Uji Kopling Kuat (P6). Potongan: lima basis C12; ikatan memotong |off'_3| kali, off' = off M^{-1}. eta_pert(x) = (1/(2 A2D)) sum_b |off'_3| s(eps_b^2) (ell^2 = 1/2). Wilayah sah: P_max(x) = maks atas orbital sum_{b ber-x} eps_b^2 <= 0.1; x_v didefinisikan oleh P_max(x_v) = 0.1. kappa = koefisien x^2 ln(1/x^2): (1/(2 A2D)) sum_b |off'_3| (|w_b|/Delta_b)^2.",
+ "dibekukan_utc": "2026-12-18T21:04:50.119053+00:00",
+ "hasil_gerbang": {
+  "J1_v2": true,
+  "J2": true,
+  "J3": true
+ },
+ "id": "prereg_EtaKoplingKuat_K4_tahap2_2026-12-19",
+ "ramalan": {
+  "K1": {
+   "isi": "eta(x) = kappa x^2 ln(1/x^2) + O(x^2), eta -> 0 untuk x -> 0, pada kelima potongan",
+   "jenis": "teorema (L51), angka kappa dilaporkan"
+  },
+  "K2": {
+   "isi": "eta_pert(x_v) < 0.25 pada kelima potongan, varian I-1 dan I-ell",
+   "jenis": "ramalan buta",
+   "titik_gugur": "eta_pert(x_v) >= 0.25 di suatu potongan: nilai C12 dapat dicapai di dalam wilayah sah kopling kuat, ketegangan R2 mereda"
+  },
+  "K3": {
+   "isi": "deskriptif: x*, tempat eta_pert = eta_C12 potongan itu, dan P_max(x*); ell/ell_P = 2 sqrt(eta_pert(x_v)); nisbah kappa maks/min lawan nisbah C12 1.242",
+   "jenis": "deskriptif"
+  }
+ },
+ "sha256_tahap1": {
+  "v1_tersalip": "0f99512602c230243bb2d16d9f9d8c72706bd9e1cae73a117ded03367a7f9efc",
+  "v2_berlaku": "4cbe418473f3032590c64b54a64ceff9ecd2fc861719d2af7b0d80dcf7294097"
+ },
+ "tahap": "2 (ramalan); belum ada besaran K4 yang dihitung",
+ "vonis": "K2 lolos: di wilayah sah kopling kuat, eta jauh di bawah nilai C12; ell ~ ell_P (C12) terikat rezim kopling lemah. Massa spontan (kopling kuat) dan ell ~ ell_P tidak dapat dipegang bersama tanpa hitungan nonperturbatif dekat ambang (entri aktif-berisiko). K2 gugur: ketegangan mereda."
+}
