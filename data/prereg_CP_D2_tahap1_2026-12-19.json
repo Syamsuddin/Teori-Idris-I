@@ -1,0 +1,15 @@
+{
+ "nama": "Uji C/P pada waktu diskret D2 (jalan keluar 4 C13) — tahap 1 (gerbang)",
+ "tanggal": "2026-12-19T01:20Z",
+ "pertanyaan": "Apakah proses waktu diskret D2 memecah kesetaraan +Neel/-Neel (Z2) yang di waktu kontinu dilindungi C (A38)?",
+ "analisis_awal": "Jalan acak Szegedy U=R_B R_A real. Di sektor materi W=span(A)+span(B) (20 per sel), h_eff didefinisikan oleh -U_W=exp(-i h_eff). Karena U real, h_eff^*=-h_eff, sehingga C berbasis S (yang menuntut {S,h}=0) TIDAK lagi berlaku: waktu diskret memunculkan lompatan sekelas. Calon pelindung pengganti: Theta=P K (paritas umum x konjugasi). Lema 68 (akan ditulis): bila P memetakan span(A) ke span(B) dan sebaliknya (Lema 33, bobot dual-diri), maka P U P^T = R_A R_B = U^{-1}, sehingga Theta h_eff Theta^{-1}=h_eff dan Theta memetakan +Neel ke -Neel.",
+ "penduga": "Momen spektral lokal per kelas orbital m_k(c)=<sum_{x in c}[h^k]_xx>_BZ (basis Lowdin dari {a_x,b_y}), k=1..6, kelas v,f (kolom) dan e,t (baris). Tanda khas P: m_k(v)=m_k(t), m_k(e)=m_k(f).",
+ "gerbang": {
+  "G1_kontinu": "Hamiltonian Hodge-Dirac kontinu (bobot standar): selisih relatif m_k(v)-m_k(t) dan m_k(e)-m_k(f) <=1e-12 untuk k=1..6 (diketahui dari Lema 33)",
+  "G2_kepekaan": "kontrol kontinu dengan bobot ubin dikali 0.75 (dual-diri patah): selisih relatif maksimum >=1e-3",
+  "G3_invarian_W": "||(1-Pi_W) U Pi_W|| <= 1e-12 dan U_W uniter <=1e-12 pada 50 titik q",
+  "G4_spektrum": "|eps| dari h_eff sama dengan 2 arcsin(kappa sigma) (Lema 22), selisih <=1e-10",
+  "grid": "rata-rata BZ pada grid tengah N=12; konvergensi N=12 vs 16 dicatat"
+ },
+ "aturan": "Gerbang gagal: berhenti, perbaiki, bekukan v2 (tidak buta). Momen per kelas untuk proses diskret tidak dihitung sebelum tahap 2 beku."
+}
