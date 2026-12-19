@@ -1,6 +1,6 @@
 # Garis Waktu Teori Idris I
 
-Dokumen ini mencatat urutan pekerjaan dan pengujian Teori Idris — Postulat Supremasi Informasi (PSI) yang diformalkan sebagai Graf Informasi Spektral (SIG) — dari sesi pertama pada 10 Juli 2026 sampai 19 Desember 2026. Repositori ini berisi 327 dokumen Markdown, 5 PDF, 269 figur, 60 berkas kode, dan 254 berkas data, termasuk 86 pra-registrasi dan adendum beku; setiap entri menautkan dokumen, figur, skrip, dan datanya.
+Dokumen ini mencatat urutan pekerjaan dan pengujian Teori Idris — Postulat Supremasi Informasi (PSI) yang diformalkan sebagai Graf Informasi Spektral (SIG) — dari sesi pertama pada 10 Juli 2026 sampai 19 Desember 2026. Repositori ini berisi 327 dokumen Markdown, 5 PDF, 269 figur, 59 berkas kode, dan 254 berkas data, termasuk 86 pra-registrasi dan adendum beku; setiap entri menautkan dokumen, figur, skrip, dan datanya.
 
 Status setiap entri adalah status pada tanggal itu, sebagaimana tertulis di dokumennya. Beberapa klaim kemudian dikoreksi atau dibalik oleh uji yang lebih ketat. Entri seperti itu diberi *catatan kemudian*, dan koreksinya dirangkum di bagian [Koreksi dan pembalikan](#koreksi).
 

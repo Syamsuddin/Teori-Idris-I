@@ -10,8 +10,8 @@
   <img src="https://img.shields.io/badge/status-arsip%20kerja%20berjalan-orange" alt="Status: arsip kerja berjalan">
   <br>
   <img src="https://img.shields.io/badge/prinsip-falsifiabilitas%20%3E%20keindahan-8A2BE2" alt="Prinsip: falsifiabilitas di atas keindahan">
-  <a href="docs/PSI-SIG_Daftar_Falsifikasi.md"><img src="https://img.shields.io/badge/neraca%20v37-24%20lolos%20%C2%B7%2027%20gugur-informational" alt="Neraca v37: 24 lolos, 27 gugur"></a>
-  <a href="INDEX.md#3-daftar-uji-ber-pra-registrasi"><img src="https://img.shields.io/badge/pra--registrasi-33%20beku-2ea44f" alt="33 pra-registrasi beku"></a>
+  <a href="docs/PSI-SIG_Daftar_Falsifikasi.md"><img src="https://img.shields.io/badge/neraca%20v48-37%20lolos%20%C2%B7%2045%20gugur-informational" alt="Neraca v48: 37 lolos, 45 gugur"></a>
+  <a href="INDEX.md#3-daftar-uji-ber-pra-registrasi"><img src="https://img.shields.io/badge/pra--registrasi-82%20beku-2ea44f" alt="82 pra-registrasi beku"></a>
   <img src="https://img.shields.io/github/last-commit/Syamsuddin/Teori-Idris-I" alt="Commit terakhir">
 </p>
 
@@ -67,33 +67,35 @@ menyatakan sendiri klaim mana yang masih berdiri dan mana yang sudah digugurkan 
 program ini, termasuk beberapa yang semula diumumkan sebagai capaian.
 
 <p align="center">
-  <img src="assets/neraca.svg" alt="Neraca falsifikasi v37: 24 lolos, 27 difalsifikasi, 2 dicabut, 9 aktif-berisiko, 12 belum diuji, 1 sebagian diuji; perubahan sejak v36" width="100%">
+  <img src="assets/neraca.svg" alt="Neraca falsifikasi v48: 37 lolos, 45 difalsifikasi, 3 dicabut, 14 aktif-berisiko, 16 belum diuji, 4 sebagian diuji; perubahan sejak v38" width="100%">
 </p>
 
-Keadaan per 2 Desember 2026 (neraca v37):
+Keadaan per 19 Desember 2026 (neraca v48, 119 entri):
 
-- **Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 sudah gugur.** Pada torus-4D, limit estimator yang
-  tertulis adalah 4 − 4,95×10⁻⁹. Angka 0,035 adalah ekor ukuran-hingga dari ekstrapolasi berlengan
-  pendek, sehingga A8 gugur (7,9σ), A7 (w = −1 + 𝔻/3) dicabut, dan relasi n_s = 5 − d_s (C1)
-  terjebak dilema: kedua cabangnya tertolak data.
-- **Ke-24 entri lolos semuanya tercatat sebelum pra-registrasi pertama** (30 Juli 2026). Sesudah
-  itu 14 entri baru masuk neraca: 12 difalsifikasi, 1 aktif-berisiko, 1 belum diuji, dan tak satu
-  pun lolos. Menurut penggolongan di [`STATUS_KLAIM.md`](STATUS_KLAIM.md), 14 dari 24 entri lolos
-  adalah teorema atau benar menurut konstruksi, 8 sifat numerik graf buatan program sendiri, dan 2
-  dibandingkan dengan data.
-- **Vonis tinjauan menyeluruh (27 Oktober 2026):** belum ada prediksi hidup yang sekaligus
-  berhadapan dengan data eksternal, bernilai tanpa parameter bebas, dan belum gugur. Kontribusi
-  program saat ini bersifat metodologis dan negatif. Entri baru D13 berhadapan dengan data
-  eksternal: bila foton adalah eksitasi simpul spin-1 kristal K₄ bebas, polarimetri GRB menuntut
-  sisi graf ℓ ≤ 2,5×10⁻¹⁵ ℓ_P pada arah terburuk. D13 masih memuat ℓ sebagai parameter bebas,
-  jadi belum dapat gagal.
-- **Arah aktif:** makalah PSI v1.0 menurunkan tiga dimensi ruang tanpa memasangnya, dan rantai
-  derivasinya terverifikasi. Batasnya ikut dinyatakan: angka 3 ditanggung postulat PSI V, waktu
-  belum menjadi dimensi, dan panah waktu dari pembawa difusif gugur pada uji KJ1.
+- **Tulang punggung kini jalur PSI.** Bibit K₄ diturunkan dari PSI III–IV, kristal K₄ dari PSI V,
+  dan satu proses Hodge–Dirac berbobot realisasi standar (PSI VI′, VI′-M) menggerakkan semua lapis
+  sel. Di atasnya ruang-waktu 3+1 keluar sebagai teorema bersyarat pada ketiga postulat itu
+  ([Teorema 3+1](docs/PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md)). PSI V dan VI′-M tetap
+  postulat; keduanya belum diturunkan.
+- **Neraca.** 37 lolos, 45 difalsifikasi, 3 dicabut, 14 aktif-berisiko, 4 sebagian, 16 belum
+  diuji. Sesudah pra-registrasi pertama (30 Juli 2026) masuk 58 entri, 13 di antaranya lolos.
+  Golongan bukti setiap entri (teorema, bersyarat, numerik internal, dibandingkan dengan data)
+  ada di [`STATUS_KLAIM.md`](STATUS_KLAIM.md).
+- **Kontak dengan data masih tipis.** Ramalan pelanggaran Lorentz foton (D15) menjadi angka tanpa
+  parameter bebas hanya di bawah dua hipotesis tertulis (V1, V2), dan berada sekitar tujuh orde
+  di atas batas LHAASO, jadi lolos tanpa daya gugur. Skala energi teori terkunci di dekat skala
+  Planck, sehingga belum ada ramalan energi rendah yang dapat gagal.
+- **Utang terbesar:** asal massa (vakum kopling kuat Néel memberi massa spontan, tetapi dua vakum
+  ±Néel setara oleh simetri eksak dan dindingnya bertegangan skala kisi), aturan pemuaian (spektrum
+  primordial dari dispersi D2 saja tertutup, R3A), dan ketegangan antara ℓ ≈ ℓ_P di kopling lemah
+  dan ℓ < ℓ_P di kopling kuat.
+- **Konstanta Idris 𝔻 = d_s − 4 ≈ 0,035 tetap gugur** (A8, 7,9σ); A7 dicabut. Garis SIG lama
+  "4D muncul dari graf" tetap berstatus gugur dan terpisah dari jalur PSI.
 
-Neraca v37 (2 Desember 2026) menjahit semua koreksi sesudah v36; riwayatnya ada di bagian
-[Koreksi dan pembalikan](TIME_LINE.md#koreksi) pada garis waktu. Makalah-master, Daftar Utang, dan
-papan skor belum diperbarui dan masih memuat klaim lama.
+Dokumen, pra-registrasi, dan dokumen master fase Desember diimpor dari Project pada 19 Desember
+2026 (lihat [`CHANGELOG.md`](CHANGELOG.md)); sha256 setiap pra-registrasi dicocokkan dengan hash
+yang tercatat di dokumennya. Kode, data hasil, dan figur fase itu belum masuk repositori.
+Riwayat koreksi ada di bagian [Koreksi dan pembalikan](TIME_LINE.md#koreksi) pada garis waktu.
 
 ## Mulai dari mana
 
@@ -101,7 +103,8 @@ papan skor belum diperbarui dan masih memuat klaim lama.
 |---|---|
 | Menilai program secara adil (baca ini **lebih dulu**) | [`STATUS_KLAIM.md`](STATUS_KLAIM.md) · [`docs/PSI-SIG_Daftar_Falsifikasi.md`](docs/PSI-SIG_Daftar_Falsifikasi.md) · [`docs/Naskah_HasilNegatif_DimensiEmergen.md`](docs/Naskah_HasilNegatif_DimensiEmergen.md) |
 | Vonis menyeluruh dan rekomendasi | [`docs/Teori_Idris_Tinjauan_Menyeluruh.md`](docs/Teori_Idris_Tinjauan_Menyeluruh.md) |
-| Arah aktif: tiga dimensi ruang dari graf | [`makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf`](makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf) · [dosir penilaiannya](docs/PSI-SIG_Dosir_MakalahPSI_v1.md) |
+| Tiga dimensi ruang dari graf (makalah PSI v1.0) | [`makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf`](makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf) · [dosir penilaiannya](docs/PSI-SIG_Dosir_MakalahPSI_v1.md) |
+| Arah aktif (Desember 2026): kristal K₄, proses D2, Teorema 3+1, postulat yang masih kurang | [`docs/PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md`](docs/PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md) · [`docs/Rumusan_Postulat_Kunci_2026-12-19.md`](docs/Rumusan_Postulat_Kunci_2026-12-19.md) · [`docs/Telaah_Menyeluruh_Teori_Idris_2026-12-17.md`](docs/Telaah_Menyeluruh_Teori_Idris_2026-12-17.md) |
 | Apa yang belum diturunkan dan penghalangnya | [`docs/PSI-SIG_Daftar_Utang_ToE.md`](docs/PSI-SIG_Daftar_Utang_ToE.md) |
 | Buku: *Supremasi Informasi dan Asal-Usul Realitas* (98 halaman) | [`makalah/Teori-Idris.pdf`](makalah/Teori-Idris.pdf) |
 | Sintesis terpadu Makalah I–IV | [`makalah/Teori_Idris_Sintesis_Terpadu.pdf`](makalah/Teori_Idris_Sintesis_Terpadu.pdf) |
@@ -157,10 +160,10 @@ kecil meleset 0,56 dari limit sejati, pada data tanpa derau.
   <img src="figur/fss_trap.png" alt="Kisi empat dimensi terbaca d_s = 4,56 bila hanya kotak kecil yang dilihat; hukum ukuran-hingga eksak dan konstantanya yang bergantung jendela" width="100%">
 </p>
 
-**Audit neraca.** Sejak pra-registrasi pertama, tak satu pun entri baru lolos: di v37, 12 dari 14
-entri baru gugur, satu tak terputuskan, dan satu belum diuji. Dari 24 entri lolos, tidak ada yang
-merupakan ramalan baru yang dikonfirmasi pengamatan. Figur di bawah memotret keadaan v36 pada audit
-2 November.
+**Audit neraca (2 November 2026).** Sampai v37, tak satu pun entri sesudah pra-registrasi pertama
+lolos: 12 dari 14 entri baru gugur, satu tak terputuskan, dan satu belum diuji. Figur di bawah
+memotret keadaan v36. Sejak 10 Desember 2026 jalur PSI menambah entri lolos baru (13 sampai v48);
+golongan buktinya dicatat di register.
 
 <p align="center">
   <img src="figur/audit_neraca.png" alt="Audit neraca falsifikasi: semua entri lolos tercatat sebelum pra-registrasi" width="100%">
@@ -179,7 +182,7 @@ Keluarga tanda-tangannya dapat dihitung, dan angka 4 tidak pernah muncul di dala
 | alat | kegunaan |
 |---|---|
 | [`STATUS_KLAIM.md`](STATUS_KLAIM.md) | Status setiap klaim utama dalam satu halaman; diperbarui dalam komit yang sama dengan neraca |
-| [`INDEX.md`](INDEX.md) | Peta seluruh dokumen dan artefak: titik masuk, 13 topik, daftar uji ber-pra-registrasi, indeks terbalik berkas → dokumen, konvensi nama |
+| [`INDEX.md`](INDEX.md) | Peta seluruh dokumen dan artefak: titik masuk, 14 topik, daftar uji ber-pra-registrasi, indeks terbalik berkas → dokumen, konvensi nama |
 | [`TIME_LINE.md`](TIME_LINE.md) | Garis waktu per tanggal, dengan status setiap dokumen dan neraca per entri |
 | [`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md) | Laporan graf pengetahuan `docs/`, `kode/`, `makalah/`: 3.376 node, 6.365 edge |
 | [`graphify-out/graph3d.html`](graphify-out/graph3d.html) | Graf pengetahuan 3D interaktif. GitHub tidak merender HTML: clone repo lalu buka berkasnya di browser |
@@ -189,10 +192,10 @@ Keluarga tanda-tangannya dapat dihitung, dan angka 4 tidak pernah muncul di dala
 
 ```text
 makalah/        5 berkas   buku dan makalah terbit (PDF)
-docs/         277 berkas   makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
+docs/         327 berkas   makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
 figur/        269 berkas   figur hasil (PNG), masing-masing dengan keterangan metode di dalamnya
-kode/          58 berkas   skrip uji dan modul tifpy (Python, LaTeX, notebook)
-data/         201 berkas   33 pra-registrasi beku dan hasil terhitung (JSON, CSV)
+kode/          59 berkas   skrip uji dan modul tifpy (Python, LaTeX, notebook)
+data/         254 berkas   86 pra-registrasi dan adendum beku dan hasil terhitung (JSON, CSV)
 assets/                    gambar README (dibangkitkan kode/build_readme_assets.py)
 graphify-out/              graf pengetahuan dan tampilan 2D/3D-nya
 ```
