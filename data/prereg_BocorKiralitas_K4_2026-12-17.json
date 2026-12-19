@@ -1,0 +1,61 @@
+{
+ "ambang": {
+  "data": "|xi| < 2.4e-15 (Stecker 2011, arXiv:1102.2784, GRB 041219a); alpha = 1/137.036; ell/ell_P = 1.00-1.11 (C12, bersyarat V1 dan V2) -> |beta_os| < 5.2e-14 (ell = ell_P)",
+  "konvergensi_kisi": "beda relatif N=32 lawan N=64 pada q sama <= 10 persen (atau mutlak <= 1e-9)",
+  "nol": 1e-08,
+  "tak_nol": 1e-06
+ },
+ "aturan_vonis": {
+  "AMBIGU": "nilai di antara 1e-8 dan 1e-6, kisi tak konvergen, P0 gagal, atau gerbang gagal: uji ulang dengan variabel dipisah (aturan 7); tak ada penafsiran.",
+  "Bc_GUGUR": "P1 gagal (|h_Bc| >= 1e-6): Lema 33 salah; periksa bukti dan kode; bila bertahan, K-b(Bc) dengan C12 berbenturan dengan data.",
+  "R_BOCOR": "P2 lolos, kisi konvergen, dan |beta_os| >= 1e-6 pada sedikitnya satu arah: pengisian R memberi birefringen vakum orde pertama; dengan C12 dan alpha alam ia berbenturan dengan batas data (selisih lebih dari tujuh orde). Akibat: R gugur sebagai aturan kopling elektromagnetik di bawah C12 (syarat gugur 3 U-Kopling-Materi-Foton terpicu untuk R); Bc menjadi pengisian yang dipilih simetri dan data.",
+  "R_NOL": "semua |h_R| < 1e-8: P2 gagal; ada perlindungan tambahan yang belum dikenali; cari simetrinya.",
+  "R_TERSEMBUNYI": "|beta0| >= 1e-6 tetapi |beta_os| < 1e-8 di semua arah: tanggapan kiral ada tetapi lenyap pada-kulit menurut taksiran linear; AMBIGU, uji ulang dengan frekuensi nyata.",
+  "TERLINDUNG_Bc": "P5 dan P1 lolos: kiralitas tak bocor pada pengisian Bc (teorema Lema 33 + uji jatuh)."
+ },
+ "batas_yang_diakui": "Satu putaran, foton latar (belum dinamis); V1 cakupan (a); konversi ke xi memakai alpha dari alam (bebas di teori) dan ell dari C12; kelanjutan ke frekuensi nyata hanya taksiran; batas data hanya dikutip dari abstrak.",
+ "cek_dokumen": "PSI-SIG_UjiKoplingKb_K4_2026-12-17 (aturan K-b, pengisian R/Bc/V, temuan sampingan: Bc lebih bersih dari R); PSI-SIG_UjiIsiIR_V1_K4 (Lema 26-28: 4 Weyl di Gamma, S antikomut H); PSI-SIG_UjiL1c dan UjiD2_WaktuDiskret (Lema 13: kompleks dual X* adalah cermin X; Lema 14: dua moda foton merosot; Lema 6: balik-waktu, tanpa suku ganjil); Daftar Utang (U-Kopling-Materi-Foton syarat gugur 3; U-Ramalan-IR; U-Kiralitas-Cermin). Modul dipakai ulang: kompleks_k4.pkl, flags_k4.pkl, geom_k4.pkl, daftar suku dan delta_R dari sel uji K-b, kontrol kubik CUB.",
+ "cek_geometri_sebelum_beku": "Hanya posisi (tanpa hitungan tanggapan): ada 8 pusat inversi p0 (mod kisi) dengan 2 p0 - X = TC dan 2 p0 - MID = FC (permutasi simpul->ubin [0,3,1,2], sisi->muka [5,0,4,1,2,3]); tak ada inversi yang memetakan X ke X (jaring kiral).",
+ "dibekukan_utc": "2026-12-17T08:22:12.626332+00:00",
+ "gerbang_kalibrasi": {
+  "G0": "H(k) dari daftar lompatan = H Bloch lama: selisih nilai singular < 1e-12 (K4 dan kubik).",
+  "G1_Ward": "Untuk setiap kompleks, pengisian, dan q: |Pi(q,0) q| / (|Pi| |q|) < 1e-8 (invariansi gauge).",
+  "G2_kubik_nol": "Kompleks kubik (punya cermin), N = 48, tiga arah, m = 2,4: |h| < 1e-10 untuk semua x.",
+  "G3_log_baku": "Kubik, <100>, N = 64: [chi(m=4) - chi(m=2)]/ln 2 = -N_D/(6 pi^2) = -0.033774 (N_D = 2) dalam 10 persen.",
+  "G4_kontrol_kiral_dan_selsuper": "Kubik dengan jangkar sisi dipuntir (sisi-j digeser 0.15 ke arah sumbu j+1), torus 4^3 dengan puntiran batas (0.31, 0.47, 0.59): Pi perturbatif = turunan kedua energi eksak sel-super (beda hingga + Richardson), max|selisih|/|Pi| < 1e-5; dan kontrol ini harus memberi |h| >= 1e-8 pada <111> atau <100> (estimator dapat melihat girotropi). Bila kontrol memberi nol, uji K4 TIDAK dijalankan; kontrol diganti lewat adendum bertanggal sebelum hasil K4 terlihat."
+ },
+ "id": "prereg_BocorKiralitas_K4_2026-12-17",
+ "lema_deduktif": {
+  "Lema33_dualitas_cermin": "Misalkan P = (bintang Hodge: simpul<->ubin, sisi<->muka) digabung inversi x -> 2 p0 - x. Bila P memetakan daftar suku H ke dirinya sampai tanda gauge Z2 (akibat Lema 13 dan bobot dual-diri 2, 1/4, 2), dan jangkar Bc invarian (cek geometri di atas), maka H_Bc[A] setara uniter dengan H_Bc[A'] dengan A'(x) = -A(2 p0 - x). Akibat: Pi(q) = Pi(-q); bersama balik-waktu Pi_ij(q) = Pi_ji(-q) diperoleh Pi_ij = Pi_ji. Jadi untuk Bc bagian antisimetris nol identik, pada semua q dan omega: kiralitas TIDAK bocor. Status: teorema bersyarat pada adanya solusi tanda (P5).",
+  "Lema34_R_V_tak_terlindung": "Pengisian R mengistimewakan muka X (bukan muka dual) dan V mengistimewakan simpul, sehingga keduanya tidak invarian di bawah P. Tak ada simetri yang diketahui melarang girotropi; ramalan terarah: tak nol.",
+  "Lema35_cermin": "Di bawah inversi kompleks (enantiomer), G -> -G; kompleks yang punya simetri tak-wajar (kubik) memberi G = 0.",
+  "Lema36_konversi": "Aksi foton (1/2e^2)(E^2 - B^2) dengan e^2 = 4 pi alpha: omega_pm = |q| (1 -+ (e^2/2) ell beta_os |q|), sehingga xi = 2 pi alpha beta_os (ell/ell_P) dalam konvensi omega_pm = k (1 +- xi k / M_Pl).",
+  "catatan_literatur": "Tak ada arus setimbang sebanding B statik seragam (efek magnet kiral statik nol): dari pengetahuan, tidak dibaca ulang; diuji sebagai P0."
+ },
+ "objek": "H[A] = [[0, D_A^dagger],[D_A, 0]] pada 20 orbital per sel, bobot (2, 1/4, 2), kopling K-b: fase exp(i int A.dl) garis lurus antar-jangkar. Medan uji A(x) = a exp(i q.x) + c.c. Tanggapan energi orde dua per volume: E2 = a^dagger Pi(q, i omega) a, Pi = suku kontak + gelembung, laut Dirac terisi setengah, T = 0, frekuensi Euklides. Kisi k tergeser N^3 (theta = 2 pi (n + 1/2)/N), q sepadan. Satuan: hbar = c = 1, ell = 1/sqrt 2, volume sel 4.",
+ "pengisian": {
+  "Bc": "barisentrik murni (garis lurus antar-barisenter)",
+  "R": "fluks rata: koreksi delta pada insidensi muka-sisi sehingga sepuluh fluks layang-layang tiap muka sama (aturan yang lolos uji K-b), diperluas linear ke gelombang bidang",
+  "V": "jangkar simpul (pembanding tak simetris)"
+ },
+ "permintaan": "Pak Syams 17 Des 2026 14:12 WITA (uji apa lagi yang paling bernilai), 14:16 dan 16:20 WITA ('Ya bekukan'): Uji Bocor Kiralitas.",
+ "pertanyaan": "Apakah kiralitas kristal K4 (keluaran postulat, Proposisi 2) bocor ke foton lewat materi bermuatan (kopling K-b), yaitu apakah polarisasi vakum laut Dirac punya bagian ganjil-paritas (girotropi) yang membuat cahaya putar-kiri dan putar-kanan berlaju beda pada orde pertama E/E_Planck?",
+ "ramalan": {
+  "K1_konsistensi_kode": "Kristal K4 terinversi (posisi dan translasi dinegasikan), pengisian R, N = 16, satu q: G berbalik tanda, |G + G'|/|G| < 1e-8 (atau keduanya < 1e-12).",
+  "K2_metode_independen": "Sesudah hasil: Pi(R) perturbatif lawan turunan kedua energi eksak pada torus 4^3; dilaporkan, tidak mengubah vonis.",
+  "P0_buta": "Untuk pengisian dengan G tak nol: G statik sebanding q^2 (bukan q^0): beta(m=2)/beta(m=4) di dalam [0.5, 2].",
+  "P1_buta": "Bc: |h(n, q, x)| < 1e-8 untuk semua arah, q, x (N = 64 dan N = 32).",
+  "P2_buta_terarah": "R: |beta0| >= 1e-6 pada sedikitnya satu arah.",
+  "P3_deskriptif": "V: nilai h dilaporkan tanpa vonis.",
+  "P4_buta": "K4 (Bc dan R), <100>, N = 64: [chi(m=4) - chi(m=2)]/ln 2 = -0.033774 dalam 10 persen (materi K4 menjalankan muatan seperti dua medan Dirac).",
+  "P5_buta": "Solusi tanda Z2 untuk P ada: setiap lompatan H dipetakan P ke lompatan H dengan besar sama dan tanda konsisten."
+ },
+ "ukuran": {
+  "G": "G(q, omega) = eps_ijk q_k Pi_ij / (2 i |q|^2): komponen sejajar q dari bagian antisimetris (girotropi).",
+  "alphaE": "alpha_E = [h(0.25) - h(0)] / 0.25; taksiran pada-kulit beta_os = beta - alpha_E (kelanjutan linear omega_E^2 -> -omega^2; taksiran, karena ambang fermion tak bermassa ada di omega = |q|).",
+  "arah": "<100>: theta = m (-1,-1,1) 2pi/N; <110>: theta = m (0,0,1) 2pi/N; <111>: theta = m (1,-1,1) 2pi/N.",
+  "chi": "chi(q) = Pi_T(q, 0)/|q|^2, Pi_T = (delta_ij - qhat_i qhat_j) Pi_ij / 2.",
+  "h": "h(n, q, x) = G(q, omega) / (ell |q|^2) dengan x = (omega/|q|)^2 di {0, 0.25, 1, 4}; beta = h(x=0).",
+  "kisi": "Utama N = 64, m = 1,2,3,4 untuk Bc dan R; konvergensi N = 32, m = 1,2 (q sama dengan N = 64, m = 2,4); V pada N = 32, m = 1,2 (deskriptif). beta0 = ekstrapolasi linear dalam q^2 dari m = 2,3,4 (N = 64)."
+ }
+}
