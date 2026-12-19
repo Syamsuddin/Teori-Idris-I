@@ -1,0 +1,91 @@
+{
+ "angka_gerbang_utama": {
+  "G10_dev": 1.507198814643118e-07,
+  "G11_beta_I1": 1.0000000000000009,
+  "G4_dev_NaCl": 3.318190167078683e-11,
+  "G7_kubik_hit": 26
+ },
+ "batas": "orde nol; tak-kompak; tiga varian energi listrik adalah pilihan, bukan turunan PSI; G_xx dari ekstrapolasi grid (G10: galat 1.5e-7 pada kubik)",
+ "dibekukan_utc": "2026-12-17T22:55:49.060082+00:00",
+ "hasil_gerbang_v3": {
+  "G1": true,
+  "G10": true,
+  "G11": true,
+  "G2": true,
+  "G3": true,
+  "G4": true,
+  "G5": true,
+  "G6": true,
+  "G7": true,
+  "G8": true,
+  "G9": true
+ },
+ "id": "prereg_KoplingKuat_K4_tahap2_2026-12-18",
+ "konvensi": "sama dengan tahap 1 v3; kelas orbital K4: simpul = kolom 0-3, muka = kolom 4-9, sisi = baris 0-5, ubin = baris 6-9; kelas ikatan ve, ef, ft",
+ "perubahan_dari_draf_rancangan": [
+  "1. Besaran bentuk massa (Vonis B) diganti beta' = (phi'_f - phi'_e)/(phi'_v - phi'_t) dengan phi' potensial satu-partikel tanpa suku diri (varian I: phi - G_xx rho*, G_xx dari estimator G10; varian II: potensial Ewald). Draf memakai phi dengan suku diri (Akibat 46: 1/19); suku diri konstan untuk fermion tanpa spin sehingga tidak masuk potensial satu-partikel. Ditemukan oleh uji kering G8. Akibat 46 rancangan berstatus tersalip sebagai pernyataan bentuk massa; sebagai pernyataan potensial energi ia tetap diuji di P1, P3.",
+  "2. P5(b): besaran |phi_f|/|phi_v| diganti beta_II (selisih), karena potensial Ewald hanya terdefinisi sampai konstanta. Rentang ramalan (0, 0.9) tetap.",
+  "3. Kriteria tanda (Lema 44) tidak dipakai untuk varian II: tanpa suku diri ia bergantung konstanta sembarang (uji kering: NaCl 'gagal kriteria' padahal minimum). Varian II diputuskan oleh sertifikat saja.",
+  "4. P6 didefinisikan: celah lompat lokal per kelas ikatan (I) dan selisih energi Coulomb pindah satu muatan ke jangkar berlawanan dalam jarak < 1 pada supersel 2x2x2 (II). 'Biaya balik satu orbital' dibuang karena melanggar netralitas.",
+  "5. P8 ditambahkan sebagai klausul eksplisit untuk beta' (sebelumnya tersirat dalam Vonis B)."
+ ],
+ "ramalan": {
+  "P0": {
+   "isi": "diag C = 1/2 pada K4 (64 theta acak, tanpa medan dan dengan fase acak per suku)",
+   "jenis": "identitas (uji kode)",
+   "titik_gugur": "> 1e-12"
+  },
+  "P1": {
+   "isi": "I-1: fluks |E| per kelas ve, ef, ft = 1/6, 1/60, 1/6; potensial (dengan suku diri) simpul 19/120, sisi -1/120, muka 1/120, ubin -19/120; E_C = 41/120 per sel",
+   "jenis": "teorema bersyarat (Lema 45), uji potensial energi, bukan bentuk massa",
+   "titik_gugur": "selisih > 1e-10",
+   "wilayah": "orde nol, tak-kompak"
+  },
+  "P2": {
+   "isi": "I-1 dan I-ell: Neel minimum global tunggal. (a) sertifikat pada 16^3 + 2000 acak: lambda_min >= -1e-9, tepat 1 nol di q = 0, tak ada nol di q lain; (b) cari-habis 1 sel (184756 susunan netral): minimum tepat 2 susunan, keduanya +-Neel, celah ke berikutnya > 1e-9",
+   "jenis": "teorema bersyarat (I-1); ramalan (I-ell)",
+   "titik_gugur": "ada susunan dengan energi <= Neel selain +-Neel, atau sertifikat negatif"
+  },
+  "P3": {
+   "isi": "I dengan bobot (ve, ef, ft) = (1, r, 1), r = 2^k, k = -8..8: kriteria tanda terpenuhi tepat untuk k >= -4; nisbah potensial energi phi_f/phi_v = 1/(20 r - 1)",
+   "jenis": "teorema bersyarat",
+   "titik_gugur": "selisih nisbah > 1e-9 atau batas kriteria lain; untuk k <= -5 tak ada ramalan, nasib Neel dilaporkan (cari-habis 1 sel, G7 pada 2x2x2). beta' dilaporkan deskriptif untuk tiap k"
+  },
+  "P4": {
+   "isi": "I-ell: nisbah potensial energi (dengan suku diri) phi_f/phi_v dalam (0.09, 0.34)",
+   "jenis": "ramalan numerik buta (potensial energi)",
+   "titik_gugur": "di luar rentang"
+  },
+  "P5": {
+   "isi": "II: (a) Neel minimum global tunggal menurut sertifikat pada 12^3 + 500 acak; bila sertifikat gagal: cari-habis 1 sel dan G7 pada 2x2x2; (b) beta_II = (phi_f - phi_e)/(phi_v - phi_t) dalam (0, 0.9)",
+   "jenis": "ramalan numerik buta",
+   "titik_gugur": "(a) ada susunan lebih rendah = Neel gugur di II; sertifikat gagal tanpa susunan lebih rendah = 'tak terbantah tanpa sertifikat'; (b) di luar rentang",
+   "wilayah": "orde nol; tinfoil"
+  },
+  "P6": {
+   "isi": "deskriptif: celah lompat lokal per kelas ikatan (I-1, I-ell); energi Coulomb pindah satu muatan (II)",
+   "jenis": "deskriptif",
+   "titik_gugur": "hanya kepositifan, ikut P2/P5"
+  },
+  "P7": {
+   "isi": "potensial konstan per kelas (sebaran < 1e-10) dan antisimetri phi_t = -phi_v, phi_e = -phi_f (< 1e-10) untuk I-1; untuk I-ell hanya bila multiset panjang ikatan ve sama dengan ft (diperiksa); untuk II dilaporkan",
+   "jenis": "identitas (uji kode)",
+   "titik_gugur": "> 1e-10"
+  },
+  "P8": {
+   "isi": "bentuk massa: pada setiap varian yang vakumnya Neel, beta' di luar [0.95, 1.05] (|ln beta'| > 0.05 atau beta' <= 0)",
+   "jenis": "ramalan buta (G_xx K4 belum dihitung)",
+   "titik_gugur": "beta' dalam [0.95, 1.05] di suatu varian = massa Dirac murni pada varian itu"
+  }
+ },
+ "sha256_tahap1": {
+  "v1_tersalip": "fc8994b2fc6cf12c7e1e0ab5d7108a183ce52784f502c576a9258a6f1c33f399",
+  "v2_tersalip": "938adc2d812e13d2b88c0c1a22a94896c387fefb1c659db5c456e503d3514e63",
+  "v3_berlaku": "90171141550b4bea92c69060572029a8c77f943a621e64c17a18ecde3e8b91be"
+ },
+ "tahap": "2 (ramalan); belum ada besaran energi K4 yang dihitung",
+ "vonis": {
+  "A_vakum": "I-1 dan I-ell lolos P1, P2 dan II Neel (P5a): 'vakum Neel kokoh terhadap pilihan foton', bersyarat M1-M3. I lolos, II bukan Neel: 'bergantung pilihan foton' (sebagian). II sertifikat gagal tanpa susunan lebih rendah: numerik internal tanpa bukti global. P1 atau P2 gagal pada I-1: lema tangan salah, berhenti, tanpa vonis fisika.",
+  "B_bentuk_massa": "P8 lolos di semua varian Neel: 'massa spontan orde nol bukan mS murni'; entri neraca gugur untuk 'massa Dirac murni dari vakum Neel K4 orde nol', catatan pada A36 (kembar terbelah). beta' dalam [0.95, 1.05] di suatu varian: hasil positif, dinaikkan menjadi konjektur."
+ }
+}
