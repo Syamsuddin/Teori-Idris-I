@@ -1,0 +1,31 @@
+{
+ "id": "adendum1_UjiMassa_K4_2026-12-17",
+ "induk": "prereg_UjiMassa_K4_2026-12-17",
+ "induk_sha256": "d9486009fa6175230f288f269bc9521295cba6feb4b0e7b6fae0f9f72d79c6f2",
+ "status_buta": "Dibekukan sebelum ada besaran K4 yang dihitung (belum ada G0/G1/G2/G5 K4, belum ada P1-P6). Perubahan dirancang sesudah melihat hasil KONTROL (aljabar luar dan kisi kubik), bukan hasil K4; ramalan K4 tetap buta.",
+ "hasil_gerbang_sampai_saat_ini": {
+  "G0_kubik": 3.552713678800501e-15,
+  "G1_kubik": 1.3143508489996255e-14,
+  "G2_kubik_rel": 5.2754692284451026e-09,
+  "G6_sesuai_beku": {
+   "dim_massa": 8,
+   "dim_komut_S": 4,
+   "dim_antikomut_S": 4,
+   "dim_invarian": 2,
+   "kembar_dev": 1.0214051826551388e-14,
+   "dim_invarian_riil": 2
+  },
+  "G3_d_maks": 0.007118504613273898,
+  "G3_konvergensi_N32_vs_N64": 0.03276356325710683
+ },
+ "butir_1_G6": {
+  "kegagalan": "Tiga angka pertama pulih (8; 4 + 4; 2; simpangan kembar 1e-14), tetapi angka keempat (invarian + riil) keluar 2, bukan 1. Menurut aturan beku, P1 dan P2 ditahan.",
+  "diagnosis": "Kesalahan saya pada objek kalibrasi, bukan pada penduga. Yang dibekukan: Gamma_i = e_i wedge + iota_i (riil simetris). Simbol d + delta yang benar: d -> i q wedge, delta -> -i iota_q, jadi Gamma_i = i (e_i wedge - iota_i): imajiner dalam basis riil, persis seperti di kisi (H riil di ruang posisi, H(q)* = H(-q)). Ramalan (d) bersandar pada sifat ini; objek beku tidak memilikinya.",
+  "pengganti": "G6': Gamma_i = i (e_i wedge - iota_i) pada Lambda(R^3), S dan 24 rotasi sama. Nilai yang harus pulih tidak diubah: {Gamma_i, Gamma_j} = 2 delta_ij; 8 = 4 + 4; invarian rotasi 2; invarian + riil 1 dan sama dengan S. Bila G6' gagal, P1/P2 tetap ditahan."
+ },
+ "butir_2_G3": {
+  "kegagalan": "Syarat utama lolos (d maks 0,71% <= 5% pada N = 64), tetapi klausul konvergensi beku gagal: N = 32 lawan N = 64 berbeda 3,3% di titik q = 0,196 (di N = 32 langkah kisi = q = m1 = 0,2); titik lain 0,49%. Menurut aturan beku, P6 ditahan.",
+  "diagnosis": "Klausul membandingkan dengan kisi N = 32 yang terlalu kasar untuk m1 = 0,2; ia tidak menguji apakah N = 64 sudah konvergen.",
+  "pengganti": "G3': kubik arah 100, N = 128 (mq = 2,4,6,8, acuan 12) lawan N = 64 (mq = 1,2,3,4, acuan 6) pada q yang sama: beda relatif Y < 1% di keempat titik. Untuk K4 (bagian P6): N = 48 (arah 100, mq = 3, acuan 6) lawan N = 64 (mq = 4, acuan 8) pada q yang sama: beda relatif Y < 1%; titik mq = 8 di K4 hanya dipakai untuk cek ini. Kriteria utama P6 (d_i <= 5% lolos, > 10% gugur, pada N = 64, titik dan acuan seperti dibekukan) tidak diubah."
+ }
+}
