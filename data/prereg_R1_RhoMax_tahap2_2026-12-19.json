@@ -1,0 +1,14 @@
+{
+ "nama": "R1 Batas Kerapatan Energi D2 — tahap 2 (ramalan)",
+ "tanggal": "2026-12-19T00:40Z",
+ "tahap1_sha256": "5e8f1c81fed21c40a6c710cc6955a389c825ba2947024ab5ec8e9b7a22ced5f1",
+ "status_gerbang": "G1-G4 lolos (G1 2.7e-8, G2 4.9e-8, G3 sebaran 0, G4 det=4); nilai S_A K4 belum dibaca",
+ "ramalan": {
+  "P1": "Q_A = S_A/(0.448534*11.3137) terletak di [2.5, 5.5]; gugur bila di luar",
+  "P2": "Q_A/1.11^4 > 0.41 (batas Idris pada ell=ell_P..1.11 ell_P lebih longgar dari rho_crit LQC); gugur bila tidak. Catatan: 0.41 angka model lain, bukan data",
+  "P3": "Q_B/Q_A di [6, 20] (pita datar mendominasi bila dihitung); gugur bila di luar",
+  "L_boson": "lema analitik: sektor boson (foton, keputusan V1 cakupan a) tidak punya batas kerapatan, karena okupasi tak terbatas; tidak diuji numerik"
+ },
+ "ukuran": "grid tengah N=32 (gerbang G2 menjamin <1e-3)",
+ "aturan_vonis": "P1 dan P3 lolos/gugur menurut rentang; P2 deskriptif terhadap model lain; tak ada ambang yang digeser sesudah hasil"
+}

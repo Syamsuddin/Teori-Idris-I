@@ -1,0 +1,18 @@
+{
+ "nama": "R1 Batas Kerapatan Energi D2 — tahap 1 (gerbang)",
+ "tanggal": "2026-12-19T00:35Z",
+ "pertanyaan": "Apakah lingkaran energi proses D2 (Lema 22) memberi batas atas kerapatan energi, dan berapa nisbahnya terhadap rho_P?",
+ "definisi": {
+  "eps": "eps_i(q)=2*arcsin(kappa*sigma_i(q)), sigma_i nilai singular blok Bloch D kompleks sel K4 (VI'-M, isian Bc)",
+  "S_A": "rata-rata BZ dari sum_{20 pita tak-datar}|eps| = 2*sum_{i=1..10} eps_i",
+  "S_B": "S_A + 64*pi (semua 84 pita, pita datar di |eps|=pi)",
+  "Q": "rho_max*lambda^4/rho_P = S/((c*tau/ell)*(V_sel/ell^3)), lambda=ell/ell_P, V_sel/ell^3=4*2^(3/2)"
+ },
+ "gerbang": {
+  "G1_kalibrasi_kubik": "pipa grid+SVD pada kompleks kubik (bobot 1, kappa'=0.1) memulihkan rata-rata BZ sum_4 2*arcsin(kappa'*sqrt(lam)), lam=sum 4 sin^2(th/2), dihitung lewat kuadratur Gauss-Legendre 3D independen (n=64/sumbu); selisih relatif <=1e-4 pada N=48",
+  "G2_konvergensi_K4": "|S_A(N=32)-S_A(N=24)|/S_A <= 1e-3 (dihitung hanya sebagai selisih relatif; nilai S_A tidak dibaca sebelum tahap 2 beku)",
+  "G3_kappa": "nisbah singular diskriminan Szegedy / singular D konstan, sebaran <=1e-10, 2*sqrt2*kappa=0.448534+-1e-6",
+  "G4_volume": "|det Tm|=4 dan ell=1/sqrt2 koordinat"
+ },
+ "aturan": "Bila satu gerbang gagal: berhenti, perbaiki penduga, bekukan tahap 1 versi baru (tidak buta untuk gerbang itu)."
+}
