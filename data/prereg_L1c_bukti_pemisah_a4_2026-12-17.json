@@ -1,0 +1,25 @@
+{
+ "deduksi_tidak_buta": "Sebelum pembekuan ini, penelaah menurunkan dengan tangan bahwa pada kisi kubik sederhana kerucut skalar (theta=arccos(lambda/6)) dan foton (omega^2 = sum 4 sin^2(q_i/2)) sama-sama punya a4 = -1/24. Karena itu kontrol kubik sudah terlihat dan tidak dipakai sebagai uji; kontrol yang dipakai adalah kisi intan.",
+ "dibekukan_utc": "2026-12-17T02:20:48.457303+00:00",
+ "id": "prereg_L1c_bukti_dan_pemisah_a4_2026-12-17",
+ "induk": "prereg_L1b_anisotropiFoton_2026-12-17 (sha256 125caa6a...); naskah PSI-SIG_UjiL1b_AnisotropiFoton_2026-12-17",
+ "lema": {
+  "Lema14": {
+   "pernyataan": "(a) Untuk H(q)=d1(q)^dag d1(q) kompleks [10^3] kristal K4 (bobot satuan), identitas polinom Laurent tr(H)^2 - 4 e2(H) = 0 berlaku di semua q, dengan e2 jumlah minor utama 2x2. Karena rank H = 2, kedua nilai eigen tak-nol berimpit di setiap q (bukti penuh Lema 13). (b) omega^2(q) = tr(H)/2 = sum_{f,k} (1 - cos q.Delta_fk), dengan Delta_fk translasi kisi antara dua lintasan sisi k di muka f (tiap muka melewati 5 kelas sisi, masing-masing dua kali berlawanan arah). (c) Maka alpha_foton(n) = -(1/24) sum (n.Delta)^4 / sum (n.Delta)^2 dalam satuan q mutlak; dalam satuan q*ell sama dengan -13/80 + K4/24.",
+   "titik_gagal": "(a) sisa polinom tak nol; (b) selisih numerik > 1e-12 di 100 q acak; (c) koefisien rasional berbeda dari -13/80 dan 1/24"
+  },
+  "Lema15": {
+   "pernyataan": "Kerucut skalar Grover theta_s = arccos(lambda_max(A(q))/3): uraian perturbasi tak-terdegenerasi di Gamma memberi alpha_skalar(n) = -17/720 + K4/24 dalam satuan q*ell.",
+   "titik_gagal": "koefisien rasional berbeda"
+  }
+ },
+ "uji_pemisah": {
+  "U4_intan": {
+   "gerbang": "d1 d0 = 0 (<1e-12), rank d1 = 2 di 50 q acak; Euler V-E+F-C dicatat; laju kerucut skalar isotrop (sebaran <1e-8)",
+   "hipotesis_diuji": "H-generik: kesamaan a4 antarsektor adalah sifat umum kompleks tetangga-terdekat, bukan khas kristal K4.",
+   "objek": "Kisi intan (FCC, 2 simpul/sel, derajat 4, sisi delta_i dari (1,1,1)/4 dsb, a_kubik=1, ell=sqrt3/4). Kompleks: muka = kelas translasi siklus-6 (cincin kursi). Foton: nilai singular tak-nol d1(q), bobot satuan. Skalar: kerucut Grover theta = arccos(lambda_max(A(q))/4).",
+   "ramalan": "a4_foton(intan) = a4_skalar(intan) dengan selisih relatif < 1e-6 (estimator dan rentang fit sama dengan L1b). Bila kedua cabang foton tidak berimpit, uji dilakukan per cabang dan kesamaan dituntut untuk rerata kedua cabang.",
+   "vonis": "LOLOS (H-generik tegak) bila selisih relatif < 1e-6: konjektur C-a4 'universal antarsektor' dicatat sebagai sifat generik, bukan sidik jari kristal K4. GUGUR (H-generik jatuh) bila selisih > 1e-3: kesamaan di kristal K4 khas, C-a4 tetap konjektur aktif. AMBIGU di antaranya."
+  }
+ }
+}
