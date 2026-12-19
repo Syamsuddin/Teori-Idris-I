@@ -1,0 +1,51 @@
+{
+ "batas": "orde nol; satu arah dinding (e1); relaksasi lokal hanya batas atas; waktu diskret D2 tidak diperiksa untuk C",
+ "dibekukan_utc": "2026-12-18T20:54:49.872250+00:00",
+ "hasil_gerbang_v4": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true
+ },
+ "id": "prereg_DindingDomain_K4_tahap2_2026-12-19",
+ "lema_deduktif": {
+  "A50": "Dengan bahan yang ada (K-b, V1, bobot PSI VI'-M, waktu kontinu), degenerasi +-Neel eksak di semua orde. Pembias tegas adalah suku ganjil-C, kelas yang sama dengan massa tegas yang ditutup B35.",
+  "L47": "C (psi_x -> S_x psi_x^dagger, A -> -A, E -> -E) simetri eksak H Kogut-Susskind K-b untuk pengisian apa pun, bila koefisien lompat riil dan latar Gauss 1/2.",
+  "L48": "C dan P masing-masing memetakan +Neel ke -Neel; PC mengawetkan Neel.",
+  "L49": "Pembias potensial setempat invarian translasi-rotasi: E(+) - E(-) = sum_x V_x S_x = 4 V_v - 6 V_e + 6 V_f - 4 V_t; subruang tak-membias {seragam, Q = (+,-,-,+)}; pembias jenis S (20) dan R' (-4), keduanya ganjil terhadap C dan P."
+ },
+ "ramalan": {
+  "Q1": {
+   "isi": "K4: semua koefisien suku lompat riil; E(+Neel) = E(-Neel) pada I-1, I-ell, II",
+   "jenis": "uji kode",
+   "titik_gugur": "imajiner > 0 atau selisih > 1e-12"
+  },
+  "Q2": {
+   "isi": "vektor pembias K4 dihitung dari cacah orbital: S -> 20, R' -> -4, Q -> 0, seragam -> 0",
+   "jenis": "teorema (hitung cacah)",
+   "titik_gugur": "selisih > 1e-12"
+  },
+  "Q3": {
+   "isi": "tegangan dinding tajam sigma_sharp(L), supersel L x 1 x 1 arah e1, L = 8, 12, 16: konvergen, |sigma(16) - sigma(12)|/sigma(16) < 0.05, di I-1, I-ell, II (dinding netral)",
+   "jenis": "ramalan buta",
+   "titik_gugur": "> 0.05 atau tumbuh kira-kira sebanding L = dinding bermuatan"
+  },
+  "Q4": {
+   "isi": "tegangan dinding sesudah relaksasi lokal (alat H3, pasak sel L/4 dan 3L/4): 0 < sigma_rel <= sigma_sharp dan konvergen seperti Q3",
+   "jenis": "ramalan buta (batas atas)",
+   "titik_gugur": "sigma_rel <= 0 (Neel tak stabil terhadap dinding) atau tak konvergen"
+  },
+  "Q5": {
+   "isi": "deskriptif: sigma dalam satuan g^2/ell^2 (ell = panjang sisi = 1/sqrt2 satuan koordinat; A_perp = |e2 x e3| = 2 sqrt2 satuan koordinat)",
+   "jenis": "deskriptif"
+  }
+ },
+ "sha256_tahap1": {
+  "v1_tersalip": "ac3b01eb4d57327aa1051e9cd4e3056f425a8534c3e54f449e51120f90f55901",
+  "v2_tersalip": "6338a8ad3a485d79d49374bfe15bb0d5838ef335bc21fc2b2971ea8f656539d4",
+  "v3_tersalip": "6612a1b77b07b8e43b67c6c4dd34284db83b063ad5a14080b2535a31ef37b87d",
+  "v4_berlaku": "d6ce2ff161a9e3e29c51b4e0219428961a0cbc14e1f33e389dbb2385bc418a9a"
+ },
+ "tahap": "2 (ramalan); belum ada besaran K4 yang dihitung",
+ "vonis": "Q1, Q2 lolos: Z2 eksak terkonfirmasi pada tingkat kode; dilema A50 berdiri. Q3, Q4 lolos: dinding netral bertegangan hingga berskala kisi; bila alam semesta melewati titik kritis dengan wilayah tak berhubungan sebab-akibat, Idris meramalkan dinding domain berskala Planck, yang bertentangan dengan pengamatan kecuali ada jalan keluar (pemecah tegas, inflasi sesudah transisi, atau satu domain dari awal). Q3 gagal karena tumbuh: dinding bermuatan, energi bergantung ukuran; dilaporkan sebagai temuan tersendiri."
+}

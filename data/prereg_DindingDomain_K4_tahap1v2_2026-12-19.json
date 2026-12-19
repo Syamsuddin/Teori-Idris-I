@@ -1,0 +1,38 @@
+{
+ "aturan": "Bila semua lolos, tahap 2 dibekukan dengan sha ini. Bila gagal, rumusan diperbaiki dan tahap 1 dibekukan ulang; yang lama tersalip.",
+ "dibekukan_utc": "2026-12-18T20:53:11.231391+00:00",
+ "gerbang": {
+  "H1": {
+   "jenis": "uji kode",
+   "nilai_diketahui": "jumlah Bloch = energi dari invers-semu Laplacian supersel (kode yang sudah digerbang G1/G7)",
+   "objek": "kompleks kubik I-1, L = 8, 20 konfigurasi netral acak",
+   "titik_gugur": "selisih > 1e-10"
+  },
+  "H2": {
+   "jenis": "uji kode",
+   "nilai_diketahui": "jumlah Bloch = Ewald langsung supersel 4x1x1 (kode yang sudah digerbang G4)",
+   "objek": "kompleks kubik II, L = 4, 20 konfigurasi netral per sel",
+   "titik_gugur": "selisih > 1e-9"
+  },
+  "H3": {
+   "jenis": "kemampuan alat",
+   "nilai_diketahui": "(a) kedua pasak +Neel: energi Neel penuh dicapai di >= 16 dari 32 awal; (b) pasak berlawanan: hasil terbaik <= energi dinding tajam",
+   "objek": "pencari cadangan berpasak: hanya orbital di sel bebas boleh berubah; langkah = tukar pasangan (+,-) dengan peluang 0.9 atau balik tanda seluruh satu sel bebas dengan peluang 0.1; 32 awal, 20000 langkah, suhu turun geometris dari maks|G| ke 1e-4 kalinya, lalu turun serakah atas tukar pasangan dan balik sel; kubik I-1 L = 8, pasak sel 2 dan 6",
+   "titik_gugur": "seperti tertulis"
+  },
+  "H4": {
+   "jenis": "uji kode",
+   "objek": "kubik: semua koefisien suku lompat riil (syarat C eksak)",
+   "titik_gugur": "bagian imajiner > 0"
+  }
+ },
+ "gerbang_dipakai_ulang": "prereg_KoplingKuat_K4_tahap1v3 (90171141...): G1 (energi Laplacian kubik), G4 (Ewald/Madelung), G7 (pencari cadangan), G10 (fungsi Green).",
+ "id": "prereg_DindingDomain_K4_tahap1v2_2026-12-19",
+ "konvensi": "sama dengan Uji Kopling Kuat (E_C = 1/2 rho^T G rho, g^2 = 1, rho = n - 1/2). Supersel L x 1 x 1 sepanjang vektor kisi pertama. Energi konfigurasi lewat jumlah Bloch E = (1/2L) sum_theta rhohat(theta)^dagger G(theta) rhohat(theta), theta = (2 pi j/L, 0, 0), rhohat(theta) = sum_m rho_m e^{i theta m}. Dinding tajam: sel m < L/2 = +Neel, sisanya -Neel (dua dinding per supersel). Tegangan sigma = (E_dinding - E_Neel)/(2 A_perp), A_perp = luas penampang sel tegak lurus arah supersel.",
+ "permintaan": "Pak Syams 19 Des 2026 04:49 WITA: 'Ya mulai' (langkah aljabar dinding domain, R1 di Telaah_Passarelli_InformasiKuantum_2026-12-19.md)",
+ "riwayat": {
+  "alasan": "H1, H2 gagal karena galat tanda fase di fungsi energi Bloch (kode; matriks supersel dari rumus yang sama cocok 2e-15). H3 gagal: dengan tukar pasangan saja, pencari terjebak pada sepasang dinding domain (0.70034 lawan Neel 0.66667, 0 dari 32 awal); dinding stabil-lokal terhadap tukar tunggal (biaya tukar tunggal terkecil dari Neel 0.056). Langkah balik-sel ditambahkan. Ambang H3 tidak diubah; H3 v2 berstatus disetel sesudah melihat hasil kalibrasi.",
+  "menggantikan": "tahap1 v1 sha ac3b01eb4d57327aa1051e9cd4e3056f425a8534c3e54f449e51120f90f55901 (TERSALIP 19 Des 2026)"
+ },
+ "tahap": "1 (gerbang saja; belum ada besaran K4 yang dihitung)"
+}
