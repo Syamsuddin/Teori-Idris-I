@@ -1,0 +1,25 @@
+{
+ "dibekukan_utc": "2026-12-17T03:47:47.334448+00:00",
+ "estimator": "sama dengan v3 tanpa perubahan (N99 tingkat sel, V=sum N99, d=kemiringan log V vs log T pada [T/2,T], z dari R_rms, rasio front 99% pada 48 arah kerucut 20 derajat; 30 derajat dilaporkan). Rasio front dicatat pada T = 60,100,140,166,200,250,300,330.",
+ "gerbang": {
+  "G0_presisi": "jalan float32 L=80 T=166 memulihkan v3 float64: d=3.868+-0.005, z=1.003+-0.005, rasio 20 derajat 1.076+-0.005. Gagal -> hasil v4 tidak sah.",
+  "G1_norma": "|norma-1| < 1e-4 pada T_max (float32)",
+  "G2_tepi": "massa pada jarak > 0.45*L*sqrt3 < 1e-6 pada T_max",
+  "G3_konsistensi_ukuran": "rasio front v4 pada T=166 sama dengan v3 (1.076) +-0.01 (tidak ada efek ukuran kotak)"
+ },
+ "id": "prereg_HRW_v4_D2_kotakBesar_2026-12-17",
+ "induk": "H-RW v3 (prereg 0292e680): z=1.003, d=3.868, lokal 3.694/3.833/3.906, rasio front 20 derajat 1.076 (T=166), turun 1.151->1.076 dari T=60 ke 166. Konjektur C-front (tidak buta) diuji di sini secara buta.",
+ "objek": "U_D2 sama persis dengan v3 (84 bendera/sel, Lema 19, awal bintang simpul 0), torus Z_L^3 dengan L=150, T_max=330, amplitudo float32, susunan (flag, L, L, L).",
+ "permintaan": "Pak Syams, 17 Des 2026 11:47 WITA: 'Lanjut uji berikutnya' (uji kotak besar penentu C10 untuk proses D2). Tempat: mesin cloud, float32 (pilihan default Claude; VPS tidak dipilih).",
+ "ramalan_buta": {
+  "P1_balistik": "z in [0.95,1.10]",
+  "P2_dimensi": "d pada [165,330] in [3.85,4.15]; kemiringan lokal jendela terakhir [0.75T,T] in [3.90,4.10] dan >= 3.906 (tidak turun dari v3)",
+  "P3_C-front": "rasio front 99% (20 derajat) pada T=330 <= 1.05, dan menurun monoton pada T>=166"
+ },
+ "vonis": {
+  "GUGUR_C-front": "rasio(330) > 1.05 dan rasio(330) >= rasio(250): anisotropi front berhenti turun di atas ambang",
+  "GUGUR_C10": "z > 1.20, atau d di luar [3.70,4.30], atau rasio(330) > 1.15 (ambang C10 lama)",
+  "LOLOS": "P1, P2, P3 terpenuhi -> butir C10 untuk proses D2 lolos semua; penerapan PSI VI' menjadi keputusan Pak Syams",
+  "SEBAGIAN": "selain itu (mis. rasio masih turun tetapi > 1.05)"
+ }
+}
