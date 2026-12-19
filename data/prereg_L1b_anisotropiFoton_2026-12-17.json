@@ -1,0 +1,21 @@
+{
+ "dibekukan_utc": "2026-12-17T01:54:16.560257+00:00",
+ "gerbang": {
+  "G0_kubik_sederhana": "foton kisi kubik sederhana (omega^2 = sum 4 sin^2(q_i/2), ell=1): estimator wajib memulihkan a0=-1/40, a4=-1/24, a6=0 dengan galat relatif < 1e-3 (a6 absolut < 1e-6) dan c isotrop (sebaran relatif < 1e-9)",
+  "G1_konvensi": "kerucut skalar kristal K4 pada konvensi ini memberi laju v = 1/sqrt(6) dalam satuan q Kartesius tanpa skala ell (cocok Uji J1); tidak buta",
+  "G2_degenerasi": "kedua cabang foton berimpit (selisih relatif < 1e-9) pada semua titik fit; pewarisan U1"
+ },
+ "hipotesis_kerja_tertulis": "H-ell: satu sisi graf kristal K4 pada realisasi standar sepanjang ell = ell_P (anggapan, seperti program D'Ariano; saran T5 Telaah Menyeluruh 17 Des). Dipakai hanya untuk menerjemahkan koefisien ke E_QG,2.",
+ "id": "prereg_L1b_anisotropiFoton_2026-12-17",
+ "induk": "prereg_L1_fotonSiklus_2026-12-17 (sha256 104d9bea...); naskah PSI-SIG_UjiL1_FotonSiklus_2026-12-17",
+ "objek": "Foton-siklus: nilai singular tak-nol d1(q) kompleks [10^3] kristal K4, bobot satuan; fase Bloch exp(i q_cart . R(t)), R: e1->(-1,1,1), e2->(-1,1,-1), e3->(1,1,-1) (konvensi Uji J1). Posisi simpul: realisasi standar (barisentrik), ell = panjang sisi. Kerucut skalar pembanding: theta_s(q)=arccos(lambda_max(A(q))/3).",
+ "ramalan": {
+  "R1_c_isotrop": "c(n) isotrop: sebaran relatif < 1e-8 (grup titik O memaksa tensor rank-2 isotrop). GUGUR bila > 1e-6.",
+  "R2_orde_q2": "tak ada koreksi orde ganjil: fit dengan suku (q ell)^1 tambahan memberi koefisien relatif < 1e-6 (Lema 6 analog: d1 riil). GUGUR bila > 1e-4.",
+  "R3_pola_j4": "alpha(n) terurai di {j=0, j=4} saja: |a6| < 1e-3 max(|a0|,|a4|) dan residu fit {1,K4} < 1e-3 sebaran alpha. GUGUR bila |a6| > 1e-2 max(|a0|,|a4|). Pola ini dipaksa simetri O + analitisitas; uji ini lemah dan berfungsi terutama sebagai uji konsistensi.",
+  "R4_data": "Di bawah H-ell, E_QG,2(n) = E_P / sqrt(2|alpha(n)|) (konvensi v = 1 - (3/2)(E/E_QG,2)^2). Vonis data: GUGUR bila min_n E_QG,2 < 6e-8 E_P (batas kuadratik LHAASO 2024 yang dikutip D13 doc). Diramalkan LOLOS dengan selisih banyak orde, jadi kanal ini tidak berdaya-gugur pada ell ~ ell_P; dicatat jujur.",
+  "R5_perbandingan_kerucut_skalar": "DESKRIPTIF, tanpa arah: bandingkan rasio bentuk a4/a0 foton dengan kerucut skalar. Tak ada vonis; hasil hanya menyatakan apakah satu metrik efektif dapat menyerap anisotropi kedua sektor pada orde q^2 (sama bila rasio sama dalam 1%)."
+ },
+ "status_kebutaan": "Dispersi foton dalam koordinat Kartesius belum pernah dihitung; omega/q = 3.004 pada satu arah koordinat-basis terlihat di run_gz50qja30pgvqzhcrm67vsmn07 (tidak memengaruhi R1-R5). Pola j=4 dan isotropi c diramalkan dari simetri, bukan dari data.",
+ "ukuran": "Per arah n (300 arah Fibonacci, Kartesius): fit omega/q = c(n)[1 + alpha(n)(q ell)^2 + beta(n)(q ell)^4] pada q ell in [0.005, 0.06] (12 titik). Lalu alpha(n) = a0 + a4 K4(n) + a6 K6(n), K4 = sum n_i^4 - 3/5, K6 = harmonik kubik j=6 (n_x^2 n_y^2 n_z^2 dikurangi proyeksi j=0,4)."
+}
