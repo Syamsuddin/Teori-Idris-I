@@ -1,0 +1,15 @@
+{
+ "P5": {
+  "suku": 84,
+  "tak_terpetakan": 0,
+  "besar_beda": 0,
+  "konflik_tanda": 0,
+  "orbital_bertanda": 20
+ },
+ "K1": {
+  "G": 2.40723829353384e-05,
+  "G_inversi": -2.40723829353384e-05,
+  "q": 0.8781018413800907,
+  "q_inversi": 0.8781018413800907
+ }
+}
