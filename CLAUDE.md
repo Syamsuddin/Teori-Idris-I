@@ -3,7 +3,9 @@
 Instruksi kerja untuk Claude di repositori ini. Isinya program riset fondasi fisika: hipotesis
 diuji lewat komputasi, dan hasil yang menggugurkan hipotesis dicatat setara dengan hasil yang
 mendukungnya. Baca berkas ini seluruhnya sebelum menjalankan uji, menulis dokumen, atau menilai
-klaim.
+klaim. Agen lain (ChatGPT, Codex, Gemini, dan lainnya) masuk lewat `AGENTS.md`, yang memuat peta akses
+dan ringkasan aturan; bila kedua berkas berbeda, berkas ini yang berlaku. Perbarui `AGENTS.md` bila
+peta repositori atau aturan di sini berubah.
 
 ## 1. Peneliti dan program
 
@@ -81,7 +83,7 @@ data/     298 berkas: 82 pra-registrasi dan 4 adendum beku (prereg_*.json, adend
 figur/    276 PNG hasil, masing-masing dengan keterangan metode di dalam gambar
 ```
 
-**Mencari berkas: pakai `INDEX.md` lewat grep, jangan dibaca utuh (~190 KB).** Isinya: titik masuk,
+**Mencari berkas: pakai `INDEX.md` lewat grep, jangan dibaca utuh (~245 KB).** Isinya: titik masuk,
 peta topik (setiap dokumen dengan status, ringkasan, dan artefaknya), daftar uji ber-pra-registrasi,
 indeks terbalik berkas → dokumen, dan konvensi nama. Contoh: `grep -n 'KMR1' INDEX.md`,
 `grep -n 'fss_trap.png' INDEX.md`, `grep -n '^### ' INDEX.md`. INDEX.md dibangkitkan oleh

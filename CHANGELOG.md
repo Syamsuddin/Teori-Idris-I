@@ -2,6 +2,14 @@
 
 Perubahan besar arsip, terbaru di atas. Rincian per tanggal ada di [`TIME_LINE.md`](TIME_LINE.md).
 
+## Peta akses untuk agen AI — 20 Desember 2026
+
+- `AGENTS.md` baru di akar repositori: cara mengakses (klon atau berkas mentah), urutan baca, peta
+  pertanyaan ke berkas, ringkasan aturan yang mengikat, dan batas arsip. Aturan lengkap tetap di
+  `CLAUDE.md`, yang berlaku bila keduanya berbeda.
+- Tautan ke `AGENTS.md` di README, `CLAUDE.md`, dan titik masuk `INDEX.md`. Label "neraca v36" yang
+  usang di titik masuk `INDEX.md` dihapus.
+
 ## Arsip kode dan data fase Desember — 20 Desember 2026
 
 Berkas dari lingkungan kerja tempat uji 17–19 Desember dijalankan disalin ke repositori. Rincian,
