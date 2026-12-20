@@ -22,17 +22,27 @@ klaim.
   yang konsisten dengan ruang-waktu 4D teramati. Pertanyaan lanjutannya mencakup perilaku skala
   Planck dan kausalitas emergen, untuk mendukung atau menggugurkan postulat.
 
-## 2. Keadaan program saat ini (per 2 Desember 2026)
+## 2. Keadaan program saat ini (per 19 Desember 2026)
 
 Jangan berangkat dari papan skor atau dari klaim lama di makalah-master. Keadaan sebenarnya:
 
-- **Neraca v37 (2 Desember 2026)** di `docs/PSI-SIG_Daftar_Falsifikasi.md`: 24 lolos,
-  27 difalsifikasi, 2 dicabut, 9 aktif-berisiko, 12 belum diuji, 1 sebagian diuji. v37 menjahit
-  semua temuan sesudah v36; riwayatnya ada di bagian *Koreksi dan pembalikan* di `TIME_LINE.md`.
-  Status tiap klaim utama ada di `STATUS_KLAIM.md`. Perbarui neraca, register itu, dan
-  `assets/neraca.svg` (lewat `kode/build_readme_assets.py`) dalam komit yang sama. Makalah-master,
-  Daftar Utang, dan papan skor **belum** diperbarui dan masih memuat klaim lama.
-- **Audit 2 November 2026, diperbarui di v37:** ke-24 entri lolos semuanya tercatat sebelum
+- **Neraca v48 (19 Desember 2026)** di `docs/PSI-SIG_Daftar_Falsifikasi.md`: 119 entri; 37 lolos,
+  45 difalsifikasi, 3 dicabut, 14 aktif-berisiko, 16 belum diuji, 4 sebagian diuji. Sesudah
+  pra-registrasi pertama masuk 58 entri, 13 lolos. Status tiap klaim utama ada di `STATUS_KLAIM.md`.
+  Papan skor dihitung mekanis oleh `kode/papan_skor_neraca_gen.py`; infografis README oleh
+  `kode/build_readme_assets.py`. Perbarui neraca, register, dan aset itu dalam komit yang sama.
+- **Fase Desember (10–19 Des) dikerjakan di Project claude.ai, lalu diimpor 19 Desember.** Dokumen
+  dan pra-registrasi ada di `docs/` dan `data/`. Pustaka kode, data hasil, figur, dan rekaman run
+  ditambahkan 20 Desember: `kode/kristal_k4/` adalah cermin folder `.cache/` lingkungan kerja (rujukan
+  `.cache/X` di dokumen = `kode/kristal_k4/X`; `results/X` = `data/X` atau `figur/X`). Kodenya memakai
+  path lingkungan kerja dan **belum** dapat dijalankan langsung dari klon bersih; data mentah besar tidak
+  ikut (`docs/Arsip_Kode_Data_FaseDesember_2026-12-20.md`). Dokumen fase itu memakai nama berkas Project (mis. `STATUS_KLAIM_v38.md`,
+  `Teori_Idris_Makalah_v82.md`); di repositori namanya stabil tanpa akhiran versi.
+- **Tulang punggung kini jalur PSI:** bibit K₄ (PSI III–IV), kristal K₄ (PSI V), proses D2
+  (PSI VI′, VI′-M), Teorema 3+1 bersyarat. Utang terbuka utama: asal massa, aturan pemuaian,
+  ketegangan ℓ/ℓ_P antara rezim kopling lemah dan kuat (`docs/Rumusan_Postulat_Kunci_2026-12-19.md`).
+  Garis SIG lama ("4D muncul dari graf") tetap gugur dan terpisah.
+- **Audit 2 November 2026 (sampai v37):** ke-24 entri lolos semuanya tercatat sebelum
   pra-registrasi pertama (30 Juli 2026). Sesudah itu 14 entri baru masuk neraca (B14–B25
   difalsifikasi, C9 aktif-berisiko, D13 belum diuji) dan tak satu pun lolos. Entri lolos yang menanggung beban tetapi belum diuji ulang di bawah
   pra-registrasi diperlakukan sebagai **pra-protokol**.
@@ -45,8 +55,9 @@ Jangan berangkat dari papan skor atau dari klaim lama di makalah-master. Keadaan
   berhadapan dengan data eksternal, memberi angka tanpa parameter bebas, dan belum gugur.
   Kontribusi program saat ini bersifat metodologis dan negatif. D13 (2 Desember) berhadapan
   dengan data eksternal tetapi masih memuat satu parameter bebas, panjang sisi graf ℓ
-  (`docs/PSI-SIG_LIV_K4_Ramalan.md`).
-- **Arah aktif:** makalah PSI v1.0 (`makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf`,
+  (`docs/PSI-SIG_LIV_K4_Ramalan.md`). D13 dicabut 17 Desember 2026 dan digantikan D15 (foton siklus),
+  yang lolos tanpa daya gugur bersyarat pada V1 dan V2.
+- **Arah aktif sampai 9 Desember:** makalah PSI v1.0 (`makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf`,
   dinilai di `docs/PSI-SIG_Dosir_MakalahPSI_v1.md`). Makalah ini menurunkan tiga dimensi ruang
   tanpa memasangnya, dan rantainya terverifikasi. Batas yang wajib ikut disebut:
   angka 3 ditanggung PSI V (penutup abelian maksimal), bukan PSI III–IV; waktu belum menjadi
@@ -64,10 +75,10 @@ Jangan berangkat dari papan skor atau dari klaim lama di makalah-master. Keadaan
 
 ```
 makalah/  PDF terbit: buku, sintesis, PSI v1.0, R4-Kesatuan, Norma Interferensi
-docs/     277 Markdown: makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
-kode/     58 berkas: modul tifpy, skrip uji, pembangun figur dan dosir
-data/     201 berkas: 33 pra-registrasi beku (prereg_*.json) dan hasil (JSON/CSV)
-figur/    269 PNG hasil, masing-masing dengan keterangan metode di dalam gambar
+docs/     328 Markdown: makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
+kode/     59 berkas: modul tifpy, skrip uji, pembangun figur dan dosir; kristal_k4/ = cermin lingkungan kerja fase Desember (153 berkas)
+data/     298 berkas: 82 pra-registrasi dan 4 adendum beku (prereg_*.json, adendum*.json) dan hasil (JSON/CSV)
+figur/    276 PNG hasil, masing-masing dengan keterangan metode di dalam gambar
 ```
 
 **Mencari berkas: pakai `INDEX.md` lewat grep, jangan dibaca utuh (~190 KB).** Isinya: titik masuk,

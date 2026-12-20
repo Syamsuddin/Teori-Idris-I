@@ -1,0 +1,24 @@
+{
+ "uji": "Uji R3 tahap A: spektrum hampir datar dari dispersi D2 saja. Pra-registrasi tahap 2: prediksi dan aturan vonis",
+ "waktu": "2026-12-19 11:17 WITA (alat waktu menunjukkan 11:17:07 sesaat sebelum berkas ini ditulis)",
+ "induk": {
+  "tahap1": "10dcf51e71ec835e8b84468541c7249d43c5b393e51ea1c38b59dd0a028ec91d"
+ },
+ "penyimpangan_eksekusi": "Sel gerbang pertama berhenti sebelum menghitung apa pun: numpy 2 tidak lagi punya np.trapz. Dua panggilan itu diganti np.trapezoid (rumus sama). Hash prim_lib.py berubah dari yang tercatat di tahap 1 menjadi f6bf33d087134bbe43a406629f6bd059fa1d8a98c7ac046e526643949b5f7ada. Tidak ada nilai yang terbaca sebelum perbaikan.",
+ "gerbang": "G1 lulus (d_s UV 1.000004, IR 3.000000; T 2.000000 dan 7e-12; jendela datar mulai 2.105, lebar 2.677 dekade). G2 lulus (M/m 1.570796 lawan pi/2; T batas [100] 2.99988; T kecil 2.000001; lebar 0). G3 lulus (laju 0.3171614 pada ketiga cabang; sebaran <= 1.8e-8).",
+ "keadaan_buta": "Yang sudah terlihat: laju IR ketiga cabang (= 2 kappa, sesuai Lema 21) dan sebaran isotropinya. BELUM dilihat: eps(q) di luar |q| = 1e-3, M, m, T(k), lebar jendela, d_s sektor mana pun.",
+ "setelan": {
+  "sinar": "300 arah Fibonacci ditambah [100], [110], [111]; k dari 1e-3 k_BZ sampai k_BZ, 400 titik log (prim_lib.ray_scan); tiga cabang",
+  "titik_acak": "200000 titik acak seragam di zona Brillouin pertama (tolak-terima dari kubus [-pi, pi]^3, numpy default_rng(20261221), |q| >= 1e-3) untuk memeriksa M dan m di luar sinar",
+  "d_s": "prim_lib.ds_from_samples pada histogram acak 1.6e7 titik q yang sudah ada (hist_acak.npz, uji relaksasi kedua), per sektor, pada s = 1e-3 dan s = 1e3"
+ },
+ "prediksi": {
+  "A1": "d_s(1e-3) <= 2e-3 eps_maks^2 + 1e-9 pada sektor skalar, foton, ubin. LOLOS bila benar; GUGUR bila tidak (teorema runtuh).",
+  "K1": "kendali IR: d_s(1e3) dalam [2.9, 3.1] pada sektor skalar dan foton (menyambung ke B27, d_s = 2.998). Di luar itu: penduga d_s tidak dipercaya dan A1 dilaporkan tanpa vonis.",
+  "A2": "log10(M/m) < 1.9 pada ketiga cabang, dan lebar jendela datar terpanjang W* < 1 dekade. LOLOS bila keduanya benar: mekanisme rujukan, dipakai langsung pada dispersi D2, tidak dapat memberi spektrum hampir datar. GUGUR bila W* >= 1 (R3 langsung selamat dan naik menjadi konjektur). SEBAGIAN bila log10(M/m) >= 1.9 tetapi W* < 1.",
+  "A2_tajam": "ramalan saya yang lebih tajam: M/m <= 3 pada ketiga cabang; M = 2 kappa dalam 1e-4 relatif (Proposisi 20: eps <= c |q|); T minimum di seluruh sinar >= 1.5; W* = 0. Tiap butir LOLOS atau GUGUR sendiri-sendiri.",
+  "A3": "spektrum makin biru menuju UV, kebalikan model rujukan: T di batas zona > 2 pada sekurangnya 90 persen arah, untuk tiap cabang. LOLOS bila benar; GUGUR bila kurang dari 50 persen; selain itu SEBAGIAN."
+ },
+ "vonis_neraca": "Bila A2 LOLOS: satu entri gugur untuk keluarga mekanisme 'spektrum hampir datar dari dispersi D2 saja, tanpa pemuaian'. Ini hasil negatif bagi harapan R3, dan menutup satu keluarga (aturan 7).",
+ "aturan": "Ambang tidak digeser sesudah hasil keluar. Yang dirancang sesudah melihat hasil diberi label tidak buta."
+}

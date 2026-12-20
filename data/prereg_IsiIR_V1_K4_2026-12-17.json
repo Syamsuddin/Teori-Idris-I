@@ -1,0 +1,32 @@
+{
+ "aturan_vonis": {
+  "cabang_lain": "P4 gagal (kiralitas bersih): naik jadi konjektur, uji ulang lebih keras. P2 ambigu: uji ulang kisi 64^3. P1 gagal: periksa ulang kompleks sel; semua hasil yang memakai kompleks (A30-A32, C12) ditandai menunggu.",
+  "konfrontasi_dibekukan": "Bila tegak: sektor tak bermassa itu tak-kiral, tak bermassa, dan belum punya aturan kopling. Maka pembacaan langsung 'moda tak bermassa Dirac-Kaehler = fermion Model Standar' GUGUR (Model Standar kiral, bermuatan, bermassa); dicatat sebagai entri kelas B. Sisa: calon radiasi gelap. Bila pernah setimbang termal dan lepas di atas skala elektrolemah dengan hanya derajat bebas Model Standar: Delta N_eff = 4 x 0.047 = 0.19 (batas atas; nilai 0.047 per Weyl dari pengetahuan). Dibandingkan dengan ACT DR6 N_eff = 2.86 +- 0.13 (arXiv:2503.14454, diperiksa). Karena sejarah termal tidak diturunkan teori, ini BUKAN uji gugur: hanya rentang 0 <= Delta N_eff <= 0.19.",
+  "tegak": "Gerbang K1-K3 lolos dan P1, P2, P4, P5 lolos: 'isi IR medan materi di bawah V1 = 2 medan Dirac tak bermassa (4 Weyl, 2+2), tanpa pengganda' TEGAK (teorema bersyarat + numerik)."
+ },
+ "cek_dokumen": "Makalah par. 4.22 (Lambda = S x T, no-go Nielsen-Ninomiya; staggering berhenti di 2^(d/2) rasa), par. 4.39 (cacah 16 = jumlah Betti torus-4, garis SIG lama), Uji D2 (Lema 16-18: sektor tak bercampur, satu kerucut c=1 dengan bobot Hodge), Teorema 3+1 F1 (pita ubin = pita skalar, pasangan foton merosot tepat), Lema 14c/15 (a0 skalar -3/80, foton -13/80, a4 = 1/24 keduanya), B32, C11, C12, PSI v1.1 par. 3c. Modul dipakai ulang: kompleks_k4.pkl, flags_k4.pkl, pembangun Hodge-Dirac dari uji entropi.",
+ "dibekukan_utc": "2026-12-17T05:29:35.922255+00:00",
+ "gerbang_kalibrasi": {
+  "K1": "Kompleks kubik (1:3:3:1 per sel, bobot satuan): estimator harus memberi 8 moda nol dengan belahan (1,3,3,1), tepat 1 titik tak bercelah, {A_i,A_j} = 2 delta_ij (galat < 1e-9), n_plus = n_minus = 2, komutan 8.",
+  "K2": "Hamiltonian Weyl kisi H = sum_j sin(theta_j) sigma_j: pencari titik tak bercelah harus menemukan tepat 8 titik; di Gamma: 2 moda nol, |jejak omega| = 2 (kiralitas bersih 1), komutan 1. Ini menguji bahwa estimator DAPAT melihat kiralitas bersih dan pengganda.",
+  "K3": "Kompleks K4: blok silang H^2 antar-derajat < 1e-12 di 50 titik q acak (sifat kompleks rantai)."
+ },
+ "id": "prereg_IsiIR_V1_K4_2026-12-17",
+ "lema_deduktif": {
+  "Akibat_pemecahan_rasa": "Dari a0 skalar -3/80, a0 foton -13/80, a4 sama: sigma_foton/sigma_skalar = 1 - (q ell)^2/8 + O(q^4), isotrop. Pemecahan rasa tertekan (E/E_P)^2.",
+  "Lema26_moda_nol": "Bila kompleks sel adalah selulasi torus-3, ker H(Gamma) = ruang harmonik berdimensi b0+b1+b2+b3 = 1+3+3+1 = 8, dan untuk q bukan Gamma tidak ada moda nol (kohomologi terpilin torus lenyap). Jadi Gamma satu-satunya titik tak bercelah.",
+  "Lema27_Clifford": "A_j = P0 (dH/dq_j) P0 pada ruang 8-dimensi. Satu kerucut (A31) memberi {A_i, A_j} = 2 c^2 delta_ij. Karena S A_j S = -A_j, unsur volume omega = i A1 A2 A3 / c^3 memenuhi S omega S = -omega, sehingga jejak omega = 0: n_plus = n_minus = 2. Isi IR = 4 medan Weyl (2 kiri + 2 kanan) = 2 medan Dirac tak bermassa; komutan berdimensi 8 (simetri rasa muncul U(2) x U(2)).",
+  "Lema28_massa": "Karena S antikomut dengan H, H + m S berspektrum +-sqrt(sigma^2 + m^2): suku massa Dirac diizinkan aljabar, tetapi tidak ada sumbernya di PSI VI'-M (operator murni d + delta)."
+ },
+ "objek": "H(q) = [[0, D^dagger],[D, 0]] pada 20 orbital per sel (genap: 4 simpul + 6 muka; ganjil: 6 sisi + 4 ubin), D = Hodge-Dirac berbobot (2, 1/4, 2). q dalam satuan koordinat, theta_i = q . e_i. S = (-1)^derajat.",
+ "permintaan": "Pak Syams 17 Des 2026 13:21 dan 13:25 WITA: V1 diterima sebagai postulat kerja dengan cakupan (a) (materi Dirac-Kaehler fermion; foton boson terpisah); 'lanjut' ke uji paling berharga = isi energi rendah di bawah V1.",
+ "ramalan_buta": {
+  "P1": "dim ker H(Gamma) = 8 (nilai singular < 1e-10), dengan nulitas Laplacian per derajat (1,3,3,1); celah berikutnya di Gamma >= 1. GUGUR bila cacah lain: kompleks sel bukan selulasi torus-3.",
+  "P2": "Pencari titik tak bercelah (kisi 32^3 titik-tengah, minimum lokal kisi, lalu minimisasi Nelder-Mead sigma_min) menemukan tepat 1 titik nol (sigma_min < 1e-8), yaitu Gamma. Minimum lokal bukan-Gamma dilaporkan; bila ada yang < 0.02 tanpa menjadi nol: AMBIGU, diuji ulang dengan kisi 64^3. GUGUR bila ada titik nol lain: ada jenis partikel tambahan (pengganda).",
+  "P3_cek_A31": "{A_i, A_j} = 2 c^2 delta_ij dengan c = 1, galat maks < 1e-9 (akibat A31; bukan ramalan independen).",
+  "P4": "omega^2 = I (galat < 1e-9); nilai eigen omega: +1 empat kali dan -1 empat kali; jejak omega = 0. GUGUR bila jejak omega bukan 0: kiralitas bersih di Gamma (akan bertentangan dengan Lema 27 dan Nielsen-Ninomiya; hasil positif besar yang harus diuji lebih keras).",
+  "P5": "dim komutan {X : [X, A_j] = 0} = 8.",
+  "P6_turunan_lema_lama": "lim (sigma_foton/sigma_skalar - 1)/(q ell)^2 = -1/8 pada arah <100>, <110>, <111>, galat < 1e-4 (ekstrapolasi Richardson dari q ell = 0.1 dan 0.05). Bukan buta penuh: diturunkan dari a0 yang sudah diukur."
+ },
+ "ukuran": "P2: 32768 titik kisi; minimisasi dari semua minimum lokal kisi. P6: tiga arah, dua nilai q. K3: 50 titik acak, benih 20261217."
+}

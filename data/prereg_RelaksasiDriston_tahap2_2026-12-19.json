@@ -1,0 +1,23 @@
+{
+ "uji": "Uji Relaksasi Driston (proses D2, sektor materi, medan bebas), tahap 2: ramalan",
+ "waktu": "2026-12-19 10:01 WITA",
+ "induk_tahap1": "035d70d9c591e4177129808a2ac3e561894f3e78d1686fa37014b292b7dfe249",
+ "gerbang_sejauh_ini": "G1 lolos (2.2e-16; 7.1e-15; 1.7e-15), G2 lolos (alpha = 0.498; 1.010; 1.528), G4 lolos (1.1e-15). G3 (konvergensi kisi N=56 lawan N=64) belum selesai: hitungan kisi sedang berjalan dan belum ada nilai delta yang dibaca. Tahap 2 ini berlaku hanya bila G3 lolos.",
+ "dasar_ramalan": "Lema 76: delta_x(t) = (1/2) S_x kali transformasi Fourier kerapatan keadaan lokal pada frekuensi 2t. Untuk pita tiga dimensi yang generik, singularitas van Hove dan tepi pita berbentuk akar, sehingga ekor meluruh seperti t^(-3/2). Titik Dirac di eps = 0 memberi rho ~ eps^2 yang mulus dan tidak menyumbang ekor pangkat. Risiko yang diakui: kristal bersimetri tinggi dapat punya ekstremum bergaris atau berbidang, yang memberi ekor lebih lambat (t^-1 atau t^-1/2).",
+ "besaran": {
+  "kelas_uji": "v dan e (kelas t dan f adalah cerminnya menurut P0)",
+  "A_awal": "akar rata-rata kuadrat delta(t) pada t = 3,4,5",
+  "A_akhir": "akar rata-rata kuadrat delta(t) pada t = 48..72",
+  "alpha": "penduga pangkat beku tahap 1",
+  "t10": "detak terkecil t sehingga |delta(t')| <= 0.05 untuk semua t' dari t sampai 72"
+ },
+ "ramalan": {
+  "P0_teorema_bukan_buta": "delta_v(t) = -delta_t(t) dan delta_f(t) = -delta_e(t) untuk semua t (akibat Lema 68 dan 76; momen sudah terlihat di Uji C/P). Cek: maks selisih <= 1e-10. Tidak dihitung sebagai ramalan buta.",
+  "P1_meluruh": "A_akhir / A_awal <= 0.10 untuk kelas v dan e. Gugur bila >= 0.30 pada salah satu kelas. Di antaranya: sebagian.",
+  "P2_pangkat": "alpha dalam [1.2, 1.8] untuk kelas v dan e. Gugur bila alpha < 1.0 pada salah satu kelas. Di luar selang tetapi alpha >= 1.0: sebagian (peluruhan tak generik).",
+  "P3_cepat": "t10 <= 12 detak untuk kelas v dan e. Gugur bila t10 > 36 atau tidak tercapai sampai t = 72. Di antaranya: sebagian."
+ },
+ "aturan_vonis": "P1, P2, P3 lolos: informasi setempat Driston larut titik demi titik dengan hukum generik tiga dimensi (Lema 75 diperkuat untuk medan bebas). P1 gugur: gambaran 'informasi setempat pindah ke korelasi' hanya benar sebagai rata-rata waktu; butir itu di telaah diberi penanda. P2 sebagian atau gugur dengan P1 lolos: peluruhan ada tetapi tak generik; dicatat sebagai temuan tentang struktur pita kristal K4 dan diuji ulang dengan memisahkan sumbangan tiap singularitas. Ambang tidak digeser.",
+ "deskriptif_tanpa_vonis": "nilai delta pada detak 1..5; frekuensi osilasi dominan ekor; konversi ke satuan Planck dengan C12.",
+ "batas_dinyatakan": "Medan bebas (V1, kopling lemah), A = 0, hanya sektor materi 20 orbital; okupasi setempat saja, bukan keterjeratan; t <= 72 detak; keadaan awal Neel klasik saja."
+}

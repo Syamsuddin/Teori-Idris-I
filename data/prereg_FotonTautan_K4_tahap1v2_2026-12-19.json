@@ -1,0 +1,16 @@
+{
+ "nama": "Uji Foton Tautan Kuantum K4 — tahap 1 v2 (gerbang)",
+ "tanggal": "2026-12-19T01:05Z",
+ "pertanyaan": "Bila setiap sisi graf kristal K4 hanya membawa tautan kuantum spin-1/2 (medan listrik +-1/2), apakah ruang keadaan Gauss-sah berada di fase Coulomb (prasyarat foton emergen tak bermassa)?",
+ "reduksi_analitik": "Kristal K4 (jaring srs) bipartit dan berderajat 3; dengan muatan latar +-1/2 berselang, hukum Gauss memaksa tepat satu sisi bernilai -1/2 di tiap simpul, sehingga ruang Gauss-sah = penutupan dimer rapat. Model tautan kuantum spin-1/2 = model dimer kuantum pada srs dengan flip dekagon.",
+ "penduga": "Algoritma worm (loop terarah, bobot seragam) untuk dimer rapat; fluks Phi = J/L, J = sum_l (n_l - 1/z) d_l (A->B), tak berubah oleh flip lokal; besaran: <|Phi|^2> per komponen lawan L, eksponen p dari fit log-log <Phi^2> ~ L^p. Fase Coulomb 3D memberi p=1 (Gaussian: <Phi^2> = L/K); 2D kritis memberi p=0; fase tertata memberi <Phi^2> -> 0.",
+ "gerbang": {
+  "G0_seragam": "TIDAK BUTA: enumerasi habis kubik L=2 (144 penutupan) dan srs L=2 (417); MC dengan penjarangan 20 worm per sampel, 1e5 sampel, benih baru (23); khi-kuadrat p>1e-3 dan tak ada konfigurasi asing",
+  "G1_kubik_Coulomb": "dimer kubik (diketahui fase Coulomb, Huse-Krauth-Moessner-Sondhi 2003): p di [0.8, 1.2] dari L=4,6,8,10,12",
+  "G2_honeycomb_2D": "dimer honeycomb 2D (diketahui kritis, model ketinggian): p di [-0.25, 0.25] dari L=8..48",
+  "G3_bipartit": "jaring srs dari kompleks_k4.pkl bipartit pada L genap yang dipakai; derajat 3; jumlah simpul 4L^3"
+ },
+ "aturan": "Gerbang gagal: berhenti, perbaiki, bekukan tahap 1 versi baru (tidak buta untuk gerbang itu). Nilai srs untuk L>2 tidak dihitung sebelum tahap 2 beku.",
+ "menggantikan": "tahap 1 v1 sha256 ded250b670641d6f9aebe43b9c562a00a27c4c4477834c81cbef673fa5078593 (tersalip)",
+ "alasan_v2": "G0 v1 gagal pada srs L=2 (p=1.5e-90) karena klausul cacat: sampel tiap worm berkorelasi kuat sehingga uji khi-kuadrat (yang menuntut sampel bebas) tidak sah. Diagnosis: dengan penjarangan 20 dan 200 worm per sampel p=0.67 dan 0.39, tanpa konfigurasi yang tak terkunjungi. Perbaikan G0 di bawah TIDAK BUTA."
+}

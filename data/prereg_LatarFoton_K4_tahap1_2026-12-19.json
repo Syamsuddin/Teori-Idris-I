@@ -1,0 +1,17 @@
+{
+ "aturan": "Gagal gerbang mana pun: tahap 2 tidak dijalankan sebelum adendum. Ambang tidak digeser.",
+ "gerbang": {
+  "G1": "q=0 memulihkan A37: E_C(+Neel)=41/120 (I-1), 0.125748 (I-ell) dengan |dev|<=1e-6; II sama dengan nilai Uji Kopling Kuat dalam 1e-4 relatif.",
+  "G2": "q=0: E(rho)=E(-rho) untuk 1000 rho acak netral, |dev|<=1e-10 (C eksak tanpa latar).",
+  "G3": "paritas L71: untuk 2000 konfigurasi E spin-1/2 acak pada 84 ikatan, div E - deg/2 bulat di semua orbital, |dev|<=1e-12.",
+  "G4": "pencarian habis 184756 konfigurasi satu sel dengan q=0 memberi minimum = Neel (dua, +/-) seperti A37."
+ },
+ "konteks": "Jalan keluar 2 C13 (pemecah ganjil-C). U-Foton-Tautan-Kuantum butir (ii). Graf orbital K4 Bc: 20 orbital/sel, 84 ikatan/sel (mult 1), derajat v=t=3, e=f=12 (fakta struktural, diperiksa sebelum beku).",
+ "lema_beku": {
+  "E": "E(rho)=1/2 (rho+q)^T G (rho+q) per sel, G seperti A37 (I-1, I-ell, II f=2.5).",
+  "L71_paritas": "Tautan spin-1/2 pada 84 ikatan: div E di orbital x bernilai dalam deg(x)/2 + Z. Dengan rho=n-1/2 (setengah-ganjil) hukum Gauss div E = rho + q menuntut q_x in Z di v,t dan q_x in Z+1/2 di e,f. Latar minimal: |q|=1/2 di e,f, 0 di v,t.",
+  "L72_simetri": "Latar invarian grup ruang kompleks (pilihan informasi minimal) = seragam per kelas; netral total memaksa q_e=-q_f=sigma/2. Tak ada unsur grup ruang yang memetakan q ke -q (kelas dipertahankan), jadi C tidak lagi simetri; +Neel dan -Neel boleh berbeda energi."
+ },
+ "uji": "Muatan Latar Foton Tautan Kuantum vs vakum Neel (K4), tahap 1: gerbang",
+ "waktu": "2026-12-19 09:40 WITA"
+}

@@ -1,0 +1,13 @@
+{
+ "uji": "Uji Ulang Relaksasi Driston, ADENDUM 1 pada tahap 1 (sebelum tahap 2 dibekukan)",
+ "waktu": "2026-12-19 10:25 WITA (alat waktu menunjukkan 10:24 sesaat sebelum berkas ini ditulis)",
+ "induk": "prereg_RelaksasiDriston2_tahap1_2026-12-19.json, sha256 f8c1816309a1430c8146f6b4a96e03d04483347880cd283d13642bae2859cb2b",
+ "koreksi_cap_waktu": "Cap waktu berkas induk (10:27) keliru: berkas itu sebenarnya dibekukan sekitar 10:22 menurut jam sistem. Urutan kejadian benar; jamnya yang salah.",
+ "kejadian": "Gerbang G1, G2, G4 lulus (G1 maks 1.6e-12; G2 maks 1.3e-7; G4 0.500, 1.003, 1.507). Gerbang G5 GAGAL pada butir (i): kubus sederhana 3D memberi letak benar (1.334) tetapi s = 0.21, di luar [0.35, 0.70]. Butir (ii) lulus (letak 0.300, s = 0.01).",
+ "keadaan_data_nyata": "Histogram kisi teratur N = 224 dan 256 sudah selesai dihitung dan tersimpan, tetapi BELUM dibuka: tidak ada kerapatan keadaan, F(t), atau pangkat yang dibaca.",
+ "diagnosis": "Kisi teratur membuat nilai eigen sangat merosot (48 lipat simetri kubus, ditambah keterpisahan cos), sehingga histogram berbutir pada skala jendela 0.004 dan letak argmaks memilih butiran. J(0.004) terukur 0.086, padahal taksiran sinyal akar hanya sekitar 0.02.",
+ "perubahan": "HANYA sumber data penduga singularitas yang diganti: kerapatan keadaan diambil dari q acak seragam (derau Poisson murni), bukan kisi teratur. Penduga sing_scale, jendela, dan semua ambang TIDAK berubah. F(t) dan pangkat peluruhan tetap dari kisi teratur (G1-G4 tak tersentuh).",
+ "gerbang_pengganti_G5": "G5': sama dengan G5 tetapi (i) 3.3e7 titik k acak seragam untuk kubus 3D, (ii) 3.3e7 titik k acak seragam untuk pita 2D; numpy default_rng(20261219). Ambang sama: (i) letak 2/3 atau 4/3 dalam +-0.005 dan s dalam [0.35, 0.70]; (ii) letak 0.3 dalam +-0.005 dan |s| <= 0.15.",
+ "data_nyata_untuk_penduga": "Histogram acak: 1.6e7 titik q acak seragam pada zona Brillouin, numpy default_rng(20261220), ketiga sektor (cepat_lib.eps_sgu).",
+ "aturan": "Bila G5' gagal lagi, prediksi tentang jenis singularitas (kerapatan keadaan) dicabut dari tahap 2 dan hanya dilaporkan deskriptif; uji pangkat waktu panjang tetap berjalan karena tidak bergantung pada G5."
+}

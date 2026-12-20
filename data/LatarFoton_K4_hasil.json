@@ -1,0 +1,95 @@
+{
+ "I-1": {
+  "1": {
+   "nmin": 6,
+   "min_is_plusNeel": false,
+   "min_is_minusNeel": false,
+   "E_plus": 0.36666666666666636,
+   "E_minus": 0.4666666666666661,
+   "gap_next": 0.0035714285714288363
+  },
+  "-1": {
+   "nmin": 6,
+   "min_is_plusNeel": false,
+   "min_is_minusNeel": false,
+   "E_plus": 0.4666666666666661,
+   "E_minus": 0.36666666666666636,
+   "gap_next": 0.0035714285714288363
+  },
+  "dE": 0.09999999999999976,
+  "K1_dev": 0.0,
+  "P1": false,
+  "P2a": true,
+  "P2b": true,
+  "P3": {
+   "E_neel": 2.9333333333333242,
+   "E_neel_vs_8cell": -6.661338147750939e-15,
+   "E_best": 2.666666666666668,
+   "diff": -0.2666666666666564,
+   "best_is_neel": false
+  },
+  "P3_ok": false
+ },
+ "I-ell": {
+  "1": {
+   "nmin": 6,
+   "min_is_plusNeel": false,
+   "min_is_minusNeel": false,
+   "E_plus": 0.1494396413467821,
+   "E_minus": 0.24420517479385442,
+   "gap_next": 0.0022093483524425195
+  },
+  "-1": {
+   "nmin": 6,
+   "min_is_plusNeel": false,
+   "min_is_minusNeel": false,
+   "E_plus": 0.24420517479385442,
+   "E_minus": 0.1494396413467821,
+   "gap_next": 0.0022093483524425195
+  },
+  "dE": 0.09476553344707234,
+  "K1_dev": 0.0,
+  "P1": false,
+  "P2a": true,
+  "P2b": true,
+  "P3": {
+   "E_neel": 1.195517130774256,
+   "E_neel_vs_8cell": -6.661338147750939e-16,
+   "E_best": 0.9428090415820628,
+   "diff": -0.25270808919219323,
+   "best_is_neel": false
+  },
+  "P3_ok": false
+ },
+ "II": {
+  "1": {
+   "nmin": 1,
+   "min_is_plusNeel": false,
+   "min_is_minusNeel": true,
+   "E_plus": -0.0791256077422229,
+   "E_minus": -1.575639182009933,
+   "gap_next": 0.15119891541868258
+  },
+  "-1": {
+   "nmin": 1,
+   "min_is_plusNeel": true,
+   "min_is_minusNeel": false,
+   "E_plus": -1.575639182009933,
+   "E_minus": -0.0791256077422229,
+   "gap_next": 0.15119891541868258
+  },
+  "dE": -1.49651357426771,
+  "K1_dev": 0.0,
+  "P1": false,
+  "P2a": false,
+  "P2b": false,
+  "P3": {
+   "E_neel": -0.6330048619377837,
+   "E_neel_vs_8cell": -5.551115123125783e-16,
+   "E_best": -12.605113456079483,
+   "diff": -11.9721085941417,
+   "best_is_neel": false
+  },
+  "P3_ok": false
+ }
+}

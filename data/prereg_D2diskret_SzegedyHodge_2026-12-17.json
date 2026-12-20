@@ -1,0 +1,20 @@
+{
+ "dibekukan_utc": "2026-12-17T03:09:40.628402+00:00",
+ "id": "prereg_D2diskret_SzegedyHodge_2026-12-17",
+ "induk": "prereg_D2_satuKerucut (663f9418); PSI-SIG_UjiD2_SatuKerucut_2026-12-17",
+ "keputusan_pengguna": "Pak Syams menyetujui PSI VI'-M (Prinsip Satu Metrik), pembangunan versi waktu diskret, dan pemeriksaan ulang hasil berbasis jalan Grover; 17 Des 2026 11:07 WITA.",
+ "lema_deduktif": {
+  "Lema19": "Rantai Markov P (genap->ganjil), Q (ganjil->genap) dengan P_xy Q_yx = kappa^2 Dirac_Hodge_xy^2 dan keduanya stokastik ada, unik hingga satu gauge, dan menetapkan kappa^2 = (217 - 5 sqrt409)/4608 secara tunggal (akar lain melanggar positivitas). Bentuk: P_xy = a_x b_y D_xy^2, Q_yx = 1/(a_x b_y); a_simpul = 1/(12 kappa^2), a_muka = 10/(1-24 kappa^2), b_sisi = 1, b_ubin = 3/a_muka. Diturunkan dengan tangan sebelum pembekuan: TIDAK BUTA.",
+  "akibat_deduktif": "Teorema Szegedy: fase eigen tak-datar = +-2 arccos(kappa * omega_kontinu). Di IR (omega -> 0, fase -> pi) semua sektor (skalar, foton, ubin) berlaju 2 kappa = 0.3171614253 per langkah. Bentuk anisotropi bergeser isotrop sebesar +kappa^2/3 = 0.0083826141 (satuan q*ell): alpha_skalar = -3/80 + kappa^2/3 + K4/24, alpha_foton = -13/80 + kappa^2/3 + K4/24. TIDAK BUTA (deduksi)."
+ },
+ "objek": "Ruang bendera: pasangan bersisian (sel genap x, sel ganjil y), genap = simpul+muka, ganjil = sisi+ubin; per sel 12 (simpul-sisi) + 60 (muka-sisi) + 12 (muka-ubin) = 84. U(q) = (2 Pi_ganjil - I)(2 Pi_genap - I), Pi = proyektor ke keadaan bintang |x> = sum_y sqrt(P_xy) s_xy |x,y>, |y> = sum_x sqrt(Q_yx) |x,y>. Diskriminan D_xy = s_xy sqrt(P_xy Q_yx) dituntut = kappa * Dirac_Hodge_xy, dengan Dirac_Hodge = W^{1/2} d W^{-1/2} (blok simpul-sisi 2, sisi-muka 1/4, muka-ubin 2; bobot B3 w=(1,4,1/4,1)).",
+ "ramalan_buta_numerik": {
+  "R1_uniter_lokal": "U(q) uniter (||U^dag U - I|| < 1e-12) di 50 q acak; P dan Q stokastik (jumlah baris = 1, < 1e-12); setiap bintang memuat hanya bendera bersisian (lokal).",
+  "R2_spektrum": "himpunan fase eigen tak-datar U(q) = {+-2 arccos(kappa*sigma)}, sigma nilai singular Dirac_Hodge(q), selisih < 1e-10 di 50 q acak.",
+  "R3_satu_kerucut_diskret": "laju IR sektor skalar, foton, dan ubin dari fase eigen U(q) (bukan dari rumus) sama dengan 2 kappa, selisih relatif < 1e-6, di 50 arah, q in [1e-4, 1e-3]. GUGUR bila salah satu sektor menyimpang > 1e-3.",
+  "R4_balik_waktu": "spektrum U(q) = spektrum U(-q), selisih < 1e-10 (U riil dalam basis bendera).",
+  "R5_trio_chern": "tiga pita U di sekitar fase 2 arccos(4 kappa) di Gamma (trio lambda=-1) memberi |C| = (2,0,2) pada bola |q|=0.05 dengan tanda sama seperti pita A(q) (Uji L1 U3: (2,0,-2)) atau seluruhnya terbalik; kalibrasi kode Chern diwarisi (G0c L1).",
+  "R6_anisotropi": "fit alpha(n) dari fase eigen pada 300 arah: a4 = 1/24 untuk skalar dan foton, a0 sesuai akibat deduktif, selisih < 1e-5."
+ },
+ "vonis": "LOLOS bila R1-R4 dan R6 terpenuhi dan R3 dalam ambang; R5 dicatat. GUGUR bila R3 gagal (versi diskret merusak satu kerucut) atau R1 gagal (tidak uniter/tidak lokal)."
+}

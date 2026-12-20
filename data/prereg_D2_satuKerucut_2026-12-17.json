@@ -1,0 +1,23 @@
+{
+ "D4_pesaing": "Versi foton = komposit dua kerucut skalar (omega = 2 theta_s(q/2)) sudah tertutup di Telaah_Unifisika_AturanGerak_D (bentuk alpha berbeda). Varian lain tidak diuji di sini.",
+ "akibat_yang_dibekukan": {
+  "R1_GUGUR": "Lema 14 atau eksaknya Stokes untuk dekagon miring bermasalah; telaah ulang konstruksi muka sebelum D2 dilanjutkan.",
+  "R1_R2_R3_LOLOS": "Satu kerucut cahaya = satu metrik: kesamaan laju semua sektor tegak bila semua sektor memakai bintang Hodge realisasi standar (kanonik, Kotani-Sunada). Bobot B1 kombinatorik tertutup. Sisa utang: langkah waktu diskret uniter lokal tanpa parameter yang generatornya Hodge-Dirac geometris dan yang di sektor simpul memulihkan jalan Grover."
+ },
+ "definisi": "D2 = operator Hodge-Dirac berbobot pada kompleks [10^3] kristal K4: bobot diagonal w0 (simpul), w1 (sisi), w2 (muka) seragam per kelas karena transitivitas. Sektor skalar: omega^2 = (w1/w0) L0, L0 = d0^dag d0. Sektor foton: omega^2 = (w2/w1) * nilai eigen tak-nol d1^dag d1 (laju waktu kontinu). Versi Szegedy (bobot B1): theta = 2 arccos(sigma), sigma nilai singular diskriminan ternormalisasi derajat bendera.",
+ "dibekukan_utc": "2026-12-17T02:38:29.608273+00:00",
+ "id": "prereg_D2_satuKerucut_2026-12-17",
+ "induk": "PSI-SIG_UjiL1c (Lema 14, 15); Telaah_Unifisika_AturanGerak_D_2026-12-17",
+ "keputusan_pengguna": "Pak Syams menyetujui D2 (satu proses Hodge-Dirac untuk seluruh kompleks) dengan D4 sebagai pesaing, 17 Des 2026 10:35 WITA.",
+ "lema_deduktif": {
+  "Lema16_pemisahan": "Karena d1 d0 = 0 dan d2 d1 = 0, operator Hodge-Dirac berbobot diagonal mana pun terurai menjadi sektor 0-bentuk (skalar) dan sektor 1/2-bentuk transversal (foton) tanpa campuran. Akibat: kesamaan laju TIDAK otomatis; ia setara dengan satu relasi bobot w0 w2 / w1^2 = 1/64 (memakai c_foton,mentah^2 = 16 dari Lema 14 dan L0 ~ q^2/4 dari Lema 15, satuan q mutlak). Status: teorema, tidak buta.",
+  "Lema17_B1": "Bobot B1 (Szegedy, normalisasi derajat bendera: simpul 3, sisi 2+10=12, muka 10+2=12): laju skalar 1/6, laju foton 2/3, rasio 4. Diturunkan dengan tangan sebelum pembekuan: TIDAK BUTA. Diverifikasi numerik sebagai pemeriksaan.",
+  "Lema18_B3": "Bobot B3 (bintang Hodge konsisten dari realisasi standar, uji tambalan): w0 = V/4, w1 = 3V/sum_e |r_e|^2, w2 = 3V/sum_f |A_f|^2, dengan V volume sel primitif, r_e vektor sisi, A_f luas vektor dekagon. Dengan teorema Stokes untuk medan linear (d1 memetakan integral garis medan A linear ke fluks B.A_f secara eksak), kedua sektor memperoleh c = 1 secara eksak di IR. Status: teorema bersyarat pada (i) eksaknya Stokes untuk dekagon miring dan (ii) isotropi tensor sum A_f A_f (dijamin grup titik O)."
+ },
+ "ramalan_buta": {
+  "R1_luas_vektor": "Konsistensi Lema 14 dengan Lema 18 menuntut sum_f |A_f|^2 = 48 per sel, yaitu |A_f|^2 = 8 untuk tiap dekagon (luas vektor realisasi standar, V=4, |r_e|^2=1/2). Luas vektor belum pernah dihitung. GUGUR bila |A_f|^2 menyimpang > 1e-9 dari 8, atau bila keenam muka tidak sama.",
+  "R2_isotropi": "sum_f A_f A_f^T = (sum|A_f|^2/3) I dengan selisih < 1e-12. GUGUR bila tidak.",
+  "R3_satu_kerucut_B3": "Dengan bobot B3 dihitung dari geometri (bukan dari ramalan R1), laju IR foton dan skalar, diukur dari spektrum numerik pada 50 arah dan q in [1e-4,1e-3], sama-sama 1 dengan selisih relatif < 1e-6. GUGUR bila > 1e-3. AMBIGU di antaranya.",
+  "R4_B1": "Rasio laju foton/skalar di bawah B1 = 4 (selisih < 1e-6). Bukan ramalan buta; bila berbeda, Lema 17 salah hitung dan dicatat."
+ }
+}

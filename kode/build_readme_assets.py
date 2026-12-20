@@ -3,8 +3,8 @@
 build_readme_assets.py — membangkitkan gambar SVG untuk README.md di assets/.
 
     assets/header.svg    banner: graf informasi acak yang menata diri menjadi kisi
-    assets/neraca.svg    infografis neraca falsifikasi versi terakhir dan perubahannya sejak v36
-    assets/fase.svg      garis waktu sepuluh fase kerja (10 Juli – 2 Desember 2026)
+    assets/neraca.svg    infografis neraca falsifikasi versi terakhir dan perubahannya sejak v38
+    assets/fase.svg      garis waktu sebelas fase kerja (10 Juli – 20 Desember 2026)
 
 Hanya pustaka standar Python; acak ber-seed sehingga keluaran deterministik.
 Jalankan dari root repositori:  python3 kode/build_readme_assets.py
@@ -188,13 +188,13 @@ def neraca():
     assert lx < W + 120, lx
     w(f'<line x1="40" y1="226" x2="{W - 40}" y2="226" stroke="#e5e7eb"/>')
     w(f'<text x="40" y="262" font-family="{FONT}" font-size="18" font-weight="700" fill="#111827">'
-      f'Yang berubah sejak v36 — semuanya kini dijahit ke neraca v{ver}</text>')
+      f'Yang berubah sejak v38 — dijahit ke neraca v{ver}</text>')
     # Kartu temuan diketik tangan dari TIME_LINE.md (bagian Koreksi dan pembalikan); perbarui bila neraca berubah.
     kartu = [
-        ("27 Okt", "𝔻 = 0,035 gugur", ["Limit penggaris torus-4D", "4 − 4,95×10⁻⁹; A8 gugur oleh", "kriterianya sendiri (7,9σ)."], "#d9622b"),
-        ("2 Nov", "Audit neraca", ["Semua entri lolos tercatat", "sebelum pra-registrasi; tak", "ada entri lolos sesudahnya."], "#6b7280"),
-        ("19 Nov", "PSI v1.0 dan KJ1", ["3 dimensi ruang, bersyarat", "PSI V; panah waktu pembawa", "difusif gugur (B23)."], "#2f6fd6"),
-        ("2 Des", "D13: PSI v1.0 bertemu data", ["Foton kristal K4 bebas:", "polarisasi GRB menuntut", "ℓ ≤ 2,5×10⁻¹⁵ panjang Planck."], "#1f9d6b"),
+        ("10 Des", "Bibit dan kristal K4", ["PSI III–V: ruang 3 dari β₁(K₄);", "dimensi 4 mustahil di jalur", "grup (menu 3, 5, 7, 9)."], "#2f6fd6"),
+        ("17 Des", "Satu kerucut, Teorema 3+1", ["Proses D2 berbobot Hodge:", "semua sektor berlaju 2κ;", "3+1 bersyarat PSI V, VI′, VI′-M."], "#1f9d6b"),
+        ("18–19 Des", "Massa dan dinding domain", ["Vakum Néel kopling kuat;", "±Néel setara oleh simetri", "eksak, dinding skala kisi."], "#d9622b"),
+        ("19 Des", "Sesudah pra-registrasi", ["58 entri baru, 13 lolos;", "golongan bukti tiap entri", "dicatat di register v48."], "#6b7280"),
     ]
     cw, ch, gap = (W - 80 - 3 * 20) / 4, 170, 20
     for i, (tgl, judul, baris, col) in enumerate(kartu):
@@ -248,6 +248,7 @@ def fase():
         ("8", "27 Agu–9 Sep", "Penyajian dan", "tinjauan luar"),
         ("9", "27 Okt–1 Nov", "Tinjauan menyeluruh,", "uji ulang"),
         ("10", "2 Nov–2 Des", "Audit, hasil negatif,", "PSI v1.0, neraca v37"),
+        ("11", "10–20 Des", "Kristal K4, proses D2,", "neraca v48"),
     ]
     nd_fase = cacah_fase()
     assert len(nd_fase) == len(data), (nd_fase, len(data))
@@ -255,22 +256,23 @@ def fase():
     s = []
     w = s.append
     w(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
-      f'role="img" aria-label="Sepuluh fase kerja Teori Idris, 10 Juli sampai 2 Desember 2026">')
+      f'role="img" aria-label="Sebelas fase kerja Teori Idris, 10 Juli sampai 20 Desember 2026">')
     w(f'<rect width="{W}" height="{H}" rx="16" fill="#ffffff" stroke="#d8dee9"/>')
     w(f'<text x="40" y="46" font-family="{FONT}" font-size="22" font-weight="700" fill="#111827">'
-      'Sepuluh fase kerja, 10 Juli – 2 Desember 2026</text>')
+      'Sebelas fase kerja, 10 Juli – 20 Desember 2026</text>')
     w(f'<text x="{W - 40}" y="46" text-anchor="end" font-family="{FONT}" font-size="13" fill="#6b7280">'
       'lingkaran sebanding cacah dokumen per fase</text>')
     x0, x1, yl = 80, W - 80, 160
+    n_ = len(data) - 1
     w(f'<line x1="{x0 - 30}" y1="{yl}" x2="{x1 + 30}" y2="{yl}" stroke="#cbd5e1" stroke-width="3"/>')
-    w(f'<line x1="{x0 + (x1 - x0) * 5.55 / 9:.1f}" y1="{yl - 30}" x2="{x0 + (x1 - x0) * 5.55 / 9:.1f}" '
+    w(f'<line x1="{x0 + (x1 - x0) * 5.55 / n_:.1f}" y1="{yl - 30}" x2="{x0 + (x1 - x0) * 5.55 / n_:.1f}" '
       f'y2="{yl + 100}" stroke="#d9622b" stroke-dasharray="4 4"/>')
-    w(f'<text x="{x0 + (x1 - x0) * 5.55 / 9:.1f}" y="{yl + 118}" text-anchor="middle" font-family="{FONT}" '
+    w(f'<text x="{x0 + (x1 - x0) * 5.55 / n_:.1f}" y="{yl + 118}" text-anchor="middle" font-family="{FONT}" '
       f'font-size="12" fill="#d9622b">pra-registrasi pertama, 30 Jul</text>')
     for i, ((no, tgl, a, b), nd) in enumerate(zip(data, nd_fase)):
-        x = x0 + (x1 - x0) * i / 9
+        x = x0 + (x1 - x0) * i / n_
         r = 7 + math.sqrt(nd) * 1.6
-        col = "#2f6fd6" if i < 6 else ("#1f9d6b" if i == 9 else "#5b6b8c")
+        col = "#2f6fd6" if i < 6 else ("#1f9d6b" if i == n_ else "#5b6b8c")
         w(f'<circle cx="{x:.1f}" cy="{yl}" r="{r:.1f}" fill="{col}" fill-opacity="0.9"/>')
         w(f'<text x="{x:.1f}" y="{yl + 5}" text-anchor="middle" font-family="{FONT}" font-size="13" '
           f'font-weight="700" fill="#ffffff">{no}</text>')

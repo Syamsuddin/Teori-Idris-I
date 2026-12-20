@@ -1,0 +1,116 @@
+{
+ "aturan_tahap1": "Bila semua gerbang lolos, tahap 2 dibekukan dari draf rancangan §6–7 dengan sha tahap 1 ini dan hasil gerbangnya. Bila ada gerbang gagal, rumusan diperbaiki, tahap 1 dibekukan ulang dengan sha baru, yang lama diberi penanda tersalip.",
+ "daftar_periksa": "claude/Daftar_Periksa_PraRegistrasi_2026-12-17.md",
+ "dibekukan_utc": "2026-12-17T22:48:24.061987+00:00",
+ "gerbang": {
+  "G1": {
+   "besaran": "energi, potensial, nilai eigen; tidak ada rasio yang berubah dalam rentang",
+   "jenis": "teorema (nilai literatur dan kontrol 'nisbah tepat 1')",
+   "kalibrasi": "objek ini kalibrasinya",
+   "kepekaan": "G3 adalah pasangan negatifnya",
+   "nilai_diketahui": "(a) E_C(Neel) = 1/96 per orbital = 1/12 per sel (Diamantini dkk. 1993 Pers. 62, D = 3); (b) |phi*_x| = 1/24 di semua 8 orbital, nisbah |phi_muka|/|phi_simpul| = 1; (c) sertifikat: lambda_min M(q) >= -1e-10 pada kisi 16^3 + 200 titik acak, tepat satu nilai eigen |lambda| < 1e-9 di q = 0 dan tidak ada di q lain; (d) cari-habis 1 sel (70 susunan netral): minimum dicapai tepat 2 susunan (+-Neel), celah ke berikutnya > 1e-3",
+   "objek": "kompleks kubik (cubic_complex di .cache/kiral_lib.py), varian I-1",
+   "titik_gugur": "selisih (a),(b) > 1e-10; (c),(d) seperti tertulis",
+   "wilayah": "orde nol, tak-kompak"
+  },
+  "G2": {
+   "besaran": "energi total, celah lokal",
+   "catatan": "celah dengan fluks global ikut direlaksasi (L^+ penuh) = 1/4 - 1/(2N) dilaporkan sebagai pengamatan, bukan gerbang",
+   "jenis": "nilai literatur",
+   "kalibrasi": "-",
+   "kepekaan": "-",
+   "nilai_diketahui": "(a) E_C(Neel) = N/32 = 0.5 (Berruto dkk. 1998 Pers. 2.25); (b) celah lompat lokal = 1/4 di ke-16 ikatan (celah orde nol sesudah Pers. 2.38)",
+   "objek": "cincin Schwinger N = 16, bobot 1, Neel = situs genap +1/2",
+   "titik_gugur": "selisih > 1e-10",
+   "wilayah": "orde nol"
+  },
+  "G3": {
+   "besaran": "-",
+   "jenis": "kontrol kepekaan",
+   "kalibrasi": "-",
+   "kepekaan": "alat harus mampu berkata 'bukan Neel'",
+   "nilai_diketahui": "dugaan tangan: Neel BUKAN minimum",
+   "objek": "kontrol negatif. Graf 8 simpul: genap {0,1,2,4}, ganjil {3,5,6,7}; ikatan (0,3),(1,3),(2,3),(4,5),(4,6),(4,7) bobot 1 dan (0,5) bobot 0.01. Versi berkala: sel yang sama dengan ikatan antarsel 7 -> 1' bobot 0.01, supersel 8 sel di satu arah",
+   "titik_gugur": "versi hingga: cari-habis (70 susunan) memberi E(Neel) - E_min > 1; kriteria tanda S_x phi*_x > 0 gagal di sedikitnya satu simpul; lambda_min sertifikat pada subruang netral < -1e-3. Gagal salah satu = gerbang gagal",
+   "wilayah": "-"
+  },
+  "G4": {
+   "besaran": "energi per pasangan ion",
+   "jenis": "nilai literatur",
+   "kalibrasi": "-",
+   "kepekaan": "-",
+   "nilai_diketahui": "tetapan Madelung NaCl 1.7475645946, CsCl 1.7626747731 (arXiv:2612.10574 Pers. 151, 154), M = -4 pi r0 E_pasangan, muatan +-1",
+   "objek": "jumlah Ewald inti 1/(4 pi r) pada kisi Bravais umum",
+   "titik_gugur": "|M - nilai| > 1e-8, atau selisih relatif energi antar tiga parameter pembagi alpha > 1e-10",
+   "wilayah": "-"
+  },
+  "G5": {
+   "besaran": "-",
+   "jenis": "identitas (uji kode)",
+   "kalibrasi": "-",
+   "kepekaan": "pada (a,b) = (1, 0.3), |q| = 0.7 sebaran E^2 - q^2 antar cabang > 0.1",
+   "nilai_diketahui": "Lema 43: q = 0 -> +-(a+b) x1, +-(a-b) x3; b = 0 -> E^2 - q^2 = a^2 semua cabang; b != 0 isotrop",
+   "objek": "aljabar luar R^3, H = Gamma.q + a S + b R', Gamma_i = i(e_i wedge - iota_i)",
+   "titik_gugur": "simpangan > 1e-10 atau sebaran <= 0.1",
+   "wilayah": "-"
+  },
+  "G6": {
+   "besaran": "-",
+   "jenis": "identitas (uji kode)",
+   "kalibrasi": "-",
+   "kepekaan": "-",
+   "nilai_diketahui": "1/2",
+   "objek": "Lema 41 pada kompleks kubik: diag C = 1/2, C = (1 - sgn H)/2",
+   "titik_gugur": "simpangan > 1e-12",
+   "wilayah": "64 titik theta acak, tanpa medan dan dengan fase acak per suku (medan latar umum)"
+  },
+  "G7": {
+   "besaran": "-",
+   "jenis": "kemampuan alat",
+   "kalibrasi": "-",
+   "kepekaan": "G3 berkala",
+   "nilai_diketahui": "kubik supersel 2x2x2 (64 orbital), I-1: Neel; G3 berkala: ada susunan di bawah Neel",
+   "objek": "pencari cadangan: pendinginan tiruan dengan tukar pasangan (+,-), 32 awal acak, lalu turun serakah",
+   "titik_gugur": "kubik: energi Neel (selisih < 1e-9) dicapai di kurang dari 16 dari 32 awal; G3: tak ada awal yang turun di bawah Neel",
+   "wilayah": "-"
+  },
+  "G8": {
+   "besaran": "-",
+   "catatan": "apakah NaCl susunan termurah pada kubik di II dilaporkan sebagai pengamatan, bukan gerbang",
+   "jenis": "uji kering",
+   "kalibrasi": "-",
+   "kepekaan": "-",
+   "nilai_diketahui": "I-1 sama dengan G1; I-ell (semua ikatan panjang 1/2, bobot 2) = G1 dibagi 2 untuk energi; II: jangkar kubik membentuk kisi NaCl r0 = 1/2 dengan muatan +-1/2, E_C(Neel) per sel = -M_NaCl/(2 pi)",
+   "objek": "uji kering: seluruh kode tahap 2 dijalankan utuh pada kompleks kubik untuk I-1, I-ell, II",
+   "titik_gugur": "klausul yang tak menghasilkan angka, atau selisih > 1e-8 pada nilai yang diketahui",
+   "wilayah": "-"
+  },
+  "G9": {
+   "besaran": "-",
+   "catatan": "panjang ikatan dan potensial tidak dicetak di tahap ini, agar P4 dan P5 tetap buta",
+   "jenis": "pemeriksaan premis",
+   "kalibrasi": "-",
+   "kepekaan": "-",
+   "nilai_diketahui": "20 jangkar; ikatan unik per sel simpul-sisi 12, sisi-muka 60, muka-ubin 12; derajat (3, 12, 12, 3); jarak terkecil antar-jangkar > 0.05",
+   "objek": "geometri K4, posisi dan cacah saja (kiral_lib.k4_complex('Bc'))",
+   "titik_gugur": "cacah tidak tepat = gerbang gagal; jarak <= 0.05 = varian II tidak dijalankan",
+   "wilayah": "-"
+  }
+ },
+ "id": "prereg_KoplingKuat_K4_tahap1_2026-12-18",
+ "konvensi": {
+  "celah_lompat_lokal": "pindah satu muatan satuan dari orbital terisi (+) ke tetangga kosong (-) lewat ikatan b, fluks ikatan lain tetap: Delta = (1/2 - |E_b|)/w_b.",
+  "energi": "E_C[rho] = (1/2) rho^T G rho per sel primitif, g^2 = 1. Varian I: G = L_w^+ (invers-semu Laplacian graf berbobot), setara (1/2) sum_b E_b^2 / w_b dengan fluks E_b = w_b (phi_x - phi_y). Varian II: G = jumlah Ewald inti 1/(4 pi r) tanpa suku diri, syarat batas tinfoil (suku G=0 dibuang), hanya subruang netral.",
+  "muatan": "rho_x = n_x - 1/2 per orbital (M2); keadaan Neel rho* = (1/2) S, S = (-1)^derajat (simpul, muka +; sisi, ubin -).",
+  "potensial": "phi* = G rho*; D = diag(phi*_x / rho*_x).",
+  "sertifikat": "M(q) = G(q) - D pada q != 0 (varian I: G(q) = L(q)^{-1}); pada q = 0 dibatasi ke subruang netral. M(q) >= 0 di seluruh zona, nol hanya pada moda Neel di q = 0, berarti Neel minimum global tunggal untuk semua supersel (rancangan Lema 44 dan sertifikat dual)."
+ },
+ "permintaan": "Pak Syams 18 Des 2026 06:44 WITA: 'lanjutkan, kerjakan uji kopling kuat K4' (jawaban atas usul beku dua tahap di akhir rancangan).",
+ "rancangan": "claude/Rancangan_UjiKoplingKuat_K4_2026-12-17.md (versi 1dcba79e...)",
+ "rujukan": [
+  "Diamantini, Sodano, Langmann, Semenoff, Nucl. Phys. B 406 (1993) 595, doi:10.1016/0550-3213(93)90003-8",
+  "Berruto, Grignani, Semenoff, Sodano, Phys. Rev. D 57 (1998) 5070, doi:10.1103/physrevd.57.5070",
+  "arXiv:2612.10574 (tetapan Madelung)"
+ ],
+ "tahap": "1 (gerbang saja; belum ada besaran energi K4 yang dihitung)"
+}

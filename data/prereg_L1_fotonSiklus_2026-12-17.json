@@ -1,0 +1,36 @@
+{
+ "akibat_yang_dibekukan": {
+  "U1_GUGUR_U2_GUGUR": "proposisi L2 gugur untuk objek ini; telaah kembali syarat lokalitas/gauge",
+  "U1_GUGUR_U2_LOLOS": "g isotrop; dengan l~l_P foton-siklus berhadapan batas polarisasi GRB satu sumber",
+  "U1_LOLOS": "foton-siklus bebas lolos dari kanal birefringen yang membebani D13 dan dari batas k^(5)_(V)00; uji berikut: anisotropi waktu tempuh orde q^2 dan laju relatif kerucut skalar"
+ },
+ "dibekukan_utc": "2026-12-16T23:27:45.663405Z",
+ "gerbang": {
+  "G0a_estimator_sintetis": "M(q)=q^2(I-qq^T/q^2)+g0 q^2 (i eps.q); g_est = (kemiringan r terhadap q)/2 pada q in [1e-3,3e-2]; lolos bila |g_est-g0/2|/(g0/2)<1e-2 untuk g0 in {1e-3,1e-2,1e-1} dan |g_est|<1e-12 untuk g0=0",
+  "G0b_kubik_sederhana": "kompleks kubik: tepat 2 nilai singular tak-nol, r<1e-12 pada 200 q acak",
+  "G0c_chern": "kode Fukui pada bola |q|=0.05: k.sigma memberi |C|=1; k.S (spin-1) memberi |C|=(2,0,2)",
+  "G1_objek": "rank d1=2 pada 100 q acak; omega ~ |q|^p dengan p=1.00+-0.01 pada q in [1e-3,1e-2] (tidak buta untuk cacah)"
+ },
+ "hipotesis": "H-L1-dual: ubin [10^3] srs dual-diri dengan tangan terbalik. Dualitas listrik-magnet (E pada sisi X <-> B pada muka X = sisi X*) mempertahankan (q, helisitas); X* = cermin X membalik helisitas; simetri balik-waktu (d1 riil) memetakan -q ke q. Maka omega_+(q)=omega_-(q): tak ada birefringen pada orde berapa pun, termasuk aktivitas optik g=0.",
+ "id": "prereg_L1_fotonSiklus_2026-12-17",
+ "objek": "Kompleks sel kristal K4: V:E:F = 4:6:6 per sel, muka = 6 kelas dekagon (siklus-10, Lema 8 telaah 17 Des). Operator foton-siklus: H(q)=d1(q)^dag d1(q), bobot satuan di sisi dan muka (semua sisi setara, semua muka setara). Frekuensi foton = nilai singular tak-nol d1(q) (bukan nilai eigen H, demi presisi).",
+ "status_kebutaan": "Cacah 2 moda transversal dan rank d1=2 sudah terlihat (run_wxreqpa2j4m3m25cn4apg9gt1e): G1 tidak buta. Spektrum/nilai singular d1 belum pernah dihitung: U1, U2, U3 buta. Telaah 17 Des pagi membiarkan kedua cabang terbuka; ramalan dualitas dirumuskan sesudahnya, sebelum komputasi ini.",
+ "uji": {
+  "U1_degenerasi": {
+   "ramalan": "max r < 1e-9",
+   "ukuran": "r(q)=|s1-s2|/mean(s1,s2); 200 arah x q in {1e-3,3e-3,1e-2,3e-2,0.1,0.3}, ditambah 500 q acak di zona Brillouin dengan |q|>1e-3",
+   "vonis": "LOLOS bila max r<1e-9; GUGUR bila max r>1e-6; AMBIGU di antaranya"
+  },
+  "U2_isotropi_bersyarat": {
+   "berlaku": "hanya bila U1 GUGUR",
+   "ramalan": "proposisi L2 (SME, grup titik O): CV g(n) < 1e-2",
+   "ukuran": "g(n)= kemiringan r terhadap q /2 pada q in [1e-3,3e-2] untuk 200 arah",
+   "vonis": "LOLOS bila CV<1e-2, GUGUR bila >1e-1, AMBIGU di antaranya"
+  },
+  "U3_dual_cermin": {
+   "ramalan": "(a) terpenuhi; (b) C(X*) = -C(X) per pita, |C|=(2,0,2)",
+   "ukuran": "kompleks dual X* dibangun kombinatorik (simpul=ubin, sisi=muka); (a) kerangka-1 beraturan derajat 3, 4 simpul/sel, girth 10; (b) bilangan Chern trio lambda=-1 di Gamma pada bola |q|=0.05 untuk X dan X*, basis kisi sama",
+   "vonis": "LOLOS bila (a) dan (b); GUGUR bila C(X*)=C(X) (dual bertangan sama: H-L1-dual kehilangan premisnya)"
+  }
+ }
+}

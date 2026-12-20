@@ -1,6 +1,6 @@
 # Garis Waktu Teori Idris I
 
-Dokumen ini mencatat urutan pekerjaan dan pengujian Teori Idris — Postulat Supremasi Informasi (PSI) yang diformalkan sebagai Graf Informasi Spektral (SIG) — dari sesi pertama pada 10 Juli 2026 sampai 2 Desember 2026. Repositori ini berisi 277 dokumen Markdown, 5 PDF, 269 figur, 58 berkas kode, dan 201 berkas data, termasuk 33 pra-registrasi beku; setiap entri menautkan dokumen, figur, skrip, dan datanya.
+Dokumen ini mencatat urutan pekerjaan dan pengujian Teori Idris — Postulat Supremasi Informasi (PSI) yang diformalkan sebagai Graf Informasi Spektral (SIG) — dari sesi pertama pada 10 Juli 2026 sampai 19 Desember 2026. Repositori ini berisi 327 dokumen Markdown, 5 PDF, 269 figur, 59 berkas kode, dan 254 berkas data, termasuk 86 pra-registrasi dan adendum beku; setiap entri menautkan dokumen, figur, skrip, dan datanya.
 
 Status setiap entri adalah status pada tanggal itu, sebagaimana tertulis di dokumennya. Beberapa klaim kemudian dikoreksi atau dibalik oleh uji yang lebih ketat. Entri seperti itu diberi *catatan kemudian*, dan koreksinya dirangkum di bagian [Koreksi dan pembalikan](#koreksi).
 
@@ -33,6 +33,9 @@ Status setiap entri adalah status pada tanggal itu, sebagaimana tertulis di doku
 - **19 November 2026** — Makalah PSI v1.0 menurunkan tiga dimensi ruang tanpa memasangnya, dan rantainya terverifikasi. Uji KJ1 menggugurkan pembawa difusif sebagai panah waktu. — [Teori_Idris_Postulat_Supremasi_Informasi.pdf](makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf) · [PSI-SIG_Dosir_MakalahPSI_v1.md](docs/PSI-SIG_Dosir_MakalahPSI_v1.md) · [PSI-SIG_ArsitekturDuaPanah_KJ1.md](docs/PSI-SIG_ArsitekturDuaPanah_KJ1.md)
 - **26 November 2026** — Repositori publik diterbitkan dengan lisensi GPL-3.0. — [README.md](README.md) · [LICENSE](LICENSE)
 - **2 Desember 2026** — Neraca v37 menjahit temuan sesudah 9 September: 24 lolos, 27 difalsifikasi, 2 dicabut, 9 aktif-berisiko, 12 belum diuji, 1 sebagian-diuji. Register status klaim ditulis, dan ramalan pelanggaran Lorentz kristal K₄ dibekukan sebagai D13. — [PSI-SIG_Daftar_Falsifikasi.md](docs/PSI-SIG_Daftar_Falsifikasi.md) · [STATUS_KLAIM.md](STATUS_KLAIM.md) · [PSI-SIG_LIV_K4_Ramalan.md](docs/PSI-SIG_LIV_K4_Ramalan.md)
+- **10 Desember 2026** — Titik berangkat diganti: bibit K₄ dari PSI III–IV, kristal K₄ dari PSI V, dan menu dimensi jalur grup (3, 5, 7, 9) menunjukkan dimensi 4 mustahil di jalur grup. Prinsip bibit dinamai "informasi minimal". — [Rangkuman_Sesi_2026-12-10.md](docs/Rangkuman_Sesi_2026-12-10.md) · [PSI_v1.1_Usulan_Revisi_Postulat.md](docs/PSI_v1.1_Usulan_Revisi_Postulat.md)
+- **17 Desember 2026** — Satu proses Hodge–Dirac berbobot realisasi standar memberi satu kerucut cahaya, juga di waktu diskret; Teorema 3+1 bersyarat pada PSI V, VI′, VI′-M. — [PSI-SIG_UjiD2_SatuKerucut_2026-12-17.md](docs/PSI-SIG_UjiD2_SatuKerucut_2026-12-17.md) · [PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md](docs/PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md)
+- **19 Desember 2026** — Neraca v48 (119 entri): 37 lolos, 45 difalsifikasi, 3 dicabut, 14 aktif-berisiko, 4 sebagian, 16 belum diuji; sesudah pra-registrasi pertama 58 entri, 13 di antaranya lolos. Diimpor ke repositori dari Project. — [PSI-SIG_Daftar_Falsifikasi.md](docs/PSI-SIG_Daftar_Falsifikasi.md) · [STATUS_KLAIM.md](STATUS_KLAIM.md)
 
 ## Ringkasan fase
 
@@ -48,6 +51,7 @@ Status setiap entri adalah status pada tanggal itu, sebagaimana tertulis di doku
 | [8](#fase-8) | 27 Agustus 2026 – 9 September 2026 | narasi populer, rangkuman untuk review ahli, kajian review pengguna, usulan arah baru | 6 | 2 |
 | [9](#fase-9) | 27 Oktober 2026 – 1 November 2026 | makalah sintesis pengguna, tinjauan menyeluruh, uji memori kemiringan | 9 | 5 |
 | [10](#fase-10) | 2 November 2026 – 26 November 2026 | audit neraca, naskah hasil-negatif, makalah PSI v1.0, arsitektur dua panah, publikasi | 6 | 6 |
+| [11](#fase-11) | 10 Desember 2026 – 19 Desember 2026 | bibit dan kristal K₄, foton-siklus, proses D2, Teorema 3+1, vakum, massa, dinding domain, Driston | 50 | 0 |
 
 <a name="fase-1"></a>
 ## Fase 1 — Fondasi dan pertanyaan "mengapa empat"
@@ -1833,10 +1837,271 @@ Pengguna menyatakan skeptis terhadap arah riset, dan neraca diaudit dari kolom s
   *Hasil:* Hukum c(n̂) = S₂(n̂)/8 eksak pada 4.000 arah (residu 3×10⁻¹⁶); tujuh kontrol lulus. Polarimetri GRB 160623A (|η| < 5,8×10⁻¹⁶, 95%) menuntut ℓ ≤ 2,5×10⁻¹⁵ ℓ_P pada arah terburuk, dan dua sumber berarah umum memberi ℓ_maks = (0,66–2,8)×10⁻¹⁴ ℓ_P. Ramalan agen untuk dua sumber bertahan. Entri ini belum dapat gagal sebelum ℓ diturunkan.  
   *Rujukan:* figur [LIV_K4.png](figur/LIV_K4.png) · kode [liv_k4.py](kode/liv_k4.py), [fig_liv_k4.py](kode/fig_liv_k4.py) · data [prereg_LIV_K4.json](data/prereg_LIV_K4.json), [LIV_K4_hasil.json](data/LIV_K4_hasil.json)
 
+<a name="fase-11"></a>
+## Fase 11 — Bibit K₄, kristal, dan proses D2
+
+*10 Desember 2026 – 20 Desember 2026*
+
+Pekerjaan pindah dari Claude Science ke Project claude.ai. Titik berangkatnya diganti: dimensi tidak lagi dicari langsung, melainkan lewat lapisan perantara teori penutup graf. Bibit K₄ (PSI III–IV) dan penutup abelian maksimalnya, kristal K₄ (PSI V), menjadi tulang punggung. Jalan Grover di atas kristal diperiksa (Uji J1), sektor siklus dekagon memberi foton tanpa birefringen (L1–L1c), dan satu proses Hodge–Dirac berbobot realisasi standar (PSI VI′-M) memberi satu kerucut cahaya, versi waktu diskretnya (D2-diskret), dan Teorema 3+1 bersyarat. Sesudah itu program masuk ke isi energi rendah: vakum Dirac–Kähler, kopling materi–foton, massa, vakum kopling kuat Néel, dinding domain, batas kerapatan energi, foton tautan kuantum, dan Driston sebagai sel pembawa satu bit. Neraca naik dari v38 ke v48. Berkas pra-registrasi Desember diimpor dari Project pada 19 Desember 2026; sha256 setiap berkas dicocokkan dengan hash yang tercatat di dokumennya, tetapi kode, data hasil, dan figur fase ini belum tersedia di repositori (lihat CHANGELOG).
+
+### 10 Desember 2026
+
+- **[NASKAH] PSI-0 dan kiralitas graf lengkap — bukti umum dan rumusan postulat** — [dokumen](docs/PSI-0_Kiralitas_Graf_Lengkap.md)  
+  *Langkah:* Membuktikan bahwa determinan aksi permutasi pada H₁ adalah sgn(π)ⁿ, lalu menurunkan syarat kiralitas kristal graf lengkap  
+  *Hasil:* Kristal penutup abelian maksimal Kₙ kiral tepat bila n genap; dicek numerik untuk K₄–K₈. Kiralitas menyingkirkan K₃.
+
+- **[RANCANGAN] Usulan revisi postulat — PSI v1.1** — [dokumen](docs/PSI_v1.1_Usulan_Revisi_Postulat.md)  
+  *Langkah:* Mengoreksi status K₄ (Proposisi 1 dari PSI III–IV, bukan postulat) dan menambah Proposisi 2–4 serta PSI VI′ bersyarat  
+  *Hasil:* Prinsip bibit dinamai "informasi minimal". PSI V tetap postulat. Kemudian ditambah PSI VI′-M (Prinsip Satu Metrik).
+
+- **[NASKAH] Rangkuman sesi 10 Desember 2026 — arah baru Teori Idris I** — [dokumen](docs/Rangkuman_Sesi_2026-12-10.md)  
+  *Langkah:* Menguji penutup nilpoten, memori lokal (prereg ae273e29), keunikan bibit (prereg d04f993f), dan jalan kuantum H-RW v1–v2  
+  *Hasil:* Dengan ketiga arus K₄ dipertahankan, dimensi melompat dari 3 ke 5, jadi dimensi 4 mustahil di jalur grup. H-RW v1 gugur (d = 3,678); v2 sebagian (z = 1,006, d = 3,805, rasio front 1,018).
+
+- **[KAJIAN] Teori terdekat dengan Teori Idris: telaah dari sudut rekayasa balik** — [dokumen](docs/Telaah_Teori_Terdekat.md)  
+  *Langkah:* Memetakan kerabat terdekat (QCA D'Ariano–Perinotti, quantum graphity, model Wolfram, himpunan kausal, string-net)  
+  *Hasil:* Kiralitas kristal K₄ dan menu dimensi Bass–Guivarc'h sudah dikenal; yang mungkin baru hanya tafsiran fisisnya.
+
+- **[KAJIAN] Telaah graf pengetahuan Teori Idris I — diagnosis stagnasi dan usulan arah** — [dokumen](docs/Telaah_Graf_Arah_Program_2026-12-10.md)  
+  *Langkah:* Membaca graf 884 simpul untuk sebaran uji berisiko dan kebergantungan pada fondasi gugur  
+  *Hasil:* Ke-18 entri sesudah pra-registrasi pertama jatuh di lima area dan tak satu pun lolos; klaster hijau belum pernah diserang. Diusulkan satu rantai kerja dan pembekuan enam jalur lama.
+
+### 13 Desember 2026
+
+- **[KAJIAN] Rekayasa balik dari Unifisika: teori mapan sebagai keluaran utang Teori Idris** — [dokumen](docs/Telaah_ReverseEngineering_Unifisika_2026-12-13.md)  
+  *Langkah:* Mencari pasangan teori target–utang yang memberi titik gugur baru; membaca makalah QCA D'Ariano–Perinotti  
+  *Hasil:* Lima jalur lolos saringan (QCA, Hořava–Lifshitz, quantum graphity, Model 331, himpunan kausal). Klaim awal soal birefringen QCA tersalip sesudah makalah asli dibaca.
+
+- **[CAMPURAN] Uji J1 pada kristal K₄: graf Cayley, jalan skalar, dan dispersi jalan Grover** — [dokumen](docs/PSI-SIG_UjiJ1_KristalK4_2026-12-13.md)  
+  *Langkah:* Menguji kristal K₄ sebagai graf Cayley, jalan skalar uniter di atasnya, dan dispersi jalan Grover (prereg 2ba8f3ae)  
+  *Diuji:* Apakah jalan Grover kristal K₄ tereduksi ke automaton Weyl D'Ariano di energi rendah  
+  *Hasil:* Graf Cayley (lolos); jalan skalar tetangga-terdekat trivial (Lema 5, keluarga tertutup); dispersi genap (Lema 6), kerucut isotrop v = 1/√6 ber-Chern 0, trio spin-1 ber-Chern (−2, 0, +2). Klausa suku ganjil terpicu oleh lantai numerik.
+
+### 15 Desember 2026
+
+- **[KAJIAN] Analisis jalur graf pengetahuan Teori Idris I** — [dokumen](docs/Analisis_Jalur_Teori_Idris_2026-12-15.md)  
+  *Langkah:* Membangun ulang graf (2.869 simpul, 8.525 relasi) dengan status dari dokumen master dan menghitung jalur postulat → observabel  
+  *Hasil:* K_skew simpul paling sentral; tujuh klaim hidup bergantung pada 𝔻 yang gugur; 68 dari 90 observabel tanpa jalur dari postulat.
+
+- **[RANCANGAN] Arah baru pengembangan Teori Idris I sesudah analisis graf** — [dokumen](docs/Arah_Baru_Teori_Idris_2026-12-15.md)  
+  *Langkah:* Membaca silang gugus graf yang tak bersambung dan menyusun lima arah  
+  *Hasil:* D13 dan konjektur spin-1 memakai simpul pita yang sama untuk dua peran; roda-C₃ adalah subdivisi K₄; jalan Grover simetris balik-waktu sedangkan sektor K_skew menuntut sebaliknya.
+
+### 17 Desember 2026
+
+- **[KAJIAN] Rekayasa balik dari Unifisika, putaran kedua** — [dokumen](docs/Telaah_ReverseEngineering_Unifisika_Putaran2_2026-12-17.md)  
+  *Langkah:* Menulis PSI V sebagai 2-sel dekagon (Lema 8), membangun kompleks sel 4:6:6:4 (Lema 9), dan membaca pita datar jalan Grover (Lema 10)  
+  *Hasil:* Lima lintasan L1–L5; orientasi dari bipartisi adalah gauge murni (Lema 7); model Kitaev pada kisi hiperoktagon memberi logam Majorana (literatur).
+
+- **[KAJIAN] Telaah menyeluruh Teori Idris I per 17 Desember 2026** — [dokumen](docs/Telaah_Menyeluruh_Teori_Idris_2026-12-17.md)  
+  *Langkah:* Menelaah keadaan program dan menguji prinsip girth maksimum sebagai pengganti PSI V (prereg 06dc4ce5)  
+  *Hasil:* Penutup nilpoten langkah-2 dari K₄ bergirth 20 dan bertumbuh polinomial berderajat 9, jadi prinsip girth maksimum gugur (Lema 12). Dokumen master dinilai tidak selaras dengan neraca.  
+  *Rujukan:* data [prereg_girth_nilpoten2_K4.json](data/prereg_girth_nilpoten2_K4.json)
+
+- **[LOLOS] Uji L1–L3: foton-siklus tanpa birefringen** — [dokumen](docs/PSI-SIG_UjiL1_FotonSiklus_2026-12-17.md)  
+  *Langkah:* Menghitung nilai singular d₁(q) kompleks [10³] dan membangun kompleks dual (prereg 104d9bea)  
+  *Diuji:* Kedua helisitas foton-siklus berimpit karena kompleks dual adalah cermin kristal  
+  *Hasil:* Selisih cabang ≤ 3,8×10⁻¹⁴; Chern trio (2, 0, −2) untuk X dan (−2, 0, 2) untuk X*. Komponen j = 4 hukum D13 tak mungkin berasal dari medan gauge.  
+  *Rujukan:* data [prereg_L1_fotonSiklus_2026-12-17.json](data/prereg_L1_fotonSiklus_2026-12-17.json), [L1_hasil.json](data/L1_hasil.json)
+
+- **[LOLOS] Uji L1b: anisotropi dispersi foton-siklus** — [dokumen](docs/PSI-SIG_UjiL1b_AnisotropiFoton_2026-12-17.md)  
+  *Langkah:* Mengukur koreksi orde (qℓ)² di 300 arah Kartesius (prereg 125caa6a)  
+  *Hasil:* α(n̂) = −13/80 + K₄/24; foton subluminal dengan E_QG,2 = 1,70–1,85 E_P di bawah ℓ = ℓ_P, lolos tanpa daya gugur.  
+  *Rujukan:* data [prereg_L1b_anisotropiFoton_2026-12-17.json](data/prereg_L1b_anisotropiFoton_2026-12-17.json), [L1b_hasil.json](data/L1b_hasil.json)
+
+- **[LOLOS] Uji L1c: bukti eksak degenerasi foton-siklus dan uji pemisah anisotropi** — [dokumen](docs/PSI-SIG_UjiL1c_Bukti_dan_Pemisah_2026-12-17.md)  
+  *Langkah:* Membuktikan identitas tr(H)² = 4e₂(H) dan menguji kesamaan a₄ pada kisi intan (prereg 7596799b)  
+  *Hasil:* Lema 13 kini teorema; dispersi foton adalah fonon BCC dua tetangga. Kesamaan a₄ juga muncul di intan, jadi konjektur C-a4 turun menjadi sifat generik.  
+  *Rujukan:* data [prereg_L1c_bukti_pemisah_a4_2026-12-17.json](data/prereg_L1c_bukti_pemisah_a4_2026-12-17.json), [U4_intan.json](data/U4_intan.json)
+
+- **[KAJIAN] Telaah Unifisika untuk keputusan aturan gerak sektor siklus (D1–D3)** — [dokumen](docs/Telaah_Unifisika_AturanGerak_D_2026-12-17.md)  
+  *Langkah:* Menimbang proses terpisah (D1), satu proses Hodge–Dirac (D2), dan foton komposit (D4)  
+  *Hasil:* D4 versi kerucut skalar tertutup; direkomendasikan D2 dengan D4 sebagai pesaing.
+
+- **[LOLOS] Uji D2: satu kerucut cahaya sama dengan satu metrik** — [dokumen](docs/PSI-SIG_UjiD2_SatuKerucut_2026-12-17.md)  
+  *Langkah:* Membandingkan bobot kombinatorik (B1) dan bintang Hodge realisasi standar (B3) pada operator Hodge–Dirac (prereg 663f9418)  
+  *Diuji:* Laju IR foton dan skalar sama di bawah B3  
+  *Hasil:* |A_f|² = 8 tepat; bobot (1, 4, 1/4) memenuhi w₀w₂/w₁² = 1/64; kedua laju 1 dengan selisih 9,7×10⁻⁸. B1 memberi rasio laju 4 dan gugur sebagai prinsip.  
+  *Rujukan:* data [prereg_D2_satuKerucut_2026-12-17.json](data/prereg_D2_satuKerucut_2026-12-17.json), [D2_hasil.json](data/D2_hasil.json)
+
+- **[LOLOS] Uji D2-diskret: jalan Szegedy berbobot Hodge** — [dokumen](docs/PSI-SIG_UjiD2_WaktuDiskret_2026-12-17.md)  
+  *Langkah:* Membangun uniter lokal pada 84 bendera per sel dengan κ tunggal dari kestokastikan (Lema 19; prereg 65e62002)  
+  *Hasil:* Satu kerucut bertahan di waktu diskret: semua sektor berlaju 2κ = 0,3171614 (selisih 9,7×10⁻⁸). Vonis "gagal sebagian" pada R6 dikoreksi sore hari sebagai galat konvensi K₄ dalam analisis; uji lolos penuh.  
+  *Rujukan:* data [prereg_D2diskret_SzegedyHodge_2026-12-17.json](data/prereg_D2diskret_SzegedyHodge_2026-12-17.json), [D2diskret_R1R4.json](data/D2diskret_R1R4.json), [D2diskret_R6.json](data/D2diskret_R6.json)
+
+- **[SEBAGIAN] Uji H-RW v3: intan kausal di ruang nyata untuk proses D2-diskret** — [dokumen](docs/PSI-SIG_UjiHRW_v3_IntanKausal_D2_2026-12-17.md)  
+  *Langkah:* Melepas gelombang dari satu simpul dan mengukur z, dimensi intan, dan rasio front (prereg 0292e680)  
+  *Hasil:* z = 1,003; d = 3,868 (masuk jendela lolos untuk pertama kali); rasio front 1,076 di atas ambang 1,05.  
+  *Rujukan:* data [prereg_HRW_v3_D2diskret_2026-12-17.json](data/prereg_HRW_v3_D2diskret_2026-12-17.json), [HRW_v3_hasil.json](data/HRW_v3_hasil.json)
+
+- **[SEBAGIAN] Uji H-RW v4: kotak besar untuk proses D2-diskret** — [dokumen](docs/PSI-SIG_UjiHRW_v4_KotakBesar_D2_2026-12-17.md)  
+  *Langkah:* Mengulang v3 pada L = 150, T = 330, float32 terkalibrasi (prereg 61a20a5d)  
+  *Hasil:* d = 3,955 dan naik; z = 0,9996; rasio front turun sampai 1,055, masih di atas 1,05. Laju grup terbesar sama dengan laju IR 2κ, jadi kerucut terluar bulat.  
+  *Rujukan:* kode [hrw_d2_f32.py](kode/kristal_k4/hrw_d2_f32.py) · data [prereg_HRW_v4_D2_kotakBesar_2026-12-17.json](data/prereg_HRW_v4_D2_kotakBesar_2026-12-17.json), [HRW_v4_hasil.json](data/HRW_v4_hasil.json)
+
+- **[LOLOS] Teorema 3+1: ruang-waktu tiga ruang dan satu waktu sebagai keluaran postulat PSI** — [dokumen](docs/PSI-SIG_Teorema_3plus1_dari_Postulat_2026-12-17.md)  
+  *Langkah:* Membuktikan dimensi ruang = β₁(K₄) = 3, waktu = satu proses, simbol bertanda (1, 3), dan dimensi intan 1 + 3 lewat limit lemah (prereg af428335)  
+  *Hasil:* Uji jatuh buta lolos: Hessian fase tak pernah nol (0 dari 14.355), bobot pita datar 4,9×10⁻³¹. Teorema bersyarat pada PSI V, VI′, VI′-M; tidak dihitung sebagai entri lolos neraca.  
+  *Rujukan:* data [prereg_Teorema31_ujiJatuh_2026-12-17.json](data/prereg_Teorema31_ujiJatuh_2026-12-17.json), [Teorema31_ujiJatuh.json](data/Teorema31_ujiJatuh.json)
+
+- **[LOLOS] Kamus Planck: arti h dalam proses D2-diskret** — [dokumen](docs/PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md)  
+  *Langkah:* Menurunkan kamus satuan (Lema 21), relasi arcsin (Lema 22), dan skala energi bawaan (prereg a47bf2f4)  
+  *Hasil:* cτ/ℓ = 2√2κ = 0,4485; energi trio 3,06 ħc/ℓ; batas LHAASO memberi ℓ ≤ 3×10⁷ ℓ_P, sehingga trio tidak dapat dibaca langsung sebagai fermion yang dikenal.  
+  *Rujukan:* data [prereg_KamusPlanck_D2_2026-12-17.json](data/prereg_KamusPlanck_D2_2026-12-17.json), [KamusPlanck_hasil.json](data/KamusPlanck_hasil.json)
+
+- **[SEBAGIAN] Uji entropi keterjeratan vakum: mengunci ℓ/ℓ_P pada kristal K₄** — [dokumen](docs/PSI-SIG_UjiEntropiVakum_K4_2026-12-17.md)  
+  *Langkah:* Menghitung entropi keterjeratan vakum Dirac–Kähler menembus bidang datar (prereg 612a8985)  
+  *Hasil:* Hukum luas tepat; η = 0,250–0,311 pada lima potongan, sehingga ℓ/ℓ_P = 1,00–1,11 bersyarat pada V1 dan V2. Isotropi gagal sebagian, jadi hasilnya rentang.  
+  *Rujukan:* kode [entropi_vakum.py](kode/kristal_k4/entropi_vakum.py) · data [prereg_EntropiVakum_K4_2026-12-17.json](data/prereg_EntropiVakum_K4_2026-12-17.json), [EntropiVakum_hasil.json](data/EntropiVakum_hasil.json)
+
+- **[LOLOS] Uji isi energi rendah di bawah V1** — [dokumen](docs/PSI-SIG_UjiIsiIR_V1_K4_2026-12-17.md)  
+  *Langkah:* Mencacah moda tak bermassa di zona Brillouin di bawah aturan isi vakum V1 (prereg d0df003c)  
+  *Hasil:* Tepat delapan moda tak bermassa di Γ: dua medan Dirac tak bermassa, tanpa pengganda, kiralitas bersih nol.  
+  *Rujukan:* data [prereg_IsiIR_V1_K4_2026-12-17.json](data/prereg_IsiIR_V1_K4_2026-12-17.json), [IsiIR_hasil.json](data/IsiIR_hasil.json)
+
+- **[KAJIAN] Telaah Unifisika: mencari aturan kopling materi ke foton** — [dokumen](docs/Telaah_Unifisika_KoplingMateriFoton_2026-12-17.md)  
+  *Langkah:* Memetakan empat keluarga gagasan kopling ke kompleks sel K₄  
+  *Hasil:* Usulan aturan K-b: turunan luar kovarian dengan fase foton di tiap sisi.
+
+- **[LOLOS] Uji kopling materi–foton (aturan K-b)** — [dokumen](docs/PSI-SIG_UjiKoplingKb_K4_2026-12-17.md)  
+  *Langkah:* Memeriksa kovariansi gauge dan aras Landau di medan magnet lemah (prereg 04a1a164)  
+  *Hasil:* Kovarian gauge sampai ketelitian mesin; aras Landau relativistik E²ₙ = 2nB dengan c = 1. Jalur K₄ dengan K-b adalah elektrodinamika dua medan Dirac bermuatan sama, tak kiral.  
+  *Rujukan:* data [prereg_KoplingKb_K4_2026-12-17.json](data/prereg_KoplingKb_K4_2026-12-17.json), [KoplingKb_hasil.json](data/KoplingKb_hasil.json)
+
+- **[CAMPURAN] Uji Bocor Kiralitas** — [dokumen](docs/PSI-SIG_UjiBocorKiralitas_K4_2026-12-17.md)  
+  *Langkah:* Menghitung bagian ganjil-paritas polarisasi vakum untuk dua cara pengisian (prereg 5ee4ecd4, dua adendum)  
+  *Hasil:* Paritas umum (Lema 33) melindungi foton di bawah pengisian barisentrik (|h| ≤ 2,1×10⁻¹⁵); pengisian fluks rata bocor sekitar 9,6 orde di atas batas data. Data memilih cara pengisian.  
+  *Rujukan:* kode [kiral_lib.py](kode/kristal_k4/kiral_lib.py) · data [prereg_BocorKiralitas_K4_2026-12-17.json](data/prereg_BocorKiralitas_K4_2026-12-17.json), [adendum1_BocorKiralitas_K4_2026-12-17.json](data/adendum1_BocorKiralitas_K4_2026-12-17.json), [adendum2_BocorKiralitas_K4_2026-12-17.json](data/adendum2_BocorKiralitas_K4_2026-12-17.json), [BocorKiralitas_baris.json](data/BocorKiralitas_baris.json), [BocorKiralitas_hasil.json](data/BocorKiralitas_hasil.json)
+
+- **[RANCANGAN] Rancangan Uji Massa** — [dokumen](docs/Rancangan_UjiMassa_K4_2026-12-17.md)  
+  *Langkah:* Merumuskan uji bentuk, keunikan, dan sumber massa materi bermuatan  
+  *Hasil:* Dibekukan dengan perubahan tercatat sebagai prereg d9486009.  
+  *Rujukan:* kode [kiral_lib.py](kode/kristal_k4/kiral_lib.py)
+
+- **[CAMPURAN] Uji Massa: bentuk, keunikan, dan keamanan suku massa materi bermuatan** — [dokumen](docs/PSI-SIG_UjiMassa_K4_2026-12-17.md)  
+  *Langkah:* Mencari suku massa yang lolos simetri dan memeriksa bocor kiralitas serta penyaringan muatan (prereg d9486009, adendum 8bfd48b6)  
+  *Hasil:* Massa nol terkunci di teori sekarang; suku massa invarian rotasi hanya keluarga aS + bN dengan semua medan bermassa sama. Massa menuntut bahan baru, dan isinya dua fermion kembar.  
+  *Rujukan:* kode [massa_lib.py](kode/kristal_k4/massa_lib.py) · data [prereg_UjiMassa_K4_2026-12-17.json](data/prereg_UjiMassa_K4_2026-12-17.json), [adendum1_UjiMassa_K4_2026-12-17.json](data/adendum1_UjiMassa_K4_2026-12-17.json), [UjiMassa_baris.json](data/UjiMassa_baris.json), [UjiMassa_hasil.json](data/UjiMassa_hasil.json)
+
+- **[RANCANGAN] Daftar Periksa Pra-Registrasi** — [dokumen](docs/Daftar_Periksa_PraRegistrasi_2026-12-17.md)  
+  *Langkah:* Menyusun daftar periksa sesudah tujuh kesalahan rumusan dalam dua uji  
+  *Hasil:* Berlaku untuk setiap pra-registrasi sesudah 17 Desember 2026.
+
+- **[KAJIAN] Rekayasa balik dari Unifisika, putaran ketiga** — [dokumen](docs/Telaah_ReverseEngineering_Unifisika_Putaran3_2026-12-17.md)  
+  *Langkah:* Mencari teori dikenal yang menjadi keluaran utang massa sesudah Uji Massa  
+  *Hasil:* Lintasan terkuat: elektrodinamika kisi berfermion staggered, tempat massa lahir spontan pada kopling kuat.
+
+- **[RANCANGAN] Rancangan Uji Vakum Kopling Kuat** — [dokumen](docs/Rancangan_UjiKoplingKuat_K4_2026-12-17.md)  
+  *Langkah:* Merumuskan uji elektrostatika orde nol dan empat lema tangan (Lema 44 dan seterusnya)  
+  *Hasil:* Dibekukan sebagai prereg KoplingKuat tahap 1–2.
+
+### 18 Desember 2026
+
+- **[CAMPURAN] Uji Kopling Kuat: vakum memecah simetri sendiri, tetapi massanya bukan massa Dirac murni** — [dokumen](docs/PSI-SIG_UjiKoplingKuat_K4_2026-12-18.md)  
+  *Langkah:* Mencari pengisian separuh orbital dengan energi listrik terendah pada tiga varian (prereg tahap 1, v2, v3, tahap 2)  
+  *Hasil:* Vakum Néel minimum global tunggal di ketiga varian. Massa spontan orde nol bukan mS murni.  
+  *Rujukan:* kode [kuat_lib.py](kode/kristal_k4/kuat_lib.py) · data [prereg_KoplingKuat_K4_tahap1_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap1_2026-12-18.json), [prereg_KoplingKuat_K4_tahap1v2_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap1v2_2026-12-18.json), [prereg_KoplingKuat_K4_tahap1v3_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap1v3_2026-12-18.json), [prereg_KoplingKuat_K4_tahap2_2026-12-18.json](data/prereg_KoplingKuat_K4_tahap2_2026-12-18.json), [KoplingKuat_K4_I.json](data/KoplingKuat_K4_I.json), [KoplingKuat_K4_II.json](data/KoplingKuat_K4_II.json), [KoplingKuat_K4_P3.json](data/KoplingKuat_K4_P3.json), [KoplingKuat_gerbang_v3.json](data/KoplingKuat_gerbang_v3.json), [KoplingKuat_gerbang_v2.json](data/KoplingKuat_gerbang_v2.json)
+
+### 19 Desember 2026
+
+- **[KAJIAN] Telaah: arah Teori Idris dari Physical Principles of Quantum Information (Passarelli)** — [dokumen](docs/Telaah_Passarelli_InformasiKuantum_2026-12-19.md)  
+  *Langkah:* Menilai catatan kuliah informasi kuantum sebagai sumber alat dan kriteria  
+  *Hasil:* Tidak ada teori target; yang dipakai hanya alat.
+
+- **[CAMPURAN] Uji Dinding Domain: dua vakum Néel dihubungkan simetri eksak** — [dokumen](docs/PSI-SIG_UjiDindingDomain_K4_2026-12-19.md)  
+  *Langkah:* Memeriksa simetri yang menghubungkan ±Néel dan menghitung tegangan dinding (prereg tahap 1 v1–v4, tahap 2)  
+  *Hasil:* Konjugasi muatan C dan paritas umum memetakan +Néel ke −Néel (Lema 47–49); pemecahnya sekelas dengan massa tegas yang sudah ditutup (dilema, Akibat 50). Dinding netral bertegangan skala kisi.  
+  *Rujukan:* figur [ilustrasi_UjiDindingDomain_K4.png](figur/ilustrasi_UjiDindingDomain_K4.png) · kode [wall_lib.py](kode/kristal_k4/wall_lib.py) · data [prereg_DindingDomain_K4_tahap1_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1_2026-12-19.json), [prereg_DindingDomain_K4_tahap1v2_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1v2_2026-12-19.json), [prereg_DindingDomain_K4_tahap1v3_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1v3_2026-12-19.json), [prereg_DindingDomain_K4_tahap1v4_2026-12-19.json](data/prereg_DindingDomain_K4_tahap1v4_2026-12-19.json), [prereg_DindingDomain_K4_tahap2_2026-12-19.json](data/prereg_DindingDomain_K4_tahap2_2026-12-19.json), [DindingDomain_K4_hasil.json](data/DindingDomain_K4_hasil.json), [DindingDomain_gerbang_v4.json](data/DindingDomain_gerbang_v4.json), [DindingDomain_gerbang.json](data/DindingDomain_gerbang.json), [DindingDomain_gerbang_v3.json](data/DindingDomain_gerbang_v3.json)
+
+- **[CAMPURAN] Uji η kopling kuat: panjang sisi graf turun di bawah panjang Planck** — [dokumen](docs/PSI-SIG_UjiEtaKoplingKuat_K4_2026-12-19.md)  
+  *Langkah:* Menghitung koefisien hukum luas di sekitar vakum Néel lewat teori gangguan (prereg tahap 1, v2, tahap 2)  
+  *Hasil:* η(x) = κx² ln(1/x²) (Lema 51); di tepi wilayah sah η = 0,053–0,100, sehingga ℓ/ℓ_P = 0,46–0,63. Nilai C12 tidak tercapai di rezim yang memberi massa.  
+  *Rujukan:* data [prereg_EtaKoplingKuat_K4_tahap1_2026-12-19.json](data/prereg_EtaKoplingKuat_K4_tahap1_2026-12-19.json), [prereg_EtaKoplingKuat_K4_tahap1v2_2026-12-19.json](data/prereg_EtaKoplingKuat_K4_tahap1v2_2026-12-19.json), [prereg_EtaKoplingKuat_K4_tahap2_2026-12-19.json](data/prereg_EtaKoplingKuat_K4_tahap2_2026-12-19.json), [EtaKoplingKuat_K4_hasil.json](data/EtaKoplingKuat_K4_hasil.json), [EtaKoplingKuat_gerbang.json](data/EtaKoplingKuat_gerbang.json)
+
+- **[RANCANGAN] Rancangan Uji Satu Domain** — [dokumen](docs/Rancangan_UjiSatuDomain_K4_2026-12-19.md)  
+  *Langkah:* Merumuskan PSI-Angkat (alam semesta mulai sebagai salinan satu sel bibit) sebagai jalan keluar dinding domain  
+  *Hasil:* Dibekukan sebagai prereg SatuDomain tahap 1–2.
+
+- **[SEBAGIAN] Uji Satu Domain: angkatan informasi minimal bertahan hanya di kopling sangat kuat** — [dokumen](docs/PSI-SIG_UjiSatuDomain_K4_2026-12-19.md)  
+  *Langkah:* Mengukur suhu leleh tata Néel dan membandingkannya dengan kelebihan energi keadaan angkatan (prereg tahap 1, tahap 2 v1–v2)  
+  *Hasil:* Tata Néel meleleh pada T 30–90 kali di bawah celah loncat; satu domain bertahan hanya pada kopling sangat kuat, tempat ℓ/ℓ_P ≤ 0,27–0,35. Ketegangan dengan C12 menajam.  
+  *Rujukan:* kode [sd/ising.c](kode/kristal_k4/sd/ising.c), [sd/kmc.c](kode/kristal_k4/sd/kmc.c) · data [prereg_SatuDomain_K4_tahap1_2026-12-19.json](data/prereg_SatuDomain_K4_tahap1_2026-12-19.json), [prereg_SatuDomain_K4_tahap2_2026-12-19.json](data/prereg_SatuDomain_K4_tahap2_2026-12-19.json), [prereg_SatuDomain_K4_tahap2v2_2026-12-19.json](data/prereg_SatuDomain_K4_tahap2v2_2026-12-19.json), [SatuDomain_K4_hasil.json](data/SatuDomain_K4_hasil.json)
+
+- **[LOLOS] Uji Front Lieb–Robinson: tepi gelombang D2 bulat dalam 2%** — [dokumen](docs/PSI-SIG_UjiFrontLR_D2_2026-12-19.md)  
+  *Langkah:* Mengganti estimator sebaran massa dengan front-ε pada simulasi L = 150, T = 300 (prereg tahap 1, v2, tahap 2)  
+  *Hasil:* Front-ε isotrop dalam 2% dan terus membulat; rasio 1,055 lama milik sebaran massa. Vonis memakai T = 250 (tidak buta).  
+  *Rujukan:* figur [front_LR_D2.png](figur/front_LR_D2.png) · kode [hrw_d2_f32.py](kode/kristal_k4/hrw_d2_f32.py), [lr/lr_front.py](kode/kristal_k4/lr/lr_front.py) · data [prereg_FrontLR_D2_tahap1_2026-12-19.json](data/prereg_FrontLR_D2_tahap1_2026-12-19.json), [prereg_FrontLR_D2_tahap1v2_2026-12-19.json](data/prereg_FrontLR_D2_tahap1v2_2026-12-19.json), [prereg_FrontLR_D2_tahap2_2026-12-19.json](data/prereg_FrontLR_D2_tahap2_2026-12-19.json), [FrontLR_D2_hasil.json](data/FrontLR_D2_hasil.json)
+
+- **[KAJIAN] Telaah reverse engineering: era Planck dan awal alam semesta** — [dokumen](docs/Telaah_ReverseEngineering_EraPlanck_2026-12-19.md)  
+  *Langkah:* Mencari arah Teori Idris yang tersambung ke kosmologi skala Planck (R1–R3)  
+  *Hasil:* Tiga arah uji: batas kerapatan energi, pantulan, spektrum primordial.
+
+- **[CAMPURAN] Uji R1: batas kerapatan energi dari lingkaran energi proses D2** — [dokumen](docs/PSI-SIG_UjiR1_RhoMax_D2_2026-12-19.md)  
+  *Langkah:* Menurunkan batas energi satu-partikel dan kerapatan energi per sektor (prereg tahap 1, tahap 2)  
+  *Hasil:* Sektor fermion terbatas, ρ_max = 2,5–3,9 ρ_P; sektor foton Kogut–Susskind tak terbatas karena okupasinya tak terbatas.  
+  *Rujukan:* data [prereg_R1_RhoMax_tahap1_2026-12-19.json](data/prereg_R1_RhoMax_tahap1_2026-12-19.json), [prereg_R1_RhoMax_tahap2_2026-12-19.json](data/prereg_R1_RhoMax_tahap2_2026-12-19.json), [R1_RhoMax_hasil.json](data/R1_RhoMax_hasil.json)
+
+- **[RANCANGAN] Rancangan uji R3 + R2: spektrum fluktuasi primordial dari proses D2** — [dokumen](docs/Rancangan_UjiR3R2_SpektrumPrimordial_2026-12-19.md)  
+  *Langkah:* Membekukan mekanisme dan sasaran sebelum menghitung n_s atau r  
+  *Hasil:* Tahap A dijalankan sebagai Uji R3A.
+
+- **[LOLOS] Uji foton tautan kuantum pada kristal K₄** — [dokumen](docs/PSI-SIG_UjiFotonTautan_K4_2026-12-19.md)  
+  *Langkah:* Mengganti medan listrik bulat tak terbatas dengan tautan kuantum spin-½ (prereg tahap 1, v2, tahap 2)  
+  *Hasil:* Ruang Gauss-sah sama dengan penutupan dimer rapat jaring srs (Lema 64); energi foton per volume terbatas (Lema 65); fase Coulomb 3D dengan p = 1,022, isotrop sampai 1,7%.  
+  *Rujukan:* kode [ql/build.py](kode/kristal_k4/ql/build.py), [ql/worm.c](kode/kristal_k4/ql/worm.c) · data [prereg_FotonTautan_K4_tahap1_2026-12-19.json](data/prereg_FotonTautan_K4_tahap1_2026-12-19.json), [prereg_FotonTautan_K4_tahap1v2_2026-12-19.json](data/prereg_FotonTautan_K4_tahap1v2_2026-12-19.json), [prereg_FotonTautan_K4_tahap2_2026-12-19.json](data/prereg_FotonTautan_K4_tahap2_2026-12-19.json), [FotonTautan_K4_hasil.json](data/FotonTautan_K4_hasil.json)
+
+- **[GUGUR] Uji simetri C dan P pada waktu diskret D2** — [dokumen](docs/PSI-SIG_UjiCP_D2_2026-12-19.md)  
+  *Langkah:* Memeriksa apakah waktu diskret memecah kesetaraan ±Néel (prereg tahap 1, v2, tahap 2)  
+  *Hasil:* Hamiltonian efektif tetap kiral (Lema 69) dan Θ = PK simetri eksak (Lema 68), jadi Z₂ ±Néel eksak juga di waktu diskret. Jalan keluar 4 tertutup.  
+  *Rujukan:* kode [cp/cp_lib.py](kode/kristal_k4/cp/cp_lib.py) · data [prereg_CP_D2_tahap1_2026-12-19.json](data/prereg_CP_D2_tahap1_2026-12-19.json), [prereg_CP_D2_tahap1v2_2026-12-19.json](data/prereg_CP_D2_tahap1v2_2026-12-19.json), [prereg_CP_D2_tahap2_2026-12-19.json](data/prereg_CP_D2_tahap2_2026-12-19.json), [CP_D2_hasil.json](data/CP_D2_hasil.json)
+
+- **[GUGUR] Uji muatan latar foton tautan kuantum** — [dokumen](docs/PSI-SIG_UjiLatarFoton_K4_2026-12-19.md)  
+  *Langkah:* Memasang tautan kuantum pada 84 ikatan graf orbital dengan muatan latar setengah-ganjil (prereg tahap 1, tahap 2)  
+  *Hasil:* Latar menata sektor sisi–muka tetapi merusak tata Néel; P1 gugur di ketiga varian, jadi latar seragam tidak memilih satu tanda Néel.  
+  *Rujukan:* data [prereg_LatarFoton_K4_tahap1_2026-12-19.json](data/prereg_LatarFoton_K4_tahap1_2026-12-19.json), [prereg_LatarFoton_K4_tahap2_2026-12-19.json](data/prereg_LatarFoton_K4_tahap2_2026-12-19.json), [LatarFoton_K4_hasil.json](data/LatarFoton_K4_hasil.json), [gerbang_LatarFoton.json](data/gerbang_LatarFoton.json)
+
+- **[KAJIAN] Telaah usulan Pak Syams: satu entitas dasar, dan kesetaraan informasi–energi** — [dokumen](docs/Telaah_Usulan_InformasiEnergi_2026-12-19.md)  
+  *Langkah:* Menelaah usulan entitas dasar tunggal dan kaitan informasi dengan energi  
+  *Hasil:* Rata-rata waktu isi tiap sel menuju ½ (Lema 75); bahan untuk definisi Driston dan uji relaksasi.  
+  *Rujukan:* data [cek_deskriptif_InformasiEnergi.json](data/cek_deskriptif_InformasiEnergi.json)
+
+- **[NASKAH] Driston: entitas dasar Teori Idris I (definisi jalur K₄)** — [dokumen](docs/Definisi_Driston_K4_2026-12-19.md)  
+  *Langkah:* Mendefinisikan Driston sebagai satu sel kompleks kristal K₄ pembawa satu bit  
+  *Hasil:* Empat jenis, 20 Driston per sel satuan; ruang, waktu, energi, dan partikel dibaca dari hubungan dan proses atas Driston.  
+  *Rujukan:* figur [ilustrasi_Driston.png](figur/ilustrasi_Driston.png)
+
+- **[SEBAGIAN] Uji Relaksasi Driston** — [dokumen](docs/PSI-SIG_UjiRelaksasiDriston_2026-12-19.md)  
+  *Langkah:* Mengukur apakah isi Driston menuju ½ detak demi detak (prereg tahap 1, tahap 2)  
+  *Hasil:* Bit awal larut, tetapi ekornya meluruh dengan pangkat sekitar 1, bukan 3/2 seperti ramalan generik.  
+  *Rujukan:* figur [relaksasi_Driston.png](figur/relaksasi_Driston.png) · kode [relaks/relaks_lib.py](kode/kristal_k4/relaks/relaks_lib.py), [relaks/run_relaks.py](kode/kristal_k4/relaks/run_relaks.py) · data [prereg_RelaksasiDriston_tahap1_2026-12-19.json](data/prereg_RelaksasiDriston_tahap1_2026-12-19.json), [prereg_RelaksasiDriston_tahap2_2026-12-19.json](data/prereg_RelaksasiDriston_tahap2_2026-12-19.json), [RelaksasiDriston_delta.csv](data/RelaksasiDriston_delta.csv), [RelaksasiDriston_hasil.json](data/RelaksasiDriston_hasil.json)
+
+- **[CAMPURAN] Uji Ulang Relaksasi Driston: pemisahan sektor, waktu panjang, dan daftar nada** — [dokumen](docs/PSI-SIG_UjiRelaksasiDriston2_2026-12-19.md)  
+  *Langkah:* Memecah relaksasi per sektor (Lema 77) dan menghitung sampai 400 detak pada kisi 256³ (prereg tahap 1, tahap 2, adendum)  
+  *Hasil:* Ramalan "peralihan" gugur untuk sektor skalar (pangkat 1,03); penyebabnya nilai eigen ±1 yang bertahan pada empat keluarga bidang (Lema 78). Sektor foton sebagian.  
+  *Rujukan:* figur [nada_Driston.png](figur/nada_Driston.png) · kode [relaks/cepat_lib.py](kode/kristal_k4/relaks/cepat_lib.py), [relaks/run_hist.py](kode/kristal_k4/relaks/run_hist.py), [relaks/run_hist_acak.py](kode/kristal_k4/relaks/run_hist_acak.py) · data [prereg_RelaksasiDriston2_tahap1_2026-12-19.json](data/prereg_RelaksasiDriston2_tahap1_2026-12-19.json), [prereg_RelaksasiDriston2_tahap2_2026-12-19.json](data/prereg_RelaksasiDriston2_tahap2_2026-12-19.json), [adendum1_RelaksasiDriston2_2026-12-19.json](data/adendum1_RelaksasiDriston2_2026-12-19.json), [RelaksasiDriston2_delta.csv](data/RelaksasiDriston2_delta.csv), [RelaksasiDriston2_hasil.json](data/RelaksasiDriston2_hasil.json), [RelaksasiDriston2_lema78.json](data/RelaksasiDriston2_lema78.json), [gerbang_RelaksasiDriston2.json](data/gerbang_RelaksasiDriston2.json)
+
+- **[GUGUR] Uji R3 tahap A: dapatkah dispersi D2 saja memberi spektrum primordial hampir datar?** — [dokumen](docs/PSI-SIG_UjiR3A_SpektrumDispersi_2026-12-19.md)  
+  *Langkah:* Menghitung dimensi spektral UV dan kemiringan spektrum vakum dari dispersi D2 (prereg tahap 1, tahap 2)  
+  *Hasil:* Dimensi spektral ruang D2 menuju 0 di UV (Lema 80); n_s − 1 tidak pernah turun di bawah 2 di 303 arah (Lema 81). Keluarga "spektrum hampir datar dari dispersi D2 tanpa pemuaian" tertutup; ramalan Claude bahwa ia gagal lolos.  
+  *Rujukan:* figur [R3A_kemiringan_spektrum.png](figur/R3A_kemiringan_spektrum.png) · kode [primordial/prim_lib.py](kode/kristal_k4/primordial/prim_lib.py) · data [prereg_R3A_SpektrumDispersi_tahap1_2026-12-19.json](data/prereg_R3A_SpektrumDispersi_tahap1_2026-12-19.json), [prereg_R3A_SpektrumDispersi_tahap2_2026-12-19.json](data/prereg_R3A_SpektrumDispersi_tahap2_2026-12-19.json), [R3A_hasil.json](data/R3A_hasil.json), [gerbang_R3A.json](data/gerbang_R3A.json)
+
+- **[RANCANGAN] Rumusan postulat kunci Teori Idris I** — [dokumen](docs/Rumusan_Postulat_Kunci_2026-12-19.md)  
+  *Langkah:* Menuliskan postulat yang berdiri dengan titik gugurnya, lalu merumuskan dua postulat yang belum ada: aturan pemuaian dan asal massa  
+  *Hasil:* Angkatan tidak meregangkan gelombang (Lema 82), jadi PSI-Angkat saja memberi alam yang tidak memuai. Dua paket postulat yang konsisten disusun untuk dipilih.
+
+- Neraca v48, register status klaim v48, Daftar Utang konsolidasi ke-31, dan makalah-master versi 82 dijahit di Project, lalu diimpor ke repositori bersama papan skor mekanis `kode/papan_skor_neraca_gen.py`. — [PSI-SIG_Daftar_Falsifikasi.md](docs/PSI-SIG_Daftar_Falsifikasi.md) · [STATUS_KLAIM.md](STATUS_KLAIM.md) · [PSI-SIG_Daftar_Utang_ToE.md](docs/PSI-SIG_Daftar_Utang_ToE.md) · [Teori_Idris_Makalah.md](docs/Teori_Idris_Makalah.md) · [papan_skor_neraca_gen.py](kode/papan_skor_neraca_gen.py)
+
+### 20 Desember 2026
+
+- **[NASKAH] Arsip kode, data hasil, figur, dan rekaman run fase Desember 2026** — [dokumen](docs/Arsip_Kode_Data_FaseDesember_2026-12-20.md)  
+  *Langkah:* Menyalin pustaka kode dan berkas antara dari lingkungan kerja ke `kode/kristal_k4/`, berkas hasil ke `data/`, figur ke `figur/`, dan rekaman run (log dan buku catatan 203 sel tanpa gambar) ke `kode/kristal_k4/`; menautkan tiap berkas ke dokumen yang menyebutnya  
+  *Hasil:* 44 berkas hasil, 7 figur, 18 berkas kode, dan rekaman run masuk repositori. Hash `cepat_lib.py` dan `prim_lib.py` cocok dengan yang dikutip dokumen ujinya. Batas: kode memakai path lingkungan kerja dan belum diuji dari klon bersih; data mentah besar (`*.npz`, `*.bin`) tidak ikut; papan skor dihitung dari ekstrak kolom status yang diperbarui tangan.  
+  *Rujukan:* figur [papan_skor_neraca.png](figur/papan_skor_neraca.png) · kode [kristal_k4](kode/kristal_k4), [papan_skor_neraca_gen.py](kode/papan_skor_neraca_gen.py)
+
 <a name="neraca"></a>
 ## Neraca falsifikasi per entri
 
-Tabel ini memuat ke-75 entri Daftar Falsifikasi pada versi terakhirnya (v37, 2 Desember 2026), dengan tanggal entri pertama tercatat dan setiap perubahan statusnya. Status dibaca dari penanda awal kolom status, bukan dari kolom kriteria gagal. Versi v1 memakai format status lain dan tidak dicacah, sehingga entri tertua tercatat mulai v2 (19 Juli 2026). Status DICABUT, baru di v37, berarti klaim ditarik karena masukannya gugur atau targetnya terpasang, tanpa vonis data. Temuan yang dijahit di v37 diringkas di bagian berikut.
+Tabel ini memuat ke-75 entri Daftar Falsifikasi pada versi v37 (2 Desember 2026); entri yang masuk sesudah v37 dan perubahan status sampai v48 (19 Desember 2026) tercatat di [Daftar Falsifikasi](docs/PSI-SIG_Daftar_Falsifikasi.md) dan belum dicacah ke tabel ini, dengan tanggal entri pertama tercatat dan setiap perubahan statusnya. Status dibaca dari penanda awal kolom status, bukan dari kolom kriteria gagal. Versi v1 memakai format status lain dan tidak dicacah, sehingga entri tertua tercatat mulai v2 (19 Juli 2026). Status DICABUT, baru di v37, berarti klaim ditarik karena masukannya gugur atau targetnya terpasang, tanpa vonis data. Temuan yang dijahit di v37 diringkas di bagian berikut.
 
 | entri | klaim | status di versi terakhir | tercatat pertama | perubahan status |
 |---|---|---|---|---|
@@ -1934,6 +2199,12 @@ Daftar ini memuat pembalikan yang tercatat di neraca sendiri dan temuan sesudah 
 - **19 November 2026** — Dalam makalah PSI v1.0, angka 3 ditanggung PSI V (penutup abelian maksimal), bukan PSI III–IV; lantai β₁ ≥ 3 terbukti tanpa memerlukan minimalitas. Urutan-lahir pembawa pejalan-acak bukan urutan kausal manifold (KJ1); masuk neraca v37 sebagai B23. — [PSI-SIG_Dosir_MakalahPSI_v1.md](docs/PSI-SIG_Dosir_MakalahPSI_v1.md) · [PSI-SIG_ArsitekturDuaPanah_KJ1.md](docs/PSI-SIG_ArsitekturDuaPanah_KJ1.md)
 - **27 November 2026** — Verifikasi telaah ilmiah: limit penggaris torus-4D yang tertulis adalah 4 − 4,95×10⁻⁹, bukan tepat 4 seperti tertulis pada 27 Oktober. Kelebihan terkoreksi (d_s − 4 + δ_u)L² → 91,587 sesuai prediksi 2π²⟨1/c⟩; vonis A8 tidak berubah. — [torus_koreksi.json](data/torus_koreksi.json)
 - **2 Desember 2026** — Rekomendasi pasca-telaah 27 November menulis bahwa kristal K₄ bebas tertolak faktor sekitar 4,7 oleh batas waktu-tempuh LHAASO, sehingga ℓ ≤ 0,21 ℓ_P. Kanalnya keliru: di bawah identifikasi satu-simpul koreksi linearnya murni birefringen, sehingga batas yang mengikat adalah polarisasi, sekitar empat belas orde besaran lebih ketat; arah sumber juga tidak boleh diabaikan. Pra-registrasi D13 salah menyebut penulis *Phys. Rev. D* 109, L081501 (Piran dan Ofengeim, bukan Finke dan Razzaque); angkanya benar. — [PSI-SIG_LIV_K4_Ramalan.md](docs/PSI-SIG_LIV_K4_Ramalan.md)
+
+- **13 Desember 2026** — Klaim telaah rekayasa balik bahwa D13 dapat gugur lewat birefringen QCA tersalip sesudah makalah D'Ariano–Perinotti dibaca: foton QCA tidak membelah helisitas. — [Telaah_ReverseEngineering_Unifisika_2026-12-13.md](docs/Telaah_ReverseEngineering_Unifisika_2026-12-13.md)
+- **17 Desember 2026** — Prinsip girth maksimum sebagai pengganti PSI V gugur: penutup nilpoten langkah-2 dari K₄ bergirth 20 (Lema 12). — [Telaah_Menyeluruh_Teori_Idris_2026-12-17.md](docs/Telaah_Menyeluruh_Teori_Idris_2026-12-17.md)
+- **17 Desember 2026** — Konjektur C-a4 (a₄ universal antarsektor sebagai ciri kristal K₄) turun menjadi sifat generik kisi tetangga-terdekat oleh uji pemisah intan. — [PSI-SIG_UjiL1c_Bukti_dan_Pemisah_2026-12-17.md](docs/PSI-SIG_UjiL1c_Bukti_dan_Pemisah_2026-12-17.md)
+- **17 Desember 2026** — Laju jalan 1/√6 sebagai laju program diganti 2κ di bawah PSI VI′-M. Vonis "gagal sebagian" R6 Uji D2-diskret dikoreksi menjadi lolos: kode fit memakai konvensi K₄ tanpa −3/5. — [PSI-SIG_UjiD2_WaktuDiskret_2026-12-17.md](docs/PSI-SIG_UjiD2_WaktuDiskret_2026-12-17.md) · [PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md](docs/PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md)
+- **19 Desember 2026** — Rasio front 1,055 yang menahan C10 di SEBAGIAN ternyata milik sebaran massa, bukan tepi pengaruh; front-ε bulat dalam 2% (vonis tidak buta). — [PSI-SIG_UjiFrontLR_D2_2026-12-19.md](docs/PSI-SIG_UjiFrontLR_D2_2026-12-19.md)
 
 ## Cara garis waktu ini dibuat
 

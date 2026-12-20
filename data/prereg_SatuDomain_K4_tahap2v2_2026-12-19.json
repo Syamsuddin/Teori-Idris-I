@@ -1,0 +1,30 @@
+{
+ "cacat_v1": [
+  "lantai grid 0.01 dipilih tanpa mengetahui skala energi tukar (0.03); 'tak ada silang di grid' disamakan dengan 'tak ada transisi'",
+  "kriteria silang pertama tanpa syarat keberartian (U di sekitar 0 berderau +-0.03)"
+ ],
+ "dibekukan_utc": "2026-12-18T21:42:37.062729+00:00",
+ "id": "prereg_SatuDomain_K4_tahap2v2_2026-12-19",
+ "label": "TIDAK BUTA: dirancang sesudah melihat 18 titik pindai kasar I-1, L = 4",
+ "menggantikan": "tahap2 v1 sha 77b12d5c07916583ff35a864ad0854f49ad6ab6d18661ec30219f74a7b3a186b: DIHENTIKAN 19 Des 2026 sesudah 18 dari 120 titik pindai kasar (semua I-1, L = 4)",
+ "protokol": {
+  "dE_c": "bila Tc ada: E_4(Tc) - E_0 (interpolasi linear di log T). Bila tak ada Tc tetapi ada suhu T_dis dengan U_4 < 0.1 dan <|M|>_4 < 0.2: batas atas dE_c <= E_4(T_dis_min) - E_0, dengan T_dis_min suhu terendah yang memenuhi syarat itu",
+  "grid": "10 suhu log-rata dari 1e-4 sampai 1e-2; 2000 + 8000 sapuan; benih tetap",
+  "silang_berarti": "silang U_a - U_b (pasangan 2-4 dan 3-4) dihitung hanya bila maks(U_a, U_b) > 0.1 di kedua titik grid yang mengapit; Tc = rerata silang berarti pertama (dari suhu rendah) kedua pasangan, atau yang ada",
+  "sistem": "sama dengan v1 (supersel L = 2, 3, 4; I-1 dan I-ell; kode C yang lolos S3-S5; awal +Neel)",
+  "x_win": "sqrt(dE_c / Sigma); Sigma dari Lema 55 (I-1 295.76, I-ell 822.77; dihitung sebelum hasil MC, stage2_sigma.json)"
+ },
+ "ramalan": {
+  "T1": {
+   "isi": "ada fase tertata: U_4 > 0.5 di suhu terendah grid, kedua varian",
+   "titik_gugur": "U_4 < 0.1 di seluruh grid pada salah satu varian: tata Neel tak teramati sampai 1e-4"
+  },
+  "T2": {
+   "isi": "x_win < x_v kedua varian (x_v I-1 0.030429, I-ell 0.010758)",
+   "titik_gugur": "x_win >= x_v kedua varian"
+  }
+ },
+ "sha256_tahap1": "f92d52bc98a3b3fcbc244fcff9082e4e6725b205c2482b45df535c3f49400da7",
+ "vonis": "sama dengan v1; seluruh hasil berlabel tidak buta",
+ "yang_terlihat": "I-1, L = 4, T = 0.01 sampai 0.616: U antara -0.021 dan 0.029, <|M|> 0.023-0.056, E/sel 0.407-0.520 (Neel 0.3417). Ongkos tukar termurah dari Neel 0.0301, balik sel 0.123. Jadi grid v1 (lantai 0.01) berada di atas skala tata: kriteria 'silang pertama' akan memungut silang derau."
+}

@@ -1,0 +1,10 @@
+{
+ "diagnosis_kontrol_saja": "Tanpa K4: kontrol yang sama memberi h statik 2.05e-6 pada arah generik q sejajar (1,2,0), dan 1.7e-8 pada <100> untuk frekuensi tak nol. Kubik berjangkar acak memberi 6e-6 sampai 3e-5 pada <111>, cocok dengan sel-super sampai 1e-9. Jadi nol pada <111> dan <100> adalah akibat simetri arah kontrol itu, bukan kebutaan estimator. Gerbang lain: G0 selisih 0, 4 moda nol D, laju IR 1; G1 Ward 2.6e-14; G2 max|h| kubik 1.5e-17; G3 kemiringan -0.033755 lawan -0.033774 (rasio 0.9994).",
+ "dibekukan_utc": "2026-12-17T08:27:40.559007+00:00",
+ "gerbang_pengganti_G4p": "(i) Kontrol puntir 0.15, arah q sejajar (1,2,0) (theta = (1,2,0) 2pi/4), torus 4^3, puntiran batas (0.31, 0.47, 0.59): Pi perturbatif lawan sel-super, selisih relatif < 1e-5, dan |h| >= 1e-8. (ii) Kubik berjangkar acak (benih 20261217, amplitudo 0.15, baris dan kolom), arah <111>: syarat yang sama.",
+ "id": "adendum1_BocorKiralitas_K4_2026-12-17",
+ "induk_sha256": "5ee4ecd428f51455d5a5e35e570a71cdc816293a038f79de1f76ef8465d770c5",
+ "sebab": "Gerbang G4 menurut aturan beku: Pi perturbatif cocok dengan turunan kedua energi sel-super (selisih relatif 4.2e-10 pada <111>, 3.4e-8 pada <100>), TETAPI kontrol kiral (kubik, jangkar sisi dipuntir 0.15) memberi h statik nol pada kedua arah yang dibekukan (|h| < 3e-18). Klausul kepekaan tak terpenuhi, jadi sesuai aturan beku kontrol diganti lewat adendum ini SEBELUM ada tanggapan K4 yang dihitung.",
+ "tambahan_ukuran_K4": "Pelajaran dari kontrol: arah simetri tinggi dapat menyembunyikan girotropi. Karena itu satu arah generik ditambahkan untuk K4: 'gen', q sejajar (1,2,0), theta = m (1,1,3) 2pi/N, dengan m = 1,2 pada N = 64 dan m = 1 pada N = 32. Arah ini ikut dalam P1 (Bc nol) dan P2 (R tak nol pada sedikitnya satu dari empat arah); beta0 arah 'gen' = ekstrapolasi linear dalam q^2 dari m = 1,2.",
+ "yang_tidak_berubah": "Ambang (1e-8, 1e-6, konvergensi 10 persen), ramalan P0-P5, K1, K2, aturan vonis, dan batas data."
+}

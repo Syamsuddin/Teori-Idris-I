@@ -1,0 +1,107 @@
+{
+ "id": "prereg_UjiMassa_K4_2026-12-17",
+ "permintaan": "Pak Syams 17 Des 2026 17:07 WITA: 'kerjakan uji untuk U-Massa-Materi-Bermuatan'. Rancangan: Rancangan_UjiMassa_K4_2026-12-17.md (belum beku).",
+ "cek_dokumen": "Rancangan_UjiMassa_K4 (Lema 37-39, Akibat 40); PSI-SIG_UjiIsiIR_V1_K4 (Lema 26-28: 8 moda nol = jumlah bilangan Betti, c = 1, S antikomut H); PSI-SIG_UjiKoplingKb_K4 (Lema 30-31; tangga Landau); PSI-SIG_UjiBocorKiralitas_K4 (Lema 33 paritas umum; G = eps_ijk q_k Pi_ij/(2i|q|^2), h = G/(l|q|^2), chi = Pi_T/|q|^2; gerbang kubik: kemiringan d chi/d ln q = -N_D/(6 pi^2), N_D = 2). Modul dipakai ulang: kiral_lib.py (k4_complex, cubic_complex, Wvecs, bloch_D, grid, response, analyze), kompleks_k4.pkl, flags_k4.pkl, geom_k4.pkl, pembangun sel magnetik dari Uji K-b.",
+ "cek_pustaka": "Pecah simetri kiral spontan pada elektrodinamika: dalam hampiran quenched/tangga-pelangi ada kopling kritis alpha_c = pi/3 (sekitar 1,05); di bawahnya tidak ada massa dinamis (Gusynin, Schreiber, Sizer, Williams, arXiv:hep-th/9811184; Bashir & Pennington, arXiv:hep-ph/9407350; diperiksa lewat abstrak dan teks 17 Des 2026). alpha = 1/137 jauh di bawahnya. Ini hasil hampiran, bukan teorema; statusnya dicatat demikian.",
+ "cek_geometri_sebelum_beku": "Hanya posisi: kristal K4 (X, titik tengah sisi, pusat muka, pusat ubin, modulo kisi) dipetakan ke dirinya oleh tepat 24 rotasi sejati (24 matriks rotasi kubus berbeda, masing-masing dengan satu translasi), dan oleh 0 operasi tak sejati. Tak ada besaran spektral K4 bermassa yang dihitung sebelum pembekuan.",
+ "objek": "H_m(A) = H_A + m S, S = (-1)^derajat (+1 pada simpul dan muka, -1 pada sisi dan ubin). H_A: operator Hodge-Dirac kompleks sel dengan kopling K-b. Pengisian utama Bc (yang selamat dari Uji Bocor Kiralitas); R hanya kontrol kepekaan dan deskriptif. Satuan: hbar = c = 1, panjang dalam satuan koordinat kisi (l = 1/sqrt 2 untuk K4).",
+ "perubahan_dari_rancangan": [
+  "P2 dipertajam: ramalan tangan yang dibekukan adalah keluarga massa invarian-rotasi berdimensi 2 (S dan mitra ganjil-waktunya), M^2 skalar untuk seluruh keluarga (massa kembar), dan berdimensi 1 (= S) bila balik-waktu ditambahkan.",
+  "P5 diberi label jujur: (H_A + m S)^2 = H_A^2 + m^2 adalah identitas eksak; P5 menguji kode dan pembacaan, bukan teori.",
+  "P6: penduga diganti menjadi selisih dua massa dan dua q, supaya artefak kisi orde q^2 dan orde m^2 saling hapus; ambang 5% / 10% dipertahankan.",
+  "Lema 39 diperluas ke frekuensi tak nol lewat S x paritas umum (konjugasi muatan-paritas) dan balik-waktu."
+ ],
+ "arah": {
+  "K4": {
+   "100": [
+    -1,
+    -1,
+    1
+   ],
+   "110": [
+    0,
+    0,
+    2
+   ],
+   "111": [
+    1,
+    -1,
+    1
+   ],
+   "gen": [
+    1,
+    1,
+    3
+   ]
+  },
+  "kubik": {
+   "100": [
+    1,
+    0,
+    0
+   ],
+   "111": [
+    1,
+    1,
+    1
+   ],
+   "gen": [
+    1,
+    2,
+    0
+   ]
+  },
+  "catatan": "theta_q = 2 pi mq * vektor / N; q = T^{-1} theta_q. Untuk K4: 100 -> q sejajar (1,0,0), |q| = 2 pi mq/N; 110 -> (1,1,0); 111 -> (1,1,1), |q| = sqrt3 * 2 pi mq/N."
+ },
+ "gerbang": {
+  "G0_spektrum": "Kubik dan K4(Bc), 50 theta acak (seed 20261217), m = 0,1 dan 0,3: nilai eigen H(theta) + m S lawan +-sqrt(sigma^2 + m^2); lolos bila selisih maksimum < 1e-12.",
+  "G1_batas_m_nol": "Rutin respons bermassa pada m = 0 lawan kiral_lib.response: kubik puntir 0,15 (N = 16, arah gen, mq = 1) dan K4-R (N = 16, arah gen, mq = 1), x = 0; 0,25; 1; 4. Lolos bila ||dPi||/||Pi|| < 1e-10.",
+  "G2_sel_super_eksak": "Statik, m = 0,3: Pi perturbatif (kisi N = L = 4, puntir batas tau = (0,7; 1,9; 2,6)) lawan turunan kedua energi eksak -sum sqrt(sigma^2 + m^2) sel-super (Richardson, h = 0,02): kubik puntir 0,15 arah gen, dan K4-R arah gen. Lolos bila ||dPi||/||Pi|| < 1e-6 pada keduanya, dan untuk K4-R girotropi eksak |G| > 1000 kali selisih |dG| (penduga melihat bocor kiral bermassa bila ada).",
+  "G3_kalibrasi_P6_kubik": "Protokol P6 pada kisi kubik tanpa puntir (N_D = 2 diketahui): N = 64, m1 = 0,2, m2 = 0,4, statik. Y(q) = [chi_m1(q) - chi_m2(q)] - [chi_m1(q_ref) - chi_m2(q_ref)]; teori kontinu: chi_m1(q) - chi_m2(q) = (N_D/2 pi^2) int_0^1 x(1-x) ln[(m2^2 + x(1-x) q^2)/(m1^2 + x(1-x) q^2)] dx. Arah 100: mq = 1,2,3,4, acuan mq = 6. Arah 111: mq = 1,2,3, acuan mq = 4. Simpangan d_i = |Y_i - Yteori_i| / |Yteori(q terkecil)|. Lolos bila semua d_i <= 5%. Konvergensi kisi: N = 32 (arah 100, mq = 1,2, acuan 3) lawan N = 64 (mq = 2,4, acuan 6): beda relatif Y < 1%.",
+  "G4_medan_seragam_kubik": "Kubik, sel magnetik N = 240, satu kuantum fluks, m = 0,3: nilai eigen kuadrat H_A + m S lawan (nilai eigen D^dagger D dan D D^dagger) + m^2; lolos bila selisih maksimum < 1e-9.",
+  "G5_operator_simetri": "K4: untuk ke-24 rotasi, permutasi bertanda atas 20 orbital ditemukan dengan 0 suku tak terpetakan dan 0 konflik tanda; ||U_o(theta) D(theta) U_e(theta)^dagger - D(theta')|| < 1e-12 pada 5 theta acak per operasi. Kubik: hal yang sama untuk rotasi sejatinya.",
+  "G6_kalibrasi_aljabar": "Penduga ruang massa diterapkan pada aljabar luar kontinu Lambda(R^3) (Gamma_i = e_i wedge + iota_i, S = (-1)^derajat, 24 rotasi kubus bekerja pada bentuk). Nilai yang diketahui dari hitungan tangan: {Gamma_i, Gamma_j} = 2 delta_ij; ruang massa berdimensi 8 = 4 (komut S) + 4 (antikomut S); invarian rotasi 2; ditambah riil 1 (= S). Lolos bila keempat angka pulih.",
+  "G7_kepekaan_P3": "D(0) K4 + 1e-3 * matriks riil acak 10x10 (seed 20261217): cacah nilai singular < 1e-9 harus 0 (penduga cacah moda nol melihat moda yang terangkat).",
+  "aturan": "Gerbang kubik dan aljabar (G0 kubik, G1 kubik, G2 kubik, G3, G4, G6) dijalankan sebelum ramalan K4 mana pun. Bila sebuah gerbang gagal, ramalan yang bergantung padanya ditahan; diagnosis hanya pada kontrol; perbaikan lewat adendum bertanggal sebelum respons K4 terkait dihitung."
+ },
+ "ramalan_buta": {
+  "P1": {
+   "isi": "K4, titik Gamma. Z = basis riil 8 moda nol (4 genap, 4 ganjil). Gamma_i = Z^T (dH/dq_i) Z. Ramalan: {Gamma_i, Gamma_j} = 2 delta_ij (simpangan < 1e-9); ruang massa calM = {M Hermitian 8x8 : {M, Gamma_i} = 0 untuk i = 1,2,3} berdimensi riil 8; terbelah 4 (komut S) + 4 (antikomut S). Ambang rank 1e-9.",
+   "gugur": "cacah lain"
+  },
+  "P2": {
+   "isi": "W_g = wakilan ke-24 rotasi pada 8 moda nol. (a) karakter: derajat 0 dan 3 trivial; derajat 1 dan 2 = jejak matriks rotasi. (b) subruang calM yang invarian terhadap semua W_g berdimensi 2. (c) untuk basis M1, M2 subruang itu: M1^2, M2^2 sebanding identitas dan {M1, M2} sebanding identitas (simpangan relatif < 1e-9), jadi M^2 skalar untuk seluruh keluarga: massa kembar. (d) ditambah balik-waktu (M riil): berdimensi 1 dan sama dengan S pada moda nol (tumpang-tindih > 1 - 1e-9).",
+   "gugur": "(c) gagal: ada massa invarian dengan M^2 tak skalar, massa tak kembar mungkin. (b) > 2 atau (d) > 1: klaim keunikan Lema 38 gugur. (a) gagal: periksa operator (bukan vonis teori)."
+  },
+  "P3": {
+   "isi": "K4, 20 undian bobot acak positif per orbital (20 bobot, log-seragam di [1/4, 4], seed 20261217), dipasang dalam bentuk Hodge-Dirac d_p -> M_{p+1}^{1/2} d_p M_p^{-1/2}. Ramalan: pada setiap undian D(0) punya tepat 4 nilai singular < 1e-9 (8 moda nol H), dan nilai singular tak-nol terkecil > 1e-3.",
+   "gugur": "ada undian dengan cacah bukan 4: moda nol terangkat, massa dapat lahir dari bobot; Lema 37 gugur."
+  },
+  "P4": {
+   "isi": "K4-Bc, H + m S, m = 0,1 dan 0,3, N = 32, arah 100, 110, 111, gen, mq = 2 dan 4, x = 0; 0,25; 1; 4 (64 nilai). Ramalan: maks |h| < 1e-8. Syarat tambahan: Ward < 1e-9.",
+   "gugur": "maks |h| >= 1e-6: massa membocorkan kiralitas ke foton. Di antara 1e-8 dan 1e-6: ambigu."
+  },
+  "P5": {
+   "isi": "IDENTITAS (menguji kode dan pembacaan). K4-Bc dan K4-R, sel magnetik N = 120, satu kuantum fluks, m = 0,3: (a) nilai eigen kuadrat H_A + m S = nilai eigen (D^dagger D, D D^dagger) + m^2, selisih < 1e-9; (b) aras n = 1,2,3: (E^2 - m^2)/(2 n B) dalam 3% dari 1; (c) aras nol terbelah menjadi E dekat +m dan dekat -m dengan cacah sama.",
+   "gugur": "(a) atau (c) gagal: galat kode atau Lema 31 salah. (b) menyimpang > 3%."
+  },
+  "P6": {
+   "isi": "K4-Bc, protokol G3: N = 64, m1 = 0,2, m2 = 0,4, statik; arah 100: mq = 1,2,3,4, acuan 6; arah 111: mq = 1,2,3, acuan 4. Ramalan: semua d_i <= 5% terhadap rumus kontinu dengan N_D = 2 (dua medan Dirac bermuatan satu, bermassa sama m).",
+   "gugur": "ada d_i > 10%. Di antara 5% dan 10%: ambigu."
+  }
+ },
+ "deskriptif_tanpa_vonis": [
+  "K4-R bermassa (N = 32, m = 0; 0,1; 0,3, arah dan mq seperti P4): nilai h(0); R sudah gugur (B34), angka ini hanya untuk catatan.",
+  "Selisih mutlak chi_m1 - chi_m2 terhadap rumus kontinu (ofset konstan artefak kisi).",
+  "Dimensi operator Hermitian riil invarian-rotasi pada moda nol, dipilah menurut S."
+ ],
+ "aturan_vonis": {
+  "semua_P_lolos": "Bentuk massa tunggal sampai rotasi kiral, kembar, aman terhadap batas birefringen pada orde ini. Keluarga 'massa lahir dari bahan yang sudah ada' ditutup sebagai teorema (entri neraca kelas B). Jalan (a) hanya bertahan bersama (b).",
+  "P2c_gagal": "Massa tak kembar mungkin; matriks massanya menjadi sasaran berikut.",
+  "P4_gagal": "Massa membocorkan kiralitas; jalan (a) tertutup bila C12 dipegang.",
+  "P3_gagal": "Lema 37 salah; periksa bukti dan kode.",
+  "ambigu": "Nilai di antara ambang atau gerbang gagal: uji ulang dengan variabel dipisah; uji ulang yang dirancang sesudah melihat hasil diberi label tidak buta."
+ },
+ "dugaan_penulis": "P1-P6 lolos.",
+ "yang_tidak_dijawab": "Besar m (U-Hierarki-Massa); sumber m; pecah simetri spontan di luar hampiran yang dikutip."
+}

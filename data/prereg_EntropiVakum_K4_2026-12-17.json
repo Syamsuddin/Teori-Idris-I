@@ -1,0 +1,26 @@
+{
+ "akibat": "Dengan ell/ell_P terkunci (rentang), E_QG,2 = (1.7396..1.9073)/(ell/ell_P) E_P. Aturan L1b R4: D15 gugur bila min E_QG,2 < 6e-8 E_P.",
+ "cek_dokumen": "U6: hukum luas S ~ A di SIG; U7: eta medan-bebas non-universal (bergantung regulator). Di sini regulatornya kristal itu sendiri. Kamus Planck (a47bf2f4): E_QG,2 = (1.7396..1.9073) hbar c/ell; ell bebas.",
+ "dibekukan_utc": "2026-12-17T05:01:40.785225+00:00",
+ "gerbang": {
+  "G1": "model dimer melintasi potongan: S_potong = ln 2, selisih < 1e-10",
+  "G2": "rantai kritis 1D c=1: S_potong(2N) - S_potong(N) = (1/6) ln 2 dalam 2% (N=64->128)",
+  "G3": "jejak C_A = setengah cacah orbital (10 per sel), nilai eigen C_A dalam [0,1] (toleransi 1e-9)"
+ },
+ "hipotesis_tertulis": {
+  "V1_isi_vakum": "vakum = laut Dirac operator Hodge-Dirac D = d + delta pada kokantai kompleks sel (20 orbital/sel: 4 simpul, 6 sisi, 6 muka, 4 ubin), statistik fermion (Dirac-Kaehler); matriks korelasi C = (1 - sgn D)/2. Ini pilihan, bukan turunan (utang 'aturan isi vakum').",
+  "V2_identifikasi": "S_keterjeratan = S_Bekenstein-Hawking = A/(4 ell_P^2), hanya medan kompleks sel yang dihitung (tanpa graviton). Hipotesis gravitasi terinduksi, bukan teorema."
+ },
+ "id": "prereg_EntropiVakum_K4_2026-12-17",
+ "lema_deduktif": "Lema 25: sgn D hanya bergantung pada d0,d1,d2 kombinatorik; tidak bergantung pada bobot per-lapis (PSI VI'-M) maupun kappa, karena im d0 tegak lurus im d1^dagger dan im d1 tegak lurus im d2^dagger sehingga faktor polar terurai per sektor.",
+ "objek_dan_ukuran": "Potongan setengah-ruang sepanjang bidang kisi; reduksi dimensi: untuk tiap momentum sejajar (kisi titik-tengah Nk x Nk) rantai 1D sepanjang arah ketiga (cincin N3 sel, pelintir antiperiodik, daerah A = N3/2 sel, dua potongan, S dibagi 2). eta = <S_potong> * ell^2 / A_2D, ell^2 = 1/2 satuan koordinat. Orientasi: (110) lewat n3, n1, n2 (tiga potongan mikroskopik berbeda untuk bidang setara), (100), (111). Utama: N3=64, Nk=16.",
+ "permintaan": "Pak Syams 17 Des 2026 12:58 WITA: 'Ya kerjakan uji entropi' (mengunci ell/ell_P lewat entropi keterjeratan vakum).",
+ "ramalan_buta": {
+  "P1": "Lema 25: eta dengan bobot (2,1/4,2), (1,1,1), (5,0.1,0.3) sama, selisih relatif < 1e-8 (N3=32, Nk=6).",
+  "P2_hukum_luas": "|S(N3=96) - S(N3=64)|/S(64) < 2% pada (110)_n3, Nk=16. RUTE TERTUTUP bila > 5% (pelanggaran hukum luas).",
+  "P3_kisi": "|S(Nk=24) - S(Nk=16)|/S(16) < 2% pada (110)_n3, N3=64.",
+  "P4_orde": "eta dalam [0.05, 2] di semua potongan, sehingga ell/ell_P = 2 sqrt(eta) dalam [0.45, 2.83].",
+  "P5_isotropi": "rasio eta maks/min antar-orientasi (110),(100),(111): <= 1.15 'satu angka'; <= 1.5 'sebagian (rentang)'; > 1.5 'tak-universal, hanya orde besaran'. Sebaran antar tiga potongan (110) dilaporkan; > 15% berarti ketergantungan potongan mikroskopik dominan."
+ },
+ "vonis": "Rute 'ell/ell_P dari entropi' TEGAK BERSYARAT (pada V1, V2) bila gerbang lolos, P1-P4 lolos, dan P5 <= 1.5. Bila P5 > 1.5: hanya orde besaran. Bila P2 gagal: rute tertutup."
+}

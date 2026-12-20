@@ -1,0 +1,74 @@
+{
+ "batas": "termalisasi diandaikan (lolos T2-gugur adalah syarat cukup, bukan perlu); orde nol klasik; supersel kecil; varian II tidak dicakup",
+ "dibekukan_utc": "2026-12-18T21:23:46.856728+00:00",
+ "hasil_gerbang": {
+  "S1": {
+   "Tc": 4.507349159042066,
+   "catatan": "U12-U16 bersilang tiga kali karena derau (4.495, 4.514, 4.521); estimator memakai silang pertama. Klausul tidak mengatur silang ganda: cacat rumusan. Semua kombinasi silang tetap dalam 1%.",
+   "lolos": true,
+   "rel": 0.0009200578428313445,
+   "silang_12_16": [
+    4.4952675213184135,
+    4.513963994556184,
+    4.521496531933776
+   ],
+   "silang_8_16": [
+    4.519430796765718
+   ]
+  },
+  "S2": {
+   "d": {
+    "0.005": 0.001124535163885887,
+    "0.01": 0.004465698082519176,
+    "0.02": 0.017366870009768887
+   },
+   "lolos": true,
+   "nisbah": 3.9711502369456686
+  },
+  "S3": {
+   "a": 7.771561172376096e-16,
+   "b": 0.0,
+   "lolos": true
+  },
+  "S4": true,
+  "S5": {
+   "lolos": true,
+   "p": 0.6427044635243434
+  }
+ },
+ "id": "prereg_SatuDomain_K4_tahap2_2026-12-19",
+ "protokol": {
+  "Lema55": "Sigma = sum atas ikatan sel (kuat_lib.graph) |w_b|^2 / Delta_b, w_b koefisien Hodge-Dirac (2, 1/4, 2) dari suku k4_complex, Delta_b = kuat_lib.hop_gaps varian itu; x_win = sqrt(dE_c / Sigma)",
+  "Tc0": "rerata titik silang pertama U_2-U_4 dan U_3-U_4 pada pindai kasar (interpolasi linear di log T)",
+  "energi_klasik": "E_kl(T)/sel dari L = 4 pindai halus (interpolasi linear), E_kl(0) = energi Neel per sel; dE_c = E_kl(Tc) - E_kl(0)",
+  "pindai_halus": "12 suhu rata di [0.8 Tc0, 1.2 Tc0]; 4000 + 16000 sapuan; Tc = rerata titik silang pertama U_2-U_4 dan U_3-U_4 (bila salah satu tak ada, pakai yang ada)",
+  "pindai_kasar": "20 suhu log-rata dari 0.01 sampai 1.0; 2000 sapuan termalisasi + 10000 sapuan ukur; benih tetap per (varian, L, suhu)",
+  "sistem": "supersel K4 kubik dalam basis translasi, dims (L,L,L), L = 2, 3, 4 (160, 540, 1280 orbital); varian I-1 dan I-ell (bobot 1/panjang); G = pinv Laplacian supersel berbobot (kuat_lib.supercell, pinv_sym); kode MC C yang lolos S3-S5; awal +Neel di setiap suhu",
+  "x_v": "dari Uji Eta (prereg f93d95df): I-1 0.030429, I-ell 0.010758"
+ },
+ "ramalan": {
+  "T1": {
+   "isi": "transisi tata +-Neel pada suhu berhingga: U_2-U_4 dan U_3-U_4 bersilang di pindai kasar, kedua varian",
+   "jenis": "deskriptif-berisiko",
+   "titik_gugur": "tak ada silang di salah satu varian (M1 gugur langsung)"
+  },
+  "T2": {
+   "dasar": "taksiran tangan Rancangan §3: dE(x_v) berorde energi Neel per sel",
+   "isi": "x_win < x_v pada kedua varian",
+   "jenis": "ramalan buta terarah",
+   "titik_gugur": "x_win >= x_v pada kedua varian (seluruh wilayah sah kopling kuat aman satu domain)"
+  },
+  "T3": {
+   "isi": "Tc, dE_c, T_eff(x_v) (dari kurva E_kl), x_win/x_v, eta_pert(x_win) pada lima potongan C12 (rumus L51)",
+   "jenis": "deskriptif"
+  }
+ },
+ "sha256_tahap1": "f92d52bc98a3b3fcbc244fcff9082e4e6725b205c2482b45df535c3f49400da7",
+ "tahap": "2 (ramalan); belum ada besaran K4 pada suhu berhingga yang dihitung",
+ "vonis": {
+  "T1 gugur": "M1 gugur: tata Neel tak bertahan pada suhu berapa pun; entri B",
+  "T1 lolos, T2 gugur": "M1 konsisten di seluruh wilayah sah kopling kuat; PSI-Angkat layak diputuskan; entri A",
+  "T1 lolos, T2 lolos": "M1 hidup hanya di kopling lebih kuat dari x_win; ketegangan dengan ell ~ ell_P (R2) menajam; entri C aktif-berisiko",
+  "campuran (T2 berbeda antar varian)": "ambigu; dilaporkan dan diuji ulang dengan memisahkan variabel"
+ }
+}

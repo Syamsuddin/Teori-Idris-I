@@ -1,0 +1,18 @@
+{
+ "aturan_vonis": "Semua P lolos: latar seragam adalah pemecah ganjil-C yang memilih satu tanda Neel di seluruh semesta (jalan 2 C13 hidup, bersyarat model). P1 gugur: butir (ii) U-Foton-Tautan-Kuantum gugur untuk latar seragam. Ambang tidak digeser.",
+ "batas_dinyatakan": "Model campuran: hukum Gauss tautan spin-1/2 untuk syarat latar, energi Coulomb tak-kompak A37 untuk energi (di model spin-1/2 murni E^2 konstan). Varian II mengabaikan swa-energi di tempat. Tanda sigma adalah pilihan hukum (konvensi C), bukan hasil dinamika.",
+ "gerbang_lulus": "G1 dev<=3.4e-16, G2 0, G3 0, G4 nmin=2 Neel ketiga varian",
+ "induk_tahap1": "10d22f2506d69a1cb5ef255104b540b7d0d38d874159bb1e820ad0ce39410014",
+ "kontrol": {
+  "K1": "sigma=-1 memberi hasil cermin (minimum -Neel, Delta E sama), |dev|<=1e-10."
+ },
+ "konvensi": "sigma=+1: q_e=+1/2, q_f=-1/2, q_v=q_t=0. +Neel: rho=S/2 (v,f terisi; e,t kosong).",
+ "ramalan": {
+  "P1": "Pencarian habis satu sel (184756) dengan latar sigma=+1: minimum global TUNGGAL (nmin=1) dan sama dengan +Neel, untuk I-1, I-ell, II. Gugur bila nmin>1 atau minimum bukan +Neel di varian mana pun.",
+  "P2a": "Delta E = E(-Neel)-E(+Neel) > 0 per sel di ketiga varian. Gugur bila <=0 di salah satu.",
+  "P2b": "Delta E >= celah Neel A37 varian yang sama (0.02946 / 0.02236 / 0.08714). Gugur bila lebih kecil di salah satu varian (pembias lemah).",
+  "P3": "Superset 2x2x2 (160 orbital), anil 32 awal + turun serakah, sigma=+1: energi terendah = 8 x E(+Neel) dalam 1e-9 dan tak ada yang lebih rendah, ketiga varian. Gugur bila ada keadaan lebih rendah."
+ },
+ "uji": "Muatan Latar Foton Tautan Kuantum vs vakum Neel (K4), tahap 2: ramalan",
+ "waktu": "2026-12-19 09:48 WITA"
+}

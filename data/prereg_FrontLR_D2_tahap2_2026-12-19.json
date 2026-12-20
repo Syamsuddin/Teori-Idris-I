@@ -1,0 +1,36 @@
+{
+ "dibekukan_utc": "2026-12-18T22:50:26.887280+00:00",
+ "gerbang_tahap2": {
+  "K0": "keadaan (a): rasio massa 99% kerucut 20 derajat di T = 300 = 1.0570 +- 0.001 (mengulang v4)",
+  "Knorm": "|norma - 1| < 1e-4",
+  "Ktepi": "r_eps maks (p_eps = 1e-12) di T = 300 < r_in - 5 = 101.07 (tidak menyentuh batas periodik), kedua keadaan"
+ },
+ "id": "prereg_FrontLR_D2_tahap2_2026-12-19",
+ "label": "TIDAK BUTA (rasio front massa v4 sudah terlihat)",
+ "protokol": "lr_front.py (turunan skrip v4, langkah identik), L = 150, T = 300, titik periksa 100, 150, 200, 250, 300; keadaan (a) = keadaan v4; (b) = vektor acak ternormalisasi pada 84 flag sel asal (benih 20261219). p_eps = 1e-8, 1e-10, 1e-12; kerucut 20 dan 30 derajat; 48 arah Fibonacci.",
+ "ramalan": {
+  "K1": {
+   "dasar": "Proposisi 20: kerucut terluar ditentukan moda IR isotrop (laju 2 kappa = 0.3172 semua arah)",
+   "isi": "rasio front-epsilon kerucut 20 derajat di T = 300 <= 1.05 untuk p_eps = 1e-10 dan 1e-12, kedua keadaan",
+   "jenis": "ramalan terarah (tidak buta)",
+   "titik_gugur": "rasio > 1.05 untuk p_eps = 1e-12 pada salah satu keadaan"
+  },
+  "K2": {
+   "isi": "rasio front-epsilon (p_eps = 1e-12, 20 derajat) tidak naik dari T = 150 ke 200, 250, 300 (toleransi 0.002), kedua keadaan",
+   "titik_gugur": "naik lebih dari 0.002 di salah satu langkah"
+  },
+  "K3": {
+   "isi": "deskriptif: r_eps maks/T dan min/T lawan 2 kappa = 0.3172; dukungan lawan batas L56 6.633 T; perbandingan rasio front-epsilon dengan rasio massa 99%",
+   "jenis": "deskriptif"
+  }
+ },
+ "sha256_tahap1": {
+  "v1_tersalip": "8708b32c1c9b89299f5f34b4c2b96c1398ec4d148c8490bf28fb6082f0bfa1ab",
+  "v2_berlaku": "24a63ee05348b2e228f9cb3741f6845f5f802ec5f3832864c4340c8462c37075"
+ },
+ "vonis": {
+  "K1 dan K2 lolos": "dengan estimator yang dibatasi Lieb-Robinson, front proses D2 isotrop dalam 5% dan tidak makin lonjong; konjektur C-front ditopang (tidak buta). Apakah syarat front PSI VI' boleh dibaca dengan estimator ini adalah keputusan Pak Syams.",
+  "K1 gugur": "tepi gelombang pun lonjong lebih dari 5% di T = 300; bertentangan dengan pembacaan Proposisi 20 pada T berhingga; C-front melemah",
+  "campuran": "ambigu; diuji ulang dengan memisahkan variabel (keadaan, ambang)"
+ }
+}

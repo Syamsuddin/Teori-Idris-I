@@ -1,0 +1,31 @@
+{
+ "dibekukan_utc": "2026-12-17T03:21:20.474266+00:00",
+ "estimator_rekonstruksi": {
+  "N99(t)": "banyak situs terkecil (urut massa menurun) yang memuat >=0.99 massa; situs = sel (utama, semua jalan) dan simpul (hanya Grover/klasik, untuk G1).",
+  "V(T)": "sum_{t=1..T} N99(t)",
+  "catatan": "Kode v2 tidak tersedia di lingkungan ini; estimator direkonstruksi dari uraian neraca (volume intan dari situs yang memuat 99% massa). Karena itu ada gerbang kalibrasi G1.",
+  "d": "kemiringan log V terhadap log T pada T in [T_max/2, T_max]; kemiringan lokal di tiga jendela dilaporkan",
+  "rasio_front": "pada T_max: 48 arah Fibonacci, kerucut setengah-sudut 20 derajat, jari-jari pemuat 99% massa kerucut; rasio = maks/min",
+  "z": "1/kemiringan log R_rms terhadap log t pada [T_max/2, T_max]; posisi sel R(n)=n@Tm, koordinat dibuka ke [-L/2,L/2)"
+ },
+ "gerbang": {
+  "G0_uniter": "norma total tetap 1 dengan selisih < 1e-10 pada T_max (kedua jalan kuantum)",
+  "G1_kalibrasi": "Grover tingkat-simpul memulihkan v2: z dalam 1.006+-0.03 dan d dalam 3.805+-0.06; klasik: z dalam 2.0+-0.1, d dalam 2.49+-0.08. Bila G1 gagal: vonis U_D2 hanya relatif terhadap Grover dengan estimator yang sama (label: estimator tidak terkalibrasi ke v2).",
+  "G2_tepi": "massa pada jarak > 0.45*L*sqrt3 dari asal < 1e-6 pada T_max (tidak ada lilitan torus)"
+ },
+ "id": "prereg_HRW_v3_D2diskret_2026-12-17",
+ "induk": "C10 (H-RW v2, prereg 93998250, ambang dipakai ulang tanpa diubah); D2-diskret (prereg 65e62002)",
+ "objek": {
+  "kontrol_klasik": "jalan acak sederhana pada simpul, L=144, T_max=129.",
+  "kontrol_kuantum": "jalan Grover (Szegedy simpul-sisi, P=1/3, Q=1/2 = koin Grover + tukar-busur), L=144, T_max=129 (sama dengan v2), awal bintang simpul 0.",
+  "uji_utama": "U_D2 = (2Pi_ganjil-I)(2Pi_genap-I) pada 84 bendera/sel, bobot Lema 19, torus Z_L^3 (indeks sel), L=80, T_max=166 (jari-jari front setara Grover T=129: 129*0.4082/0.3172). Keadaan awal: bintang genap simpul 0 di sel asal. Amplitudo riil float64."
+ },
+ "permintaan": "Pak Syams, 17 Des 2026 11:19 WITA: uji apakah gelombang yang dilepas dari satu titik menyebar membentuk intan kausal berdimensi 4 di ruang nyata.",
+ "ramalan_dan_vonis_U_D2": {
+  "GUGUR": "z > 1.20, atau d di luar [3.70,4.30], atau rasio_front > 1.15",
+  "LOLOS": "z in [0.95,1.10] dan d(tingkat sel) in [3.85,4.15] dan rasio_front <= 1.05",
+  "SEBAGIAN": "selain itu",
+  "arah": "z ~ 1 (balistik), d -> 4 (1 waktu + 3 ruang), isotrop",
+  "pembanding_adil": "d dan rasio_front U_D2 dibandingkan dengan Grover tingkat-sel pada estimator yang sama (dicatat, bukan syarat vonis)"
+ }
+}

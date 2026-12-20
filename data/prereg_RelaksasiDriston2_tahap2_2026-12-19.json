@@ -1,0 +1,37 @@
+{
+ "uji": "Uji Ulang Relaksasi Driston (pemisahan sektor, waktu panjang, daftar nada), tahap 2: prediksi dan aturan vonis",
+ "waktu": "2026-12-19 10:25 WITA (alat waktu menunjukkan 10:24:46 sesaat sebelum berkas ini ditulis)",
+ "induk": {
+  "tahap1": "f8c1816309a1430c8146f6b4a96e03d04483347880cd283d13642bae2859cb2b",
+  "adendum1": "03fb0b5733206a7dc20d7fec14bdf582db997a03ffa035a0a21ae29a97535d00",
+  "cepat_lib": "367914e05e994a2de3eb342557d1d2f64214c4864f6d19f29453fa177b1740ae"
+ },
+ "gerbang": "G1 lulus (maks 1.6e-12; Lema 77 terpulihkan), G2 lulus (1.3e-7), G3 lulus (2.2e-7), G4 lulus (0.500, 1.003, 1.507), G5 gagal lalu G5' lulus sesudah adendum 1 (kubus 3D: letak 1.335, s = 0.41; pita 2D: letak 0.300, s = 0.01). Catatan kalibrasi: singularitas akar sejati terbaca s sekitar 0.4, bukan 0.5.",
+ "keadaan_buta": "Yang sudah terlihat: hanya selisih antar-kisi (G3) dan selisih terhadap uji pertama (G1, G2). BELUM dilihat: F(t) atau delta(t) pada t > 72, pangkat waktu panjang, periodogram, histogram, kerapatan keadaan. TIDAK BUTA (dari uji pertama): pangkat sekitar 1 pada t <= 72; frekuensi ekor 2.76 (simpul) dan 0.88 (sisi).",
+ "besaran": {
+  "data_waktu": "F_s, F_g, F_u dari histogram kisi teratur N = 256, t = 0..400 (F_N256.npz); pembanding N = 224",
+  "alpha_s, alpha_g": "cepat_lib.alpha_long(F_s), alpha_long(F_g): pangkat peluruhan pada t dalam [100, 400]",
+  "alpha_e": "alpha_long(delta_e), delta_e = -(F_s + F_g)/12 (Driston sisi; campuran dua sektor); deskriptif",
+  "w_s, w_g": "letak puncak periodogram cepat_lib.periodogram dari t F_s(t) dan t F_g(t) pada t = 100..400",
+  "eps_s, s_s, eps_g, s_g": "cepat_lib.sing_scale pada histogram ACAK (adendum 1), jendela cari [0.05, 1.95], sektor skalar dan foton",
+  "wf_s, wf_g": "cepat_lib.fold(eps_s), fold(eps_g): frekuensi ekor yang diramalkan fitur tertajam"
+ },
+ "prediksi_saya": "Bacaan (b), peralihan: pangkat sekitar 1 pada t <= 72 bukan hukum asimtotik. Pada t dalam [100, 400] kedua sektor meluruh dengan pangkat dekat 3/2, dan fitur tertajam kerapatan keadaan berjenis akar (singularitas van Hove generik 3D), bukan lompatan. Catatan jujur: prediksi pangkat 3/2 saya pada uji pertama (t <= 72) meleset.",
+ "aturan_vonis": {
+  "P1s": "alpha_s dalam [1.30, 1.70]: LOLOS (peralihan). alpha_s <= 1.15: GUGUR (hukum t^-1 atau lebih lambat bertahan). Selain itu: SEBAGIAN.",
+  "P1g": "sama untuk alpha_g.",
+  "P2s": "s_s dalam [0.30, 0.70]: LOLOS (akar). s_s <= 0.15: GUGUR (lompatan atau lebih tajam). Selain itu: SEBAGIAN. Ambang bawah 0.30 (bukan 0.35) dipasang SEBELUM data nyata dibuka karena kalibrasi G5' menunjukkan akar sejati terbaca 0.41.",
+  "P2g": "sama untuk s_g.",
+  "P3s": "|w_s - wf_s| <= 0.03: LOLOS (ekor memang berasal dari fitur tertajam). > 0.10: GUGUR. Selain itu: SEBAGIAN.",
+  "P3g": "sama untuk sektor foton.",
+  "kendali_K1": "alpha_s dan alpha_g dari N = 224 berbeda <= 0.02 dari N = 256; bila tidak, P1 tidak dinilai.",
+  "kendali_K2": "F_u = F_s (dualitas simpul-ubin yang tersirat G1-G3): maks |F_u - F_s| pada t = 0..400 dilaporkan; deskriptif."
+ },
+ "pemetaan_ke_ambiguitas": {
+  "peralihan_terbukti": "untuk suatu sektor: P1 dan P2 LOLOS.",
+  "nada_panjang_asimtotik": "untuk suatu sektor: P1 GUGUR dan P2 GUGUR, dengan P3 tidak GUGUR.",
+  "selain_itu": "SEBAGIAN; variabel yang belum terpisah disebutkan beserta uji ulangnya (aturan 7)."
+ },
+ "deskriptif": "amplitudo A pada jendela pertama dan terakhir; pangkat lokal dua jendela berturutan; letak dan s tiga fitur tertajam berikutnya; kerapatan keadaan per sektor (gambar).",
+ "aturan": "Ambang tidak digeser sesudah hasil keluar. Yang dirancang sesudah melihat hasil diberi label tidak buta."
+}

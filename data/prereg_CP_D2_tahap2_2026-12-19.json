@@ -1,0 +1,12 @@
+{
+ "nama": "Uji C/P pada waktu diskret D2 — tahap 2 (ramalan)",
+ "tanggal": "2026-12-19T01:32Z",
+ "tahap1_sha256": "69dfdda249a389bece904e050d44147c235abffa5e57a328b39a8e174d7796a6",
+ "status_gerbang": "G1 v2 (tidak buta) 2.6e-15 lolos; G2 6.97 lolos; G3 kebocoran 8.2e-15, uniter 1.2e-14 lolos; G4 1.8e-15 lolos. Momen per kelas proses diskret belum dihitung.",
+ "ramalan": {
+  "P1": "Lema 68 (Theta=P K melindungi Z2 di waktu diskret): rel_k proses diskret <= 1e-10 untuk k=1..6 pada N=12. Gugur (jalan keluar 4 TERBUKA: D2 memecah +-Neel) bila rel_k >= 1e-6 untuk suatu k; ambigu di antaranya (uji ulang N=16).",
+  "P2": "waktu diskret mematahkan kiralitas S: fraksi norma lompatan sekelas ||P_col h P_col||_F^2+||P_row h P_row||_F^2 dibagi ||h||_F^2 (rata-rata BZ) >= 1e-3. Gugur bila < 1e-6 (maka C berbasis S masih berlaku)."
+ },
+ "catatan": "Momen ganjil per orbital nol identik untuk h_eff imajiner antisimetrik (U real); yang membedakan hanya momen genap per kelas. Konvergensi N=16 dilaporkan deskriptif.",
+ "aturan_vonis": "P1 dan P2 menurut ambang; tidak digeser."
+}

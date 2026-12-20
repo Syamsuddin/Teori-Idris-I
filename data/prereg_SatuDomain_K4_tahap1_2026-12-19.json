@@ -1,0 +1,41 @@
+{
+ "aturan": "Bila semua lolos, tahap 2 (ramalan T1-T3 dari Rancangan §4) dibekukan dengan sha ini. Bila gagal, rumusan diperbaiki dan tahap 1 dibekukan ulang dengan riwayat.",
+ "dibekukan_utc": "2026-12-18T21:21:40.676568+00:00",
+ "gerbang": {
+  "S1": {
+   "estimator": "T_c = rerata titik silang U_8-U_16 dan U_12-U_16 (interpolasi linear di grid)",
+   "jenis": "kalibrasi estimator T_c",
+   "nilai_diketahui": "T_c = 4.5115",
+   "objek": "Ising kubik sederhana tetangga terdekat J = 1, periodik, L = 8, 12, 16; Metropolis acak-berurutan; T = 4.40, 4.42, ..., 4.62; 5000 sapuan termalisasi + 20000 sapuan ukur; benih tetap",
+   "titik_gugur": "|T_c - 4.5115| / 4.5115 > 0.01"
+  },
+  "S2": {
+   "jenis": "kalibrasi Lema 55",
+   "nilai_diketahui": "<N|H|N> - E_0 = x^2 sum_b 1/Delta_b + O(x^4), Delta_b = E_diag(N dengan loncat b) - E_diag(N); simpangan relatif d(x) hilang sebagai x^2",
+   "objek": "rantai Schwinger kisi terbuka N = 12 (sama dengan J1 Uji Eta): H = x sum (c+_{n+1} c_n + h.c.) + (1/2) sum_{n=0}^{N-2} E_n^2, E_n = -1/4 + sum_{k<=n}(n_k - 1/2); Neel = situs genap terisi",
+   "titik_gugur": "d(0.005) >= 0.01, atau d(0.01)/d(0.005) di luar [3, 5]"
+  },
+  "S3": {
+   "jenis": "uji kode",
+   "nilai_diketahui": "(a) E(Neel)/sel = 41/120; (b) energi yang dilacak inkremental = 1/2 rho^T G rho dihitung langsung",
+   "objek": "(a) G = pinv Laplacian supersel K4 2x2x2 varian I-1; (b) MC C pada supersel itu, T = 0.5, 10^5 gerakan dari Neel",
+   "titik_gugur": "(a) selisih > 1e-6; (b) selisih relatif > 1e-8"
+  },
+  "S4": {
+   "jenis": "uji kode",
+   "nilai_diketahui": "+1 di +Neel, -1 di -Neel",
+   "objek": "parameter tata M pada supersel 2x2x2",
+   "titik_gugur": "selisih > 1e-12"
+  },
+  "S5": {
+   "jenis": "uji keseimbangan rinci",
+   "nilai_diketahui": "frekuensi = Boltzmann eksak",
+   "objek": "sistem mainan 8 orbital, 2 sel x 4, 4 terisi (70 keadaan), G acak simetris definit positif (benih 7), S = (+,-,+,-) per sel, T = 1; kode C yang sama; 2x10^5 sampel tiap 20 gerakan",
+   "titik_gugur": "uji chi^2 p < 0.01"
+  }
+ },
+ "id": "prereg_SatuDomain_K4_tahap1_2026-12-19",
+ "model_MC": "energi E = 1/2 rho^T G rho, rho_x = +-1/2, netral global (setengah orbital terisi); suhu T dalam satuan g^2 = 1. Gerakan: (i) balik sel (rho -> -rho pada satu sel) dengan peluang 0.1, ditolak bila sel tidak setengah terisi; (ii) tukar pasangan: pilih orbital i seragam, j seragam di sel yang sama (peluang 0.5) atau di seluruh sistem (0.5), ditolak bila rho_i = rho_j. Metropolis. Parameter tata M = sum_x rho_x S_x / (10 N_sel); kumulan Binder U = 1 - <M^4>/(3 <M^2>^2). Ditulis dalam C (gcc -O3).",
+ "permintaan": "Pak Syams 19 Des 2026 05:20 WITA: 'Ya kerjakan' atas Rancangan_UjiSatuDomain_K4_2026-12-19.md (bacaan M1, PSI-Angkat kandidat belum diterapkan, varian I-1 dan I-ell)",
+ "tahap": "1 (gerbang saja; belum ada besaran K4 berhingga-suhu yang dihitung)"
+}

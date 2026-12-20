@@ -1,0 +1,34 @@
+{
+ "check": {
+  "6": {
+   "max_abs_diag_h": 3.497202527569243e-15,
+   "E_neel_per_cell": -1.4981578401494984e-16,
+   "S_A": 19.631113773404813,
+   "excess_per_cell": 9.815556886702407,
+   "max_dev_timeavg_occ": 2.4424906541753444e-15,
+   "max_dev_mode_occ": 6.439293542825908e-15,
+   "eps_max": 1.7654086239490145
+  },
+  "10": {
+   "max_abs_diag_h": 4.635513517995311e-15,
+   "E_neel_per_cell": -1.2019348986550644e-16,
+   "S_A": 19.630790693967707,
+   "excess_per_cell": 9.815395346983854,
+   "max_dev_timeavg_occ": 2.886579864025407e-15,
+   "max_dev_mode_occ": 1.3100631690576847e-14,
+   "eps_max": 1.774341570556688
+  }
+ },
+ "kurs": {
+  "S_A_ref": 19.63074438377939,
+  "excess_hbar_over_tau": 9.815395346983854,
+  "per_orbital_hbar_over_tau": 0.4907697673491927,
+  "per_orbital_hbarc_over_ell": 1.0941640262481611,
+  "per_orbital_EP_lam1": 1.0941640262481611,
+  "per_orbital_EP_lam111": 0.9857333569803253,
+  "rho_over_rhoP_lam1": 1.9342224904605012,
+  "rho_over_rhoP_lam111": 1.2741322653542142,
+  "one_tick_gap_hbarc_over_ell": 7.004134923082293,
+  "arc_width": 3.548683141113376
+ }
+}

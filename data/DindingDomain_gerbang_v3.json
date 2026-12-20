@@ -1,0 +1,21 @@
+{
+ "H1": {
+  "dev": 1.7763568394002505e-14,
+  "lolos": true
+ },
+ "H2": {
+  "dev": 6.661338147750939e-16,
+  "lolos": true
+ },
+ "H3": {
+  "E_neel": 0.6666666666666661,
+  "hit": 2,
+  "E_dinding_tajam": 0.7006873568006668,
+  "terbaik_berpasak_berlawanan": 0.7006873612285993,
+  "lolos": false
+ },
+ "H4": {
+  "imag_maks": 0.0,
+  "lolos": true
+ }
+}

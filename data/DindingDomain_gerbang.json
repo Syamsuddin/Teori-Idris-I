@@ -1,0 +1,22 @@
+{
+ "H1": {
+  "dev": 1.4970843612035756,
+  "dev_supercellmatrix": 2.1371793224034263e-15,
+  "lolos": false
+ },
+ "H2": {
+  "dev": 0.0646563186409177,
+  "lolos": false
+ },
+ "H3": {
+  "E_neel": 0.6666666666666661,
+  "hit": 0,
+  "E_dinding_tajam": 0.7006873568006668,
+  "terbaik_berpasak_berlawanan": 0.7006873213772077,
+  "lolos": false
+ },
+ "H4": {
+  "imag_maks": 0.0,
+  "lolos": true
+ }
+}

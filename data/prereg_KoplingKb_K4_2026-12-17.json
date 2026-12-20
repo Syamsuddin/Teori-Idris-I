@@ -1,0 +1,33 @@
+{
+ "aturan_vonis": {
+  "ambigu": "Nilai di antara ambang (misalnya ada nilai di [0.3, 0.7] sqrt(2B) hanya pada satu ukuran): uji ulang dengan N = 960 sebelum vonis.",
+  "gugur": "P1 gagal: implementasi atau aturan tidak kovarian, uji tidak sah sampai diperbaiki (dicatat). P3 atau P4 gagal dengan gerbang lolos: K-b tidak memberi elektrodinamika yang benar pada kompleks [10^3]; entri kelas B.",
+  "sebagian": "P3/P4 lolos tetapi P5 gagal: kopling ada, tetapi bergantung pengisian; aturan pengisian menjadi utang dan K-b versi 'fluks rata' tidak istimewa.",
+  "tegak": "G0-G2 lolos dan P1, P1b, P3, P4, P5 lolos: 'K-b adalah kopling minimal yang kovarian gauge; di IR memberi 4 Weyl bermuatan satuan sama (elektrodinamika dua rasa, tak kiral)' TEGAK sebagai teorema konstruksi + numerik internal. Besar muatan (alpha) tetap bebas; foton masih medan latar."
+ },
+ "cek_dokumen": "Telaah_Unifisika_KoplingMateriFoton_2026-12-17.md (K-a..K-d, par. 3 syarat gugur, par. 5 rancangan); PSI-SIG_UjiIsiIR_V1_K4 (Lema 26-28: 8 moda tak bermassa = 4 Weyl, c = 1, S antikomut H); Uji D2 (bobot Hodge 2, 1/4, 2; |A_f|^2 = 8; sum A_f A_f^T = 16 I); PSI v1.1 par. 3c (V1, cakupan (a)). Modul dipakai ulang: kompleks_k4.pkl, flags_k4.pkl; geometri baru geom_k4.pkl (posisi realisasi standar, siklus muka, pusat sel) sudah dicek: |r_e|^2 = 1/2, |A_f|^2 = 8, sum A A^T = 16 I.",
+ "dibekukan_utc": "2026-12-17T05:59:30.684167+00:00",
+ "gerbang_kalibrasi": {
+  "G0": "B = 0, N = 6: spektrum sel-super K4 sama dengan gabungan spektrum Bloch H(theta) 20x20 pada momentum terlipat, selisih < 1e-9.",
+  "G1": "Kompleks kubik (= fermion staggered dengan fase Peierls, jawaban diketahui), N = 240, m = 1: cacah nilai eigen H dengan |E| < 0.3 sqrt(2B) tepat 4; tak ada nilai di [0.3, 0.7] sqrt(2B); E_1^2/(2B) dalam 3% dari 1.",
+  "G2": "Pengisian R: kesepuluh fase layang-layang tiap muka sama (selisih < 1e-10) dan jumlahnya = B . A_f."
+ },
+ "id": "prereg_KoplingKb_K4_2026-12-17",
+ "lema_deduktif": {
+  "Lema30_kovarian": "Untuk jangkar apa pun, H_A kovarian terhadap transformasi gauge kontinu chi(x): H_{A+grad chi} = G H_A G^dagger dengan G diagonal exp(i chi(jangkar)). Bukti: integral garis gradien = selisih nilai ujung. Koreksi delta tidak bergantung pada gauge karena hanya fungsi fluks.",
+  "Lema31_kelengkungan": "d_{1,A} d_{0,A} tidak nol: unsur matriksnya sebanding (exp(i fluks layang-layang) - 1). H_A tetap antikomut dengan S = (-1)^derajat. Pada A = 0 kembali ke H bebas.",
+  "Ramalan_IR": "Di medan lemah, 8 moda tak bermassa = 4 Weyl bermuatan satuan: aras Landau E_n^2 = 2 n B c^2 + k_z^2 c^2, c = 1, tiap aras n >= 1 memuat 4 m nilai singular per titik (k1,k2), dan aras nol memuat 4 m nilai eigen H dekat nol pada k_z = 0, dengan dispersi |E| = c k_z."
+ },
+ "objek": "Medan latar klasik seragam B, potensial A(x) = B (x.u) v. Tiap sel punya jangkar: simpul di posisinya, sisi di titik tengah, muka dan ubin di barisenter simpul-simpulnya. Operator: D_A[r,c] = bobot * tanda * exp(i int_{jangkar c}^{jangkar r} A.dl) sepanjang garis lurus, untuk ketiga jenis insidensi; H_A = [[0, D_A^dagger],[D_A, 0]]. Pengisian R (utama, 'fluks rata', yang disetujui): fase insidensi muka-sisi dikoreksi delta_k sehingga kesepuluh fluks layang-layang (v_k, m_k, c_f, m_{k-1}) di tiap muka sama, yaitu Phi_f/10; sum delta_k = 0. Rincian yang ditetapkan di sini (belum ada di telaah): insidensi ubin-muka memakai garis lurus antar-barisenter. Pengisian pembanding: Bc (barisentrik murni, tanpa delta) dan V (jangkar simpul: sisi di simpul ekor, muka di simpul pertama siklusnya, ubin di jangkar muka pertamanya).",
+ "permintaan": "Pak Syams 17 Des 2026 13:46 WITA (pakai Unifisika untuk mencari aturan kopling materi ke foton) dan 13:52 WITA (setuju: K-b sebagai calon aturan; syarat gugur U-Kopling-Materi-Foton diganti tiga butir).",
+ "ramalan_buta": {
+  "P1_gauge": "Momen spektral rerata-k Tr (D^dagger D)^p, p = 2,3,4 (N = 40, m = 1, kisi k 1x4x4) sama untuk dua gauge Landau berbeda dari medan yang sama (A = B x y-hat dan A = -B y x-hat), selisih relatif < 1e-9. GUGUR bila berbeda (syarat gugur 1).",
+  "P1b_isotropi": "Momen yang sama untuk B sejajar z dan B sejajar y (dipetakan rotasi lipat-3 kristal), selisih relatif < 1e-9.",
+  "P2_gauge_murni": "A konstan: spektrum = spektrum bebas pada theta_i -/+ A.e_i (satu tanda tetap untuk semua), selisih < 1e-9.",
+  "P3_Landau": "K4, pengisian R, m = 1, k = 0: untuk N = 240, E_n^2/(2 n B) dalam 3% dari 1 untuk n = 1,2,3, dengan tiap gugus berisi 4 nilai singular dan lebar gugus relatif < 3%; ekstrapolasi linear dalam B dari N = 120, 240, 480 untuk n = 1 memberi 1 +- 0.005. Di titik (k1,k2) = (1.0, 2.0) aras berubah < 1e-3 relatif. GUGUR bila tidak (syarat gugur 2).",
+  "P4_aras_nol": "Cacah nilai eigen H dengan |E| < 0.3 sqrt(2B) pada k = 0: tepat 4 m untuk (N,m) = (240,1), (480,1), (240,2); tak ada nilai di [0.3, 0.7] sqrt(2B). Pada k_z = 0.02 (N = 240, m = 1) keempat nilai itu menjadi |E| = k_z dalam 5%. GUGUR bila cacah lain (syarat gugur 2).",
+  "P5_pengisian": "Untuk Bc dan V: cacah aras nol sama (4 m); selisih E_1^2/(2B) terhadap R di bawah 0.05 pada N = 240 dan mengecil bersama B: rasio selisih N=120 terhadap N=240 dalam [1.5, 2.7], atau selisih < 1e-3 di keduanya. GUGUR bila selisih tidak mengecil (syarat gugur 3)."
+ },
+ "sel_super": "K4: kisi = Z a + Z L2 + Z L3 dengan a = (1,1,1), L2 = (0,2,0), L3 = (0,0,2); u = x, v = y (B sejajar z); N sel sepanjang a; syarat batas Bloch magnetik psi(x+N a) = exp(i k1) exp(i B N y) psi(x); kuantisasi B = pi m / N. Kubik: a = x, L2 = y, L3 = z, B = 2 pi m / N. Besaran yang dibaca: nilai eigen D^dagger D (blok genap) dan D D^dagger (blok ganjil).",
+ "ukuran": "Blok 10N x 10N; N sampai 480 (blok 4800). Benih tak dipakai (deterministik)."
+}
