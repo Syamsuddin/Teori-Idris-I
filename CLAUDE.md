@@ -32,8 +32,11 @@ Jangan berangkat dari papan skor atau dari klaim lama di makalah-master. Keadaan
   Papan skor dihitung mekanis oleh `kode/papan_skor_neraca_gen.py`; infografis README oleh
   `kode/build_readme_assets.py`. Perbarui neraca, register, dan aset itu dalam komit yang sama.
 - **Fase Desember (10–19 Des) dikerjakan di Project claude.ai, lalu diimpor 19 Desember.** Dokumen
-  dan pra-registrasi ada di `docs/` dan `data/`; kode, data hasil, dan figurnya **belum** ada di
-  repositori. Dokumen fase itu memakai nama berkas Project (mis. `STATUS_KLAIM_v38.md`,
+  dan pra-registrasi ada di `docs/` dan `data/`. Pustaka kode, data hasil, figur, dan rekaman run
+  ditambahkan 20 Desember: `kode/kristal_k4/` adalah cermin folder `.cache/` lingkungan kerja (rujukan
+  `.cache/X` di dokumen = `kode/kristal_k4/X`; `results/X` = `data/X` atau `figur/X`). Kodenya memakai
+  path lingkungan kerja dan **belum** dapat dijalankan langsung dari klon bersih; data mentah besar tidak
+  ikut (`docs/Arsip_Kode_Data_FaseDesember_2026-12-20.md`). Dokumen fase itu memakai nama berkas Project (mis. `STATUS_KLAIM_v38.md`,
   `Teori_Idris_Makalah_v82.md`); di repositori namanya stabil tanpa akhiran versi.
 - **Tulang punggung kini jalur PSI:** bibit K₄ (PSI III–IV), kristal K₄ (PSI V), proses D2
   (PSI VI′, VI′-M), Teorema 3+1 bersyarat. Utang terbuka utama: asal massa, aturan pemuaian,
@@ -72,10 +75,10 @@ Jangan berangkat dari papan skor atau dari klaim lama di makalah-master. Keadaan
 
 ```
 makalah/  PDF terbit: buku, sintesis, PSI v1.0, R4-Kesatuan, Norma Interferensi
-docs/     327 Markdown: makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
-kode/     59 berkas: modul tifpy, skrip uji, pembangun figur dan dosir
-data/     254 berkas: 82 pra-registrasi dan 4 adendum beku (prereg_*.json, adendum*.json) dan hasil (JSON/CSV)
-figur/    269 PNG hasil, masing-masing dengan keterangan metode di dalam gambar
+docs/     328 Markdown: makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
+kode/     59 berkas: modul tifpy, skrip uji, pembangun figur dan dosir; kristal_k4/ = cermin lingkungan kerja fase Desember (153 berkas)
+data/     298 berkas: 82 pra-registrasi dan 4 adendum beku (prereg_*.json, adendum*.json) dan hasil (JSON/CSV)
+figur/    276 PNG hasil, masing-masing dengan keterangan metode di dalam gambar
 ```
 
 **Mencari berkas: pakai `INDEX.md` lewat grep, jangan dibaca utuh (~190 KB).** Isinya: titik masuk,

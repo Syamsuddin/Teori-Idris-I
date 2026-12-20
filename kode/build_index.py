@@ -55,7 +55,7 @@ TOPIK = [
       r"UjiDindingDomain", r"UjiEtaKoplingKuat", r"UjiSatuDomain", r"UjiFrontLR", r"UjiR1_RhoMax",
       r"UjiFotonTautan", r"UjiCP_D2", r"UjiLatarFoton", r"UjiRelaksasiDriston", r"UjiR3A_", r"Definisi_Driston",
       r"^Rancangan_Uji", r"^Telaah_", r"Analisis_Jalur", r"Rangkuman_Sesi", r"Daftar_Periksa_PraRegistrasi",
-      r"Rumusan_Postulat_Kunci"]),
+      r"Rumusan_Postulat_Kunci", r"^Arsip_Kode_Data"]),
     ("dimensi", "Dimensi emergen, estimator, dan seleksi dimensi",
      "Fondasi PSI/SIG, kalibrasi estimator d_s, aturan tumbuh awal, uji seleksi-4D (statik, variasional, "
      "dinamis), dan finite-size scaling.",

@@ -4,7 +4,7 @@ build_readme_assets.py — membangkitkan gambar SVG untuk README.md di assets/.
 
     assets/header.svg    banner: graf informasi acak yang menata diri menjadi kisi
     assets/neraca.svg    infografis neraca falsifikasi versi terakhir dan perubahannya sejak v38
-    assets/fase.svg      garis waktu sebelas fase kerja (10 Juli – 19 Desember 2026)
+    assets/fase.svg      garis waktu sebelas fase kerja (10 Juli – 20 Desember 2026)
 
 Hanya pustaka standar Python; acak ber-seed sehingga keluaran deterministik.
 Jalankan dari root repositori:  python3 kode/build_readme_assets.py
@@ -248,7 +248,7 @@ def fase():
         ("8", "27 Agu–9 Sep", "Penyajian dan", "tinjauan luar"),
         ("9", "27 Okt–1 Nov", "Tinjauan menyeluruh,", "uji ulang"),
         ("10", "2 Nov–2 Des", "Audit, hasil negatif,", "PSI v1.0, neraca v37"),
-        ("11", "10–19 Des", "Kristal K4, proses D2,", "neraca v48"),
+        ("11", "10–20 Des", "Kristal K4, proses D2,", "neraca v48"),
     ]
     nd_fase = cacah_fase()
     assert len(nd_fase) == len(data), (nd_fase, len(data))
@@ -256,10 +256,10 @@ def fase():
     s = []
     w = s.append
     w(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
-      f'role="img" aria-label="Sebelas fase kerja Teori Idris, 10 Juli sampai 19 Desember 2026">')
+      f'role="img" aria-label="Sebelas fase kerja Teori Idris, 10 Juli sampai 20 Desember 2026">')
     w(f'<rect width="{W}" height="{H}" rx="16" fill="#ffffff" stroke="#d8dee9"/>')
     w(f'<text x="40" y="46" font-family="{FONT}" font-size="22" font-weight="700" fill="#111827">'
-      'Sebelas fase kerja, 10 Juli – 19 Desember 2026</text>')
+      'Sebelas fase kerja, 10 Juli – 20 Desember 2026</text>')
     w(f'<text x="{W - 40}" y="46" text-anchor="end" font-family="{FONT}" font-size="13" fill="#6b7280">'
       'lingkaran sebanding cacah dokumen per fase</text>')
     x0, x1, yl = 80, W - 80, 160

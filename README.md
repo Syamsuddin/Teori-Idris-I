@@ -94,7 +94,10 @@ Keadaan per 19 Desember 2026 (neraca v48, 119 entri):
 
 Dokumen, pra-registrasi, dan dokumen master fase Desember diimpor dari Project pada 19 Desember
 2026 (lihat [`CHANGELOG.md`](CHANGELOG.md)); sha256 setiap pra-registrasi dicocokkan dengan hash
-yang tercatat di dokumennya. Kode, data hasil, dan figur fase itu belum masuk repositori.
+yang tercatat di dokumennya. Pustaka kode, data hasil, figur, dan rekaman run fase itu ditambahkan pada
+20 Desember 2026 (`kode/kristal_k4/`, `data/`, `figur/`); kodenya belum dapat dijalankan langsung dari
+klon bersih dan data mentah besar tidak ikut (lihat
+[`docs/Arsip_Kode_Data_FaseDesember_2026-12-20.md`](docs/Arsip_Kode_Data_FaseDesember_2026-12-20.md)).
 Riwayat koreksi ada di bagian [Koreksi dan pembalikan](TIME_LINE.md#koreksi) pada garis waktu.
 
 ## Mulai dari mana
@@ -192,10 +195,10 @@ Keluarga tanda-tangannya dapat dihitung, dan angka 4 tidak pernah muncul di dala
 
 ```text
 makalah/        5 berkas   buku dan makalah terbit (PDF)
-docs/         327 berkas   makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
-figur/        269 berkas   figur hasil (PNG), masing-masing dengan keterangan metode di dalamnya
-kode/          59 berkas   skrip uji dan modul tifpy (Python, LaTeX, notebook)
-data/         254 berkas   86 pra-registrasi dan adendum beku dan hasil terhitung (JSON, CSV)
+docs/         328 berkas   makalah-master, neraca, dosir uji, bukti manual, kajian pustaka
+figur/        276 berkas   figur hasil (PNG), masing-masing dengan keterangan metode di dalamnya
+kode/          59 berkas   skrip uji dan modul tifpy (Python, LaTeX, notebook), dan kristal_k4/ (153 berkas fase Desember)
+data/         298 berkas   86 pra-registrasi dan adendum beku dan hasil terhitung (JSON, CSV)
 assets/                    gambar README (dibangkitkan kode/build_readme_assets.py)
 graphify-out/              graf pengetahuan dan tampilan 2D/3D-nya
 ```
