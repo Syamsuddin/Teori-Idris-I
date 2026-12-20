@@ -104,6 +104,7 @@ Riwayat koreksi ada di bagian [Koreksi dan pembalikan](TIME_LINE.md#koreksi) pad
 
 | tujuan | berkas |
 |---|---|
+| Agen AI: arah, peta akses, dan aturan yang mengikat | [`AGENTS.md`](AGENTS.md) · aturan lengkap di [`CLAUDE.md`](CLAUDE.md) |
 | Menilai program secara adil (baca ini **lebih dulu**) | [`STATUS_KLAIM.md`](STATUS_KLAIM.md) · [`docs/PSI-SIG_Daftar_Falsifikasi.md`](docs/PSI-SIG_Daftar_Falsifikasi.md) · [`docs/Naskah_HasilNegatif_DimensiEmergen.md`](docs/Naskah_HasilNegatif_DimensiEmergen.md) |
 | Vonis menyeluruh dan rekomendasi | [`docs/Teori_Idris_Tinjauan_Menyeluruh.md`](docs/Teori_Idris_Tinjauan_Menyeluruh.md) |
 | Tiga dimensi ruang dari graf (makalah PSI v1.0) | [`makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf`](makalah/Teori_Idris_Postulat_Supremasi_Informasi.pdf) · [dosir penilaiannya](docs/PSI-SIG_Dosir_MakalahPSI_v1.md) |

@@ -22,8 +22,9 @@ Label status: **GUGUR** 26, **LOLOS** 64, **SEBAGIAN** 17, **CAMPURAN** 93, **TA
 | pertanyaan | berkas |
 |---|---|
 | Gambaran program, konvensi, cara reproduksi | [README.md](README.md) |
-| Instruksi kerja untuk agen AI | [CLAUDE.md](CLAUDE.md) |
-| Klaim mana yang lolos, gugur, masih berisiko (neraca v36) | [docs/PSI-SIG_Daftar_Falsifikasi.md](docs/PSI-SIG_Daftar_Falsifikasi.md) |
+| Arah dan peta akses untuk agen AI (semua agen) | [AGENTS.md](AGENTS.md) |
+| Instruksi kerja lengkap untuk agen AI | [CLAUDE.md](CLAUDE.md) |
+| Klaim mana yang lolos, gugur, masih berisiko (neraca) | [docs/PSI-SIG_Daftar_Falsifikasi.md](docs/PSI-SIG_Daftar_Falsifikasi.md) |
 | Apa yang belum diturunkan dan penghalangnya | [docs/PSI-SIG_Daftar_Utang_ToE.md](docs/PSI-SIG_Daftar_Utang_ToE.md) |
 | Vonis menyeluruh per 27 Oktober 2026; mengapa 𝔻 = 0,035 gugur | [docs/Teori_Idris_Tinjauan_Menyeluruh.md](docs/Teori_Idris_Tinjauan_Menyeluruh.md) |
 | Jebakan klaim dimensi emergen; hukum (d_s − 4)L² → 2π²⟨1/c⟩ | [docs/Naskah_HasilNegatif_DimensiEmergen.md](docs/Naskah_HasilNegatif_DimensiEmergen.md) |

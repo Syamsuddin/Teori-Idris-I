@@ -2098,6 +2098,8 @@ Pekerjaan pindah dari Claude Science ke Project claude.ai. Titik berangkatnya di
   *Hasil:* 44 berkas hasil, 7 figur, 18 berkas kode, dan rekaman run masuk repositori. Hash `cepat_lib.py` dan `prim_lib.py` cocok dengan yang dikutip dokumen ujinya. Batas: kode memakai path lingkungan kerja dan belum diuji dari klon bersih; data mentah besar (`*.npz`, `*.bin`) tidak ikut; papan skor dihitung dari ekstrak kolom status yang diperbarui tangan.  
   *Rujukan:* figur [papan_skor_neraca.png](figur/papan_skor_neraca.png) · kode [kristal_k4](kode/kristal_k4), [papan_skor_neraca_gen.py](kode/papan_skor_neraca_gen.py)
 
+- Peta akses untuk agen AI ditulis di akar repositori: cara mengakses, urutan baca, peta pertanyaan ke berkas, dan ringkasan aturan yang mengikat. Aturan lengkap tetap di `CLAUDE.md`. — [AGENTS.md](AGENTS.md)
+
 <a name="neraca"></a>
 ## Neraca falsifikasi per entri
 
