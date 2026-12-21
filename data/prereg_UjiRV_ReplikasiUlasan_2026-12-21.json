@@ -1,0 +1,26 @@
+{
+  "id": "prereg_UjiRV_ReplikasiUlasan_2026-12-21",
+  "judul": "Uji RV: replikasi mandiri tiga hasil Ulasan_Idris_ToE_2026-12-21 (kode baru, bukan kode paket penelaah)",
+  "induk": "Ulasan_Idris_ToE_2026-12-21.md; paket Verifikasi_Idris (prereg penelaah sha256 59ba73810f559c2d...); neraca v51 D20; Lema 77, 78, 86; L1c Lema 14",
+  "kejujuran": "Agen sudah membaca ulasan dan hasil numerik penelaah (tabel nada, galat RMS 3,15% sampai 0,89%). Uji ini TIDAK BUTA terhadap angka penelaah; ia buta hanya dalam arti kode ditulis ulang dari rumus dan dijalankan sesudah berkas ini dibekukan. Belum ada sel replikasi yang dijalankan.",
+  "kontrol": {
+    "G1": "rata-rata f atas zona = 15/8 dan rata-rata f^2 = 489/128 dengan galat < 1e-12 pada kuadratur oktan",
+    "G2": "eta(K4) = 1/8 pada Gram (I - B^T B/4)/3, eksak rasional",
+    "G3": "pengoptimal eta memulihkan 1/8 pada K4 dari 20 titik awal acak (galat < 1e-6)",
+    "aturan": "bila G1-G3 gagal, tidak ada vonis"
+  },
+  "uji": {
+    "P1_seleksi": "Pengoptimal SLSQP (epigraf: F_ee F_ff - F_ef^2 >= t F_ff, F = Z^T G Z, G = L L^T, tr F = 1) dengan 40 titik awal per graf. Ramalan: max eta roda W4 = 3/32 (selisih < 1e-5) dan tidak ada nilai > 3/32 + 1e-5; K5-e <= 1/11 + 1e-5; K5 <= 5/54 + 1e-5; prisma dan K33 <= 1/12 + 1e-5. Gugur bila satu graf melampaui batasnya.",
+    "P2_titik_kritis": "Pencarian akar gradien f = (9 - x^2 - y^2 - z^2 - 6xyz)/4, x_i = cos q_i, dari 20000 titik awal acak di torus [-pi,pi)^3 plus penggabungan duplikat (toleransi 1e-8). Ramalan: nilai kritis tak nol tepat {2, 20/9, 9/4, 3} dengan banyak titik 24, 32, 8, 4; |det Hessian| 1, 256/729, 1/8, 1; tanda tangan +1, -1, -3, -3. Gugur bila ada nilai kritis lain atau banyak titik berbeda.",
+    "P3_identitas": "Untuk 1000 koneksi U(1) acak pada keenam sisi K4 (seed 31337): char poly adjacency = mu^4 - 6 mu^2 - 2 T mu + 3 - 2 C dengan T = jumlah cos fluks 4 segitiga, C = jumlah cos fluks 3 siklus-4; galat koefisien < 1e-10. Ketaksamaan f <= lambda1 (1 - lambda1/48)^3 dengan f = prod(lambda)/4096, lambda = eig 4(3I - A): dipenuhi di semua 1000 titik. Gugur bila satu titik melanggar.",
+    "P4_relaksasi": "Kuadratur oktan numpy (kode baru) F_g(t) = 2 <cos(t g(f))> untuk t = 600..615 dan t = 1200..1215, dua grid per jendela (N = kelipatan 4 di atas 0,8(t+16) dan 0,95(t+16)). Gerbang grid: selisih maks sinyal terskala t^1.5 F_g antara dua grid < 1e-6. Ramalan: galat RMS relatif terhadap jumlah empat nada (tabel ulasan, tanpa pencocokan) < 0,06 di kedua jendela.",
+    "P5_pangkat": "Rasio RMS(t^1.5 F_g) jendela 1200 terhadap jendela 600 berada di [0,85; 1,15]. Di bawah hipotesis lama D20 (selubung t^-1) rasio itu sekitar 2^-0.5 = 0,71. Lolos P5 = selubung t^-3/2; rasio < 0,80 = D20 lama tegak; di antaranya ambigu."
+  },
+  "vonis_ke_neraca": {
+    "P1": "lolos: entri A baru (batas tajam 3/32 untuk skor eta proyektif; numerik internal di atas derivasi penelaah)",
+    "P2_P4_P5": "lolos semua: entri A baru (relaksasi foton empat nada, selubung t^-3/2); D20 bagian pangkat t^-1 tersalip/gugur, bagian frekuensi tebing tetap",
+    "P3": "lolos: identitas spektral dicatat teorema bersyarat pada polinom L1c (operator dekagon belum dihitung ulang)",
+    "batas_lokalitas": "hasil pemuaian (ulasan §4) deduktif; dicatat sebagai lema dengan cek deskriptif, bukan uji berisiko"
+  },
+  "larangan": "Ambang tidak digeser sesudah hasil. Frekuensi, amplitudo, dan fase diambil dari rumus ulasan, tidak dicocokkan."
+}

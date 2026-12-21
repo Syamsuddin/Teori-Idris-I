@@ -1501,7 +1501,7 @@ Interpretasi filosofis: **syarat-4 lama dibangun atas harapan bahwa BD-theorem (
 **Teorema 4.42.2 (kiralitas bibit lengkap).** Untuk $\pi\in S_n=\mathrm{Aut}(K_n)$, $\det_{H_1}(\pi)=\mathrm{sgn}(\pi)^n$; kristal penutup abelian maksimal $K_n$ kiral jika dan hanya jika $n$ genap.
 *Bukti.* Barisan eksak $0\to H_1\to C_1\to C_0^0\to0$ memberi $\det_{C_1}=\det_{H_1}\det_{C_0^0}$; $\det_{C_0^0}=\mathrm{sgn}$; $C_1\cong\Lambda^2\mathbb R^n$ dan Sylvester–Franke memberi $\det_{C_1}=\mathrm{sgn}^{n-1}$. $\square$ *Status: teorema; dicek numerik $K_4$–$K_8$.* Akibat: kiralitas menyingkirkan $K_3$ (ruang satu dimensi); $K_4$ adalah graf lengkap terkecil yang punya siklus dan kiral.
 
-**Konjektur 4.42.3 (keunikan bibit).** $K_4$ adalah satu-satunya graf inti terkecil yang transitif-simpul, isotrop lokal penuh, dan kiral. *Status: numerik internal, sampel 25 graf (pra-registrasi `d04f993f`); entri D14, sebagian diuji.* Tiga himpunan prinsip berbeda sampai pada $K_4$ (PSI III–IV; informasi minimal + kiral + minimal; simetri penuh + minimal).
+**Konjektur 4.42.3 (keunikan bibit).** $K_4$ adalah satu-satunya graf inti terkecil yang transitif-simpul, isotrop lokal penuh, dan kiral. *Status: numerik internal, sampel 25 graf (pra-registrasi `d04f993f`); entri D14, sebagian diuji.* Tiga himpunan prinsip berbeda sampai pada $K_4$ (PSI III–IV; informasi minimal + kiral + minimal; simetri penuh + minimal). *[[v3.1.0] 20 Des 2026: jalur keempat, keterbedaan satu gangguan (PSI-0c), memberi $K_4$ tunggal pada enumerasi lengkap 33.866 graf berlabel sampai enam simpul (Teorema 88, §4.62). PSI III kini tersalip sebagai klausul postulat, digantikan PSI-0c; Proposisi 1 lama tetap benar sebagai teorema di bawah PSI III.]*
 
 **Uji 4.42.4 (H-RW: tiga ruang dari grup, satu waktu dari proses).** Jalan kuantum koin Grover pada kristal $K_4$ (realisasi standar Kotani–Sunada). v1 (`d3c176f9`, $L=80$): balistik $z=1{,}019$, dimensi intan kausal $3{,}678$ < batas gugur $3{,}70$ → **GUGUR** (B26). v2 (`93998250`, $L=144$, tidak buta): $z=1{,}006$, $d=3{,}805$, rasio front $1{,}018$; DFT $d=3{,}627$ → **SEBAGIAN** (C10). Kontrol klasik $z=2{,}0$, $d=2{,}49$. Catatan: dimensi $1{+}3$ dari proses balistik di kisi 3D tidak terlalu berisiko; isotropi $1{,}018$ belum dibandingkan dengan estimator yang sama. *(17 Des 2026: dilanjutkan untuk proses D2 di §4.43, Uji 4.43.6.)*
 
@@ -1511,7 +1511,7 @@ Interpretasi filosofis: **syarat-4 lama dibangun atas harapan bahwa BD-theorem (
 
 ### 4.43 Kristal $K_4$ sebagai kompleks sel: foton siklus, satu kerucut, dan proses waktu diskret (13–17 Desember 2026)
 
-**Abstrak.** Kristal $K_4$ (jaring srs, graf Laves) dilengkapi menjadi kompleks sel $V{:}E{:}F{:}C=4{:}6{:}6{:}4$ per sel: muka = enam kelas dekagon (siklus nol-arus terpendek, sejalan dengan PSI V), ubin = empat kelas sel-3. Kami menurunkan foton sebagai dua moda transversal siklus, menunjukkan bahwa satu bobot Hodge (realisasi standar) memberi satu kerucut cahaya bagi semua sektor, membangun versi waktu diskret tanpa parameter bebas, dan mengukur intan kausal di ruang nyata. Hasil: empat entri lolos (A29–A32, internal), empat gugur (B28–B31), satu konjektur aktif (C11), dimensi intan $3{,}955$ menuju 4 (C10 sebagian). ~~Satu ramalan sampingan gagal ($a_0$ mutlak), dan~~ satu butir isotropi front belum lolos. *[Tersalip 17 Des 2026 siang: ramalan $a_0$ benar; laporan "gagal" adalah galat konvensi dalam kode fit. Lihat Lema 4.43.5.]*
+**Abstrak.** Kristal $K_4$ (jaring srs, graf Laves) dilengkapi menjadi kompleks sel $V{:}E{:}F{:}C=4{:}6{:}6{:}4$ per sel: muka = enam kelas dekagon (siklus nol-arus terpendek, sejalan dengan PSI V), ubin = empat kelas sel-3. Kami menurunkan foton sebagai dua moda transversal siklus, menunjukkan bahwa satu bobot Hodge (realisasi standar) memberi satu kerucut cahaya bagi semua sektor, membangun versi waktu diskret ~~tanpa parameter bebas~~ *[tersalip [v3.1.0] 20 Des 2026: satu parameter $\kappa\le\kappa_{\max}$ sampai syarat pemilih ditetapkan; §4.62]*, dan mengukur intan kausal di ruang nyata. Hasil: empat entri lolos (A29–A32, internal), empat gugur (B28–B31), satu konjektur aktif (C11), dimensi intan $3{,}955$ menuju 4 (C10 sebagian). ~~Satu ramalan sampingan gagal ($a_0$ mutlak), dan~~ satu butir isotropi front belum lolos. *[Tersalip 17 Des 2026 siang: ramalan $a_0$ benar; laporan "gagal" adalah galat konvensi dalam kode fit. Lihat Lema 4.43.5.]*
 
 **Lema 4.43.1 (graf Cayley; Lema 4 J1).** Kristal $K_4\cong\mathrm{Cay}(\pi^{-1}(H),S)$, $\lvert S\rvert=3$, untuk $H=V_4$ atau $Z_4$. Jalan skalar tetangga-terdekat yang uniter di atasnya trivial (Lema 5, girth $\ge5$). *Status: teorema; entri B31 menutup rute koarse-graining skalar.*
 
@@ -1521,7 +1521,7 @@ Interpretasi filosofis: **syarat-4 lama dibangun atas harapan bahwa BD-theorem (
 
 **Lema 4.43.4 (satu kerucut; Lema 16–18).** Laju IR sektor skalar dan foton sama bila dan hanya bila $w_0w_2/w_1^2=1/64$. Bobot derajat (Szegedy kombinatorik) memberi rasio 4 (B29). Bintang Hodge realisasi standar, yang lolos uji tambalan, memberi $w=(1,4,\tfrac14,1)$, rasio tepat $1/64$, dan $c=1$ untuk skalar, foton, dan ubin. *Status: teorema + numerik (A31).* Atas dasar ini Pak Syams menerima **PSI VI′-M**: semua lapis sel membaca bobot dari satu sumber (PSI v1.1 §3b).
 
-**Lema 4.43.5 (waktu diskret; Lema 19).** Jalan Szegedy dua-rantai pada 84 bendera/sel dengan diskriminan $\kappa\mathcal D$ ($\mathcal D$ = Hodge–Dirac berbobot) ada dan tunggal: $\kappa^2=(217-5\sqrt{409})/4608$. Fase eigen $\pm2\arccos(\kappa\sigma)$; laju semua sektor $2\kappa=0{,}3172$ per langkah; $a_4=1/24$ tetap, $a_0$ bergeser $\kappa^2/3$; $U$ riil (simetri balik-waktu). *Status: teorema + numerik (A32).* ~~Nilai $a_0$ mutlak yang dipra-registrasi salah (terbawa dari operator Grover); nilai benar $-1/16$ (skalar, ubin) dan $-3/16$ (foton) dicatat tidak buta.~~ *[Tersalip 17 Des 2026 siang: kode fit memakai $\sum n_i^4$, sedangkan rumus pra-registrasi memakai $K_4=\sum n_i^4-\tfrac35$. Dalam konvensi pra-registrasi, $a_0=-\tfrac3{80}+\tfrac{\kappa^2}3$ (skalar, ubin) dan $-\tfrac{13}{80}+\tfrac{\kappa^2}3$ (foton) cocok sampai $3\times10^{-10}$; R6 lolos. Reanalisis tidak buta; `PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md` §4.]* Pemisahan sektor di $\Gamma$: trio skalar $(-2,0,2)$ bertahan, trio ubin $(2,0,-2)$ merosot dengannya; kiralitas bersih nol (C11).
+**Lema 4.43.5 (waktu diskret; Lema 19).** Jalan Szegedy dua-rantai pada 84 bendera/sel dengan diskriminan $\kappa\mathcal D$ ($\mathcal D$ = Hodge–Dirac berbobot) ~~ada dan tunggal~~ ada, dan tunggal di kelas terfaktorisasi dengan $a,b$ tetap per jenis sel (Lema 19′): $\kappa^2=(217-5\sqrt{409})/4608$. *[Tersalip [v3.1.0] 20 Des 2026: ketunggalan hanya dibuktikan di dalam bentuk andaian, dan rumus $P$ di bukti kehilangan faktor $\kappa^2$. Contoh tandingan $\kappa=1/8$ berjalan (uniter, lokal, satu kerucut, laju 0,25). Nilai lama adalah batas atas tajam (Lema 83, §4.62).]* Fase eigen $\pm2\arccos(\kappa\sigma)$; laju semua sektor $2\kappa=0{,}3172$ per langkah; $a_4=1/24$ tetap, $a_0$ bergeser $\kappa^2/3$; $U$ riil (simetri balik-waktu). *Status: teorema + numerik (A32).* ~~Nilai $a_0$ mutlak yang dipra-registrasi salah (terbawa dari operator Grover); nilai benar $-1/16$ (skalar, ubin) dan $-3/16$ (foton) dicatat tidak buta.~~ *[Tersalip 17 Des 2026 siang: kode fit memakai $\sum n_i^4$, sedangkan rumus pra-registrasi memakai $K_4=\sum n_i^4-\tfrac35$. Dalam konvensi pra-registrasi, $a_0=-\tfrac3{80}+\tfrac{\kappa^2}3$ (skalar, ubin) dan $-\tfrac{13}{80}+\tfrac{\kappa^2}3$ (foton) cocok sampai $3\times10^{-10}$; R6 lolos. Reanalisis tidak buta; `PSI-SIG_Kamus_Planck_h_D2_2026-12-17.md` §4.]* Pemisahan sektor di $\Gamma$: trio skalar $(-2,0,2)$ bertahan, trio ubin $(2,0,-2)$ merosot dengannya; kiralitas bersih nol (C11).
 
 **Uji 4.43.6 (intan kausal proses D2).** Gelombang dari satu simpul di bawah $U_{D2}$, estimator H-RW yang direkonstruksi dan dikalibrasi (Grover $d=3{,}836$ lawan v2 $3{,}805$; klasik $2{,}494$). v3 ($L=80$, $T=166$): $z=1{,}003$, $d=3{,}868$, front $1{,}076$. v4 ($L=150$, $T=330$, float32 terkalibrasi): $z=0{,}9996$, $d=3{,}955$ (kemiringan lokal $3{,}867\to3{,}944\to3{,}967$), front $1{,}055$ dan masih turun. Vonis **sebagian** (C10): balistik dan dimensi lolos, front gagal di ambang $1{,}05$. Grover pada estimator yang sama: front $1{,}057$.
 
@@ -1941,7 +1941,7 @@ Neraca: A40, D19. Batas: fase klasik saja; di titik RK $\omega\propto k^2$; muat
 | ramalan beku | hasil |
 |---|---|
 | B42: pangkat sekitar 1 pada sektor skalar hanyalah peralihan menuju $t^{-3/2}$ | gugur: pangkat $1{,}029$ pada $t=100$–$400$; fitur tertajam kerapatan keadaan di $\varepsilon=1{,}377$ (pangkat skala $-0{,}39$); frekuensi cocok ($2{,}749$ lawan $2{,}754$) |
-| D20: sektor foton | sebagian: tebing di $\varepsilon=0{,}479$, frekuensi cocok ($0{,}956$ lawan $0{,}958$), pangkat terukur $1{,}250$ tercemar nada tepi pita |
+| D20: sektor foton | ~~sebagian: tebing di $\varepsilon=0{,}479$, frekuensi cocok ($0{,}956$ lawan $0{,}958$), pangkat terukur $1{,}250$ tercemar nada tepi pita~~ *[tersalip [v3.4.0] 21 Des 2026: gugur; "tebing" = dua titik pelana nondegenerat, relaksasi empat nada berselubung $t^{-3/2}$ (§4.65, D24)]* |
 
 **Batas.** Materi bebas tanpa interaksi; hanya isi lokal, bukan keterjeratan; pustaka pita jaring srs belum diperiksa, jadi Lema 78 tidak diklaim baru. Catatan kesalahan: uji pertama 0, 0, 0; uji kedua 0 adendum sesudah tahap 2, 1 klausul cacat (gerbang G5, diganti sebelum data nyata dibuka), 0 butir tidak buta.
 
@@ -1961,6 +1961,149 @@ Neraca: A40, D19. Batas: fase klasik saja; di titik RK $\omega\propto k^2$; muat
 | B43: spektrum hampir datar dari dispersi D2 saja | gugur |
 
 **Batas.** Tidak ada perbandingan dengan data; $n_s$ dan $r$ tidak diramalkan. Rumus vakum yang dipakai adalah rumus medan boson bebas, formal untuk sektor skalar. Jalan yang tersisa menuju spektrum primordial: keadaan awal (tahap B) dan pemuaian (tahap C), yang menunggu aturan pemuaian (`Rumusan_Postulat_Kunci_2026-12-19.md`). Catatan kesalahan: 0, 0, 0.
+
+### 4.62 Fondasi v3: PSI-0, batas detak, dan lema penyederhanaan (20 Desember 2026) [v3.1.0]
+
+*Dijahit 20 Des 2026 dari `Tanggapan_Telaah_ArahRiset_2026-12-20.md`, `Telaah_PSI2_PostulatTunggal_2026-12-20.md`, `Rumusan_Postulat_v3_2026-12-20.md`, dan `Uraian_PSI0_Penyederhanaan_MasalahTerbuka_2026-12-20.md`. Tidak ada uji yang dipra-registrasi; semua cek numerik deskriptif dan tidak buta. Tidak ada entri neraca yang berubah status. Nama postulat di bagian ini memakai nama v3 (tabel alias di `Rumusan_Postulat_v3_2026-12-20.md` §4); bagian makalah yang lebih awal tetap memakai nama lama.*
+
+**Abstrak.** Tiga hal. (A) Lema 19 dikoreksi: $\kappa$ proses D2 tidak tunggal; nilai lama adalah batas atas tajam, dan proses membawa satu parameter sampai syarat pemilih ditetapkan. (B) Tiga lema dari telaah eksternal pagi 20 Des diperiksa ulang dan dicatat. (C) Postulat diberi nama baru dengan prinsip utama PSI-0 (Prinsip Keterbedaan Minimal); PSI III diganti klausul keterbedaan satu gangguan (PSI-0c), yang memberi $K_4$ tunggal. Usulan menurunkan PSI-1 dan PSI-2 menjadi hukum dicatat sebagai usulan, belum diputuskan.
+
+**A. Detak proses D2.**
+
+**Lema 19′ (koreksi Lema 19).** Di kelas rantai terfaktorisasi dengan $a,b$ tetap per jenis sel, rantai pembentuk ada dan unik, dengan $\kappa^2=(217-5\sqrt{409})/4608$. *Status: teorema (aljabar lama, lingkup dibetulkan).*
+
+**Lema 83 (batas detak).** Untuk setiap pasangan rantai stokastik yang memenuhi syarat hasil kali, $\kappa\le1/\rho(W)=(\sqrt{409}-5)/96=0{,}1585807$. Kesamaan tercapai tepat bila rantai memenuhi keseimbangan terperinci, dan rantai itu tunggal; setiap $0<\kappa\le\kappa_{\max}$ tercapai. *Bukti:* identitas kuadrat $\sum_b(\sqrt{R_{i\to j}}z_i-\sqrt{R_{j\to i}}z_j)^2=\lVert z\rVert^2-\kappa z^\top Wz$ dengan $z$ vektor Perron. *Status: teorema (Perron–Frobenius impor; dari telaah eksternal, diturunkan ulang).* Akibat: $c\tau/\ell\le2\sqrt2\kappa_{\max}=0{,}4485$ untuk rantai apa pun.
+
+*Uji jatuh (deskriptif).* Contoh tandingan $\kappa'=1/8$: galat jumlah baris $2{,}2\times10^{-16}$, galat hasil kali $4\times10^{-19}$, uniter $1{,}3\times10^{-15}$, laju IR $0{,}2500000$ di 24 cabang. Rantai repositori sama dengan rantai entropi maksimum berbobot $R^*$ sampai $8\times10^{-16}$.
+
+**Syarat pemilih (terbuka).** Empat syarat yang memilih $\kappa_{\max}$ dan saling setara: keseimbangan terperinci (S1), laju tercepat (S2), entropi lintasan berbobot maksimum (S3; objek yang sudah dikenal, Burda dkk.), kriteria siklus Kolmogorov (setara S1). Belum ada yang diturunkan dari postulat (utang U-Pemilih-Detak).
+
+**B. Lema dari telaah eksternal (diperiksa ulang).**
+
+**Lema 84 (simetri bibit).** Karakter $S_4$ pada $H_1(K_4;\mathbb Q)$ tak tereduksi berdimensi 3, dan pangkat luar keduanya sama. Hasil bagi yang menghormati semua permutasi bibit hanya memberi pertumbuhan 3 atau 9. *Status: teorema.*
+
+**Lema 85 (pelana gaung).** Di garis potong dua bidang datar Lema 78, $b_-=\kappa/\sqrt{1-16\kappa^2}=0{,}205132$ dan $b_+=\sqrt2\kappa/\sqrt{1-8\kappa^2}=0{,}250924$; amplitudo gaung asimtotik $3/(\pi b_\pm)$, yaitu $4{,}6552$ dan $3{,}8057$, fase kosinus murni. *Status: teorema (diturunkan ulang); cocok 1,0–2,6 % dengan data lama, tidak buta. Rentang $t\in[400;2000]$ (D21) tetap buta.*
+
+**Lema 86 (batas interpolasi).** Interpolasi Fourier sempurna $L\to2L$ dalam satu langkah tidak lokal; peta Haar lokal dengan kebocoran $\sin^2(q/4)$. *Status: teorema untuk kelas peta yang disebut.* Memperkuat kendala K5 aturan pemuaian.
+
+**C. PSI-0 (refactor [v3.0.0]).**
+
+> **PSI-0 (Prinsip Keterbedaan Minimal).** Realitas adalah struktur relasional berinformasi minimal yang dapat membedakan dirinya sendiri: setiap gangguan tunggal pada salah satu relasinya meninggalkan jejak internal yang memisahkannya dari gangguan tunggal lain.
+
+Klausul: 0a relasional (dulu PSI I), 0b informasi minimal: sederhana, terhubung, tak berlabel (dulu PSI II), 0c terpisahkan (baru; ~~PSI III~~ tersalip), 0d minimal (dulu PSI IV). Postulat penanggung beban: PSI-1 memori (dulu PSI V), PSI-2 waktu (dulu PSI VI′), PSI-3 satu metrik (dulu PSI VI′-M). "Membedakan diri" dibaca sebagai pelokalan, bukan Leibniz.
+
+**Lema 87 (keterbedaan setara konektivitas sisi; T1).** Dengan $D(e)=\pi(\mathbf 1_e)$ respons siklus sisi $e$: setiap dua gangguan berbeda yang masing-masing bertumpu pada paling banyak $t$ sisi punya jejak berbeda tepat bila $\lambda(G)\ge2t+1$. *Bukti:* inti $\pi$ adalah ruang potong; himpunan $D(e)$ bergantung linear tepat bila memuat potongan. *Status: teorema.* Uji jatuh: 33.866 graf sederhana berlabel ($n=2$–6), nol pelanggar di antara graf terhubung; lolos 0, 0, 1, 26, 1.858.
+
+**Teorema 88 (PSI-0 memilih $K_4$).** Di bawah 0a–0d bibitnya $K_4$, peminimum tunggal menurut banyaknya simpul, sisi, dan $\beta_1$ sekaligus. *Status: teorema.* Tangga tanda tangan: deteksi ($\lambda\ge2$) memberi $K_3$ dan ruang 1; identifikasi satu gangguan memberi $K_4$ dan 3; identifikasi dua gangguan memberi $K_6$ dan 10. Relasi diri memberi ruang 1; relasi rangkap memberi 2. Dibanding PSI III: pada $n\le6$ yang lolos kriteria baru juga lolos PSI III (26 dari 86; 1.858 dari 8.218), tetapi tidak umum (dua $K_4$ berbagi satu simpul, $n=7$).
+
+**Lema 89 (respons siklus adalah vektor ikatan; T2).** $D(e)$ adalah vektor ikatan sisi $e$ pada kristal topologis (penanaman Baez); untuk $K_4$, $\lvert D(e)\rvert^2=1/2$, $\lvert\cos\rvert=1/2$ antara sisi bertetangga, 0 antara sisi lepas. *Status: identitas definisi + impor.*
+
+**Lema 90 (satu metrik dari simetri pelabelan; T3).** Polinom $S_4$-invarian pada $H_1(K_4;\mathbb R)$ berderajat 1–6 berjumlah 0, 1, 0, 2, 0, 3: hasil kali dalam invarian tunggal sampai skala, tanpa suku orde tiga, anisotropi pertama di orde empat. *Status: teorema.* Isotropi berasal dari 0b, bukan dari keterbedaan.
+
+**Lema 91 (pembacaan fase buta terhadap cacah langkah; T4).** Pada pembacaan fase komutatif, cacah langkah $T$ bukan fungsi keadaan fisik. *Status: teorema.*
+
+**Lema 92 (kerucut kombinatorial; T5).** Himpunan arus terjangkau per langkah menuju politop dengan jangkauan $1/\sqrt5$–$1/\sqrt3$ (anisotrop 29 %); $N(T)=\Theta(T^3)$ berlaku untuk proses apa pun. *Status: teorema (sketsa) + numerik internal (cocok di empat arah).* Isotropi kerucut cahaya adalah sifat amplitudo, bukan cacah kelas.
+
+**D. Usulan penyederhanaan (belum diputuskan; tag bila diterima [v4.0.0]).** PSI-0 diberi klausul 0e (gangguan dapat berulang, $n\ne m$ ulangan terbedakan) dan 0f (keterbedaan tidak pernah terhapus), dengan andaian bernama A0 (ada perubahan), A2 (superposisi), A4 (seluruh kompleks sel, bobot geometris). Lema pendukung, semuanya teorema dengan uji jatuh deskriptif:
+
+- **Lema 93 (memori menurut alfabet).** Untuk bibit $K_4$: alfabet $\mathbb Z_q$ memberi memori $\mathbb Z_q^3$; alfabet komutatif dengan unsur berorde tak hingga memberi $H_1\cong\mathbb Z^3$; alfabet tak komutatif membaca urutan. Uji: 23.437 kata; $\mathbb Z_2$: 8 kelas, $\mathbb Z_3$: 27, $\mathbb Z$: 377; $S_3$ membaca komutator.
+- **Lema 94 (alfabet minimal).** $\mathbb Z$ alfabet terkecil (urutan subgrup) yang memenuhi 0e. Akibat: tanpa 0e alam berdimensi 0; angka 3 ditanggung 0e.
+- **Lema 95 (kisi invarian).** Subgrup $S_4$-invarian $H_1(K_4;\mathbb Z)$ hanya nol atau berindeks hingga.
+- **Lema 96 (aturan langkah tak berlabel).** Pada pembawa busur di simpul berderajat 3: deterministik hanya pantul; stokastik menyusut kecuali pantul; ortogonal riil tepat $\pm I$ dan $\pm$Grover. Dengan ingatan dua langkah ada dua aturan deterministik yang bergerak (laju 0,5774 dan 0,5), jadi A2 tidak diturunkan.
+
+**Batas.** Tidak ada perbandingan dengan data; tidak ada pra-registrasi. PSI-1 dan PSI-2 tetap postulat sampai usulan D diputuskan dan lema rutenya dibuktikan penuh. Teorema 3+1 kini dibaca bersyarat pada PSI-0, PSI-1, PSI-2, PSI-3. Kebaruan Lema 87–96 belum diperiksa terhadap pustaka.
+
+### 4.63 PSI-0 sebagai diskriminasi kanal uniter: Uji R1 diskriminasi kanal (21 Desember 2026) [v3.2.0]
+
+*Dijahit 21 Des 2026 dari `PSI-SIG_UjiR1_DiskriminasiKanal_2026-12-21.md`.*
+- *Pra-registrasi: tahap 1 v2 `81871dfb`; tahap 2 `ea0d119b`. Tahap 1 v1 `8da1c9bc` tersalip karena gerbang G2 tidak dapat menerbitkan sertifikat.*
+- *Kode: `ujiR1_lib_v2.py` `b47940c5` dan `jalankan_ujiR1.py` `a72a0187`. Hasil: `hasil_UjiR1_23graf_2026-12-21.json`.*
+- *Asal: arah R1 dari `Telaah_Watrous_TQI_ArahBaru_2026-12-20.md`. Uji ini bukan Uji R1 plafon kerapatan (§4.55).*
+- *Catatan kesalahan: 0 adendum sesudah tahap 2; 1 klausul cacat rumusan; 2 butir diselesaikan tidak buta.*
+
+**Abstrak.** Klausul 0c dibaca secara operasional sebagai berikut.
+- Gangguan pada sisi $e$ sebanyak $k$ kali adalah kanal uniter $V_e^k=e^{ik\theta E_e}$ pada $\ell^2(\mathbb Z^b)$, dengan $E_e=z_e\cdot n$.
+- Skor sebuah graf adalah margin maximin keterbedaan (jarak jejak, Holevo–Helstrom) pada keadaan terbaik yang energi listriknya $\le W$.
+
+Pada 23 graf sederhana terhubung dengan $n\le6$ dan $\delta\ge3$, ketiga ramalan beku lolos:
+- $K_4$ maximin tunggal pada limit gangguan kecil ($1/6$ lawan $2/15$).
+- $K_4$ menang di 8 dari 8 titik tak jenuh pada gangguan berhingga.
+- Pada $K_4$, membedakan "berapa kali" ($K\le3$) tidak memakan margin "di mana": $\rho=1$ tepat di wilayah tanpa alias.
+
+**Lema 97 (T-A0).** Bila setiap sisi menyentuh simpul berderajat 3, maka SDP0_A $\le1/m$. Untuk $K_4$, SDP0_A $=1/6$, dicapai pada $F=Z^\top CZ=P/3$.
+*Bukti:* hukum Gauss di simpul berderajat 3 memberi $z_e\pm z_f=\mp z_g$. Jadi pasangan $(e,f)$ bernilai $\lvert a_g\rvert^2$, sedangkan $\sum\lvert a_g\rvert^2=1$.
+*Status: teorema.*
+
+**Lema 98 (T-Gauss).** Pada keadaan Gauss kontinum, $\lvert\chi(\theta\Delta)\rvert^2=e^{-\theta^2\Delta^\top C\Delta}$. Karena itu peringkat graf sama dengan peringkat SDP0_A untuk setiap $\theta$.
+*Status: teorema.* Akibatnya, pada $\theta$ berhingga yang diuji hanyalah efek kisi.
+
+**Lema 99 (T-F2).** Untuk keadaan apa pun berenergi $\le W$ berlaku $S_B(K)\le\delta_K\sqrt{W/m}$, dengan $\delta_K=\min_{1\le j\le2K}\mathrm{dist}(j\theta,2\pi\mathbb Z)$.
+*Status: teorema.* Akibatnya, untuk $\theta/2\pi$ irasional, membedakan cacah tak terbatas menuntut energi tak terbatas.
+
+**Lema 100 (T-Eisenstein).** Pada $K_4$ dengan $F=P/3$, berlaku $\lvert ka_e-la_f\rvert^2\ge1/6$ untuk semua bilangan bulat $(k,l)\ne0$. Jadi SDP0_B $=$ SDP0_A $=1/6$ untuk setiap $K$.
+*Status: teorema.*
+
+Bukti ringkas keempat lema ada di berkas pra-registrasi tahap 1 v2, bagian `lema_beku`. Uji kode T-A0 dan T-F2 lolos di semua titik.
+
+**Proposisi 101 (seleksi $K_4$; vonis A0 dan A1).** Di antara 23 graf, $K_4$ adalah maximiser tunggal SDP0_A, dengan celah $1/30$. $K_4$ juga maximiser tegas $S^*$ di semua titik grid yang tidak jenuh:
+- grid: $\theta\in\{\pi/4\varphi,\pi/2\varphi,\pi/\varphi\}$ dan $W\in\{3,6,12\}$;
+- hasil $R^*=24$ dan $R^*=32$ identik;
+- margin minimum $0{,}0039$, di titik $(\pi/\varphi,6)$.
+
+*Status: numerik internal, buta (prereg `ea0d119b`); nilai $K_4$ adalah teorema.*
+Batas:
+- Spearman urutan pesaing A0 lawan A1 sekitar $0{,}95$. Jadi A1 adalah ketegaran A0, bukan bukti kedua.
+- Sertifikat global terbit pada 126 dari 414 pasang graf-titik (deskriptif).
+
+**Proposisi 102 ("berapa kali" gratis; vonis B).** Pada $K_4$, $\rho=S^*_B(K)/S^*_A=1$ sampai presisi pemecah di 9 dari 9 titik sah. Di titik beralias, $\rho=0{,}33$–$0{,}62$. Kontrol theta gugur ($0{,}997$), jadi uji ini mampu membedakan.
+*Status: numerik internal, buta.*
+
+**Konjektur 103 (R1-B′).** Identitas pada Proposisi 102 berlaku untuk setiap $\theta$ dan $K$ dengan alias_ok.
+*Status: konjektur, tidak buta (D22).*
+
+**Batas.**
+- Tidak ada perbandingan dengan data.
+- Uji ini hanya mencakup $n\le6$; graf yang lebih besar tercatat di D23.
+- Menurut Lema 99, PSI-1′ (memori $\mathbb Z^3$) bukan akibat penuh PSI-0. Cacah ulangan hanya terbedakan sampai resolusi yang dibayar dengan energi, sehingga klausul 0e tetap berdiri sendiri.
+- Entri neraca v50: A41, A42, D22, D23.
+
+### 4.64 Uji D22: identitas "berapa kali gratis" dan keluarga optimum datar (21 Desember 2026) [v3.3.0]
+
+*Dijahit dari `PSI-SIG_UjiD22_R1Bprime_2026-12-21.md`; prereg `265894e4`, skrip `322b0342`, hasil `hasil_UjiD22_2026-12-21.json`. Catatan kesalahan: 0 adendum; 0 klausul cacat rumusan; 3 butir tidak buta.*
+
+**Lema 104 (rezim segitiga).** Pada $K_4$, untuk $p_t=(1-t)\delta_0+t\cdot$seragam atas 8 sirkulasi segitiga berorientasi, $0\le t\le1$, $\theta\in(0,2\pi/3]$, $K$ dengan alias_ok:
+$$r_A=\max\big(1-t\sin^2\tfrac\theta2,\ \lvert1-2t\sin^2\tfrac\theta2\rvert\big),\qquad r_B=\max\big(r_A,\ -(1-t(1-c_K))\big),\quad c_K=\min_{j\le K}\cos j\theta.$$
+*Bukti:* hitungan muat segitiga (setiap sisi di 2 segitiga; sisi bertemu berbagi 1; sisi berseberangan tak berbagi), dengan batas bawah $\cos a+\cos b+\cos(a\pm b)\ge-\tfrac32$ untuk sisi bertemu. *Status: teorema* (dirumuskan sesudah melihat titik lama, tidak buta).
+
+**Hasil buta (A43, B44).** Pada 12 titik ($\theta\in\{1{,}10;1{,}20;1{,}24\}$, $W\in\{2,3\}$, $R^*\in\{24,32\}$, $K=2$), semua bersertifikat:
+- $S^*_A$ sama dengan Lema 104 di $t=W/3$, selisih $\le1{,}03\times10^{-13}$ (A43, lolos);
+- $\rho=1$ di semua titik, termasuk $\theta=1{,}20$ dan $1{,}24$, tempat $p_1$ melanggar identitas. Ramalan beku agen bahwa R1-B′ gugur di sana gugur (B44). D22 tegak di grid.
+
+**Lema 105 (keluarga datar).** Keluarga $p_c=\tfrac c3\delta_0+(1-\tfrac{4c}3)\,$segitiga$+c\,$siklus-4, $0\le c\le\tfrac34$, berenergi tepat 3. Sepanjang keluarga ini $\chi$ sisi tunggal dan sisi bertemu tidak bergantung $c$, sedangkan $\chi$ sisi berseberangan $(k,l)$ naik dengan laju $\tfrac23(1-\cos k\theta)(1-\cos l\theta)$. *Status: teorema* (tidak buta; turunan diperiksa SymPy). Jadi optimum A tidak tunggal, dan muka optimum itu memuat keadaan yang memenuhi semua pasangan B.
+
+**Proposisi 106.** Di $W=3$, untuk 4.048 titik $\theta$ sah ($K=1,2,3$), ada $c\le0{,}071$ dengan $S_B(p_c)=S_A(p_1)$. *Status: numerik internal, tidak buta* (grid, bukan bukti selang). Bersama A43, identitas R1-B′ di $W=3$ tereduksi ke syarat tertutup ini.
+
+**Batas.** Bukti analitik $S^*_A(W\le3)=S_A(p_{W/3})$ belum ada; $W>3$ terbuka; tidak ada perbandingan dengan data. Entri neraca v51: A43, B44; D22 sebagian diuji.
+
+### 4.65 Ulasan eksternal *Idris ToE*: skor proyektif, relaksasi foton empat nada, dan lokalitas pemuaian (21 Desember 2026) [v3.4.0]
+
+*Dijahit dari `PSI-SIG_UjiRV_ReplikasiUlasan_2026-12-21.md`; prereg tahap 1 `0d464f62`, tahap 2 `1d0ebcfd` (tidak buta); hasil `hasil_UjiRV_2026-12-21.json`. Bahan: ulasan eksternal yang dilampirkan Pak Syams, direplikasi dengan kode baru. Catatan kesalahan: 0 adendum; 2 klausul cacat rumusan; 1 tahap tidak buta; 1 pencocokan eksploratif.*
+
+**Abstrak.** Tiga usulan ulasan diuji ulang. Skor keterbedaan proyektif memilih $K_4$ dengan pesaing terbaik roda $W_4$ tepat $3/32$ (lolos). Relaksasi sektor foton bukan $t^{-1}$ (D20 gugur) melainkan empat nada stasioner-fase berselubung $t^{-3/2}$; pangkatnya lolos, bentuk gelombangnya berselisih 6 % dan belum lolos ambang. Batas lokalitas aturan pemuaian dicatat sebagai kendala yang buktinya belum diperiksa ulang.
+
+**Proposisi 107 (skor proyektif).** Untuk $\eta(G)=\max_A\min_{e\ne f}\inf_c\lVert a_e-c\,a_f\rVert^2$ dengan $AB^\top=0$, $\operatorname{tr}A^\top A=1$: $\eta(K_4)=1/8$, $\eta(W_4)=3/32$, $\eta(\text{prisma})=\eta(K_{3,3})=1/12$, $\eta(K_5-e)\le1/11$, $\eta(K_5)\le5/54$. *Status:* nilai $K_4$ teorema (Gram $P/3$); pesaing dari ulasan, numerik internal buta (A44). Skor ini membuang skala, berbeda dari SDP0_A (Lema 97): keduanya memilih $K_4$, tetapi $K_5$ yang seri kedua di SDP0_A turun di bawah $W_4$ di $\eta$.
+
+**Lema 108 (titik kritis pita foton).** Dengan $f(\mathbf q)=\tfrac14(9-\sum x_i^2-6x_1x_2x_3)$, $x_i=\cos q_i$, nilai kritis tak-nol $f$ tepat $2,\ 20/9,\ 9/4,\ 3$, berlipat $24, 32, 8, 4$, dengan $\lvert\det H\rvert=1,\ 256/729,\ 1/8,\ 1$ dan signatur $+1,-1,-3,-3$; semuanya nondegenerat. *Status:* numerik internal (20 000 awal).
+
+**Lema 109 (identitas spektral, bersyarat).** Operator koneksi $K_4$ dengan fase U(1) pada sisi berpolinomial karakteristik $\lambda^4-6\lambda^2-2T\lambda+3-2C$; maka $f=\det L_\theta/16$ dan $f\le\lambda_1(1-\lambda_1/48)^3<\lambda_1$. *Status:* identitas polinomial dicek ($1{,}2\times10^{-14}$); pemetaannya ke pita foton operator dekagon diambil dari ulasan (U-Identitas-Dekagon).
+
+**Proposisi 110 (relaksasi foton).** Untuk $F_g(t)=2\langle\cos(t\,g)\rangle$, $g=4\arcsin(\kappa\sqrt f)$:
+$$t^{3/2}F_g(t)=\sum_{j=1}^4\frac{2m_j}{(2\pi g'(f_j))^{3/2}\sqrt{h_j}}\cos\!\big(\Omega_jt+\tfrac\pi4s_j\big)+O(t^{-1}),$$
+$\Omega=0{,}904763;\,0{,}954629;\,0{,}960694;\,1{,}112985$; amplitudo $27{,}61;\,66{,}93;\,28{,}29;\,6{,}11$; dua nada tengah berlayang dengan periode $1036{,}05$ langkah. *Bukti:* stasioner fase baku pada keempat titik kritis Lema 108. *Uji:* pangkat selubung terukur $1{,}515$ (tidak buta; rasio terukur/ramalan $0{,}988$), menolak $t^{-1}$; bentuk gelombang berselisih $0{,}060$–$0{,}065$ di tiga jendela (lolos $0{,}0105$ di $t=1200$), dengan residu mutlak turun kira-kira seperti $t^{-1}$, cocok dengan suku orde berikut yang belum dihitung. Entri neraca: D24 (sebagian); D20 gugur. Gaung $0{,}958$ lama adalah layangan dua nada tengah; "tebing" di $\varepsilon_c\approx0{,}479$ adalah dua titik pelana $f=20/9$, $9/4$.
+
+**Lema 111 (lokalitas pemuaian; dari ulasan).** Isometri lokal berjangkauan $R$ dari $N$ ke $M$ sel memenuhi $2R\ge\max\{M-N,\lfloor M/2\rfloor-1\}$. Ini memperluas Lema 86 ke seluruh kelas isometri, termasuk $M=N+1$. *Status:* lema ulasan; bukti belum diperiksa ulang mandiri (U-Lema111-Periksa). Akibat bila berdiri: aturan pemuaian lokal (KD-Muai) harus tidak isometris atau menambah sel di batas.
+
+**Batas.** Tidak ada perbandingan dengan data. Titik kritis pita BCC dan Laplacian koneksi berfluks punya kerabat di pustaka (U-Kebaruan-Ulasan); klaim maksimal adalah penerapan. A44 hanya enam graf (U-Eta-Lebih-Keras). Entri neraca v52: A44, D24; D20 gugur.
 
 ---
 
@@ -2138,6 +2281,14 @@ Teori Idris secara eksplisit mendaftar kewajibannya yang belum lunas (fondasi §
 ---
 
 ## 8. Peta Jalan
+
+*[v3.2.0] 21 Des 2026:* dua langkah berikut didahulukan: (0a) bukti Konjektur 103 (U-Bukti-R1B); (0b) Uji R1 diskriminasi kanal pada $n=7$, grid rapat, dan keadaan non-kisi (U-R1-Lebih-Keras).
+
+*[v3.3.0] 21 Des 2026 07:20 WITA:* (0a) sebagian lunas lewat Uji D22 (§4.64); sisa: sertifikat dual tertutup untuk $S^*_A(W\le3)$, bukti selang Proposisi 106, dan $W>3$.
+
+*[v3.4.0] 21 Des 2026 sore:* dari ulasan eksternal (§4.65): (0c) suku orde berikut relaksasi foton (U-Relaksasi-Foton-Orde2); (0d) Lema 109 dari operator dekagon (U-Identitas-Dekagon); (0e) periksa Lema 111 sebelum merumuskan KD-Muai; (0f) skor $\eta$ pada 23 graf dan $n=7$ (U-Eta-Lebih-Keras).
+
+*[v3.1.0] 20 Des 2026:* langkah berikut jalur $K_4$, urut: (1) uji entropi Shannon tanpa bobot sebagai pemilih $\kappa$; (2) aksi 24 rotasi pada bendera; (3) uji gaung buta $t\in[400;2000]$ (VPS); (4) Uji C0 energi lahir; (5) keputusan usulan penyederhanaan PSI-0 (§4.62 D). Peta di bawah ini adalah riwayat fase lama dan tidak diperbarui.
 
 ```
 FASE A  T3❌  T3b✅  T4✅                         dimensi DIAWETKAN

@@ -53,7 +53,7 @@ TOPIK = [
      [r"PSI-0_Kiralitas", r"^PSI_v1\.1_", r"UjiJ1_", r"UjiL1", r"UjiD2_", r"UjiHRW_", r"Teorema_3plus1",
       r"Kamus_Planck", r"UjiEntropiVakum", r"UjiIsiIR", r"UjiKopling", r"UjiBocorKiralitas", r"UjiMassa_",
       r"UjiDindingDomain", r"UjiEtaKoplingKuat", r"UjiSatuDomain", r"UjiFrontLR", r"UjiR1_RhoMax",
-      r"UjiFotonTautan", r"UjiCP_D2", r"UjiLatarFoton", r"UjiRelaksasiDriston", r"UjiR3A_", r"Definisi_Driston",
+      r"UjiFotonTautan", r"UjiCP_D2", r"UjiLatarFoton", r"UjiRelaksasiDriston", r"UjiR3A_", r"Definisi_Driston", r"UjiRV_",
       r"^Rancangan_Uji", r"^Telaah_", r"Analisis_Jalur", r"Rangkuman_Sesi", r"Daftar_Periksa_PraRegistrasi",
       r"Rumusan_Postulat_Kunci", r"^Arsip_Kode_Data"]),
     ("dimensi", "Dimensi emergen, estimator, dan seleksi dimensi",
