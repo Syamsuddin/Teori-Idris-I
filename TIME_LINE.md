@@ -2100,6 +2100,15 @@ Pekerjaan pindah dari Claude Science ke Project claude.ai. Titik berangkatnya di
 
 - Peta akses untuk agen AI ditulis di akar repositori: cara mengakses, urutan baca, peta pertanyaan ke berkas, dan ringkasan aturan yang mengikat. Aturan lengkap tetap di `CLAUDE.md`. — [AGENTS.md](AGENTS.md)
 
+### 21 Desember 2026
+
+- **[CAMPURAN] Uji RV: replikasi mandiri ulasan eksternal *Idris ToE* (skor proyektif, relaksasi foton empat nada, lokalitas pemuaian)** — [dokumen](docs/PSI-SIG_UjiRV_ReplikasiUlasan_2026-12-21.md)  
+  *Langkah:* Menghitung ulang tiga usulan ulasan dengan kode baru di bawah pra-registrasi dua tahap (tahap 2 tidak buta): optimasi skor η pada enam graf, titik kritis pita foton, identitas polinomial operator koneksi, dan kuadratur oktan relaksasi F_g(t) di empat jendela waktu  
+  *Hasil:* Skor η lolos: K₄ = 1/8, roda W₄ = 3/32, tak ada pesaing di atas batasnya (A44). Pangkat selubung relaksasi foton 1,515 (rasio terukur/ramalan 0,988), sehingga bacaan t⁻¹ D20 gugur; bentuk gelombang empat nada berselisih 6,0–6,5 % di tiga jendela, di atas ambang 6 % (D24 sebagian). Kriteria P5 tahap 1 cacat karena mengabaikan layangan 1036 langkah. Lema lokalitas pemuaian dari ulasan dicatat tanpa pemeriksaan ulang.  
+  *Rujukan:* figur [papan_skor_neraca_v52.png](figur/papan_skor_neraca_v52.png) · kode [uji_rv_relaksasi.py](kode/uji_rv_relaksasi.py), [neraca_v52_kolom.md](kode/kristal_k4/neraca_v52_kolom.md) · data [prereg_UjiRV_ReplikasiUlasan_2026-12-21.json](data/prereg_UjiRV_ReplikasiUlasan_2026-12-21.json), [prereg_UjiRV_tahap2_TidakButa_2026-12-21.json](data/prereg_UjiRV_tahap2_TidakButa_2026-12-21.json), [hasil_UjiRV_2026-12-21.json](data/hasil_UjiRV_2026-12-21.json)
+
+- Makalah-master diperbarui ke isi Project 21 Desember 2026 (§4.63–§4.65, tag teori v3.2.0–v3.4.0). Neraca v52, register, Daftar Utang konsolidasi ke-35, log versi, dan dokumen 20–21 Desember (Uji R1 diskriminasi kanal, Uji D22, rumusan postulat v3/v4) masih di Project dan belum diimpor; neraca di repositori tetap v48. — [Teori_Idris_Makalah.md](docs/Teori_Idris_Makalah.md)
+
 <a name="neraca"></a>
 ## Neraca falsifikasi per entri
 

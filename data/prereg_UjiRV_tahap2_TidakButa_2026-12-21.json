@@ -1,0 +1,19 @@
+{
+  "uji": "Uji RV tahap 2 — relaksasi sektor foton, jendela baru (TIDAK BUTA)",
+  "tanggal": "2026-12-21",
+  "label": "tidak buta: dirancang sesudah melihat hasil P4/P5 tahap 1 (prereg 0d464f62)",
+  "alasan": "Kriteria P5 tahap 1 membandingkan rasio RMS(t^1.5 F_g) dengan 1, padahal layangan empat nada (periode 1036,05 langkah) membuat rasio ramalan pada jendela 600/1200 sendiri bernilai 1,6835. Desain kriteria cacat; vonis tahap 1 tetap berdiri menurut hurufnya. Tahap 2 memisahkan variabel: pangkat selubung dibandingkan terhadap rasio yang sudah memperhitungkan layangan.",
+  "jendela_baru_belum_pernah_dihitung": [[800, 815], [1836, 1851]],
+  "metode": "Kode kuadratur oktan yang sama dengan tahap 1 (Fg_window, rekurensi Chebyshev), dua grid per jendela, N = kelipatan 4 di atas 0,80(t+16) dan 0,95(t+16).",
+  "ramalan_beku": {
+    "RMS_pred_800": 45.587,
+    "RMS_pred_1836": 19.936,
+    "rasio_pred_t^-3/2": 0.4373,
+    "rasio_alternatif_t^-1": 0.6608
+  },
+  "Q1_gerbang_grid": "selisih maks t^1.5 F_g antar dua grid < 1e-6 di kedua jendela; gagal = uji tak sah",
+  "Q2_bentuk": "galat RMS relatif t^1.5 F_g terhadap jumlah empat nada < 0,06 di kedua jendela (ambang sama dengan tahap 1, tidak digeser)",
+  "Q3_pangkat": "rasio terukur RMS(1836)/RMS(800) dibagi 0,4373 berada di [0,90; 1,10] -> selubung t^-3/2 LOLOS; rasio terukur di [0,60; 0,73] -> t^-1 (D20 lama) berdiri; lainnya -> ambigu",
+  "aturan_vonis": "Q1 sah dan Q2 serta Q3 lolos -> entri A baru (relaksasi empat nada, selubung t^-3/2) dengan label tidak buta, dan bagian t^-1 D20 diberi penanda tersalip. Q3 ke t^-1 -> hipotesis ulasan gugur (entri B). Selain itu -> ambigu, tetap belum.",
+  "catatan_tahap1": "P4 tahap 1: jendela 1200 galat 0,0105 (lolos), jendela 600 galat 0,0630 (gagal tipis terhadap 0,06). P5 tahap 1: rasio 1,5735, di luar [0,85; 1,15] -> gagal menurut huruf prereg."
+}

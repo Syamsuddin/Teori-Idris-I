@@ -1,0 +1,22 @@
+{
+ "prereg_tahap1_sha256": "0d464f625725c6d3bd790e1a9f4895396d7f05d91844fb1fad339c7bd8e2bf6a",
+ "prereg_tahap2_sha256": "1d0ebcfddbcf575c543353afb0ff75804f235f459a5fdf1fef1372d8e41889ef",
+ "G1": {"mean_f_err": 0.0, "mean_f2_err": 4.44e-16},
+ "G2_eta_K4_gram": 0.125,
+ "P1_eta": {"K4": 0.125, "W4": 0.09375, "K5-e": 0.08829085, "K5": 0.08888889, "prisma": 0.08333333, "K33": 0.08333333},
+ "P1_bounds": {"K4": 0.125, "W4": 0.09375, "K5-e": 0.09090909, "K5": 0.09259259, "prisma": 0.08333333, "K33": 0.08333333},
+ "P2_critical": [[2.0, 24, 1.0, 1], [2.222222, 32, 0.35116598, -1], [2.25, 8, 0.125, -3], [3.0, 4, 1.0, -3]],
+ "P3": {"max_coef_err": 1.24e-14, "violations": 0},
+ "tones_Omega_C": [[0.904763225, 27.6067], [0.954629084, 66.9257], [0.960693666, 28.2904], [1.112985324, 6.1121]],
+ "beat_period": 1036.0459,
+ "windows": {
+  "600":  {"N": [496, 588],  "grid_diff": 8.31e-12, "rel_rms": 0.0630, "rms": 38.059, "rms_pred": 35.941, "abs_resid": 2.264},
+  "1200": {"N": [976, 1156], "grid_diff": 5.70e-12, "rel_rms": 0.0105, "rms": 59.886, "rms_pred": 60.509, "abs_resid": 0.633},
+  "800":  {"N": [656, 776],  "grid_diff": 7.60e-12, "rel_rms": 0.0649, "rms": 44.390, "rms_pred": 45.587, "abs_resid": 2.958},
+  "1836": {"N": [1484, 1760],"grid_diff": 1.99e-11, "rel_rms": 0.0604, "rms": 19.175, "rms_pred": 19.936, "abs_resid": 1.205}
+ },
+ "P5_ratio_1200_600": 1.5735, "P5_pred_ratio": 1.6835,
+ "Q3_ratio": 0.43196, "Q3_pred": 0.4373, "Q3_ratio_over_pred": 0.98778, "Q3_t^-1_alt": 0.6608, "p_eff": 1.5149,
+ "D20_explor_fit": {"p1": 1.236, "p2": 2.153, "rel_err": 0.419, "t": [100, 400], "prereg": false},
+ "verdict": {"P1": "lolos", "P2": "lolos", "P3": "lolos", "P4": "gagal tipis (600)", "P5": "gagal (kriteria cacat)", "Q2": "gagal tipis", "Q3": "lolos t^-3/2"}
+}
